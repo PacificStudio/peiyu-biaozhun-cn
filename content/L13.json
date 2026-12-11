@@ -361,8 +361,8 @@
        "en": "Japan's rice bran oil incident involved PCB contamination; Shanghai suffered a hepatitis A epidemic from contaminated clams; and BSE in Britain devastated the entire beef chain."
       },
       {
-       "zh": "关于上海毛蚶甲肝事件的年份，教材写的是一九八七年。公开资料一般记为一九八八年初暴发，第四版修订时请再核对。",
-       "en": "The textbook dates the Shanghai clam hepatitis A outbreak to 1987; public records usually place the outbreak in early 1988, which should be checked for the fourth edition."
+       "zh": "关于上海毛蚶甲肝事件，教材写的是一九八七年。流行病学文献记载，它在一九八八年一到二月暴发，约二十九万例。",
+       "en": "The textbook dates the Shanghai clam hepatitis A outbreak to 1987; epidemiological studies record it in January and February 1988, with about 290,000 cases."
       },
       {
        "zh": "比利时二噁英污染不仅让动物性食品大量销毁，还导致执政内阁下台。我国二零零八年的三鹿奶粉事件，直接推动了二零零九年食品安全法的出台。",
@@ -814,8 +814,8 @@
        "en": "Its transparency is most worth learning: draft reports go out for stakeholder comment, usually for six weeks, and are published after all comments are analysed."
       },
       {
-       "zh": "教材写的主管部门是新西兰农林部，这个部门后来已经改组，现在相关工作由新西兰初级产业部负责。",
-       "en": "The textbook names New Zealand's Ministry of Agriculture and Forestry; it has since been reorganised, and this work now sits with the Ministry for Primary Industries."
+       "zh": "教材写的主管部门是新西兰农林部，它在 2012 年改组为新西兰初级产业部，相关工作现在由初级产业部负责。",
+       "en": "The textbook names New Zealand's Ministry of Agriculture and Forestry; in 2012 it became the Ministry for Primary Industries, which now handles this work."
       }
      ]
     }
@@ -987,7 +987,7 @@
       "steps": [
        {
         "label": "及时报告",
-        "text": "向县级监管和卫生部门报告"
+        "text": "向县级监管和卫生健康部门报告"
        },
        {
         "label": "救治病人",
@@ -1017,7 +1017,7 @@
        "en": "The unit where poisoning occurs must organise treatment for patients while reporting, and protect the scene."
       },
       {
-       "zh": "病人吃剩的可疑食物不要急着倒掉，餐具、容器不要急着冲洗，呕吐物和大便也要保留，供卫生部门采样检验。",
+       "zh": "病人吃剩的可疑食物不要急着倒掉，餐具、容器不要急着冲洗，呕吐物和大便也要保留，供疾控机构采样检验。",
        "en": "Don't rush to discard suspect leftovers or wash utensils and containers; keep vomit and stool too, for sampling and testing."
       },
       {
@@ -1436,20 +1436,20 @@
     {
      "old": "教材：卫生部、食品药品监督管理、质量监督、农业部等",
      "now": "国家卫生健康委员会、国家市场监督管理总局、海关总署、农业农村部",
-     "date": "2018 年国务院机构改革",
+     "date": "2018-03-17 十三届全国人大一次会议批准",
      "status": "更名",
-     "note": "公开事实，本次未单独检索来源页面。",
-     "src": "",
-     "verified": false
+     "note": "2018 年国务院机构改革方案：组建国家卫生健康委员会、国家市场监督管理总局、农业农村部，出入境检验检疫管理职责和队伍划入海关总署。",
+     "src": "https://www.gov.cn/zhengce/2018-03/21/content_5276191.htm",
+     "verified": true
     },
     {
      "old": "教材：新西兰农林部（MAF）",
      "now": "新西兰初级产业部（MPI）",
-     "date": "待核实（约 2012 年改组）",
+     "date": "2012-04-30 改组为 MPI",
      "status": "更名",
-     "note": "凭记忆，待核实。",
-     "src": "",
-     "verified": false
+     "note": "2011-07-01 渔业部并入农林部，2012-04-30 正式组建初级产业部（MPI），新西兰食品安全局同时并入。来源为新西兰向 IPPC 的官方报告。",
+     "src": "https://ippc.int/en/countries/new-zealand/reportingobligation/2012/12/name-change-for-new-zealand-ministry-of-agricuture-and-forestry-to-ministry-for-primary-industries/",
+     "verified": true
     }
    ],
    "check": {
@@ -1576,7 +1576,7 @@
      },
      {
       "label": "监管部门",
-      "detail": "会同卫生、农业部门调查，封存、召回、消毒、发布信息"
+      "detail": "会同卫生健康、农业农村部门调查，封存、召回、消毒、发布信息"
      },
      {
       "label": "疾控机构",
@@ -1608,101 +1608,83 @@
      "verified": true
     },
     {
-     "old": "教材：WS/T 3～13—1996、WS/T 80～86—1996 各类食物中毒诊断标准及处理原则",
-     "now": "教材所列 WS/T 1996 年系列；国家卫生健康委正起草《食源性疾病诊断标准及技术处理总则》等替代标准",
-     "date": "原标准 1997 年起实施；新标准未发布",
-     "status": "修订",
-     "note": "未查到这批标准的废止公告，现行状态待核实；征求意见稿见全国卫生健康标准网。",
-     "src": "https://wsbz.nhc.gov.cn/wsbzw/upload/news/1776391848201.doc",
-     "verified": false
-    },
-    {
      "old": "教材：无",
      "now": "《食源性疾病判定及处置技术指南（试行）》（国卫食品监便函〔2023〕123号）",
      "date": "2023 年",
      "status": "新发布",
-     "note": "仅见于卫生标准征求意见稿的引用文件，原文未查到，待核实。",
-     "src": "",
+     "note": "待核实：仅见国家卫生健康委卫生标准征求意见稿《食源性疾病诊断标准及技术处理总则》的规范性引用文件列出该指南及文号；便函原文与印发日期未公开，未能查到。",
+     "src": "https://wsbz.nhc.gov.cn/wsbzw/upload/news/1776391848201.doc",
      "verified": false
     },
     {
      "old": "教材：食物中毒事故处理办法（卫生部令第8号，1999），已废止",
-     "now": "已废止；由食品安全法第七章及配套规范调整",
-     "date": "废止日期待核实",
+     "now": "已废止；食物中毒处置现依食品安全法第七章及配套规范",
+     "date": "2016-01-19 废止（国家卫生计生委令第 7 号）",
      "status": "废止",
-     "note": "教材已注明废止。",
-     "src": "",
-     "verified": false
+     "note": "国家卫生计生委令第 7 号《国家卫生计生委决定废止的部门规章目录（25 件）》第 18 项。",
+     "src": "https://law.foodmate.net/show-188234.html",
+     "verified": true
     },
     {
      "old": "教材：食品卫生监督程序（卫生部，1997），已废止",
-     "now": "已废止",
-     "date": "废止日期待核实",
+     "now": "已废止（原卫生部令第 50 号）",
+     "date": "2010-12-28 废止（卫生部令第 78 号）",
      "status": "废止",
-     "note": "教材已注明废止。",
-     "src": "",
-     "verified": false
-    },
-    {
-     "old": "教材：SN/T 1835—2013 国境口岸食物中毒应急处理规程",
-     "now": "SN/T 1835—2013（现行状态待核实），由海关总署执行",
-     "date": "2013-09-16 起实施",
-     "status": "更名",
-     "note": "出入境检验检疫职责 2018 年划入海关总署；标准是否修订未核实。",
-     "src": "",
-     "verified": false
+     "note": "卫生部令第 78 号《卫生部决定废止和宣布失效的部门规章目录（48 件）》第 26 项；1997-03-15 发布、1997-06-01 施行。",
+     "src": "https://law.foodmate.net/show-174381.html",
+     "verified": true
     },
     {
      "old": "教材：国境口岸突发公共卫生事件出入境检验检疫应急处理规定（2018 年修订）",
-     "now": "海关总署规章（修正版本待核实）",
-     "date": "待核实",
+     "now": "《国境口岸突发公共卫生事件出入境检验检疫应急处理规定》（原质检总局令第 57 号公布，2018 年经海关总署令第 238 号修改）",
+     "date": "海关总署令第 238 号 2018-04-28 公布，2018-05-01 施行",
      "status": "更名",
-     "note": "教材此处名称与“口岸食物中毒应急处理预案”混写，第四版需理顺。",
-     "src": "",
-     "verified": false
+     "note": "第 238 号令将该规定中的“检验检疫机构”改为“海关”、“国家质检总局”改为“海关总署”；2018 年 5 月以后是否再经修改未逐一核对。教材此处名称与“口岸食物中毒应急处理预案”（国质检卫〔2004〕475 号）混写，第四版需理顺。",
+     "src": "https://www.waizi.org.cn/doc/34422.html",
+     "verified": true
     },
     {
      "old": "教材：国家食品安全事故应急预案（2011）",
      "now": "现行版本待核实",
      "date": "待核实",
      "status": "修订",
-     "note": "本次未检索到 2011 年后新版的可靠来源。",
-     "src": "",
+     "note": "待核实：未查到 2011 年 10 月修订版之后的新版，也未查到确认其现行有效的官方目录。2025 年 2 月中共中央、国务院印发《国家突发事件总体应急预案》，把食品安全事故列为公共卫生事件，专项预案是否随之修订待查。",
+     "src": "https://www.gov.cn/zhengce/202502/content_7005635.htm",
      "verified": false
     },
     {
      "old": "教材：突发公共卫生事件应急条例（2003 年公布，2011 年修订）",
-     "now": "条例仍有效（待核实）；上位法《突发事件应对法》2024 年修订",
-     "date": "待核实",
+     "now": "条例仍为 2011 年修订本；上位法《突发事件应对法》2024 年修订",
+     "date": "条例 2011-01-08 修订；突发事件应对法 2024-06-28 修订通过、2024-11-01 施行",
      "status": "修订",
-     "note": "是否另有突发公共卫生事件专门立法，本次未核实。",
-     "src": "",
-     "verified": false
+     "note": "条例 2003 年国务院令第 376 号公布，2011 年国务院令第 588 号修订，未见此后修订；《突发事件应对法》以主席令第二十五号公布。",
+     "src": "https://paper.people.com.cn/rmrbwap/html/2024-07/02/nw.D110000renmrb_20240702_1-14.htm",
+     "verified": true
     },
     {
      "old": "教材：转基因食品卫生管理办法（卫生部令第28号，2002）",
-     "now": "已废止（据记忆 2007 年随新资源食品管理办法施行废止）；现行为农业转基因生物安全管理条例及新食品原料相关规定",
-     "date": "待核实",
+     "now": "已废止；转基因食品现依《农业转基因生物安全管理条例》及配套规章管理",
+     "date": "2007-12-01 废止",
      "status": "废止",
-     "note": "凭记忆，待核实。",
-     "src": "",
-     "verified": false
+     "note": "《新资源食品管理办法》（卫生部令第 56 号）第二十八条规定该办法 2007-12-01 施行时同时废止《转基因食品卫生管理办法》；第 56 号令本身已于 2013-10-01 被《新食品原料安全性审查管理办法》取代。",
+     "src": "https://law.foodmate.net/show-4529.html",
+     "verified": true
     },
     {
      "old": "教材：辐照食品卫生管理办法（卫生部令第47号，1996）",
-     "now": "现行状态待核实；技术要求见食品安全国家标准 GB 18524（食品辐照加工卫生规范）",
-     "date": "待核实",
+     "now": "已废止；辐照加工卫生要求见 GB 18524—2016《食品安全国家标准 食品辐照加工卫生规范》",
+     "date": "2010-12-28 废止（卫生部令第 78 号）",
      "status": "废止",
-     "note": "凭记忆，待核实。",
-     "src": "",
-     "verified": false
+     "note": "卫生部令第 78 号废止目录第 23 项；GB 18524—2016 于 2016-12-23 发布、2017-12-23 实施。",
+     "src": "https://law.foodmate.net/show-174381.html",
+     "verified": true
     },
     {
      "old": "教材：卫生监督员管理办法（卫生部令第20号，1992）",
      "now": "现行状态待核实",
      "date": "待核实",
      "status": "修订",
-     "note": "教材括注机构名称混写（国家卫生健康委员会/卫生部），需统一。",
+     "note": "待核实：未查到废止文件，也未查到国家卫生健康委现行有效规章目录；卫生部令第 78 号、第 83 号和国家卫生计生委令第 7 号的废止目录均未列该办法。教材括注机构名称混写（国家卫生健康委员会/卫生部），需统一。",
      "src": "",
      "verified": false
     }

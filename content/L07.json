@@ -1331,8 +1331,8 @@
        "en": "Category-specific rules are also being revised, for example the 2025 egg products review rules."
       },
       {
-       "zh": "有一点没有变：现场核查要对照食品生产通用卫生规范 GB 14881 等标准，看厂区、车间、库房和设备是否达标。",
-       "en": "One thing is unchanged: inspections check plants, workshops, storage and equipment against standards such as GB 14881."
+       "zh": "有一点没有变：现场核查要对照食品生产通用卫生规范等标准，现在执行的是 GB 14881—2025，看厂区、车间、库房和设备是否达标。",
+       "en": "One thing has not changed: on-site inspection checks the plant, workshops, storage and equipment against standards such as the general hygiene code for food production, now GB 14881—2025."
       }
      ]
     }
@@ -2155,9 +2155,9 @@
     {
      "old": "教材：无",
      "now": "重点液态食品道路散装运输许可（食品安全法 2025 年修正第四十一条；《重点液态食品道路散装运输准运管理办法》等）",
-     "date": "法律 2025-12-01 施行；配套文件 2026-02-09 发布；2026-07-01 起须持准运证",
+     "date": "法律 2025-12-01 施行；准运管理办法（市场监管总局令第 125 号）2026-02-03 公布施行；2026-07-01 起须持准运证",
      "status": "新发布",
-     "note": "目录含植物油、调味品、酒类、食糖、淀粉糖 5 大类 14 小类。准运管理办法的令号未在本次核对中确认。",
+     "note": "目录含植物油、调味品、酒类、食糖、淀粉糖 5 大类 14 小类。",
      "src": "https://www.news.cn/politics/20260209/21361c086471404bb4a7269f65c9c51a/c.html",
      "verified": true
     },
@@ -2181,12 +2181,12 @@
     },
     {
      "old": "教材：GB 14881—2013《食品安全国家标准 食品生产通用卫生规范》",
-     "now": "GB 14881—2013（本次未查到替代版本）",
-     "date": "待核实",
-     "status": "修订",
-     "note": "待核实：本次核对未能检索确认 GB 14881 是否已有新版，请以食品安全国家标准数据检索平台为准。",
+     "now": "GB 14881—2025《食品安全国家标准 食品生产通用卫生规范》",
+     "date": "2025-09-02 发布，2026-09-02 实施",
+     "status": "替代",
+     "note": "代替 GB 14881—2013；新增 HACCP 原理及其应用指南附录，强化过敏原、微生物管控。生产许可现场核查对照的通用卫生规范自 2026-09-02 起为 2025 版。",
      "src": "https://sppt.cfsa.net.cn:8086/db",
-     "verified": false
+     "verified": true
     }
    ],
    "terms": [

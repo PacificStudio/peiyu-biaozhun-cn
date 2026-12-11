@@ -693,8 +693,8 @@
        "en": "The textbook says the former AQSIQ and quality and technical supervision bureaus were in charge. That was before the 2018 reform; these functions now belong to market regulation departments."
       },
       {
-       "zh": "教材还说产品出厂要加印 QS 标志或 SC 编码。要注意，SC 是食品生产许可证编号，不是包装制品的；QS 标志也已停用。",
-       "en": "The textbook also says products must bear the QS mark or an SC code. Note that SC is the food production licence number, not for packaging, and the QS mark is no longer used."
+       "zh": "教材说出厂要加印 QS 标志或 SC 编码。包装制品要标的是生产许可证 QS 标志和 XK 编号，SC 是食品生产许可证编号。",
+       "en": "The textbook says products must bear the QS mark or an SC code. Packaging products carry the QS production licence mark and an XK number; SC is the food production licence number."
       },
       {
        "zh": "一家企业只生产塑料餐盒、全部出口，需不需要取得生产许可？",
@@ -1351,7 +1351,7 @@
     "第四十一条：直接接触食品的包装材料等较高风险产品实施**生产许可**。",
     "**《食品相关产品质量安全监督管理暂行办法》**（市场监管总局令第62号）2023-03-01 施行，是专门规章。",
     "生产许可依据《工业产品生产许可证管理条例》（2023 年修改）；直接接触食品的材料由**省级市场监管部门**发证。",
-    "原质检总局、质量技术监督局的职能已划入市场监督管理部门；QS 标志已停用，SC 是食品生产许可编号。"
+    "原质检总局、质量技术监督局的职能已划入市场监督管理部门；食品已改用 SC 编号，包装等工业产品仍标注生产许可证 QS 标志和 XK 编号。"
    ],
    "timeline": [
     {
@@ -1418,12 +1418,12 @@
     },
     {
      "old": "教材：出厂必须加印（贴）QS 标志或 SC 编码",
-     "now": "QS 标志已停用；SC 为食品生产许可证编号，不适用于包装制品",
-     "date": "待核实",
+     "now": "直接接触食品的材料等属工业产品生产许可，产品或包装、说明书上须标注生产许可证标志（QS“生产许可”）和 XK 编号；SC 是食品生产许可证编号，不适用于包装制品",
+     "date": "《工业产品生产许可证管理条例实施办法》2014-08-01 施行，2025 年修正",
      "status": "修订",
-     "note": "食品相关产品获证后的标注要求以现行实施细则为准；2018 年后不再强制标注许可证标志的说法未查到原文，待核实。",
-     "src": "",
-     "verified": false
+     "note": "教材“QS 标志”对食品相关产品仍成立（实施办法第三十八、四十条；条例第三十三条），错在把食品用的 SC 编号混进来。食品本身已改用 SC 编号，不再使用 QS 标志。",
+     "src": "https://law.foodmate.net/show-182849.html",
+     "verified": true
     },
     {
      "old": "教材：《食品标识管理规定》",
@@ -1537,15 +1537,6 @@
      "verified": true
     },
     {
-     "old": "教材：GB 4806.1—2016 通用安全要求",
-     "now": "GB 4806.1—2016 仍现行；修订草案 2025 年征求意见",
-     "date": "现行版本 2016 年发布；新版尚未发布",
-     "status": "修订",
-     "note": "草案拟增加非有意添加物质评估要求并整合复合材料标准，尚未发布，待正式公告。",
-     "src": "https://www.tuv.com/regulations-and-standards/en/china-proposal-to-update-gb-4806-1-on-general-requirements-for-food-contact-materials.html",
-     "verified": false
-    },
-    {
      "old": "教材：GB 9685—2008 添加剂使用卫生标准（附增补公告）",
      "now": "GB 9685—2016《食品安全国家标准 食品接触材料及制品用添加剂使用标准》及第1号修改单、历次增补公告",
      "date": "2016 年发布；第1号修改单 2025-03-16 发布实施",
@@ -1583,12 +1574,12 @@
     },
     {
      "old": "教材：GB 13121、GB 4804、GB 9683、GB 9684 等旧“卫生标准”",
-     "now": "已由 GB 4806 系列相应部分取代",
-     "date": "随 GB 4806 系列实施",
+     "now": "已由 GB 4806 系列相应部分代替：GB 13121 陶瓷→GB 4806.4—2016；GB 4804 搪瓷→GB 4806.3—2016；GB 9684 不锈钢→GB 4806.9（现行 2023 版）；GB 9683 复合包装袋→GB 4806.13—2023",
+     "date": "GB 4806.3/.4/.9—2016：2017-04-19 实施；GB 4806.9—2023、GB 4806.13—2023：2024-09-06 实施",
      "status": "废止",
-     "note": "旧卫生标准不再引用。",
-     "src": "",
-     "verified": false
+     "note": "各部分标准前言写明代替关系；旧卫生标准不再引用。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
     }
    ],
    "demos": [
@@ -1642,12 +1633,12 @@
     },
     {
      "old": "教材：标签指令 79/112/EEC；特殊营养食品 89/398/EEC、2009/39/EC",
-     "now": "(EU) 1169/2011 食品信息法规；(EU) 609/2013 特定人群食品法规",
-     "date": "1169/2011 自 2014-12-13 适用",
+     "now": "(EU) No 1169/2011 食品信息法规；(EU) No 609/2013 婴幼儿食品、特殊医学用途食品和体重控制代餐法规",
+     "date": "1169/2011 自 2014-12-13 适用（营养声明 2016-12-13 起）；609/2013 自 2016-07-20 适用",
      "status": "替代",
-     "note": "教材所列欧盟标签、特殊营养指令均已被法规取代；日期凭记忆，待核实。",
-     "src": "",
-     "verified": false
+     "note": "79/112/EEC 先由 2000/13/EC 编纂，2000/13/EC 由 1169/2011 废止；89/398/EEC 先由 2009/39/EC 重订，2009/39/EC 自 2016-07-20 由 609/2013 废止。来源为 legislation.gov.uk 所载法规原文（EUR-Lex 本机无法访问）。",
+     "src": "https://www.legislation.gov.uk/eur/2011/1169/article/55",
+     "verified": true
     },
     {
      "old": "教材：“美国2009食品安全加强法案”2009年实施，要求每年登记",

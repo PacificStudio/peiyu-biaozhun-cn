@@ -398,13 +398,13 @@
       "type": "list",
       "title": "我国食品安全标准的变化",
       "items": [
-       "标准体系更加完善：截至 2026 年 5 月已发布 1750 项",
+       "标准体系更加完善：截至 2026 年 10 月已发布 1775 项",
        "标准管理和审查机制更完善",
        "以风险监测和风险评估为依据",
        "强化标准跟踪评价和宣贯",
        "积极参与国际标准制定"
       ],
-      "foot": "来源：新华社 2026-05-25"
+      "foot": "来源：国家卫生健康委 2026-10-18"
      },
      "say": [
       {
@@ -412,8 +412,8 @@
        "en": "These rules have shaped China profoundly. Over the past decade and more, China reviewed and consolidated nearly five thousand food-related standards scattered across many departments."
       },
       {
-       "zh": "教材写到 2022 年 8 月共发布食品安全国家标准 1455 项。国家卫生健康委 2026 年 5 月公布的数字是 1750 项，涉及两万多个指标。",
-       "en": "The textbook counts 1,455 national food safety standards as of August 2022. In May 2026 the National Health Commission reported 1,750, covering over twenty thousand limits."
+       "zh": "教材写到 2022 年 8 月共发布食品安全国家标准 1455 项。到 2026 年 10 月，国家卫生健康委公布的数字是 1775 项。",
+       "en": "The textbook counts 1,455 national food safety standards as of August 2022. By October 2026, the National Health Commission reported 1,775."
       },
       {
        "zh": "这些标准分为通用标准、产品标准、生产经营规范标准和检验方法标准四大类，以风险评估为依据，努力与国际法典标准接轨。",
@@ -571,8 +571,8 @@
        "en": "The Bureau of Alcohol, Tobacco and Firearms in the textbook was split in 2003, and alcohol regulation went to the Treasury's new Alcohol and Tobacco Tax and Trade Bureau, TTB."
       },
       {
-       "zh": "美国海关总署也在 2003 年 3 月并入国土安全部下的海关与边境保护局。教材提到的总统食品安全委员会是 1998 年设立的，现在已不是常设的协调机构。",
-       "en": "The US Customs Service merged into Customs and Border Protection under Homeland Security in March 2003. The President's Council on Food Safety cited in the textbook was set up in 1998 and is no longer an active coordinating body."
+       "zh": "美国海关总署也在 2003 年 3 月并入国土安全部下的海关与边境保护局。教材提到的总统食品安全委员会，是 1998 年依总统行政令设立的。",
+       "en": "The US Customs Service merged into Customs and Border Protection under Homeland Security in March 2003. The President's Council on Food Safety cited in the textbook was set up by executive order in 1998."
       }
      ]
     }
@@ -1864,7 +1864,7 @@
      "now": "CXS 192-1995（食品添加剂通用标准）、CXS 193-1995（食品和饲料中污染物和毒素通用标准）；代号前缀统一为 CXS/CXC/CXG",
      "date": "前缀更改的具体年份待核实（通常认为约 2018 年）",
      "status": "更名",
-     "note": "Codex Stan 230 是否已并入 CXS 193 未见官方说明，待核实；教材中的条目数为旧数据。",
+     "note": "待核实：Codex 官网标准列表与文本对本机只返回首页，未能核对前缀改为 CXS/CXC/CXG 的年份，也未能确认 Codex Stan 230 的去向；教材中的条目数为旧数据。",
      "src": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/all-standards/en/",
      "verified": false
     },
@@ -1879,11 +1879,11 @@
     },
     {
      "old": "教材：截至 2022 年 8 月发布食品安全国家标准 1455 项",
-     "now": "截至 2026 年 5 月累计发布 1750 项，涉及 2 万多个指标",
-     "date": "2026-05-25 国家卫生健康委发布会",
+     "now": "截至 2026 年 10 月累计发布 1775 项",
+     "date": "2026-10-18 国家卫生健康委公布",
      "status": "修订",
-     "note": "另有二手报道称 2026 年 10 月为 1775 项，未见官方原文。",
-     "src": "https://www.news.cn/politics/20260525/c1897a61fdc94944b49cf52f41a71ec3/c.html",
+     "note": "2026 年 5 月 25 日国家卫生健康委发布会公布为 1750 项（涉及 2 万多个指标），2026 年 10 月 18 日全国食品安全宣传周国家卫生健康委主题日公布为 1775 项。",
+     "src": "https://www.stdaily.com/web/gdxw/2026-10/18/content_598373.html",
      "verified": true
     }
    ],
@@ -1971,15 +1971,6 @@
      "verified": true
     },
     {
-     "old": "教材：“总统食品安全管理委员会”负责协调",
-     "now": "总统食品安全委员会依 1998 年第 13100 号行政令设立，现已无常设协调职能",
-     "date": "1998-08-25 设立",
-     "status": "废止",
-     "note": "撤销的具体文件和日期未查到，待核实。",
-     "src": "https://www.govinfo.gov/content/pkg/FR-1998-08-27/html/98-23258.htm",
-     "verified": false
-    },
-    {
      "old": "教材：FSMA 新增 14 项制度",
      "now": "FSMA 七项基础规则（预防性控制×2、农产品安全、FSVP、第三方认证、卫生运输、防范蓄意掺杂）及追溯记录规则",
      "date": "基础规则 2015–2016 年定稿；追溯规则 2022-11 发布",
@@ -2009,11 +2000,11 @@
     {
      "old": "教材：《联邦肉类检查法》与《食品、药品和化妆品法》同时通过",
      "now": "《联邦肉类检查法》1906 年与《食品和药品法》同年通过",
-     "date": "1906 年",
+     "date": "1906-06-30",
      "status": "修订",
-     "note": "教材表述更正；本项未抓取官方页面，待核实。",
-     "src": "https://www.fsis.usda.gov/",
-     "verified": false
+     "note": "FDA 法规沿革页：1906 年 6 月 30 日国会通过《食品和药品法》，《肉类检查法》同日通过；《联邦食品、药品和化妆品法》为 1938 年。",
+     "src": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+     "verified": true
     },
     {
      "old": "教材：GMP 于 1975 年正式提出",
@@ -2198,9 +2189,9 @@
      "now": "(EU) No 1169/2011 向消费者提供食品信息条例",
      "date": "2014-12-13 起适用；营养声明 2016-12-13 起强制",
      "status": "新发布",
-     "note": "出口欧盟预包装食品的标签依据；本项未抓取官方页面复核。",
-     "src": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj",
-     "verified": false
+     "note": "第 55 条：自 2014-12-13 起适用，第 9(1)(l) 条营养声明自 2016-12-13 起适用。出口欧盟预包装食品的标签依据。",
+     "src": "https://www.legislation.gov.uk/eur/2011/1169/article/55/adopted",
+     "verified": true
     }
    ],
    "demos": [
@@ -2738,7 +2729,7 @@
     "两者目的都是减少和消除不必要的贸易壁垒、促进贸易自由化。",
     "SPS 针对为保护人类、动物、植物生命健康而采取的措施，要求以风险评估和科学证据为基础，并以 CAC、WOAH、IPPC 标准为协调依据。",
     "TBT 针对广义的技术法规、标准和合格评定程序，要求以国际标准为基础、事先通报、非歧视。",
-    "从食品安全角度，SPS 影响更大：我国《食品安全法》要求食品安全标准以风险评估结果为依据，清理整合原有标准，截至 2026 年 5 月已发布食品安全国家标准 1750 项，并积极参与 CAC 标准制定。"
+    "从食品安全角度，SPS 影响更大：我国《食品安全法》要求食品安全标准以风险评估结果为依据，清理整合原有标准，截至 2026 年 10 月已发布食品安全国家标准 1775 项，并积极参与 CAC 标准制定。"
    ]
   }
  ],

@@ -30,7 +30,10 @@
   // 更新速览：优先展示已核实的替代/修订/新发布
   $('#upd-count').textContent = U.length;
   const rank = { 替代: 0, 新发布: 1, 修订: 2, 废止: 3, 更名: 4 };
-  U.filter((u) => u.verified !== false && u.status !== '更名').sort((a, b) => (rank[a.status] ?? 9) - (rank[b.status] ?? 9)).slice(0, 6)
+  const byLesson = new Map();
+  U.filter((u) => u.verified !== false && u.status !== '更名' && u.old).sort((a, b) => (rank[a.status] ?? 9) - (rank[b.status] ?? 9))
+    .forEach((u) => { if (!byLesson.has(u.lesson)) byLesson.set(u.lesson, u); });
+  [...byLesson.values()].slice(0, 8)
     .forEach((u) => $('#upd-strip').append(h('a', { href: `${u.lesson}/#s=${u.sec + 1}`, style: 'text-decoration:none;color:inherit' }, lawCard({ ...u, note: `${u.lesson} ${u.lessonTitle}` }))));
 
   TRACKS.forEach(([key, name, desc], i) => {

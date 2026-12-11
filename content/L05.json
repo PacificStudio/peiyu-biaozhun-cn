@@ -1,603 +1,2710 @@
 {
-"id": "L05",
-"chapter": "第五章",
-"title": "食品安全强制性标准",
-"track": "standard",
-"summary": "食品安全标准为何强制执行，标签、添加剂与限量标准讲什么、现行是哪一版。",
-"tags": ["强制性标准", "食品安全标准", "GB 7718", "GB 28050", "GB 2760", "污染物限量", "农药残留", "生产卫生规范"],
-"objectives": [
+ "id": "L05",
+ "chapter": "第五章",
+ "title": "食品安全强制性标准",
+ "track": "standard",
+ "summary": "食品安全标准为何强制执行，标签、添加剂与限量标准讲什么、现行是哪一版。",
+ "tags": [
+  "强制性标准",
+  "食品安全标准",
+  "GB 7718",
+  "GB 28050",
+  "GB 2760",
+  "污染物限量",
+  "农药残留",
+  "生产卫生规范"
+ ],
+ "objectives": [
   "说清标准化法规定的五类标准，以及食品领域为什么只有食品安全标准是强制性的",
   "按 GB 7718—2025 列出预包装食品标签的强制标示内容，指出 2025 年新版的主要变化",
   "说明营养标签的核心营养素与 NRV，知道 GB 28050—2025 新增了哪些强制标示",
   "复述 GB 2760 的使用原则和带入原则，说出食品添加剂相关法规标准的现行版本",
   "区分污染物、真菌毒素、农药残留、兽药残留、致病菌各由哪项标准管，以及它们的现行版本"
-],
-"scenes": [
-{"name": "Hook", "beats": [
-  {"slide": {"type": "point", "title": "“零添加”为什么不能写了", "num": "2025", "head": "新标签国标的一条规定", "lines": ["2025 年 3 月新版标签国标发布", "不得用“不添加”“零添加”", "特别强调食品配料"], "foot": "来源：GB 7718—2025 解读材料"},
-   "say": [
-    {"zh": "先说一件大家都可能注意到的新闻。2025 年 3 月，国家卫生健康委和市场监管总局发布了新版的预包装食品标签通则。", "en": "Let's start with a piece of news you may have noticed. In March 2025, the National Health Commission and SAMR released a new general standard for labelling prepackaged food."},
-    {"zh": "新闻标题很抓眼球：今后食品标签上，不允许再用“不添加”“零添加”这类说法去特别强调配料。", "en": "The headline was eye-catching: food labels may no longer use phrases like 'no added' or 'zero additives' to emphasise ingredients."},
-    {"zh": "超市货架上，写着零添加的酱油、面包、饮料随处可见，商家也说自己没有撒谎。", "en": "On supermarket shelves, soy sauce, bread and drinks marked 'zero additives' are everywhere, and sellers say they are not lying."},
-    {"zh": "那么，一句并不虚假的话，为什么要由一项国家标准来禁止？这项标准凭什么让所有企业都必须照办？", "en": "So why should a national standard forbid a statement that is not false? And why must every company comply with this standard?", "ask": true},
-    {"zh": "答案就藏在这一课的主题里：食品安全标准是强制执行的标准。我们就从强制性标准讲起。", "en": "The answer lies in today's topic: food safety standards are mandatory. We will begin with mandatory standards."}
-  ]}
-]},
-{"name": "Title", "beats": [
-  {"slide": {"type": "cover", "title": "食品安全强制性标准", "sub": "第五章 · 分类 · 标签 · 添加剂 · 限量与卫生规范"},
-   "say": [
-    {"zh": "这一课是第五章，食品安全强制性标准。", "en": "This is Chapter 5: Mandatory Food Safety Standards."},
-    {"zh": "全课分四节：强制性标准的类别，食品标签与标识，食品添加剂，以及食品安全标准中的技术指标。", "en": "It has four sections: categories of mandatory standards, food labels, food additives, and technical indicators in food safety standards."}
-  ]},
-  {"slide": {"type": "list", "title": "这一章更新最密集", "items": ["标签：GB 7718、GB 28050 均有 2025 年新版", "添加剂：GB 2760—2024 已于 2025 年 2 月实施", "污染物：GB 2762 先后出了 2025、2026 两版", "农药残留：GB 2763—2026 整合旧版与增补版", "生产卫生：GB 14881—2025 等一批规范换版"]},
-   "say": [
-    {"zh": "要提醒大家，这一章是整本教材里标准更新最密集的一章。", "en": "Note that this chapter has the densest set of standard updates in the whole textbook."},
-    {"zh": "教材第三版列出的标签、添加剂、污染物、农药残留和生产卫生规范，很多已经换了新版。", "en": "Many of the labelling, additive, contaminant, pesticide residue and hygiene standards listed in the third edition have new versions."},
-    {"zh": "有的新版已经实施，有的刚刚发布、还在过渡期。我们讲的时候会把版本号和实施日期一一说清。", "en": "Some new versions are in force; others were just published and are in transition. We will state each version number and effective date."},
-    {"zh": "学完以后，你要能说出每类问题归哪项标准管，以及这项标准现行是哪一版。", "en": "Afterwards you should be able to say which standard governs each issue and which version is current."}
-  ]}
-]},
-{"name": "StdLevels", "beats": [
-  {"slide": {"type": "law", "title": "标准化法已经修订", "old": "2016 年修订草案征求意见稿：拟在四级标准上增加团体标准", "now": "《标准化法》2017 年修订：国家、行业、地方、团体、企业标准", "date": "2017-11-04 修订通过，2018-01-01 施行", "stamp": "已修订", "note": "草案内容已成为正式法律条文"},
-   "say": [
-    {"zh": "教材第三版讲标准分级时，引用的是 2016 年标准化法的修订草案征求意见稿。", "en": "When the third edition discussed levels of standards, it cited the 2016 draft amendment to the Standardization Law."},
-    {"zh": "这部法律后来在 2017 年 11 月正式修订通过，2018 年 1 月 1 日起施行。草案里的思路基本都成了正式条文。", "en": "The law was formally revised in November 2017 and took effect on 1 January 2018. Most ideas in the draft became formal provisions."},
-    {"zh": "现在我国的标准分为五类：国家标准、行业标准、地方标准，加上团体标准和企业标准。", "en": "China's standards now fall into five types: national, industry, local, plus association and enterprise standards."}
-  ]},
-  {"slide": {"type": "grid", "title": "谁可以是强制性的", "cards": [{"head": "国家标准", "text": "分强制性和推荐性；强制性标准必须执行"}, {"head": "行业、地方标准", "text": "一律是推荐性标准"}, {"head": "团体、企业标准", "text": "自愿制定，技术要求不得低于强制性国家标准"}]},
-   "say": [
-    {"zh": "关键的变化在于：只有国家标准才分强制性和推荐性，行业标准和地方标准都是推荐性标准。", "en": "The key change: only national standards are divided into mandatory and recommended; industry and local standards are all recommended."},
-    {"zh": "强制性标准必须执行。不符合强制性标准的产品和服务，不得生产、销售、进口或者提供。", "en": "Mandatory standards must be followed. Products and services that fail them may not be produced, sold, imported or provided."},
-    {"zh": "团体标准和企业标准由社会团体、企业自己制定，国家鼓励它们严于国家标准，至少不能低于强制性国家标准。", "en": "Association and enterprise standards are set by groups and companies themselves; they are encouraged to be stricter and may not be lower than mandatory national standards."},
-    {"zh": "法律还明确禁止利用标准排除、限制市场竞争，这就是教材里提到的反对行业壁垒、地区封锁。", "en": "The law also forbids using standards to exclude or restrict competition, which is the ban on industry barriers and regional blockades mentioned in the textbook."}
-  ]}
-]},
-{"name": "MandatoryScope", "beats": [
-  {"slide": {"type": "law", "title": "强制性国标管理已换新规", "old": "《国家标准管理办法》（1990）第 3 条列举八类强制性国家标准", "now": "《国家标准管理办法》（2022）；《强制性国家标准管理办法》（2020）", "date": "分别于 2023-03-01、2020-06-01 施行", "stamp": "已替代", "note": "强制性国家标准限于保障人身健康和生命财产安全等技术要求"},
-   "say": [
-    {"zh": "哪些标准可以定成强制性的？教材引用的是 1990 年《国家标准管理办法》第 3 条列出的八类。", "en": "Which standards can be mandatory? The textbook cites the eight categories in Article 3 of the 1990 Measures for National Standards."},
-    {"zh": "这个办法已经被市场监管总局 2022 年修订的《国家标准管理办法》取代，2023 年 3 月 1 日施行。", "en": "Those measures were replaced by SAMR's revised Measures for National Standards of 2022, effective 1 March 2023."},
-    {"zh": "强制性国家标准另有专门规章，就是 2020 年 6 月 1 日施行的《强制性国家标准管理办法》。", "en": "Mandatory national standards now have their own rules: the Measures for Mandatory National Standards, effective 1 June 2020."},
-    {"zh": "现在的原则写在标准化法第十条：保障人身健康和生命财产安全、国家安全、生态环境安全，以及满足经济社会管理基本需要的技术要求，才定为强制性国家标准。", "en": "The principle is now in Article 10 of the Standardization Law: only technical requirements for health and safety of life and property, national security, ecological safety and basic socio-economic management become mandatory national standards."}
-  ]},
-  {"slide": {"type": "quote", "title": "食品领域的特别规定", "text": "食品安全标准是强制执行的标准。除食品安全标准外，不得制定其他食品强制性标准。", "src": "《中华人民共和国食品安全法》第二十五条"},
-   "say": [
-    {"zh": "标准化法还留了一个口子：法律对标准的制定另有规定的，依照那部法律执行。食品领域就是这种情况。", "en": "The Standardization Law leaves an opening: where another law provides otherwise, that law applies. Food is such a case."},
-    {"zh": "食品安全法第二十五条规定，食品安全标准是强制执行的标准，除食品安全标准外，不得制定其他食品强制性标准。", "en": "Article 25 of the Food Safety Law says food safety standards are mandatory, and no other mandatory food standards may be made."},
-    {"zh": "所以在食品领域，强制性标准基本就等于食品安全标准，编号通常是不带斜杠 T 的 GB。", "en": "So in the food field, mandatory standards essentially equal food safety standards, usually numbered GB without the '/T'."},
-    {"zh": "那教材表 5-1 里的小麦、大豆这类粮食质量标准为什么也是强制性的？它们是标准化法框架下的强制性国家标准，管的是质量等级，和食品安全标准分属两套体系。", "en": "Why are grain quality standards such as wheat and soybean in Table 5-1 also mandatory? They are mandatory national standards under the Standardization Law, covering quality grades, a separate system from food safety standards."}
-  ]}
-]},
-{"name": "FoodSafetyStd", "beats": [
-  {"slide": {"type": "list", "title": "食品安全标准管哪八件事", "items": ["致病性微生物、农兽药残留、生物毒素、重金属等限量", "食品添加剂的品种、使用范围、用量", "婴幼儿和特定人群主辅食品的营养成分", "与安全、营养有关的标签、标志、说明书", "生产经营过程的卫生要求", "与食品安全有关的质量要求、检验方法与规程"], "foot": "食品安全法第二十六条"},
-   "say": [
-    {"zh": "食品安全标准到底管什么？食品安全法第二十六条列了八项内容。", "en": "What do food safety standards cover? Article 26 of the Food Safety Law lists eight items."},
-    {"zh": "第一项是各种有害物质的限量，包括致病性微生物、农药残留、兽药残留、生物毒素、重金属等污染物质。", "en": "First, limits on harmful substances: pathogens, pesticide residues, veterinary drug residues, biotoxins, heavy metals and other contaminants."},
-    {"zh": "第二项是食品添加剂的品种、使用范围和用量；第三项是专供婴幼儿和其他特定人群的主辅食品的营养成分要求。", "en": "Second, the varieties, scope and amounts of food additives; third, nutritional requirements for foods for infants and other specific groups."},
-    {"zh": "后面几项是标签、标志和说明书，生产经营过程的卫生要求，与食品安全有关的质量要求，检验方法与规程，以及其他需要制定的内容。", "en": "The rest cover labels and instructions, hygiene in production and trade, safety-related quality requirements, test methods, and other necessary content."}
-  ]},
-  {"slide": {"type": "grid", "title": "现行体系的四大块", "cards": [{"head": "通用标准", "text": "污染物、真菌毒素、农兽药残留、致病菌、添加剂、标签"}, {"head": "产品标准", "text": "粮食、肉、乳、饮料等具体食品的安全指标"}, {"head": "生产经营规范", "text": "GB 14881 通用卫生规范及各类专项规范"}, {"head": "检验方法", "text": "理化 GB 5009、微生物 GB 4789、毒理学 GB 15193 等"}]},
-   "say": [
-    {"zh": "这八项内容落到具体标准上，可以归成四大块。", "en": "These eight items map onto four blocks of actual standards."},
-    {"zh": "第一块是通用标准，对所有食品都适用，比如污染物限量、添加剂使用标准、标签通则，这一课的重点都在这里。", "en": "First, general standards that apply to all foods, such as contaminant limits, additive use and labelling rules. Today's focus is here."},
-    {"zh": "第二块是产品标准，针对粮食、肉、乳、饮料这些具体食品；第三块是生产经营规范；第四块是检验方法标准。", "en": "Second, product standards for specific foods; third, production and trade hygiene codes; fourth, test method standards."},
-    {"zh": "教材表 5-1 按十一类列举的国家标准，大体也能放进这四块里。下面这张表挑几项，看看它们现在是哪一版。", "en": "The eleven categories in Table 5-1 roughly fit these four blocks. The next table checks the current versions of a few."}
-  ]},
-  {"slide": {"type": "table", "title": "表 5-1 若干标准现行版本", "head": ["类别", "教材所列", "现行版本", "实施"], "rows": [["添加剂使用", "GB 2760—2014", "GB 2760—2024", "2025-02-08"], ["污染物限量", "GB 2762—2022", "GB 2762—2025", "2026-09-02"], ["农药残留", "GB 2763—2021", "GB 2763—2026", "2026-03-01"], ["罐头食品", "GB 7098—2015", "GB 7098—2025", "2026-03-16"], ["乳制品规范", "GB 12693—2010", "GB 12693—2023", "2024-09-06"], ["保健食品规范", "GB 17405—1998", "GB 17405—2025", "2026-09-02"]], "foot": "来源：食品安全国家标准数据检索平台"},
-   "say": [
-    {"zh": "教材第三版列出的 GB 2760—2014，已经被 GB 2760—2024 替代，2025 年 2 月 8 日起实施。", "en": "GB 2760-2014 in the third edition has been replaced by GB 2760-2024, effective 8 February 2025."},
-    {"zh": "污染物限量从 GB 2762—2022 换成了 GB 2762—2025，农药残留从 GB 2763—2021 换成了 GB 2763—2026。", "en": "Contaminant limits moved from GB 2762-2022 to GB 2762-2025, and pesticide residues from GB 2763-2021 to GB 2763-2026."},
-    {"zh": "罐头食品、乳制品良好生产规范、保健食品良好生产规范也都出了新版。保健食品那项原来是 1998 年的，这次终于修订。", "en": "Canned food, dairy GMP and health food GMP also have new versions. The health food code dated from 1998 and has finally been revised."},
-    {"zh": "还有几项教材列为现行的，比如小麦、大豆标准已有 2023 年版，二次供水规范已有 2025 年版，详细对照放在讲义里。", "en": "Several others listed as current, such as wheat and soybean, now have 2023 versions, and the secondary water supply code has a 2025 version. Details are in the notes."}
-  ]}
-]},
-{"name": "LabelBasics", "beats": [
-  {"slide": {"type": "point", "title": "标签是什么", "num": "01", "head": "包装上的一切说明物", "lines": ["食品包装上的文字、图形、符号", "针对预包装食品", "既是承诺，也是监管依据"]},
-   "say": [
-    {"zh": "第二节讲食品标签。食品标签，是指食品包装上的文字、图形、符号及一切说明物。", "en": "Section 2 is about food labels. A food label means all text, graphics, symbols and descriptive matter on food packaging."},
-    {"zh": "标签标准针对的是预包装食品，也就是预先包装好、或者制作在包装材料和容器里的食品，和散装食品相区别。", "en": "Labelling standards target prepackaged food, which is pre-packed or made in packaging materials and containers, as opposed to bulk food."},
-    {"zh": "好的标签能引导消费者选购，向消费者承诺产品特性，也是监管部门检查的依据，还能减少国际贸易中的技术壁垒。", "en": "A good label guides purchase, commits to product properties, serves as a basis for inspection, and reduces technical barriers to trade."}
-  ]},
-  {"slide": {"type": "list", "title": "食品安全法第六十七条", "items": ["名称、规格、净含量、生产日期", "成分或者配料表", "生产者的名称、地址、联系方式", "保质期、产品标准代号、贮存条件", "添加剂在国家标准中的通用名称", "生产许可证编号及其他应标明事项"]},
-   "say": [
-    {"zh": "标签要写什么，首先由法律规定。食品安全法第六十七条要求预包装食品的包装上应当有标签，并列了九项内容。", "en": "What a label must show is set first by law. Article 67 of the Food Safety Law requires labels on prepackaged food and lists nine items."},
-    {"zh": "包括名称、规格、净含量、生产日期，配料表，生产者信息，保质期，产品标准代号，贮存条件，添加剂通用名称，生产许可证编号，以及其他应当标明的事项。", "en": "They are name, specification, net content, production date, ingredients, producer details, shelf life, standard code, storage, additive names, licence number and other required items."},
-    {"zh": "专供婴幼儿和其他特定人群的主辅食品，还要标明主要营养成分及其含量。", "en": "Foods for infants and other specific groups must also state their main nutrients and contents."},
-    {"zh": "散装食品也不是不用标，容器或外包装上要标明名称、生产日期或批号、保质期和生产经营者信息。", "en": "Bulk food also needs marking: name, date or batch, shelf life and operator details on the container or outer packaging."}
-  ]},
-  {"slide": {"type": "grid", "title": "法律的其他标签要求", "cards": [{"head": "转基因", "text": "生产经营转基因食品应当显著标示"}, {"head": "食品添加剂", "text": "要有标签、说明书，载明“食品添加剂”字样"}, {"head": "禁止内容", "text": "不得虚假，不得涉及疾病预防、治疗功能"}, {"head": "标签与实物", "text": "内容不符的不得上市销售"}]},
-   "say": [
-    {"zh": "法律还有几条硬性规定。生产经营转基因食品，应当按规定显著标示。", "en": "The law also has firm rules. Genetically modified food must be clearly labelled."},
-    {"zh": "食品添加剂自己也要有标签和说明书，写明使用范围、用量、使用方法，并载明“食品添加剂”字样。", "en": "Food additives need their own labels and instructions, stating scope, dosage and method, with the words 'food additive'."},
-    {"zh": "标签和说明书不得含有虚假内容，不得涉及疾病预防、治疗功能；标签与实物不符的，不得上市销售。", "en": "Labels must not be false or claim to prevent or treat disease; products that do not match their labels may not be sold."}
-  ]}
-]},
-{"name": "LabelHistory", "beats": [
-  {"slide": {"type": "timeline", "title": "预包装食品标签标准沿革", "items": [{"year": "1987", "text": "GB 7718—87 食品标签通用标准"}, {"year": "1994", "text": "GB 7718—94 修订"}, {"year": "2004", "text": "更名为《预包装食品标签通则》"}, {"year": "2011", "text": "GB 7718—2011 食品安全国家标准"}, {"year": "2025", "text": "GB 7718—2025 发布，2027 年实施"}]},
-   "say": [
-    {"zh": "我国食品标签标准化，是从 1987 年发布的 GB 7718—87《食品标签通用标准》起步的。", "en": "China's label standardisation began with GB 7718-87, the General Standard for Food Labels, issued in 1987."},
-    {"zh": "1994 年修订一次，2004 年改名为《预包装食品标签通则》，2011 年发布了作为食品安全国家标准的 GB 7718—2011。", "en": "It was revised in 1994, renamed the General Standard for Labelling Prepackaged Food in 2004, and reissued as a food safety standard in 2011."},
-    {"zh": "教材第三版就停在 2011 年这一版。实际上，2025 年 3 月 16 日，GB 7718—2025 已经发布。", "en": "The third edition stops at the 2011 version. In fact, GB 7718-2025 was published on 16 March 2025."}
-  ]},
-  {"slide": {"type": "law", "title": "标签通则已出新版", "old": "GB 7718—2011《预包装食品标签通则》", "now": "GB 7718—2025《食品安全国家标准 预包装食品标签通则》", "date": "2025-03-16 发布，2027-03-16 实施", "stamp": "已替代", "note": "过渡期内仍执行 2011 版；日期、致敏物质、配料强调、数字标签变化大"},
-   "say": [
-    {"zh": "教材第三版写的是 GB 7718—2011，现在已经由 GB 7718—2025 替代，2027 年 3 月 16 日起实施。", "en": "The third edition cites GB 7718-2011; it is replaced by GB 7718-2025, effective 16 March 2027."},
-    {"zh": "给了整整两年过渡期，是因为全国的食品包装都要改版。到 2027 年 3 月之前，企业仍然可以按 2011 版标示。", "en": "There is a two-year transition because packaging nationwide must be redesigned. Until March 2027 companies may still follow the 2011 version."},
-    {"zh": "和它同一天发布的，还有营养标签通则 GB 28050—2025，以及市场监管总局的《食品标识监督管理办法》，三者同日实施。", "en": "Released alongside it were GB 28050-2025 on nutrition labels and SAMR's Measures on Food Labelling Supervision, all effective the same day."},
-    {"zh": "另外要知道，特殊膳食用食品的标签另有一项标准 GB 13432—2013，目前仍是现行版本。", "en": "Note also that labels of foods for special dietary uses follow GB 13432-2013, which is still current."}
-  ]}
-]},
-{"name": "LabelTerms", "beats": [
-  {"slide": {"type": "grid", "title": "几个关键术语", "cards": [{"head": "预包装食品", "text": "预先包装或制作在包装材料、容器中的食品，新增计量销售的食品"}, {"head": "配料", "text": "制造时使用并存在于产品中的任何物质，含食品添加剂"}, {"head": "加工助剂", "text": "为工艺目的使用，一般不存在于终产品，如硅藻土"}, {"head": "数字标签", "text": "用二维码等方式展示的食品标签，2025 版新增"}]},
-   "say": [
-    {"zh": "读懂标签标准，先要抓住几个术语。第一个是预包装食品。", "en": "To read the labelling standard, start with a few terms. The first is prepackaged food."},
-    {"zh": "2025 版把定义改成预先包装或者制作在包装材料、容器中的食品，并把以称重、计件方式销售的这类食品也纳入进来。", "en": "The 2025 version defines it as food pre-packed or made in packaging materials or containers, and now includes such food sold by weight or by piece."},
-    {"zh": "这填补了没有净含量标示的预先包装食品的管理空白，适用面更宽了。", "en": "This closes a gap for pre-packed food without net content marking, widening the scope."},
-    {"zh": "配料，是制造或加工食品时使用、并存在于产品中的任何物质；加工助剂只是为了实现某个工艺目的，一般不留在终产品里，比如过滤用的硅藻土。", "en": "An ingredient is any substance used in making the food and present in the product; a processing aid serves a technical purpose and usually does not remain, like diatomite for filtering."},
-    {"zh": "2025 版还新增了数字标签，就是用二维码等方式展示的标签，扫码后的第一级页面必须直接显示标签信息，不能弹广告。", "en": "The 2025 version adds digital labels shown via QR codes; the first page after scanning must show the label directly, without pop-up ads."}
-  ]}
-]},
-{"name": "LabelMandatory", "beats": [
-  {"slide": {"type": "list", "title": "强制标示内容", "items": ["食品名称：反映真实属性的专用名称", "配料表：按加入量递减排列，添加剂用通用名称", "净含量和规格、生产者和经营者信息", "生产日期和保质期到期日、贮存条件", "生产许可证编号、产品标准代号", "直接用作配料的八大类致敏物质"], "foot": "依据 GB 7718—2025"},
-   "say": [
-    {"zh": "直接提供给消费者的预包装食品，标签要强制标示这些内容。", "en": "Labels on prepackaged food supplied directly to consumers must show the following."},
-    {"zh": "食品名称要反映真实属性。新创名称、商标名称可以用，但旁边要用同一字号标出真实属性名称，比如橙汁饮料里的橙汁和饮料。", "en": "The name must reflect the true nature. Coined or brand names are allowed, but the true name must sit nearby in the same font size, as with 'orange juice' and 'drink'."},
-    {"zh": "配料表按加入量递减排列，加入量不超过百分之二的可以不按顺序；加工过程中加入的水要标，已挥发的水不用标。", "en": "Ingredients are listed in descending order of amount; those at two percent or less need not follow the order. Added water must be listed; evaporated water need not."},
-    {"zh": "食品添加剂要用 GB 2760 里的通用名称，可以写具体名称，也可以写功能类别名称加具体名称或者国际编码 INS 号。", "en": "Additives use their GB 2760 common names: the specific name, or the functional class plus the specific name or INS number."},
-    {"zh": "其余是净含量和规格、生产者和经营者信息、日期、贮存条件、生产许可证编号和产品标准代号。", "en": "The rest are net content and specification, producer and distributor details, dates, storage conditions, licence number and standard code."}
-  ]},
-  {"slide": {"type": "law", "title": "日期标示改了", "old": "标示生产日期和保质期", "now": "同时标示生产日期和保质期到期日，保质期可自愿标示", "date": "GB 7718—2025，2027-03-16 实施", "stamp": "已修订", "note": "保质期 6 个月以上或小包装，可仅标保质期和到期日"},
-   "say": [
-    {"zh": "变化最大的是日期。教材讲的是标示生产日期和保质期，消费者得自己算哪天到期。", "en": "The biggest change is dates. The textbook requires production date and shelf life, leaving consumers to calculate expiry."},
-    {"zh": "新版要求同时标示生产日期和保质期到期日，保质期本身改为自愿标示；日期统一按年、月、日顺序写。", "en": "The new version requires both production date and expiry date, with shelf life optional; dates must be in year, month, day order."},
-    {"zh": "保质期在 6 个月以上，或者包装最大表面积不大于 20 平方厘米的，可以只标保质期和保质期到期日。", "en": "Products with shelf life of six months or more, or with a largest surface of no more than 20 square centimetres, may show only shelf life and expiry date."},
-    {"zh": "为了落实反食品浪费法，企业还可以自愿标一个消费保存期，作为建议的最后食用日期。", "en": "To support the Anti-Food Waste Law, companies may also voluntarily show a 'consume-by' period as the suggested last date of eating."}
-  ]},
-  {"slide": {"type": "law", "title": "致敏物质从推荐变强制", "old": "八类致敏物质为推荐标示内容", "now": "直接用作配料的八大类致敏物质必须标示", "date": "GB 7718—2025，2027-03-16 实施", "stamp": "已修订", "note": "含麸质谷物、甲壳类、鱼、蛋、花生、大豆、乳、坚果"},
-   "say": [
-    {"zh": "第二个大变化是致敏物质。教材第三版把八类致敏物质列在推荐标示内容里，标不标由企业决定。", "en": "The second big change concerns allergens. The third edition lists eight allergen groups as recommended labelling, left to companies."},
-    {"zh": "这八类是含麸质的谷物、甲壳纲类动物、鱼类、蛋类、花生、大豆、乳及乳制品，以及坚果。", "en": "They are cereals containing gluten, crustaceans, fish, eggs, peanuts, soybeans, milk and dairy, and tree nuts."},
-    {"zh": "新版规定，只要直接把这八大类用作配料，就必须在标签上强制标示；生产中可能带入的，鼓励标示。", "en": "The new version makes labelling mandatory whenever any of these eight is used directly as an ingredient; possible cross-contact is encouraged to be labelled."},
-    {"zh": "回到开头的问题。新版同时规范了配料强调，“不添加”“零添加”这类词不能再用来特别强调配料，因为它容易让消费者误以为添加了就不安全。", "en": "Back to our opening question. The new version also regulates ingredient emphasis: 'no added' and 'zero additives' may no longer be used, as they suggest that additives are unsafe."}
-  ]},
-  {"slide": {"type": "grid", "title": "定量标示与豁免", "cards": [{"head": "定量标示", "text": "特别强调某配料含量高或低、或含有、不含时，要标出含量"}, {"head": "免标保质期", "text": "酒精度 10% 以上饮料酒、食醋、食用盐、固态食糖、味精"}, {"head": "极小包装", "text": "最大表面积小于 10 平方厘米，可只标部分内容"}]},
-   "say": [
-    {"zh": "还有两条规则要掌握。如果标签特别强调添加了或含有某种有价值的配料，就要标出它的添加量或在成品中的含量。", "en": "Two more rules. If a label stresses a valuable ingredient, its added amount or content in the product must be shown."},
-    {"zh": "强调某种配料含量低或者不含，同样要标出含量，这就是定量标示。", "en": "Likewise, claims that an ingredient is low or absent require its content to be shown. This is quantitative declaration."},
-    {"zh": "有些食品可以免除标示保质期，比如酒精度百分之十以上的饮料酒、食醋、食用盐、固态食糖和味精。", "en": "Some foods are exempt from shelf-life marking, such as alcoholic drinks of ten percent or more, vinegar, salt, solid sugar and MSG."},
-    {"zh": "这些豁免条款在 2025 版里有调整，具体的品种和条件，执行时要以新版标准原文为准。", "en": "These exemptions were adjusted in the 2025 version; check the new text for the exact items and conditions."}
-  ]}
-]},
-{"name": "LabelRules", "beats": [
-  {"slide": {"type": "law", "title": "食品标识的部门规章换了", "old": "《食品标识管理规定》（原质检总局令第 102 号，2008 年施行）", "now": "《食品标识监督管理办法》（市场监管总局令第 100 号）", "date": "2025-03-14 公布，2027-03-16 施行", "stamp": "已替代", "note": "施行之日原规定废止；字号、日期区域、网售标签等由办法规定"},
-   "say": [
-    {"zh": "标签除了国家标准，还有一部部门规章。教材讲的是原国家质检总局 2007 年发布、2008 年 9 月施行的《食品标识管理规定》。", "en": "Besides the national standard, labels are also governed by a ministerial rule. The textbook covers the 2007 Provisions on Food Labelling of the former AQSIQ, effective September 2008."},
-    {"zh": "2025 年 3 月，市场监管总局公布了《食品标识监督管理办法》，和新版标签国标同一天施行，也就是 2027 年 3 月 16 日，原规定同时废止。", "en": "In March 2025 SAMR issued the Measures on Food Labelling Supervision, effective with the new standard on 16 March 2027, when the old provisions lapse."},
-    {"zh": "分工也变了：字体字号、净含量和规格、生产经营者信息这些偏重监管的要求，从标签国标里删掉，交给这部办法规定。", "en": "The division of labour changed: supervisory items such as font size, net content and operator details were moved out of the standard into these measures."},
-    {"zh": "办法要求在主要展示版面设独立区域标注日期，用颜色对比明显的方式印刷，解决日期找不到、看不清的问题。", "en": "The measures require a dedicated area on the main panel for dates, printed in high contrast, so dates are easy to find and read."},
-    {"zh": "网上卖的预包装食品，也要在销售主页面展示主要标签信息，平台要负责检查。", "en": "Prepackaged food sold online must show the main label information on the sales page, and platforms must check it."}
-  ]},
-  {"slide": {"type": "list", "title": "标识不得标注的内容", "items": ["明示或暗示预防、治疗疾病", "非保健食品明示或暗示保健作用", "以欺骗、误导、夸大方式描述食品", "使用国旗、国徽或人民币等标注", "标称“特供”“专供”党政机关或军队"]},
-   "say": [
-    {"zh": "不管是旧规定还是新办法，有一类内容是标签上不能出现的。", "en": "Under both the old and new rules, some content may never appear on labels."},
-    {"zh": "比如明示或暗示预防、治疗疾病，普通食品暗示保健作用，用欺骗或误导的方式描述食品，使用国旗、国徽、人民币来标注。", "en": "For example, claims to prevent or treat disease, implied health functions for ordinary food, deceptive descriptions, or using the national flag, emblem or currency."},
-    {"zh": "新办法还明确，不得标称“特供”“专供”党政机关或者军队。", "en": "The new measures also ban claims of being 'specially supplied' to Party and government organs or the military."},
-    {"zh": "伪造生产日期、伪造产地、冒用他人厂名厂址、伪造生产许可证编号，这些都属于违法行为。", "en": "Forging production dates or origin, using others' names and addresses, or faking licence numbers are all illegal."}
-  ]}
-]},
-{"name": "NutritionLabel", "beats": [
-  {"slide": {"type": "point", "title": "营养标签是什么", "num": "02", "head": "成分表、声称、作用声称", "lines": ["营养成分表是核心", "含量按每 100 克或每份标示", "同时标示占 NRV 的百分比"]},
-   "say": [
-    {"zh": "接下来是营养标签。营养标签是向消费者提供食品营养信息和特性的说明，包括营养成分表、营养声称和营养成分作用声称。", "en": "Next, nutrition labels. They give nutrition information and properties, including the nutrition facts table, nutrient claims and nutrient function claims."},
-    {"zh": "营养成分表是核心，标出营养成分的名称、含量，以及占营养素参考值，也就是 NRV 的百分比。", "en": "The facts table is the core, showing nutrient names, amounts and their percentage of the Nutrient Reference Values, NRV."},
-    {"zh": "含量以每 100 克、每 100 毫升或者每份食品可食部来标示。NRV 是专门用于营养标签的比较尺度。", "en": "Amounts are per 100 grams, per 100 millilitres or per serving. NRV is a yardstick used specifically for labels."}
-  ]},
-  {"slide": {"type": "law", "title": "核心营养素增加了", "old": "GB 28050—2011：能量和蛋白质、脂肪、碳水化合物、钠", "now": "GB 28050—2025：再增加饱和脂肪（酸）和糖", "date": "2025-03-16 发布，2027-03-16 实施", "stamp": "已替代", "note": "并强制标示“儿童青少年应避免过量摄入盐油糖”"},
-   "say": [
-    {"zh": "教材讲的是 GB 28050—2011，规定能量加上蛋白质、脂肪、碳水化合物和钠四种核心营养素必须标示。", "en": "The textbook covers GB 28050-2011, requiring energy plus four core nutrients: protein, fat, carbohydrate and sodium."},
-    {"zh": "核心营养素，就是对本国最具公共卫生意义、营养标签上必须标示的营养素。", "en": "Core nutrients are those of greatest public health importance for the country, which labels must show."},
-    {"zh": "GB 28050—2025 在此基础上增加了饱和脂肪和糖两项强制标示，2027 年 3 月 16 日起实施。", "en": "GB 28050-2025 adds saturated fat and sugar as mandatory items, effective 16 March 2027."},
-    {"zh": "为什么要加这两项？因为肥胖和慢性病高发，高盐、高脂、高糖的膳食是主要危险因素之一。", "en": "Why these two? Obesity and chronic diseases are rising, and diets high in salt, fat and sugar are major risk factors."},
-    {"zh": "新版还要求预包装食品标示“儿童青少年应避免过量摄入盐油糖”这句提示语，这和减盐、减油、减糖的健康行动相呼应。", "en": "The new version also requires the message 'children and adolescents should avoid excessive salt, oil and sugar', echoing the campaign to cut all three."},
-    {"zh": "如果你是饼干厂的配方师，新国标实施后，你觉得企业最可能先调整的是配方还是包装？为什么？", "en": "If you designed biscuits, once the new standard takes effect, would your company change the recipe or the package first, and why?", "ask": true}
-  ]},
-  {"slide": {"type": "grid", "title": "营养标签的其他变化", "cards": [{"head": "NRV 更新", "text": "按新版膳食营养素参考摄入量调整维生素 D、锌、碘等"}, {"head": "格式", "text": "新增同时按每 100 克和每份标示的格式"}, {"head": "份量参考值", "text": "新增附录，给出 18 类常见食品的推荐份量"}, {"head": "补充信息", "text": "可用图形、文字补充说明，如用“卡”替代“千焦”"}]},
-   "say": [
-    {"zh": "营养标签的其他变化还包括：根据新版膳食营养素参考摄入量，更新了维生素 D、锌、碘等营养素的 NRV。", "en": "Other changes include updated NRVs for vitamin D, zinc, iodine and others, based on the new dietary reference intakes."},
-    {"zh": "新增了同时按每 100 克和每份标示的格式，并给出 18 类常见食品的份量参考值。", "en": "A format showing both per 100 grams and per serving was added, with reference serving sizes for 18 common food groups."},
-    {"zh": "企业还可以用图形、文字对营养信息作补充说明，比如用油和盐替代脂肪和钠，用卡替代千焦。", "en": "Companies may add graphics or text, such as saying oil and salt instead of fat and sodium, or calories instead of kilojoules."}
-  ]}
-]},
-{"name": "AdditiveDef", "beats": [
-  {"slide": {"type": "quote", "title": "食品添加剂的法定定义", "text": "食品添加剂，指为改善食品品质和色、香、味以及为防腐、保鲜和加工工艺的需要而加入食品中的人工合成或者天然物质，包括营养强化剂。", "src": "《中华人民共和国食品安全法》第一百五十条"},
-   "say": [
-    {"zh": "第三节讲食品添加剂。食品安全法第一百五十条给出了定义，请注意最后一句：包括营养强化剂。", "en": "Section 3 is on food additives. Article 150 of the Food Safety Law defines them; note the last phrase: including nutrition fortifiers."},
-    {"zh": "教材引用法律定义时漏掉了这一句。GB 2760—2014 的定义里也没有营养强化剂，只写了食品用香料、胶基糖果中基础剂物质和食品工业用加工助剂。", "en": "The textbook omitted this phrase. GB 2760-2014's definition also left out fortifiers, naming only flavourings, gum base substances and processing aids."},
-    {"zh": "GB 2760—2024 根据 2015 年施行的食品安全法，把营养强化剂重新写进了食品添加剂的定义。", "en": "Following the 2015 Food Safety Law, GB 2760-2024 wrote nutrition fortifiers back into the definition of food additives."}
-  ]},
-  {"slide": {"type": "law", "title": "添加剂使用标准已换版", "old": "GB 2760—2014《食品添加剂使用标准》，2015-05-24 实施", "now": "GB 2760—2024《食品安全国家标准 食品添加剂使用标准》", "date": "2024-02-08 发布，2025-02-08 实施", "stamp": "已替代", "note": "纳入 2014 年以来公告批准的品种，删除部分无工艺必要性的品种"},
-   "say": [
-    {"zh": "教材第三版写的是 GB 2760—2014，现在已经由 GB 2760—2024 替代，2025 年 2 月 8 日起实施。", "en": "The third edition cites GB 2760-2014; it has been replaced by GB 2760-2024, effective 8 February 2025."},
-    {"zh": "新版把 2014 年以来国家卫生健康委用公告批准的添加剂品种和使用规定，一直到 2023 年第 5 号公告，都整合了进来。", "en": "The new version integrates additives and uses approved by NHC announcements since 2014, up to Announcement No. 5 of 2023."},
-    {"zh": "同时删掉了一批已经没有工艺必要性的品种，比如偶氮甲酰胺，也删除了罐头食品中使用防腐剂的规定。", "en": "It also removed items no longer technically needed, such as azodicarbonamide, and deleted permission for preservatives in canned food."},
-    {"zh": "顺便说一句，教材里的书名《食品添加剂使用卫生标准》是 2007 年以前的叫法，现行名称是《食品添加剂使用标准》。", "en": "Incidentally, the textbook's title 'Hygienic Standard for Uses of Food Additives' is pre-2007; the current title is 'Standard for Uses of Food Additives'."}
-  ]}
-]},
-{"name": "AdditiveIntl", "beats": [
-  {"slide": {"type": "grid", "title": "国际上谁来评价添加剂", "cards": [{"head": "JECFA", "text": "联合专家委员会，做安全性评价，确定每日允许摄入量"}, {"head": "CCFA", "text": "法典食品添加剂委员会，制定统一规格和使用规定"}, {"head": "CAC", "text": "国际食品法典委员会，审议后公布法典标准"}]},
-   "say": [
-    {"zh": "添加剂的安全，国际上有一套分工。粮农组织和世界卫生组织的食品添加剂联合专家委员会，简称 JECFA，负责安全性评价。", "en": "Internationally, additive safety has a division of labour. The FAO/WHO Joint Expert Committee on Food Additives, JECFA, does safety evaluation."},
-    {"zh": "评价的一个关键结果是每日允许摄入量，也就是 ADI，指人一辈子每天吃进去也不会有可观察到的健康风险的量。", "en": "A key output is the Acceptable Daily Intake, ADI: the amount that can be eaten daily over a lifetime without appreciable health risk."},
-    {"zh": "法典食品添加剂委员会 CCFA 每年开会，制定统一的规格和使用规定，再提交国际食品法典委员会 CAC 审议公布。", "en": "The Codex Committee on Food Additives, CCFA, meets yearly to set specifications and uses, which go to the Codex Alimentarius Commission for adoption."},
-    {"zh": "我国制定 GB 2760 时，会参考这些国际评价结果，再结合我国的膳食暴露情况。", "en": "When drafting GB 2760, China draws on these evaluations and its own dietary exposure data."}
-  ]}
-]},
-{"name": "AdditiveRules", "beats": [
-  {"slide": {"type": "table", "title": "添加剂相关法规标准现状", "head": ["教材所列", "现行情况", "状态"], "rows": [["新品种管理办法（2010）", "2017 年修正后仍有效", "已修订"], ["生产企业卫生规范（2002）", "GB 31647—2018", "已替代"], ["使用卫生标准 GB 2760—2014", "GB 2760—2024", "已替代"], ["营养强化剂 GB 14880—2012", "仍现行，修订稿在征求意见", "未变"], ["质量规格 GB 1886 系列", "2025—2026 年多项新发布", "持续更新"]]},
-   "say": [
-    {"zh": "我国关于添加剂的法规标准，教材列了好几项，我们逐一看现状。", "en": "The textbook lists several additive rules and standards; let's check each one's status."},
-    {"zh": "《食品添加剂新品种管理办法》是原卫生部 2010 年发布的，2017 年修正，现在仍然有效。新品种要经国家卫生健康委审查批准后才能使用。", "en": "The Measures on New Food Additive Varieties of 2010, amended in 2017, remain in force. New additives need NHC approval before use."},
-    {"zh": "2002 年的《食品添加剂生产企业卫生规范》已经废止，现在管添加剂生产卫生的是 GB 31647—2018《食品添加剂生产通用卫生规范》。", "en": "The 2002 hygiene code for additive producers has lapsed; production hygiene is now governed by GB 31647-2018."},
-    {"zh": "营养强化剂使用标准 GB 14880—2012 目前仍是现行版本。2025 年发布了修订征求意见稿，正式发布前继续执行 2012 版。", "en": "GB 14880-2012 on nutrition fortifiers is still current. A revision draft was issued in 2025; the 2012 version applies until a new one is published."}
-  ]},
-  {"slide": {"type": "point", "title": "每个添加剂都有质量规格", "num": "03", "head": "GB 1886 与 GB 1903 系列", "lines": ["添加剂质量规格 GB 1886", "营养强化剂质量规格 GB 1903", "旧编号正逐步并入这两个系列"]},
-   "say": [
-    {"zh": "允许使用的每一种添加剂，都有自己的质量规格标准。比如教材举的硫酸铝钾 GB 1886.229—2016，山梨酸 GB 1886.39—2015。", "en": "Each permitted additive has its own specification standard, such as potassium aluminium sulfate, GB 1886.229-2016, and sorbic acid, GB 1886.39-2015, cited in the textbook."},
-    {"zh": "近两年，旧编号的规格标准正陆续改成 GB 1886 和 GB 1903 系列编号。比如 2026 年 12 月发布的果胶、明胶标准，都换上了 GB 1886 的新号。", "en": "Older specification standards are being renumbered into the GB 1886 and GB 1903 series; pectin and gelatin, issued in December 2026, now carry GB 1886 numbers."},
-    {"zh": "教材举的柠檬黄 GB 4481.1—2010，2026 年 8 月也发布了第 1 号修改单。查添加剂规格时，一定要连同修改单一起看。", "en": "Tartrazine, GB 4481.1-2010, received Amendment No. 1 in August 2026. Always read amendments together with the standard."}
-  ]}
-]},
-{"name": "AdditivePrinciples", "beats": [
-  {"slide": {"type": "list", "title": "使用添加剂的基本要求", "items": ["不应对人体产生任何健康危害", "不应掩盖食品腐败变质", "不应掩盖质量缺陷或用于掺杂、掺假、伪造", "不应降低食品本身的营养价值", "达到预期效果下尽可能降低使用量"], "foot": "GB 2760—2024 第 3 章"},
-   "say": [
-    {"zh": "GB 2760 最重要的部分之一，是使用原则。第一条是五个“不应”和一个“尽可能”。", "en": "One of the most important parts of GB 2760 is its principles of use, starting with five 'shall nots' and one 'as low as possible'."},
-    {"zh": "不应对人体产生任何健康危害，不应掩盖腐败变质，不应掩盖质量缺陷或者用于掺杂掺假，不应降低营养价值。", "en": "Additives shall not harm health, hide spoilage, hide defects or enable adulteration, or reduce nutritional value."},
-    {"zh": "在达到预期效果的前提下，尽可能降低使用量。", "en": "And the amount used should be as low as possible while achieving the intended effect."},
-    {"zh": "那什么情况下可以用？保持或提高营养价值，作为特殊膳食食品的必要成分，提高质量和稳定性、改进感官，以及便于生产、加工、包装、运输和贮藏。", "en": "When may they be used? To keep or raise nutritional value, as necessary components of special dietary foods, to improve quality, stability or sensory properties, and to facilitate processing, packaging, transport and storage."}
-  ]},
-  {"slide": {"type": "flow", "title": "带入原则怎么判断", "steps": [{"label": "配料允许", "text": "配料中允许使用该添加剂"}, {"label": "不超量", "text": "配料中用量不超过最大使用量"}, {"label": "正常工艺", "text": "带入量不超过配料带入水平"}, {"label": "明显偏低", "text": "低于直接添加通常所需水平"}]},
-   "say": [
-    {"zh": "添加剂还可以通过配料带入食品，这叫带入原则。比如饼干里用了果酱，果酱里有防腐剂。", "en": "Additives can also be carried over into food through ingredients. For example, a biscuit uses jam that contains a preservative."},
-    {"zh": "带入要同时满足几个条件：配料里允许用这种添加剂，配料里的用量不超标，按正常工艺使用，带入量也明显低于直接添加到这种食品时通常需要的水平。", "en": "Carry-over requires that the additive is allowed in the ingredient, used within limits, under normal processes, and present well below what direct addition would need."},
-    {"zh": "还有一种反向的情况：配料专门用于生产某种终产品时，可以添加终产品允许的添加剂，但配料标签上要写明它用于生产这种食品。", "en": "There is also a reverse case: an ingredient made for a specific final product may contain additives allowed in that product, if its label says so."},
-    {"zh": "想一想：一款不允许使用某种防腐剂的饮料，检出了这种防腐剂，企业辩称是由配料带入的，监管人员应该先查哪几件事？", "en": "Think about it: a drink in which a preservative is not allowed tests positive for it, and the firm claims carry-over. What should inspectors check first?", "ask": true}
-  ]}
-]},
-{"name": "AdditiveAppendix", "beats": [
-  {"slide": {"type": "table", "title": "GB 2760 附录的结构", "head": ["附录", "内容", "2024 版变化"], "rows": [["A", "添加剂使用规定", "原表 A.2、A.3 并入"], ["B", "食品用香料", "删 6 种，明确香料原则"], ["C", "加工助剂与酶制剂", "删 1,2-二氯乙烷等"], ["D", "功能类别", "增加营养强化剂类别"], ["E", "食品分类系统", "调整部分食品类别"]]},
-   "say": [
-    {"zh": "GB 2760 的主体是附录。附录 A 是各类添加剂的使用规定，附录 B 是食品用香料，附录 C 是加工助剂和酶制剂。", "en": "The body of GB 2760 is its annexes: Annex A sets additive uses, Annex B covers flavourings, Annex C processing aids and enzymes."},
-    {"zh": "2024 版改了附录 A 的查询方式：原来的表 A.3 并进了表 A.1 和表 A.2，原表 A.2 又并入表 A.1，查起来更集中。", "en": "The 2024 version changed Annex A: old Table A.3 merged into A.1 and A.2, and old A.2 merged into A.1, making lookup easier."},
-    {"zh": "附录 C 删掉了 1,2-二氯乙烷这类加工助剂；附录 E 食品分类系统也作了调整，比如配制酱油、配制食醋归入了液体复合调味料。", "en": "Annex C dropped processing aids such as 1,2-dichloroethane; Annex E reclassified foods, putting blended soy sauce and vinegar under liquid compound seasonings."},
-    {"zh": "教材表 5-5 给出的各附录篇幅比例，是按 2014 版算的，换版以后已经不准确了。", "en": "The page shares in the textbook's Table 5-5 were based on the 2014 version and are no longer accurate."}
-  ]},
-  {"slide": {"type": "grid", "title": "常见功能类别举例", "cards": [{"head": "防腐剂", "text": "防止腐败变质、延长储存期，如山梨酸及其钾盐"}, {"head": "抗氧化剂", "text": "防止或延缓油脂和成分氧化"}, {"head": "着色剂、护色剂", "text": "赋予或保持色泽，护色剂用于肉制品"}, {"head": "加工助剂", "text": "助滤、脱模、提取溶剂等，与食品本身无关"}]},
-   "say": [
-    {"zh": "附录 D 把添加剂按技术作用分类。教材按 2014 版列了二十二类，从酸度调节剂一直到“其他”。", "en": "Annex D classifies additives by function. The textbook lists twenty-two classes from the 2014 version, from acidity regulators to 'others'."},
-    {"zh": "2024 版根据新定义，在附录 D 里增加了营养强化剂这一类，编号 D.16，并改写了食品用香料的定义。", "en": "Under the new definition, the 2024 version adds nutrition fortifiers as class D.16 and rewrites the definition of flavourings."},
-    {"zh": "要注意，一个添加剂常常有好几种技术作用，标准里列的只是最常用的那一种，并不是全部。", "en": "Note that one additive often has several functions; the standard lists only the most common, not all of them."}
-  ]}
-]},
-{"name": "StdMaking", "beats": [
-  {"slide": {"type": "flow", "title": "食品安全国家标准怎么定", "steps": [{"label": "风险评估", "text": "以风险评估结果为依据"}, {"label": "参照国际", "text": "参照国际标准和评估结果"}, {"label": "公开征求", "text": "草案向社会公布征求意见"}, {"label": "审评委员会", "text": "审评委员会审查通过"}, {"label": "联合公布", "text": "卫健委会同市场监管总局"}]},
-   "say": [
-    {"zh": "第四节讲食品安全标准本身。先看它是怎么制定出来的。", "en": "Section 4 turns to food safety standards themselves, starting with how they are made."},
-    {"zh": "制定食品安全国家标准，要以食品安全风险评估结果为依据，参照国际标准和国际风险评估结果，并把草案向社会公布、听取意见。", "en": "National food safety standards must rest on risk assessment, draw on international standards and assessments, and be published in draft for comment."},
-    {"zh": "草案要经过食品安全国家标准审评委员会审查通过，委员会由医学、农业、食品、营养等方面的专家和有关部门、行业协会、消费者协会的代表组成。", "en": "Drafts must pass the National Food Safety Standards Review Committee, made up of experts in medicine, agriculture, food and nutrition and representatives of agencies, industry and consumers."},
-    {"zh": "最后由国家卫生健康委会同国家市场监督管理总局制定、公布，国务院标准化行政部门提供国家标准编号。", "en": "Finally, the NHC and SAMR issue the standard, and the national standardisation authority assigns the number."}
-  ]},
-  {"slide": {"type": "law", "title": "制定机构与配套规章", "old": "卫生部、国家卫计委会同食药监总局；《食品安全国家标准管理办法》（2010）", "now": "国家卫生健康委会同市场监管总局；《食品安全标准管理办法》", "date": "国家卫生健康委令第 10 号，2023-12-01 施行", "stamp": "已替代", "note": "农药、兽药残留限量由卫健委、农业农村部会同市场监管总局制定"},
-   "say": [
-    {"zh": "教材写的制定机构是国务院卫生行政部门会同食品药品监督管理部门。2018 年机构改革以后，分别对应国家卫生健康委和国家市场监督管理总局。", "en": "The textbook names the health authority and the food and drug agency. Since the 2018 reform, these are the NHC and SAMR."},
-    {"zh": "农药残留、兽药残留的限量和检验方法，由国家卫生健康委、农业农村部会同市场监管总局制定；屠宰畜禽的检验规程由农业农村部会同卫健委制定。", "en": "Pesticide and veterinary drug residue limits and methods are set by NHC and the Ministry of Agriculture and Rural Affairs with SAMR; slaughter inspection rules by MARA with NHC."},
-    {"zh": "配套的部门规章也换了。2010 年的《食品安全国家标准管理办法》已被 2023 年的《食品安全标准管理办法》取代，2023 年 12 月 1 日施行。", "en": "The supporting rules also changed: the 2010 measures were replaced by the 2023 Measures on Food Safety Standards, effective 1 December 2023."},
-    {"zh": "企业可以制定严于国家标准或地方标准的企业标准，在本企业适用，并报省级卫生行政部门备案。", "en": "Companies may adopt enterprise standards stricter than national or local ones, for their own use, filed with the provincial health authority."}
-  ]}
-]},
-{"name": "Indicators", "beats": [
-  {"slide": {"type": "grid", "title": "技术指标分三类", "cards": [{"head": "安全指标", "text": "致病菌、毒素、重金属等；菌落总数、大肠菌群；酸价、过氧化值"}, {"head": "营养指标", "text": "蛋白质、脂肪、维生素等，婴幼儿食品要求更全"}, {"head": "保健功能指标", "text": "只针对保健食品，见 GB 16740—2014"}]},
-   "say": [
-    {"zh": "食品安全标准里有哪些技术指标？教材从大方面分为安全指标、营养指标和保健功能指标。", "en": "What indicators do food safety standards contain? The textbook groups them into safety, nutrition and health-function indicators."},
-    {"zh": "安全指标又按危害程度分三层。最严重的是致病菌、毒素、重金属、苯并芘这类直接危害健康的指标。", "en": "Safety indicators have three tiers. The most serious are pathogens, toxins, heavy metals and benzo[a]pyrene that directly harm health."},
-    {"zh": "第二层是菌落总数、大肠菌群，它们本身不一定致病，但反映生产加工过程的卫生状况。", "en": "The second tier is total plate count and coliforms. They may not cause disease but reflect process hygiene."},
-    {"zh": "第三层是水分、挥发性盐基氮、酸价、过氧化值这类间接反映卫生质量的指标。", "en": "The third tier includes moisture, total volatile basic nitrogen, acid value and peroxide value, which indirectly show hygienic quality."}
-  ]},
-  {"slide": {"type": "flow", "title": "产品标准常见的三类指标", "steps": [{"label": "感官", "text": "色泽、气味、滋味、组织状态"}, {"label": "理化", "text": "污染物、农兽药残留、毒素等"}, {"label": "微生物", "text": "菌落总数、大肠菌群、致病菌"}]},
-   "say": [
-    {"zh": "具体到一项产品标准，常见的是感官、理化和微生物三类指标。", "en": "Within a product standard, the usual indicators are sensory, physicochemical and microbiological."},
-    {"zh": "感官指标具有优先否决权，感官不合格，可以直接判这批产品不合格。", "en": "Sensory indicators have priority veto: if sensory fails, the batch can be judged nonconforming directly."},
-    {"zh": "现在的产品标准里，理化和微生物指标很多不再逐项列出，而是直接引用通用标准，比如污染物按 GB 2762，致病菌按 GB 29921。", "en": "Current product standards often refer to general standards instead of listing every item, such as GB 2762 for contaminants and GB 29921 for pathogens."},
-    {"zh": "下面我们就看这些通用限量标准，它们是这一章更新最集中的地方。", "en": "Let's now look at these general limit standards, where updates are most concentrated."}
-  ]}
-]},
-{"name": "Contaminants", "beats": [
-  {"slide": {"type": "law", "title": "污染物限量两年两版", "old": "GB 2762—2022《食品中污染物限量》", "now": "GB 2762—2025 现行；GB 2762—2026 已发布", "date": "2025 版 2026-09-02 实施；2026 版 2027-12-01 实施", "stamp": "已替代", "note": "13 种污染物：铅、镉、汞、砷、锡、镍、铬、亚硝酸盐、苯并芘等"},
-   "say": [
-    {"zh": "先看污染物。教材第三版列的是 GB 2762—2022，规定铅、镉、汞、砷等 13 种污染物在各类食品中的限量。", "en": "First, contaminants. The third edition lists GB 2762-2022, setting limits for 13 contaminants such as lead, cadmium, mercury and arsenic."},
-    {"zh": "它已经被 GB 2762—2025 替代，2026 年 9 月 2 日起实施，这是现在正在执行的版本。", "en": "It was replaced by GB 2762-2025, effective 2 September 2026, the version now in force."},
-    {"zh": "2025 版主要改了两处：包装饮用水的亚硝酸盐限量调到和天然矿泉水一致，每升 0.1 毫克；肉类干制品单独设了重金属限量。", "en": "The 2025 version changed two things: nitrite in packaged water now matches mineral water at 0.1 mg per litre, and dried meat got its own heavy metal limits."},
-    {"zh": "2026 年 12 月 1 日，又发布了 GB 2762—2026，2027 年 12 月 1 日实施，主要完善了干制水产品、特殊医学用途配方食品和新鲜香辛料的条款。", "en": "On 1 December 2026, GB 2762-2026 was issued, effective 1 December 2027, refining provisions on dried aquatic products, foods for special medical purposes and fresh spices."},
-    {"zh": "所以今天去检验或者判定，要用 2025 版；看到 2026 版的条文，要先确认它是否已经实施。", "en": "So for testing or judgement today, use the 2025 version; check that the 2026 version is in force before applying it."}
-  ]},
-  {"slide": {"type": "law", "title": "真菌毒素限量有修改单", "old": "GB 2761—2017《食品中真菌毒素限量》", "now": "GB 2761—2017 仍现行，新增第 1 号修改单", "date": "修改单 2026-12-01 发布，2027-12-01 实施", "stamp": "已修订", "note": "特医食品黄曲霉毒素按液态、其他状态分设限量"},
-   "say": [
-    {"zh": "真菌毒素由 GB 2761—2017 管，规定黄曲霉毒素 B1、M1，脱氧雪腐镰刀菌烯醇、展青霉素、赭曲霉毒素 A、玉米赤霉烯酮等的限量。", "en": "Mycotoxins fall under GB 2761-2017, covering aflatoxins B1 and M1, deoxynivalenol, patulin, ochratoxin A, zearalenone and others."},
-    {"zh": "这项标准本身没有换版，但 2026 年 12 月发布了第 1 号修改单，对特殊医学用途配方食品按液态和其他状态分别设定黄曲霉毒素限量。", "en": "The standard itself was not replaced, but Amendment No. 1, issued in December 2026, sets separate aflatoxin limits for liquid and other forms of foods for special medical purposes."},
-    {"zh": "检测方法也在同步更新，2026 年发布了一批真菌毒素测定方法标准，比如黄曲霉毒素 B 族和 G 族的测定。", "en": "Test methods are also updating; several mycotoxin methods, such as for aflatoxins B and G, were issued in 2026."}
-  ]}
-]},
-{"name": "Residues", "beats": [
-  {"slide": {"type": "law", "title": "农药残留限量合并新版", "old": "GB 2763—2021 及 GB 2763.1—2022 两项并行", "now": "GB 2763—2026《食品中农药最大残留限量》", "date": "2026-02-12 发布，2026-03-01 实施", "stamp": "已替代", "note": "585 种农药、10749 项限量，结束双版本并行"},
-   "say": [
-    {"zh": "农药残留，教材列的是 GB 2763—2021。后来 2022 年又出了一个增补版 GB 2763.1—2022，补充了 112 种农药的限量，两项一度并行。", "en": "For pesticide residues the textbook lists GB 2763-2021. A 2022 supplement, GB 2763.1-2022, added limits for 112 pesticides, and the two ran in parallel."},
-    {"zh": "2026 年 2 月，国家卫生健康委、农业农村部和市场监管总局联合发布 GB 2763—2026，把两项整合成一项，3 月 1 日起实施。", "en": "In February 2026, NHC, MARA and SAMR jointly issued GB 2763-2026, merging the two, effective 1 March."},
-    {"zh": "新版规定了 585 种农药的 10749 项最大残留限量，蔬菜和水果的限量占了一半以上。", "en": "It sets 10,749 maximum residue limits for 585 pesticides, more than half for vegetables and fruit."}
-  ]},
-  {"slide": {"type": "grid", "title": "兽药残留看两项标准", "cards": [{"head": "GB 31650—2019", "text": "食品中兽药最大残留限量，主体标准"}, {"head": "GB 31650.1—2022", "text": "补充 41 种兽药限量，2023-02-01 实施"}, {"head": "检测方法", "text": "由农业农村部等联合发布的配套方法标准"}]},
-   "say": [
-    {"zh": "兽药残留由 GB 31650—2019《食品中兽药最大残留限量》管，2022 年又发布了 GB 31650.1—2022，补充了 41 种兽药的限量，2023 年 2 月 1 日实施。", "en": "Veterinary drug residues fall under GB 31650-2019, supplemented by GB 31650.1-2022 with 41 more drugs, effective 1 February 2023."},
-    {"zh": "这两项目前都是现行的，查兽药限量要两项一起查。", "en": "Both are current, so check both when looking up veterinary drug limits."},
-    {"zh": "你会发现一个规律：限量标准先出增补版，积累一段时间后再整合成新版，农药残留标准就是这么走过来的。", "en": "Notice a pattern: limit standards first get supplements, which are later merged into a new version, as happened with pesticide residues."}
-  ]}
-]},
-{"name": "Microbes", "beats": [
-  {"slide": {"type": "grid", "title": "致病菌限量分两项", "cards": [{"head": "GB 29921—2021", "text": "预包装食品中致病菌限量，2021-11-22 实施"}, {"head": "GB 31607—2021", "text": "散装即食食品中致病菌限量，2026 年有修改单"}, {"head": "常见致病菌", "text": "沙门氏菌、金黄色葡萄球菌、单增李斯特氏菌等"}]},
-   "say": [
-    {"zh": "微生物指标里，菌落总数、大肠菌群一般写在产品标准里，致病菌则有专门的通用标准。", "en": "Among microbial indicators, plate count and coliforms usually appear in product standards, while pathogens have dedicated general standards."},
-    {"zh": "预包装食品看 GB 29921—2021《预包装食品中致病菌限量》，散装即食食品看 GB 31607—2021。", "en": "Prepackaged food follows GB 29921-2021, and bulk ready-to-eat food follows GB 31607-2021."},
-    {"zh": "GB 31607 在 2026 年 8 月发布了第 1 号修改单，2027 年 3 月 16 日实施。教材讲的致病菌一般规定为不得检出，现在是按采样方案和限量值来判定。", "en": "GB 31607 got Amendment No. 1 in August 2026, effective 16 March 2027. The textbook says pathogens must not be detected; now judgement follows sampling plans and limit values."}
-  ]},
-  {"slide": {"type": "point", "title": "过程控制比终检更有效", "num": "04", "head": "从终产品检验到过程控制", "lines": ["良好卫生规范打底", "HACCP 控制关键环节", "终产品指标作为验证"]},
-   "say": [
-    {"zh": "教材在这里讲了一个重要观点：只靠终产品检验来保证安全，效果有限。", "en": "The textbook makes an important point here: relying only on end-product testing has limited effect."},
-    {"zh": "国际上越来越多的做法是控制原料、产品设计和加工过程，在全过程应用良好卫生规范和 HACCP。", "en": "Internationally, the trend is to control raw materials, product design and processing, applying good hygiene practice and HACCP throughout."},
-    {"zh": "我国的思路也在往这个方向走。2025 年新版的食品生产通用卫生规范，就专门增加了 HACCP 原理及其应用指南。", "en": "China is moving the same way: the 2025 general hygiene code for food production added a guide to HACCP principles and application."}
-  ]}
-]},
-{"name": "Hygiene", "beats": [
-  {"slide": {"type": "list", "title": "生产经营要符合的要求", "items": ["场所与有毒有害场所保持规定距离", "设备设施与品种、数量相适应", "有食品安全管理人员和规章制度", "布局合理，防止交叉污染", "餐饮具洗净消毒，人员个人卫生", "用水符合生活饮用水卫生标准"], "foot": "食品安全法第三十三条"},
-   "say": [
-    {"zh": "食品安全法第三十三条对生产经营提出了一系列要求，教材把它们作为生产经营过程的卫生要求来讲。", "en": "Article 33 of the Food Safety Law sets requirements for production and trade, which the textbook treats as process hygiene requirements."},
-    {"zh": "包括场所要和污染源保持距离，设备设施要和品种、数量相适应，要有食品安全管理人员和规章制度，布局要防止交叉污染。", "en": "Premises must be away from pollution sources, equipment must suit the products and volume, there must be safety managers and rules, and layout must prevent cross-contamination."},
-    {"zh": "第三十四条则列了十三类禁止生产经营的食品，比如超范围、超限量使用添加剂的食品，无标签的预包装食品，标注虚假日期的食品。", "en": "Article 34 lists thirteen kinds of prohibited food, such as those with additives beyond scope or limits, unlabelled prepackaged food, and food with false dates."},
-    {"zh": "这两条在 2018、2021 年修正和 2025 年最新一次修正中都没有改动，2025 年那次主要增加了液态食品罐车运输许可和婴幼儿配方液态乳注册。", "en": "Neither article changed in the 2018, 2021 or 2025 amendments; the 2025 one mainly added tanker transport licensing for liquid food and registration of infant formula liquid milk."}
-  ]},
-  {"slide": {"type": "law", "title": "通用卫生规范已换版", "old": "GB 14881—2013《食品生产通用卫生规范》", "now": "GB 14881—2025《食品安全国家标准 食品生产通用卫生规范》", "date": "2025-09-02 发布，2026-09-02 实施", "stamp": "已替代", "note": "新增作业区划分、寄生虫控制、致敏物质管理和 HACCP 指南"},
-   "say": [
-    {"zh": "生产卫生规范的基础是食品生产通用卫生规范。原来的 GB 14881—2013 已被 GB 14881—2025 替代，2026 年 9 月 2 日起实施。", "en": "The foundation of hygiene codes is the general hygiene code for food production. GB 14881-2013 has been replaced by GB 14881-2025, effective 2 September 2026."},
-    {"zh": "新版把作业区分成清洁作业区、准清洁作业区和一般作业区，区分接触食品用水和非接触食品用水。", "en": "The new version divides work areas into clean, semi-clean and general zones, and distinguishes food-contact from non-contact water."},
-    {"zh": "还新增了寄生虫控制、致敏物质管理的要求，以及 HACCP 原理及其应用指南作为附录。", "en": "It also adds requirements on parasite control and allergen management, and an annex on HACCP principles and application."}
-  ]},
-  {"slide": {"type": "table", "title": "专项规范现状举例", "head": ["教材所列", "现行版本", "实施"], "rows": [["GB 12693—2010 乳制品", "GB 12693—2023", "2024-09-06"], ["GB 17405—1998 保健食品", "GB 17405—2025", "2026-09-02"], ["GB 8951～8956 酒醋油等", "2016、2018 版仍现行", "—"], ["GB 17051—1997 二次供水", "GB 17051—2025", "2026-06-01"], ["GB 19821—2005 啤酒排放", "GB 19821—2025", "2026-01-01"]]},
-   "say": [
-    {"zh": "各行业的专项规范也在更新。乳制品良好生产规范已是 GB 12693—2023，保健食品良好生产规范已是 GB 17405—2025。", "en": "Sector codes are updating too: dairy GMP is now GB 12693-2023, and health food GMP is GB 17405-2025."},
-    {"zh": "蒸馏酒、啤酒、酱油、食醋、食用植物油、蜜饯这几项生产卫生规范，2016 年和 2018 年的版本目前仍然现行。", "en": "The hygiene codes for spirits, beer, soy sauce, vinegar, edible oils and candied fruit, from 2016 and 2018, remain current."},
-    {"zh": "教材表里还有两项要说明：二次供水设施卫生规范已有 2025 年版；GB 19821 原来是啤酒工业污染物排放标准，现在改为酒类制造业水污染物排放标准，它属于环保标准，并不是食品安全标准。", "en": "Two more notes: the secondary water supply code has a 2025 version, and GB 19821, formerly for beer industry pollutants, now covers water pollutants from all liquor making. It is an environmental standard, not a food safety standard."},
-    {"zh": "最后留一个问题：一家酱油厂同时要满足哪些标准？试着从通用卫生规范、专项规范、产品标准和通用限量标准四个层面列一列。", "en": "A final question: which standards must a soy sauce factory meet? Try listing them at four levels: the general code, the sector code, the product standard and general limit standards.", "ask": true}
-  ]}
-]},
-{"name": "Summary", "beats": [
-  {"slide": {"type": "summary", "title": "本课小结", "items": ["国家标准才分强制与推荐，食品只有安全标准强制", "标签看 GB 7718—2025，2027 年 3 月实施", "营养标签新增饱和脂肪和糖的强制标示", "添加剂看 GB 2760—2024，五不应、带入原则", "污染物 GB 2762—2025，农残 GB 2763—2026", "通用卫生规范已换为 GB 14881—2025"]},
-   "say": [
-    {"zh": "最后小结一下。按 2017 年修订的标准化法，只有国家标准分强制性和推荐性；在食品领域，只有食品安全标准是强制性的。", "en": "To sum up: under the 2017 Standardization Law, only national standards are split into mandatory and recommended; in food, only food safety standards are mandatory."},
-    {"zh": "标签和营养标签都有 2025 年新版，2027 年 3 月 16 日实施，日期标示、致敏物质、配料强调和核心营养素都有明显变化。", "en": "Labelling and nutrition labelling both have 2025 versions effective 16 March 2027, with clear changes to dates, allergens, ingredient claims and core nutrients."},
-    {"zh": "添加剂看 GB 2760—2024，记住五个不应和带入原则，定义里已经包括营养强化剂。", "en": "For additives use GB 2760-2024; remember the five 'shall nots' and carry-over, and that the definition now includes fortifiers."},
-    {"zh": "限量标准里，污染物现在执行 GB 2762—2025，农药残留执行 GB 2763—2026，真菌毒素、兽药残留、致病菌的标准要连同修改单和增补版一起看。", "en": "Among limit standards, contaminants follow GB 2762-2025 and pesticides GB 2763-2026; for mycotoxins, veterinary drugs and pathogens, read amendments and supplements too."},
-    {"zh": "这一章的标准还会继续更新。查标准时，最可靠的办法是到食品安全国家标准数据检索平台，核对版本号、发布日期和实施日期。", "en": "These standards will keep changing. The most reliable way to check is the national food safety standards database, verifying number, publication and effective dates."}
-  ]}
-]}
-],
-"sections": [
-{"title": "第一节 食品强制性标准类别",
- "scenes": ["Hook", "Title", "StdLevels", "MandatoryScope", "FoodSafetyStd"],
- "points": [
-  "《标准化法》2017 年修订、2018 年 1 月 1 日施行：标准分为**国家、行业、地方、团体、企业**五类，只有国家标准分强制性和推荐性，行业、地方标准均为推荐性",
-  "强制性国家标准限于保障人身健康和生命财产安全、国家安全、生态环境安全及满足经济社会管理基本需要的技术要求；配套规章为《强制性国家标准管理办法》（2020）与《国家标准管理办法》（2022）",
-  "**食品安全标准是强制执行的标准**，除食品安全标准外不得制定其他食品强制性标准（食品安全法第二十五条）",
-  "食品安全标准涵盖八项内容：有害物质限量、添加剂、特定人群营养成分、标签、生产经营卫生、质量要求、检验方法等（第二十六条）",
-  "现行体系可分为通用标准、产品标准、生产经营规范、检验方法四大块；查版本以食品安全国家标准数据检索平台为准"
  ],
- "laws": [
-  {"old": "教材：2016 年《标准化法》修订草案征求意见稿（拟增加团体标准）", "now": "《中华人民共和国标准化法》（2017 年修订，主席令第七十八号）", "date": "2017-11-04 修订通过，2018-01-01 施行", "status": "修订", "note": "五类标准、只有国家标准有强制性的规定已成为正式法律；教材据草案的表述应改为引用现行法条。", "src": "https://law.foodmate.net/show-192673.html", "verified": true},
-  {"old": "教材：现行的《国家标准管理办法》第 3 条（1990 年）八类强制性国家标准", "now": "《国家标准管理办法》（市场监管总局令第 59 号）；《强制性国家标准管理办法》（市场监管总局令第 25 号）", "date": "分别于 2023-03-01、2020-06-01 施行", "status": "替代", "note": "1990 年办法的八类列举已不适用，强制性范围以标准化法第十条为准。", "src": "https://law.foodmate.net/show-219437.html", "verified": true},
-  {"old": "教材：2015 年实施的《食品安全法》", "now": "《中华人民共和国食品安全法》（2015 年修订，2018、2021、2025 年修正）", "date": "2025 年修正 2025-09-12 通过，2025-12-01 施行", "status": "修订", "note": "2025 年修正增加重点液态食品道路散装运输许可、婴幼儿配方液态乳注册；本章引用的第二十五至三十二、三十三、三十四、六十七至七十一、一百五十条序号未变。", "src": "https://www.news.cn/politics/20250913/86071bc4b643476f98fac74fb3705f08/c.html", "verified": true},
-  {"old": "教材：国家卫生计生委、卫生部、国家食品药品监督管理总局、农业部、国家质检总局", "now": "国家卫生健康委员会、国家市场监督管理总局、农业农村部、海关总署", "date": "2018 年国务院机构改革", "status": "更名", "note": "讲稿一律用现行机构名称；食品安全国家标准由国家卫生健康委会同市场监管总局发布。", "src": "https://sppt.cfsa.net.cn:8086/db", "verified": true},
-  {"old": "教材表 5-1：GB 7098—2015 罐头食品", "now": "GB 7098—2025《食品安全国家标准 罐头食品》", "date": "2025-03-16 发布，2026-03-16 实施", "status": "替代", "note": "表 5-1 其余产品标准（GB 2715—2016、GB 2707—2016、GB 2758—2012、GB 13104—2014、GB 2730—2015、GB 10136—2015、GB 7101—2022、GB 7096—2014）经检索仍为现行。", "src": "https://sppt.cfsa.net.cn:8086/db", "verified": true},
-  {"old": "教材表 5-1：GB 1351—2008 小麦、GB 1352—2009 大豆", "now": "GB 1351—2023《小麦》、GB 1352—2023《大豆》", "date": "2023-05-23 发布，2023-12-01 实施", "status": "替代", "note": "属标准化法框架下的强制性粮食质量标准，不是食品安全国家标准。", "src": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p2=GB%201351-", "verified": true}
+ "scenes": [
+  {
+   "name": "Hook",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "“零添加”为什么不能写了",
+      "num": "2025",
+      "head": "新标签国标的一条规定",
+      "lines": [
+       "2025 年 3 月新版标签国标发布",
+       "不得用“不添加”“零添加”",
+       "特别强调食品配料"
+      ],
+      "foot": "来源：GB 7718—2025 解读材料"
+     },
+     "say": [
+      {
+       "zh": "先说一件大家都可能注意到的新闻。2025 年 3 月，国家卫生健康委和市场监管总局发布了新版的预包装食品标签通则。",
+       "en": "Let's start with a piece of news you may have noticed. In March 2025, the National Health Commission and SAMR released a new general standard for labelling prepackaged food."
+      },
+      {
+       "zh": "新闻标题很抓眼球：今后食品标签上，不允许再用“不添加”“零添加”这类说法去特别强调配料。",
+       "en": "The headline was eye-catching: food labels may no longer use phrases like 'no added' or 'zero additives' to emphasise ingredients."
+      },
+      {
+       "zh": "超市货架上，写着零添加的酱油、面包、饮料随处可见，商家也说自己没有撒谎。",
+       "en": "On supermarket shelves, soy sauce, bread and drinks marked 'zero additives' are everywhere, and sellers say they are not lying."
+      },
+      {
+       "zh": "那么，一句并不虚假的话，为什么要由一项国家标准来禁止？这项标准凭什么让所有企业都必须照办？",
+       "en": "So why should a national standard forbid a statement that is not false? And why must every company comply with this standard?",
+       "ask": true
+      },
+      {
+       "zh": "答案就藏在这一课的主题里：食品安全标准是强制执行的标准。我们就从强制性标准讲起。",
+       "en": "The answer lies in today's topic: food safety standards are mandatory. We will begin with mandatory standards."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "beats": [
+    {
+     "slide": {
+      "type": "cover",
+      "title": "食品安全强制性标准",
+      "sub": "第五章 · 分类 · 标签 · 添加剂 · 限量与卫生规范"
+     },
+     "say": [
+      {
+       "zh": "这一课是第五章，食品安全强制性标准。",
+       "en": "This is Chapter 5: Mandatory Food Safety Standards."
+      },
+      {
+       "zh": "全课分四节：强制性标准的类别，食品标签与标识，食品添加剂，以及食品安全标准中的技术指标。",
+       "en": "It has four sections: categories of mandatory standards, food labels, food additives, and technical indicators in food safety standards."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "这一章更新最密集",
+      "items": [
+       "标签：GB 7718、GB 28050 均有 2025 年新版",
+       "添加剂：GB 2760—2024 已于 2025 年 2 月实施",
+       "污染物：GB 2762 先后出了 2025、2026 两版",
+       "农药残留：GB 2763—2026 整合旧版与增补版",
+       "生产卫生：GB 14881—2025 等一批规范换版"
+      ]
+     },
+     "say": [
+      {
+       "zh": "要提醒大家，这一章是整本教材里标准更新最密集的一章。",
+       "en": "Note that this chapter has the densest set of standard updates in the whole textbook."
+      },
+      {
+       "zh": "教材第三版列出的标签、添加剂、污染物、农药残留和生产卫生规范，很多已经换了新版。",
+       "en": "Many of the labelling, additive, contaminant, pesticide residue and hygiene standards listed in the third edition have new versions."
+      },
+      {
+       "zh": "有的新版已经实施，有的刚刚发布、还在过渡期。我们讲的时候会把版本号和实施日期一一说清。",
+       "en": "Some new versions are in force; others were just published and are in transition. We will state each version number and effective date."
+      },
+      {
+       "zh": "学完以后，你要能说出每类问题归哪项标准管，以及这项标准现行是哪一版。",
+       "en": "Afterwards you should be able to say which standard governs each issue and which version is current."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdLevels",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "标准化法已经修订",
+      "old": "2016 年修订草案征求意见稿：拟在四级标准上增加团体标准",
+      "now": "《标准化法》2017 年修订：国家、行业、地方、团体、企业标准",
+      "date": "2017-11-04 修订通过，2018-01-01 施行",
+      "stamp": "已修订",
+      "note": "草案内容已成为正式法律条文"
+     },
+     "say": [
+      {
+       "zh": "教材第三版讲标准分级时，引用的是 2016 年标准化法的修订草案征求意见稿。",
+       "en": "When the third edition discussed levels of standards, it cited the 2016 draft amendment to the Standardization Law."
+      },
+      {
+       "zh": "这部法律后来在 2017 年 11 月正式修订通过，2018 年 1 月 1 日起施行。草案里的思路基本都成了正式条文。",
+       "en": "The law was formally revised in November 2017 and took effect on 1 January 2018. Most ideas in the draft became formal provisions."
+      },
+      {
+       "zh": "现在我国的标准分为五类：国家标准、行业标准、地方标准，加上团体标准和企业标准。",
+       "en": "China's standards now fall into five types: national, industry, local, plus association and enterprise standards."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "谁可以是强制性的",
+      "cards": [
+       {
+        "head": "国家标准",
+        "text": "分强制性和推荐性；强制性标准必须执行"
+       },
+       {
+        "head": "行业、地方标准",
+        "text": "一律是推荐性标准"
+       },
+       {
+        "head": "团体、企业标准",
+        "text": "自愿制定，技术要求不得低于强制性国家标准"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "关键的变化在于：只有国家标准才分强制性和推荐性，行业标准和地方标准都是推荐性标准。",
+       "en": "The key change: only national standards are divided into mandatory and recommended; industry and local standards are all recommended."
+      },
+      {
+       "zh": "强制性标准必须执行。不符合强制性标准的产品和服务，不得生产、销售、进口或者提供。",
+       "en": "Mandatory standards must be followed. Products and services that fail them may not be produced, sold, imported or provided."
+      },
+      {
+       "zh": "团体标准和企业标准由社会团体、企业自己制定，国家鼓励它们严于国家标准，至少不能低于强制性国家标准。",
+       "en": "Association and enterprise standards are set by groups and companies themselves; they are encouraged to be stricter and may not be lower than mandatory national standards."
+      },
+      {
+       "zh": "法律还明确禁止利用标准排除、限制市场竞争，这就是教材里提到的反对行业壁垒、地区封锁。",
+       "en": "The law also forbids using standards to exclude or restrict competition, which is the ban on industry barriers and regional blockades mentioned in the textbook."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MandatoryScope",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "强制性国标管理已换新规",
+      "old": "《国家标准管理办法》（1990）第 3 条列举八类强制性国家标准",
+      "now": "《国家标准管理办法》（2022）；《强制性国家标准管理办法》（2020）",
+      "date": "分别于 2023-03-01、2020-06-01 施行",
+      "stamp": "已替代",
+      "note": "强制性国家标准限于保障人身健康和生命财产安全等技术要求"
+     },
+     "say": [
+      {
+       "zh": "哪些标准可以定成强制性的？教材引用的是 1990 年《国家标准管理办法》第 3 条列出的八类。",
+       "en": "Which standards can be mandatory? The textbook cites the eight categories in Article 3 of the 1990 Measures for National Standards."
+      },
+      {
+       "zh": "这个办法已经被市场监管总局 2022 年修订的《国家标准管理办法》取代，2023 年 3 月 1 日施行。",
+       "en": "Those measures were replaced by SAMR's revised Measures for National Standards of 2022, effective 1 March 2023."
+      },
+      {
+       "zh": "强制性国家标准另有专门规章，就是 2020 年 6 月 1 日施行的《强制性国家标准管理办法》。",
+       "en": "Mandatory national standards now have their own rules: the Measures for Mandatory National Standards, effective 1 June 2020."
+      },
+      {
+       "zh": "现在的原则写在标准化法第十条：保障人身健康和生命财产安全、国家安全、生态环境安全，以及满足经济社会管理基本需要的技术要求，才定为强制性国家标准。",
+       "en": "The principle is now in Article 10 of the Standardization Law: only technical requirements for health and safety of life and property, national security, ecological safety and basic socio-economic management become mandatory national standards."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "quote",
+      "title": "食品领域的特别规定",
+      "text": "食品安全标准是强制执行的标准。除食品安全标准外，不得制定其他食品强制性标准。",
+      "src": "《中华人民共和国食品安全法》第二十五条"
+     },
+     "say": [
+      {
+       "zh": "标准化法还留了一个口子：法律对标准的制定另有规定的，依照那部法律执行。食品领域就是这种情况。",
+       "en": "The Standardization Law leaves an opening: where another law provides otherwise, that law applies. Food is such a case."
+      },
+      {
+       "zh": "食品安全法第二十五条规定，食品安全标准是强制执行的标准，除食品安全标准外，不得制定其他食品强制性标准。",
+       "en": "Article 25 of the Food Safety Law says food safety standards are mandatory, and no other mandatory food standards may be made."
+      },
+      {
+       "zh": "所以在食品领域，强制性标准基本就等于食品安全标准，编号通常是不带斜杠 T 的 GB。",
+       "en": "So in the food field, mandatory standards essentially equal food safety standards, usually numbered GB without the '/T'."
+      },
+      {
+       "zh": "那教材表 5-1 里的小麦、大豆这类粮食质量标准为什么也是强制性的？它们是标准化法框架下的强制性国家标准，管的是质量等级，和食品安全标准分属两套体系。",
+       "en": "Why are grain quality standards such as wheat and soybean in Table 5-1 also mandatory? They are mandatory national standards under the Standardization Law, covering quality grades, a separate system from food safety standards."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FoodSafetyStd",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "食品安全标准管哪八件事",
+      "items": [
+       "致病性微生物、农兽药残留、生物毒素、重金属等限量",
+       "食品添加剂的品种、使用范围、用量",
+       "婴幼儿和特定人群主辅食品的营养成分",
+       "与安全、营养有关的标签、标志、说明书",
+       "生产经营过程的卫生要求",
+       "与食品安全有关的质量要求、检验方法与规程"
+      ],
+      "foot": "食品安全法第二十六条"
+     },
+     "say": [
+      {
+       "zh": "食品安全标准到底管什么？食品安全法第二十六条列了八项内容。",
+       "en": "What do food safety standards cover? Article 26 of the Food Safety Law lists eight items."
+      },
+      {
+       "zh": "第一项是各种有害物质的限量，包括致病性微生物、农药残留、兽药残留、生物毒素、重金属等污染物质。",
+       "en": "First, limits on harmful substances: pathogens, pesticide residues, veterinary drug residues, biotoxins, heavy metals and other contaminants."
+      },
+      {
+       "zh": "第二项是食品添加剂的品种、使用范围和用量；第三项是专供婴幼儿和其他特定人群的主辅食品的营养成分要求。",
+       "en": "Second, the varieties, scope and amounts of food additives; third, nutritional requirements for foods for infants and other specific groups."
+      },
+      {
+       "zh": "后面几项是标签、标志和说明书，生产经营过程的卫生要求，与食品安全有关的质量要求，检验方法与规程，以及其他需要制定的内容。",
+       "en": "The rest cover labels and instructions, hygiene in production and trade, safety-related quality requirements, test methods, and other necessary content."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "现行体系的四大块",
+      "cards": [
+       {
+        "head": "通用标准",
+        "text": "污染物、真菌毒素、农兽药残留、致病菌、添加剂、标签"
+       },
+       {
+        "head": "产品标准",
+        "text": "粮食、肉、乳、饮料等具体食品的安全指标"
+       },
+       {
+        "head": "生产经营规范",
+        "text": "GB 14881 通用卫生规范及各类专项规范"
+       },
+       {
+        "head": "检验方法",
+        "text": "理化 GB 5009、微生物 GB 4789、毒理学 GB 15193 等"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "这八项内容落到具体标准上，可以归成四大块。",
+       "en": "These eight items map onto four blocks of actual standards."
+      },
+      {
+       "zh": "第一块是通用标准，对所有食品都适用，比如污染物限量、添加剂使用标准、标签通则，这一课的重点都在这里。",
+       "en": "First, general standards that apply to all foods, such as contaminant limits, additive use and labelling rules. Today's focus is here."
+      },
+      {
+       "zh": "第二块是产品标准，针对粮食、肉、乳、饮料这些具体食品；第三块是生产经营规范；第四块是检验方法标准。",
+       "en": "Second, product standards for specific foods; third, production and trade hygiene codes; fourth, test method standards."
+      },
+      {
+       "zh": "教材表 5-1 按十一类列举的国家标准，大体也能放进这四块里。下面这张表挑几项，看看它们现在是哪一版。",
+       "en": "The eleven categories in Table 5-1 roughly fit these four blocks. The next table checks the current versions of a few."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "表 5-1 若干标准现行版本",
+      "head": [
+       "类别",
+       "教材所列",
+       "现行版本",
+       "实施"
+      ],
+      "rows": [
+       [
+        "添加剂使用",
+        "GB 2760—2014",
+        "GB 2760—2024",
+        "2025-02-08"
+       ],
+       [
+        "污染物限量",
+        "GB 2762—2022",
+        "GB 2762—2025",
+        "2026-09-02"
+       ],
+       [
+        "农药残留",
+        "GB 2763—2021",
+        "GB 2763—2026",
+        "2026-03-01"
+       ],
+       [
+        "罐头食品",
+        "GB 7098—2015",
+        "GB 7098—2025",
+        "2026-03-16"
+       ],
+       [
+        "乳制品规范",
+        "GB 12693—2010",
+        "GB 12693—2023",
+        "2024-09-06"
+       ],
+       [
+        "保健食品规范",
+        "GB 17405—1998",
+        "GB 17405—2025",
+        "2026-09-02"
+       ]
+      ],
+      "foot": "来源：食品安全国家标准数据检索平台"
+     },
+     "say": [
+      {
+       "zh": "教材第三版列出的 GB 2760—2014，已经被 GB 2760—2024 替代，2025 年 2 月 8 日起实施。",
+       "en": "GB 2760-2014 in the third edition has been replaced by GB 2760-2024, effective 8 February 2025."
+      },
+      {
+       "zh": "污染物限量从 GB 2762—2022 换成了 GB 2762—2025，农药残留从 GB 2763—2021 换成了 GB 2763—2026。",
+       "en": "Contaminant limits moved from GB 2762-2022 to GB 2762-2025, and pesticide residues from GB 2763-2021 to GB 2763-2026."
+      },
+      {
+       "zh": "罐头食品、乳制品良好生产规范、保健食品良好生产规范也都出了新版。保健食品那项原来是 1998 年的，这次终于修订。",
+       "en": "Canned food, dairy GMP and health food GMP also have new versions. The health food code dated from 1998 and has finally been revised."
+      },
+      {
+       "zh": "还有几项教材列为现行的，比如小麦、大豆标准已有 2023 年版，二次供水规范已有 2025 年版，详细对照放在讲义里。",
+       "en": "Several others listed as current, such as wheat and soybean, now have 2023 versions, and the secondary water supply code has a 2025 version. Details are in the notes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LabelBasics",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "标签是什么",
+      "num": "01",
+      "head": "包装上的一切说明物",
+      "lines": [
+       "食品包装上的文字、图形、符号",
+       "针对预包装食品",
+       "既是承诺，也是监管依据"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第二节讲食品标签。食品标签，是指食品包装上的文字、图形、符号及一切说明物。",
+       "en": "Section 2 is about food labels. A food label means all text, graphics, symbols and descriptive matter on food packaging."
+      },
+      {
+       "zh": "标签标准针对的是预包装食品，也就是预先包装好、或者制作在包装材料和容器里的食品，和散装食品相区别。",
+       "en": "Labelling standards target prepackaged food, which is pre-packed or made in packaging materials and containers, as opposed to bulk food."
+      },
+      {
+       "zh": "好的标签能引导消费者选购，向消费者承诺产品特性，也是监管部门检查的依据，还能减少国际贸易中的技术壁垒。",
+       "en": "A good label guides purchase, commits to product properties, serves as a basis for inspection, and reduces technical barriers to trade."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "食品安全法第六十七条",
+      "items": [
+       "名称、规格、净含量、生产日期",
+       "成分或者配料表",
+       "生产者的名称、地址、联系方式",
+       "保质期、产品标准代号、贮存条件",
+       "添加剂在国家标准中的通用名称",
+       "生产许可证编号及其他应标明事项"
+      ]
+     },
+     "say": [
+      {
+       "zh": "标签要写什么，首先由法律规定。食品安全法第六十七条要求预包装食品的包装上应当有标签，并列了九项内容。",
+       "en": "What a label must show is set first by law. Article 67 of the Food Safety Law requires labels on prepackaged food and lists nine items."
+      },
+      {
+       "zh": "包括名称、规格、净含量、生产日期，配料表，生产者信息，保质期，产品标准代号，贮存条件，添加剂通用名称，生产许可证编号，以及其他应当标明的事项。",
+       "en": "They are name, specification, net content, production date, ingredients, producer details, shelf life, standard code, storage, additive names, licence number and other required items."
+      },
+      {
+       "zh": "专供婴幼儿和其他特定人群的主辅食品，还要标明主要营养成分及其含量。",
+       "en": "Foods for infants and other specific groups must also state their main nutrients and contents."
+      },
+      {
+       "zh": "散装食品也不是不用标，容器或外包装上要标明名称、生产日期或批号、保质期和生产经营者信息。",
+       "en": "Bulk food also needs marking: name, date or batch, shelf life and operator details on the container or outer packaging."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "法律的其他标签要求",
+      "cards": [
+       {
+        "head": "转基因",
+        "text": "生产经营转基因食品应当显著标示"
+       },
+       {
+        "head": "食品添加剂",
+        "text": "要有标签、说明书，载明“食品添加剂”字样"
+       },
+       {
+        "head": "禁止内容",
+        "text": "不得虚假，不得涉及疾病预防、治疗功能"
+       },
+       {
+        "head": "标签与实物",
+        "text": "内容不符的不得上市销售"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "法律还有几条硬性规定。生产经营转基因食品，应当按规定显著标示。",
+       "en": "The law also has firm rules. Genetically modified food must be clearly labelled."
+      },
+      {
+       "zh": "食品添加剂自己也要有标签和说明书，写明使用范围、用量、使用方法，并载明“食品添加剂”字样。",
+       "en": "Food additives need their own labels and instructions, stating scope, dosage and method, with the words 'food additive'."
+      },
+      {
+       "zh": "标签和说明书不得含有虚假内容，不得涉及疾病预防、治疗功能；标签与实物不符的，不得上市销售。",
+       "en": "Labels must not be false or claim to prevent or treat disease; products that do not match their labels may not be sold."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LabelHistory",
+   "beats": [
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "预包装食品标签标准沿革",
+      "items": [
+       {
+        "year": "1987",
+        "text": "GB 7718—87 食品标签通用标准"
+       },
+       {
+        "year": "1994",
+        "text": "GB 7718—94 修订"
+       },
+       {
+        "year": "2004",
+        "text": "更名为《预包装食品标签通则》"
+       },
+       {
+        "year": "2011",
+        "text": "GB 7718—2011 食品安全国家标准"
+       },
+       {
+        "year": "2025",
+        "text": "GB 7718—2025 发布，2027 年实施"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "我国食品标签标准化，是从 1987 年发布的 GB 7718—87《食品标签通用标准》起步的。",
+       "en": "China's label standardisation began with GB 7718-87, the General Standard for Food Labels, issued in 1987."
+      },
+      {
+       "zh": "1994 年修订一次，2004 年改名为《预包装食品标签通则》，2011 年发布了作为食品安全国家标准的 GB 7718—2011。",
+       "en": "It was revised in 1994, renamed the General Standard for Labelling Prepackaged Food in 2004, and reissued as a food safety standard in 2011."
+      },
+      {
+       "zh": "教材第三版就停在 2011 年这一版。实际上，2025 年 3 月 16 日，GB 7718—2025 已经发布。",
+       "en": "The third edition stops at the 2011 version. In fact, GB 7718-2025 was published on 16 March 2025."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "标签通则已出新版",
+      "old": "GB 7718—2011《预包装食品标签通则》",
+      "now": "GB 7718—2025《食品安全国家标准 预包装食品标签通则》",
+      "date": "2025-03-16 发布，2027-03-16 实施",
+      "stamp": "已替代",
+      "note": "过渡期内仍执行 2011 版；日期、致敏物质、配料强调、数字标签变化大"
+     },
+     "say": [
+      {
+       "zh": "教材第三版写的是 GB 7718—2011，现在已经由 GB 7718—2025 替代，2027 年 3 月 16 日起实施。",
+       "en": "The third edition cites GB 7718-2011; it is replaced by GB 7718-2025, effective 16 March 2027."
+      },
+      {
+       "zh": "给了整整两年过渡期，是因为全国的食品包装都要改版。到 2027 年 3 月之前，企业仍然可以按 2011 版标示。",
+       "en": "There is a two-year transition because packaging nationwide must be redesigned. Until March 2027 companies may still follow the 2011 version."
+      },
+      {
+       "zh": "和它同一天发布的，还有营养标签通则 GB 28050—2025，以及市场监管总局的《食品标识监督管理办法》，三者同日实施。",
+       "en": "Released alongside it were GB 28050-2025 on nutrition labels and SAMR's Measures on Food Labelling Supervision, all effective the same day."
+      },
+      {
+       "zh": "另外要知道，特殊膳食用食品的标签另有一项标准 GB 13432—2013，目前仍是现行版本。",
+       "en": "Note also that labels of foods for special dietary uses follow GB 13432-2013, which is still current."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LabelTerms",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "几个关键术语",
+      "cards": [
+       {
+        "head": "预包装食品",
+        "text": "预先包装或制作在包装材料、容器中的食品，新增计量销售的食品"
+       },
+       {
+        "head": "配料",
+        "text": "制造时使用并存在于产品中的任何物质，含食品添加剂"
+       },
+       {
+        "head": "加工助剂",
+        "text": "为工艺目的使用，一般不存在于终产品，如硅藻土"
+       },
+       {
+        "head": "数字标签",
+        "text": "用二维码等方式展示的食品标签，2025 版新增"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "读懂标签标准，先要抓住几个术语。第一个是预包装食品。",
+       "en": "To read the labelling standard, start with a few terms. The first is prepackaged food."
+      },
+      {
+       "zh": "2025 版把定义改成预先包装或者制作在包装材料、容器中的食品，并把以称重、计件方式销售的这类食品也纳入进来。",
+       "en": "The 2025 version defines it as food pre-packed or made in packaging materials or containers, and now includes such food sold by weight or by piece."
+      },
+      {
+       "zh": "这填补了没有净含量标示的预先包装食品的管理空白，适用面更宽了。",
+       "en": "This closes a gap for pre-packed food without net content marking, widening the scope."
+      },
+      {
+       "zh": "配料，是制造或加工食品时使用、并存在于产品中的任何物质；加工助剂只是为了实现某个工艺目的，一般不留在终产品里，比如过滤用的硅藻土。",
+       "en": "An ingredient is any substance used in making the food and present in the product; a processing aid serves a technical purpose and usually does not remain, like diatomite for filtering."
+      },
+      {
+       "zh": "2025 版还新增了数字标签，就是用二维码等方式展示的标签，扫码后的第一级页面必须直接显示标签信息，不能弹广告。",
+       "en": "The 2025 version adds digital labels shown via QR codes; the first page after scanning must show the label directly, without pop-up ads."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LabelMandatory",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "强制标示内容",
+      "items": [
+       "食品名称：反映真实属性的专用名称",
+       "配料表：按加入量递减排列，添加剂用通用名称",
+       "净含量和规格、生产者和经营者信息",
+       "生产日期和保质期到期日、贮存条件",
+       "生产许可证编号、产品标准代号",
+       "直接用作配料的八大类致敏物质"
+      ],
+      "foot": "依据 GB 7718—2025"
+     },
+     "say": [
+      {
+       "zh": "直接提供给消费者的预包装食品，标签要强制标示这些内容。",
+       "en": "Labels on prepackaged food supplied directly to consumers must show the following."
+      },
+      {
+       "zh": "食品名称要反映真实属性。新创名称、商标名称可以用，但旁边要用同一字号标出真实属性名称，比如橙汁饮料里的橙汁和饮料。",
+       "en": "The name must reflect the true nature. Coined or brand names are allowed, but the true name must sit nearby in the same font size, as with 'orange juice' and 'drink'."
+      },
+      {
+       "zh": "配料表按加入量递减排列，加入量不超过百分之二的可以不按顺序；加工过程中加入的水要标，已挥发的水不用标。",
+       "en": "Ingredients are listed in descending order of amount; those at two percent or less need not follow the order. Added water must be listed; evaporated water need not."
+      },
+      {
+       "zh": "食品添加剂要用 GB 2760 里的通用名称，可以写具体名称，也可以写功能类别名称加具体名称或者国际编码 INS 号。",
+       "en": "Additives use their GB 2760 common names: the specific name, or the functional class plus the specific name or INS number."
+      },
+      {
+       "zh": "其余是净含量和规格、生产者和经营者信息、日期、贮存条件、生产许可证编号和产品标准代号。",
+       "en": "The rest are net content and specification, producer and distributor details, dates, storage conditions, licence number and standard code."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "日期标示改了",
+      "old": "标示生产日期和保质期",
+      "now": "同时标示生产日期和保质期到期日，保质期可自愿标示",
+      "date": "GB 7718—2025，2027-03-16 实施",
+      "stamp": "已修订",
+      "note": "保质期 6 个月以上或小包装，可仅标保质期和到期日"
+     },
+     "say": [
+      {
+       "zh": "变化最大的是日期。教材讲的是标示生产日期和保质期，消费者得自己算哪天到期。",
+       "en": "The biggest change is dates. The textbook requires production date and shelf life, leaving consumers to calculate expiry."
+      },
+      {
+       "zh": "新版要求同时标示生产日期和保质期到期日，保质期本身改为自愿标示；日期统一按年、月、日顺序写。",
+       "en": "The new version requires both production date and expiry date, with shelf life optional; dates must be in year, month, day order."
+      },
+      {
+       "zh": "保质期在 6 个月以上，或者包装最大表面积不大于 20 平方厘米的，可以只标保质期和保质期到期日。",
+       "en": "Products with shelf life of six months or more, or with a largest surface of no more than 20 square centimetres, may show only shelf life and expiry date."
+      },
+      {
+       "zh": "为了落实反食品浪费法，企业还可以自愿标一个消费保存期，作为建议的最后食用日期。",
+       "en": "To support the Anti-Food Waste Law, companies may also voluntarily show a 'consume-by' period as the suggested last date of eating."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "致敏物质从推荐变强制",
+      "old": "八类致敏物质为推荐标示内容",
+      "now": "直接用作配料的八大类致敏物质必须标示",
+      "date": "GB 7718—2025，2027-03-16 实施",
+      "stamp": "已修订",
+      "note": "含麸质谷物、甲壳类、鱼、蛋、花生、大豆、乳、坚果"
+     },
+     "say": [
+      {
+       "zh": "第二个大变化是致敏物质。教材第三版把八类致敏物质列在推荐标示内容里，标不标由企业决定。",
+       "en": "The second big change concerns allergens. The third edition lists eight allergen groups as recommended labelling, left to companies."
+      },
+      {
+       "zh": "这八类是含麸质的谷物、甲壳纲类动物、鱼类、蛋类、花生、大豆、乳及乳制品，以及坚果。",
+       "en": "They are cereals containing gluten, crustaceans, fish, eggs, peanuts, soybeans, milk and dairy, and tree nuts."
+      },
+      {
+       "zh": "新版规定，只要直接把这八大类用作配料，就必须在标签上强制标示；生产中可能带入的，鼓励标示。",
+       "en": "The new version makes labelling mandatory whenever any of these eight is used directly as an ingredient; possible cross-contact is encouraged to be labelled."
+      },
+      {
+       "zh": "回到开头的问题。新版同时规范了配料强调，“不添加”“零添加”这类词不能再用来特别强调配料，因为它容易让消费者误以为添加了就不安全。",
+       "en": "Back to our opening question. The new version also regulates ingredient emphasis: 'no added' and 'zero additives' may no longer be used, as they suggest that additives are unsafe."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "定量标示与豁免",
+      "cards": [
+       {
+        "head": "定量标示",
+        "text": "特别强调某配料含量高或低、或含有、不含时，要标出含量"
+       },
+       {
+        "head": "免标保质期",
+        "text": "酒精度 10% 以上饮料酒、食醋、食用盐、固态食糖、味精"
+       },
+       {
+        "head": "极小包装",
+        "text": "最大表面积小于 10 平方厘米，可只标部分内容"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "还有两条规则要掌握。如果标签特别强调添加了或含有某种有价值的配料，就要标出它的添加量或在成品中的含量。",
+       "en": "Two more rules. If a label stresses a valuable ingredient, its added amount or content in the product must be shown."
+      },
+      {
+       "zh": "强调某种配料含量低或者不含，同样要标出含量，这就是定量标示。",
+       "en": "Likewise, claims that an ingredient is low or absent require its content to be shown. This is quantitative declaration."
+      },
+      {
+       "zh": "有些食品可以免除标示保质期，比如酒精度百分之十以上的饮料酒、食醋、食用盐、固态食糖和味精。",
+       "en": "Some foods are exempt from shelf-life marking, such as alcoholic drinks of ten percent or more, vinegar, salt, solid sugar and MSG."
+      },
+      {
+       "zh": "这些豁免条款在 2025 版里有调整，具体的品种和条件，执行时要以新版标准原文为准。",
+       "en": "These exemptions were adjusted in the 2025 version; check the new text for the exact items and conditions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LabelRules",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "食品标识的部门规章换了",
+      "old": "《食品标识管理规定》（原质检总局令第 102 号，2008 年施行）",
+      "now": "《食品标识监督管理办法》（市场监管总局令第 100 号）",
+      "date": "2025-03-14 公布，2027-03-16 施行",
+      "stamp": "已替代",
+      "note": "施行之日原规定废止；字号、日期区域、网售标签等由办法规定"
+     },
+     "say": [
+      {
+       "zh": "标签除了国家标准，还有一部部门规章。教材讲的是原国家质检总局 2007 年发布、2008 年 9 月施行的《食品标识管理规定》。",
+       "en": "Besides the national standard, labels are also governed by a ministerial rule. The textbook covers the 2007 Provisions on Food Labelling of the former AQSIQ, effective September 2008."
+      },
+      {
+       "zh": "2025 年 3 月，市场监管总局公布了《食品标识监督管理办法》，和新版标签国标同一天施行，也就是 2027 年 3 月 16 日，原规定同时废止。",
+       "en": "In March 2025 SAMR issued the Measures on Food Labelling Supervision, effective with the new standard on 16 March 2027, when the old provisions lapse."
+      },
+      {
+       "zh": "分工也变了：字体字号、净含量和规格、生产经营者信息这些偏重监管的要求，从标签国标里删掉，交给这部办法规定。",
+       "en": "The division of labour changed: supervisory items such as font size, net content and operator details were moved out of the standard into these measures."
+      },
+      {
+       "zh": "办法要求在主要展示版面设独立区域标注日期，用颜色对比明显的方式印刷，解决日期找不到、看不清的问题。",
+       "en": "The measures require a dedicated area on the main panel for dates, printed in high contrast, so dates are easy to find and read."
+      },
+      {
+       "zh": "网上卖的预包装食品，也要在销售主页面展示主要标签信息，平台要负责检查。",
+       "en": "Prepackaged food sold online must show the main label information on the sales page, and platforms must check it."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "标识不得标注的内容",
+      "items": [
+       "明示或暗示预防、治疗疾病",
+       "非保健食品明示或暗示保健作用",
+       "以欺骗、误导、夸大方式描述食品",
+       "使用国旗、国徽或人民币等标注",
+       "标称“特供”“专供”党政机关或军队"
+      ]
+     },
+     "say": [
+      {
+       "zh": "不管是旧规定还是新办法，有一类内容是标签上不能出现的。",
+       "en": "Under both the old and new rules, some content may never appear on labels."
+      },
+      {
+       "zh": "比如明示或暗示预防、治疗疾病，普通食品暗示保健作用，用欺骗或误导的方式描述食品，使用国旗、国徽、人民币来标注。",
+       "en": "For example, claims to prevent or treat disease, implied health functions for ordinary food, deceptive descriptions, or using the national flag, emblem or currency."
+      },
+      {
+       "zh": "新办法还明确，不得标称“特供”“专供”党政机关或者军队。",
+       "en": "The new measures also ban claims of being 'specially supplied' to Party and government organs or the military."
+      },
+      {
+       "zh": "伪造生产日期、伪造产地、冒用他人厂名厂址、伪造生产许可证编号，这些都属于违法行为。",
+       "en": "Forging production dates or origin, using others' names and addresses, or faking licence numbers are all illegal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NutritionLabel",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "营养标签是什么",
+      "num": "02",
+      "head": "成分表、声称、作用声称",
+      "lines": [
+       "营养成分表是核心",
+       "含量按每 100 克或每份标示",
+       "同时标示占 NRV 的百分比"
+      ]
+     },
+     "say": [
+      {
+       "zh": "接下来是营养标签。营养标签是向消费者提供食品营养信息和特性的说明，包括营养成分表、营养声称和营养成分作用声称。",
+       "en": "Next, nutrition labels. They give nutrition information and properties, including the nutrition facts table, nutrient claims and nutrient function claims."
+      },
+      {
+       "zh": "营养成分表是核心，标出营养成分的名称、含量，以及占营养素参考值，也就是 NRV 的百分比。",
+       "en": "The facts table is the core, showing nutrient names, amounts and their percentage of the Nutrient Reference Values, NRV."
+      },
+      {
+       "zh": "含量以每 100 克、每 100 毫升或者每份食品可食部来标示。NRV 是专门用于营养标签的比较尺度。",
+       "en": "Amounts are per 100 grams, per 100 millilitres or per serving. NRV is a yardstick used specifically for labels."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "核心营养素增加了",
+      "old": "GB 28050—2011：能量和蛋白质、脂肪、碳水化合物、钠",
+      "now": "GB 28050—2025：再增加饱和脂肪（酸）和糖",
+      "date": "2025-03-16 发布，2027-03-16 实施",
+      "stamp": "已替代",
+      "note": "并强制标示“儿童青少年应避免过量摄入盐油糖”"
+     },
+     "say": [
+      {
+       "zh": "教材讲的是 GB 28050—2011，规定能量加上蛋白质、脂肪、碳水化合物和钠四种核心营养素必须标示。",
+       "en": "The textbook covers GB 28050-2011, requiring energy plus four core nutrients: protein, fat, carbohydrate and sodium."
+      },
+      {
+       "zh": "核心营养素，就是对本国最具公共卫生意义、营养标签上必须标示的营养素。",
+       "en": "Core nutrients are those of greatest public health importance for the country, which labels must show."
+      },
+      {
+       "zh": "GB 28050—2025 在此基础上增加了饱和脂肪和糖两项强制标示，2027 年 3 月 16 日起实施。",
+       "en": "GB 28050-2025 adds saturated fat and sugar as mandatory items, effective 16 March 2027."
+      },
+      {
+       "zh": "为什么要加这两项？因为肥胖和慢性病高发，高盐、高脂、高糖的膳食是主要危险因素之一。",
+       "en": "Why these two? Obesity and chronic diseases are rising, and diets high in salt, fat and sugar are major risk factors."
+      },
+      {
+       "zh": "新版还要求预包装食品标示“儿童青少年应避免过量摄入盐油糖”这句提示语，这和减盐、减油、减糖的健康行动相呼应。",
+       "en": "The new version also requires the message 'children and adolescents should avoid excessive salt, oil and sugar', echoing the campaign to cut all three."
+      },
+      {
+       "zh": "如果你是饼干厂的配方师，新国标实施后，你觉得企业最可能先调整的是配方还是包装？为什么？",
+       "en": "If you designed biscuits, once the new standard takes effect, would your company change the recipe or the package first, and why?",
+       "ask": true
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "营养标签的其他变化",
+      "cards": [
+       {
+        "head": "NRV 更新",
+        "text": "按新版膳食营养素参考摄入量调整维生素 D、锌、碘等"
+       },
+       {
+        "head": "格式",
+        "text": "新增同时按每 100 克和每份标示的格式"
+       },
+       {
+        "head": "份量参考值",
+        "text": "新增附录，给出 18 类常见食品的推荐份量"
+       },
+       {
+        "head": "补充信息",
+        "text": "可用图形、文字补充说明，如用“卡”替代“千焦”"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "营养标签的其他变化还包括：根据新版膳食营养素参考摄入量，更新了维生素 D、锌、碘等营养素的 NRV。",
+       "en": "Other changes include updated NRVs for vitamin D, zinc, iodine and others, based on the new dietary reference intakes."
+      },
+      {
+       "zh": "新增了同时按每 100 克和每份标示的格式，并给出 18 类常见食品的份量参考值。",
+       "en": "A format showing both per 100 grams and per serving was added, with reference serving sizes for 18 common food groups."
+      },
+      {
+       "zh": "企业还可以用图形、文字对营养信息作补充说明，比如用油和盐替代脂肪和钠，用卡替代千焦。",
+       "en": "Companies may add graphics or text, such as saying oil and salt instead of fat and sodium, or calories instead of kilojoules."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AdditiveDef",
+   "beats": [
+    {
+     "slide": {
+      "type": "quote",
+      "title": "食品添加剂的法定定义",
+      "text": "食品添加剂，指为改善食品品质和色、香、味以及为防腐、保鲜和加工工艺的需要而加入食品中的人工合成或者天然物质，包括营养强化剂。",
+      "src": "《中华人民共和国食品安全法》第一百五十条"
+     },
+     "say": [
+      {
+       "zh": "第三节讲食品添加剂。食品安全法第一百五十条给出了定义，请注意最后一句：包括营养强化剂。",
+       "en": "Section 3 is on food additives. Article 150 of the Food Safety Law defines them; note the last phrase: including nutrition fortifiers."
+      },
+      {
+       "zh": "教材引用法律定义时漏掉了这一句。GB 2760—2014 的定义里也没有营养强化剂，只写了食品用香料、胶基糖果中基础剂物质和食品工业用加工助剂。",
+       "en": "The textbook omitted this phrase. GB 2760-2014's definition also left out fortifiers, naming only flavourings, gum base substances and processing aids."
+      },
+      {
+       "zh": "GB 2760—2024 根据 2015 年施行的食品安全法，把营养强化剂重新写进了食品添加剂的定义。",
+       "en": "Following the 2015 Food Safety Law, GB 2760-2024 wrote nutrition fortifiers back into the definition of food additives."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "添加剂使用标准已换版",
+      "old": "GB 2760—2014《食品添加剂使用标准》，2015-05-24 实施",
+      "now": "GB 2760—2024《食品安全国家标准 食品添加剂使用标准》",
+      "date": "2024-02-08 发布，2025-02-08 实施",
+      "stamp": "已替代",
+      "note": "纳入 2014 年以来公告批准的品种，删除部分无工艺必要性的品种"
+     },
+     "say": [
+      {
+       "zh": "教材第三版写的是 GB 2760—2014，现在已经由 GB 2760—2024 替代，2025 年 2 月 8 日起实施。",
+       "en": "The third edition cites GB 2760-2014; it has been replaced by GB 2760-2024, effective 8 February 2025."
+      },
+      {
+       "zh": "新版把 2014 年以来国家卫生健康委用公告批准的添加剂品种和使用规定，一直到 2023 年第 5 号公告，都整合了进来。",
+       "en": "The new version integrates additives and uses approved by NHC announcements since 2014, up to Announcement No. 5 of 2023."
+      },
+      {
+       "zh": "同时删掉了一批已经没有工艺必要性的品种，比如偶氮甲酰胺，也删除了罐头食品中使用防腐剂的规定。",
+       "en": "It also removed items no longer technically needed, such as azodicarbonamide, and deleted permission for preservatives in canned food."
+      },
+      {
+       "zh": "顺便说一句，教材里的书名《食品添加剂使用卫生标准》是 2007 年以前的叫法，现行名称是《食品添加剂使用标准》。",
+       "en": "Incidentally, the textbook's title 'Hygienic Standard for Uses of Food Additives' is pre-2007; the current title is 'Standard for Uses of Food Additives'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AdditiveIntl",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "国际上谁来评价添加剂",
+      "cards": [
+       {
+        "head": "JECFA",
+        "text": "联合专家委员会，做安全性评价，确定每日允许摄入量"
+       },
+       {
+        "head": "CCFA",
+        "text": "法典食品添加剂委员会，制定统一规格和使用规定"
+       },
+       {
+        "head": "CAC",
+        "text": "国际食品法典委员会，审议后公布法典标准"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "添加剂的安全，国际上有一套分工。粮农组织和世界卫生组织的食品添加剂联合专家委员会，简称 JECFA，负责安全性评价。",
+       "en": "Internationally, additive safety has a division of labour. The FAO/WHO Joint Expert Committee on Food Additives, JECFA, does safety evaluation."
+      },
+      {
+       "zh": "评价的一个关键结果是每日允许摄入量，也就是 ADI，指人一辈子每天吃进去也不会有可观察到的健康风险的量。",
+       "en": "A key output is the Acceptable Daily Intake, ADI: the amount that can be eaten daily over a lifetime without appreciable health risk."
+      },
+      {
+       "zh": "法典食品添加剂委员会 CCFA 每年开会，制定统一的规格和使用规定，再提交国际食品法典委员会 CAC 审议公布。",
+       "en": "The Codex Committee on Food Additives, CCFA, meets yearly to set specifications and uses, which go to the Codex Alimentarius Commission for adoption."
+      },
+      {
+       "zh": "我国制定 GB 2760 时，会参考这些国际评价结果，再结合我国的膳食暴露情况。",
+       "en": "When drafting GB 2760, China draws on these evaluations and its own dietary exposure data."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AdditiveRules",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "添加剂相关法规标准现状",
+      "head": [
+       "教材所列",
+       "现行情况",
+       "状态"
+      ],
+      "rows": [
+       [
+        "新品种管理办法（2010）",
+        "2017 年修正后仍有效",
+        "已修订"
+       ],
+       [
+        "生产企业卫生规范（2002）",
+        "GB 31647—2018",
+        "已替代"
+       ],
+       [
+        "使用卫生标准 GB 2760—2014",
+        "GB 2760—2024",
+        "已替代"
+       ],
+       [
+        "营养强化剂 GB 14880—2012",
+        "仍现行，修订稿在征求意见",
+        "未变"
+       ],
+       [
+        "质量规格 GB 1886 系列",
+        "2025—2026 年多项新发布",
+        "持续更新"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "我国关于添加剂的法规标准，教材列了好几项，我们逐一看现状。",
+       "en": "The textbook lists several additive rules and standards; let's check each one's status."
+      },
+      {
+       "zh": "《食品添加剂新品种管理办法》是原卫生部 2010 年发布的，2017 年修正，现在仍然有效。新品种要经国家卫生健康委审查批准后才能使用。",
+       "en": "The Measures on New Food Additive Varieties of 2010, amended in 2017, remain in force. New additives need NHC approval before use."
+      },
+      {
+       "zh": "2002 年的《食品添加剂生产企业卫生规范》已经废止，现在管添加剂生产卫生的是 GB 31647—2018《食品添加剂生产通用卫生规范》。",
+       "en": "The 2002 hygiene code for additive producers has lapsed; production hygiene is now governed by GB 31647-2018."
+      },
+      {
+       "zh": "营养强化剂使用标准 GB 14880—2012 目前仍是现行版本。2025 年发布了修订征求意见稿，正式发布前继续执行 2012 版。",
+       "en": "GB 14880-2012 on nutrition fortifiers is still current. A revision draft was issued in 2025; the 2012 version applies until a new one is published."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "每个添加剂都有质量规格",
+      "num": "03",
+      "head": "GB 1886 与 GB 1903 系列",
+      "lines": [
+       "添加剂质量规格 GB 1886",
+       "营养强化剂质量规格 GB 1903",
+       "旧编号正逐步并入这两个系列"
+      ]
+     },
+     "say": [
+      {
+       "zh": "允许使用的每一种添加剂，都有自己的质量规格标准。比如教材举的硫酸铝钾 GB 1886.229—2016，山梨酸 GB 1886.39—2015。",
+       "en": "Each permitted additive has its own specification standard, such as potassium aluminium sulfate, GB 1886.229-2016, and sorbic acid, GB 1886.39-2015, cited in the textbook."
+      },
+      {
+       "zh": "近两年，旧编号的规格标准正陆续改成 GB 1886 和 GB 1903 系列编号。比如 2026 年 12 月发布的果胶、明胶标准，都换上了 GB 1886 的新号。",
+       "en": "Older specification standards are being renumbered into the GB 1886 and GB 1903 series; pectin and gelatin, issued in December 2026, now carry GB 1886 numbers."
+      },
+      {
+       "zh": "教材举的柠檬黄 GB 4481.1—2010，2026 年 8 月也发布了第 1 号修改单。查添加剂规格时，一定要连同修改单一起看。",
+       "en": "Tartrazine, GB 4481.1-2010, received Amendment No. 1 in August 2026. Always read amendments together with the standard."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AdditivePrinciples",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "使用添加剂的基本要求",
+      "items": [
+       "不应对人体产生任何健康危害",
+       "不应掩盖食品腐败变质",
+       "不应掩盖质量缺陷或用于掺杂、掺假、伪造",
+       "不应降低食品本身的营养价值",
+       "达到预期效果下尽可能降低使用量"
+      ],
+      "foot": "GB 2760—2024 第 3 章"
+     },
+     "say": [
+      {
+       "zh": "GB 2760 最重要的部分之一，是使用原则。第一条是五个“不应”和一个“尽可能”。",
+       "en": "One of the most important parts of GB 2760 is its principles of use, starting with five 'shall nots' and one 'as low as possible'."
+      },
+      {
+       "zh": "不应对人体产生任何健康危害，不应掩盖腐败变质，不应掩盖质量缺陷或者用于掺杂掺假，不应降低营养价值。",
+       "en": "Additives shall not harm health, hide spoilage, hide defects or enable adulteration, or reduce nutritional value."
+      },
+      {
+       "zh": "在达到预期效果的前提下，尽可能降低使用量。",
+       "en": "And the amount used should be as low as possible while achieving the intended effect."
+      },
+      {
+       "zh": "那什么情况下可以用？保持或提高营养价值，作为特殊膳食食品的必要成分，提高质量和稳定性、改进感官，以及便于生产、加工、包装、运输和贮藏。",
+       "en": "When may they be used? To keep or raise nutritional value, as necessary components of special dietary foods, to improve quality, stability or sensory properties, and to facilitate processing, packaging, transport and storage."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "flow",
+      "title": "带入原则怎么判断",
+      "steps": [
+       {
+        "label": "配料允许",
+        "text": "配料中允许使用该添加剂"
+       },
+       {
+        "label": "不超量",
+        "text": "配料中用量不超过最大使用量"
+       },
+       {
+        "label": "正常工艺",
+        "text": "带入量不超过配料带入水平"
+       },
+       {
+        "label": "明显偏低",
+        "text": "低于直接添加通常所需水平"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "添加剂还可以通过配料带入食品，这叫带入原则。比如饼干里用了果酱，果酱里有防腐剂。",
+       "en": "Additives can also be carried over into food through ingredients. For example, a biscuit uses jam that contains a preservative."
+      },
+      {
+       "zh": "带入要同时满足几个条件：配料里允许用这种添加剂，配料里的用量不超标，按正常工艺使用，带入量也明显低于直接添加到这种食品时通常需要的水平。",
+       "en": "Carry-over requires that the additive is allowed in the ingredient, used within limits, under normal processes, and present well below what direct addition would need."
+      },
+      {
+       "zh": "还有一种反向的情况：配料专门用于生产某种终产品时，可以添加终产品允许的添加剂，但配料标签上要写明它用于生产这种食品。",
+       "en": "There is also a reverse case: an ingredient made for a specific final product may contain additives allowed in that product, if its label says so."
+      },
+      {
+       "zh": "想一想：一款不允许使用某种防腐剂的饮料，检出了这种防腐剂，企业辩称是由配料带入的，监管人员应该先查哪几件事？",
+       "en": "Think about it: a drink in which a preservative is not allowed tests positive for it, and the firm claims carry-over. What should inspectors check first?",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AdditiveAppendix",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "GB 2760 附录的结构",
+      "head": [
+       "附录",
+       "内容",
+       "2024 版变化"
+      ],
+      "rows": [
+       [
+        "A",
+        "添加剂使用规定",
+        "原表 A.2、A.3 并入"
+       ],
+       [
+        "B",
+        "食品用香料",
+        "删 6 种，明确香料原则"
+       ],
+       [
+        "C",
+        "加工助剂与酶制剂",
+        "删 1,2-二氯乙烷等"
+       ],
+       [
+        "D",
+        "功能类别",
+        "增加营养强化剂类别"
+       ],
+       [
+        "E",
+        "食品分类系统",
+        "调整部分食品类别"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "GB 2760 的主体是附录。附录 A 是各类添加剂的使用规定，附录 B 是食品用香料，附录 C 是加工助剂和酶制剂。",
+       "en": "The body of GB 2760 is its annexes: Annex A sets additive uses, Annex B covers flavourings, Annex C processing aids and enzymes."
+      },
+      {
+       "zh": "2024 版改了附录 A 的查询方式：原来的表 A.3 并进了表 A.1 和表 A.2，原表 A.2 又并入表 A.1，查起来更集中。",
+       "en": "The 2024 version changed Annex A: old Table A.3 merged into A.1 and A.2, and old A.2 merged into A.1, making lookup easier."
+      },
+      {
+       "zh": "附录 C 删掉了 1,2-二氯乙烷这类加工助剂；附录 E 食品分类系统也作了调整，比如配制酱油、配制食醋归入了液体复合调味料。",
+       "en": "Annex C dropped processing aids such as 1,2-dichloroethane; Annex E reclassified foods, putting blended soy sauce and vinegar under liquid compound seasonings."
+      },
+      {
+       "zh": "教材表 5-5 给出的各附录篇幅比例，是按 2014 版算的，换版以后已经不准确了。",
+       "en": "The page shares in the textbook's Table 5-5 were based on the 2014 version and are no longer accurate."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "常见功能类别举例",
+      "cards": [
+       {
+        "head": "防腐剂",
+        "text": "防止腐败变质、延长储存期，如山梨酸及其钾盐"
+       },
+       {
+        "head": "抗氧化剂",
+        "text": "防止或延缓油脂和成分氧化"
+       },
+       {
+        "head": "着色剂、护色剂",
+        "text": "赋予或保持色泽，护色剂用于肉制品"
+       },
+       {
+        "head": "加工助剂",
+        "text": "助滤、脱模、提取溶剂等，与食品本身无关"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "附录 D 把添加剂按技术作用分类。教材按 2014 版列了二十二类，从酸度调节剂一直到“其他”。",
+       "en": "Annex D classifies additives by function. The textbook lists twenty-two classes from the 2014 version, from acidity regulators to 'others'."
+      },
+      {
+       "zh": "2024 版根据新定义，在附录 D 里增加了营养强化剂这一类，编号 D.16，并改写了食品用香料的定义。",
+       "en": "Under the new definition, the 2024 version adds nutrition fortifiers as class D.16 and rewrites the definition of flavourings."
+      },
+      {
+       "zh": "要注意，一个添加剂常常有好几种技术作用，标准里列的只是最常用的那一种，并不是全部。",
+       "en": "Note that one additive often has several functions; the standard lists only the most common, not all of them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdMaking",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "食品安全国家标准怎么定",
+      "steps": [
+       {
+        "label": "风险评估",
+        "text": "以风险评估结果为依据"
+       },
+       {
+        "label": "参照国际",
+        "text": "参照国际标准和评估结果"
+       },
+       {
+        "label": "公开征求",
+        "text": "草案向社会公布征求意见"
+       },
+       {
+        "label": "审评委员会",
+        "text": "审评委员会审查通过"
+       },
+       {
+        "label": "联合公布",
+        "text": "卫健委会同市场监管总局"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "第四节讲食品安全标准本身。先看它是怎么制定出来的。",
+       "en": "Section 4 turns to food safety standards themselves, starting with how they are made."
+      },
+      {
+       "zh": "制定食品安全国家标准，要以食品安全风险评估结果为依据，参照国际标准和国际风险评估结果，并把草案向社会公布、听取意见。",
+       "en": "National food safety standards must rest on risk assessment, draw on international standards and assessments, and be published in draft for comment."
+      },
+      {
+       "zh": "草案要经过食品安全国家标准审评委员会审查通过，委员会由医学、农业、食品、营养等方面的专家和有关部门、行业协会、消费者协会的代表组成。",
+       "en": "Drafts must pass the National Food Safety Standards Review Committee, made up of experts in medicine, agriculture, food and nutrition and representatives of agencies, industry and consumers."
+      },
+      {
+       "zh": "最后由国家卫生健康委会同国家市场监督管理总局制定、公布，国务院标准化行政部门提供国家标准编号。",
+       "en": "Finally, the NHC and SAMR issue the standard, and the national standardisation authority assigns the number."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "制定机构与配套规章",
+      "old": "卫生部、国家卫计委会同食药监总局；《食品安全国家标准管理办法》（2010）",
+      "now": "国家卫生健康委会同市场监管总局；《食品安全标准管理办法》",
+      "date": "国家卫生健康委令第 10 号，2023-12-01 施行",
+      "stamp": "已替代",
+      "note": "农药、兽药残留限量由卫健委、农业农村部会同市场监管总局制定"
+     },
+     "say": [
+      {
+       "zh": "教材写的制定机构是国务院卫生行政部门会同食品药品监督管理部门。2018 年机构改革以后，分别对应国家卫生健康委和国家市场监督管理总局。",
+       "en": "The textbook names the health authority and the food and drug agency. Since the 2018 reform, these are the NHC and SAMR."
+      },
+      {
+       "zh": "农药残留、兽药残留的限量和检验方法，由国家卫生健康委、农业农村部会同市场监管总局制定；屠宰畜禽的检验规程由农业农村部会同卫健委制定。",
+       "en": "Pesticide and veterinary drug residue limits and methods are set by NHC and the Ministry of Agriculture and Rural Affairs with SAMR; slaughter inspection rules by MARA with NHC."
+      },
+      {
+       "zh": "配套的部门规章也换了。2010 年的《食品安全国家标准管理办法》已被 2023 年的《食品安全标准管理办法》取代，2023 年 12 月 1 日施行。",
+       "en": "The supporting rules also changed: the 2010 measures were replaced by the 2023 Measures on Food Safety Standards, effective 1 December 2023."
+      },
+      {
+       "zh": "企业可以制定严于国家标准或地方标准的企业标准，在本企业适用，并报省级卫生行政部门备案。",
+       "en": "Companies may adopt enterprise standards stricter than national or local ones, for their own use, filed with the provincial health authority."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Indicators",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "技术指标分三类",
+      "cards": [
+       {
+        "head": "安全指标",
+        "text": "致病菌、毒素、重金属等；菌落总数、大肠菌群；酸价、过氧化值"
+       },
+       {
+        "head": "营养指标",
+        "text": "蛋白质、脂肪、维生素等，婴幼儿食品要求更全"
+       },
+       {
+        "head": "保健功能指标",
+        "text": "只针对保健食品，见 GB 16740—2014"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "食品安全标准里有哪些技术指标？教材从大方面分为安全指标、营养指标和保健功能指标。",
+       "en": "What indicators do food safety standards contain? The textbook groups them into safety, nutrition and health-function indicators."
+      },
+      {
+       "zh": "安全指标又按危害程度分三层。最严重的是致病菌、毒素、重金属、苯并芘这类直接危害健康的指标。",
+       "en": "Safety indicators have three tiers. The most serious are pathogens, toxins, heavy metals and benzo[a]pyrene that directly harm health."
+      },
+      {
+       "zh": "第二层是菌落总数、大肠菌群，它们本身不一定致病，但反映生产加工过程的卫生状况。",
+       "en": "The second tier is total plate count and coliforms. They may not cause disease but reflect process hygiene."
+      },
+      {
+       "zh": "第三层是水分、挥发性盐基氮、酸价、过氧化值这类间接反映卫生质量的指标。",
+       "en": "The third tier includes moisture, total volatile basic nitrogen, acid value and peroxide value, which indirectly show hygienic quality."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "flow",
+      "title": "产品标准常见的三类指标",
+      "steps": [
+       {
+        "label": "感官",
+        "text": "色泽、气味、滋味、组织状态"
+       },
+       {
+        "label": "理化",
+        "text": "污染物、农兽药残留、毒素等"
+       },
+       {
+        "label": "微生物",
+        "text": "菌落总数、大肠菌群、致病菌"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "具体到一项产品标准，常见的是感官、理化和微生物三类指标。",
+       "en": "Within a product standard, the usual indicators are sensory, physicochemical and microbiological."
+      },
+      {
+       "zh": "感官指标具有优先否决权，感官不合格，可以直接判这批产品不合格。",
+       "en": "Sensory indicators have priority veto: if sensory fails, the batch can be judged nonconforming directly."
+      },
+      {
+       "zh": "现在的产品标准里，理化和微生物指标很多不再逐项列出，而是直接引用通用标准，比如污染物按 GB 2762，致病菌按 GB 29921。",
+       "en": "Current product standards often refer to general standards instead of listing every item, such as GB 2762 for contaminants and GB 29921 for pathogens."
+      },
+      {
+       "zh": "下面我们就看这些通用限量标准，它们是这一章更新最集中的地方。",
+       "en": "Let's now look at these general limit standards, where updates are most concentrated."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Contaminants",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "污染物限量两年两版",
+      "old": "GB 2762—2022《食品中污染物限量》",
+      "now": "GB 2762—2025 现行；GB 2762—2026 已发布",
+      "date": "2025 版 2026-09-02 实施；2026 版 2027-12-01 实施",
+      "stamp": "已替代",
+      "note": "13 种污染物：铅、镉、汞、砷、锡、镍、铬、亚硝酸盐、苯并芘等"
+     },
+     "say": [
+      {
+       "zh": "先看污染物。教材第三版列的是 GB 2762—2022，规定铅、镉、汞、砷等 13 种污染物在各类食品中的限量。",
+       "en": "First, contaminants. The third edition lists GB 2762-2022, setting limits for 13 contaminants such as lead, cadmium, mercury and arsenic."
+      },
+      {
+       "zh": "它已经被 GB 2762—2025 替代，2026 年 9 月 2 日起实施，这是现在正在执行的版本。",
+       "en": "It was replaced by GB 2762-2025, effective 2 September 2026, the version now in force."
+      },
+      {
+       "zh": "2025 版主要改了两处：包装饮用水的亚硝酸盐限量调到和天然矿泉水一致，每升 0.1 毫克；肉类干制品单独设了重金属限量。",
+       "en": "The 2025 version changed two things: nitrite in packaged water now matches mineral water at 0.1 mg per litre, and dried meat got its own heavy metal limits."
+      },
+      {
+       "zh": "2026 年 12 月 1 日，又发布了 GB 2762—2026，2027 年 12 月 1 日实施，主要完善了干制水产品、特殊医学用途配方食品和新鲜香辛料的条款。",
+       "en": "On 1 December 2026, GB 2762-2026 was issued, effective 1 December 2027, refining provisions on dried aquatic products, foods for special medical purposes and fresh spices."
+      },
+      {
+       "zh": "所以今天去检验或者判定，要用 2025 版；看到 2026 版的条文，要先确认它是否已经实施。",
+       "en": "So for testing or judgement today, use the 2025 version; check that the 2026 version is in force before applying it."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "真菌毒素限量有修改单",
+      "old": "GB 2761—2017《食品中真菌毒素限量》",
+      "now": "GB 2761—2017 仍现行，新增第 1 号修改单",
+      "date": "修改单 2026-12-01 发布，2027-12-01 实施",
+      "stamp": "已修订",
+      "note": "特医食品黄曲霉毒素按液态、其他状态分设限量"
+     },
+     "say": [
+      {
+       "zh": "真菌毒素由 GB 2761—2017 管，规定黄曲霉毒素 B1、M1，脱氧雪腐镰刀菌烯醇、展青霉素、赭曲霉毒素 A、玉米赤霉烯酮等的限量。",
+       "en": "Mycotoxins fall under GB 2761-2017, covering aflatoxins B1 and M1, deoxynivalenol, patulin, ochratoxin A, zearalenone and others."
+      },
+      {
+       "zh": "这项标准本身没有换版，但 2026 年 12 月发布了第 1 号修改单，对特殊医学用途配方食品按液态和其他状态分别设定黄曲霉毒素限量。",
+       "en": "The standard itself was not replaced, but Amendment No. 1, issued in December 2026, sets separate aflatoxin limits for liquid and other forms of foods for special medical purposes."
+      },
+      {
+       "zh": "检测方法也在同步更新，2026 年发布了一批真菌毒素测定方法标准，比如黄曲霉毒素 B 族和 G 族的测定。",
+       "en": "Test methods are also updating; several mycotoxin methods, such as for aflatoxins B and G, were issued in 2026."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Residues",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "农药残留限量合并新版",
+      "old": "GB 2763—2021 及 GB 2763.1—2022 两项并行",
+      "now": "GB 2763—2026《食品中农药最大残留限量》",
+      "date": "2026-02-12 发布，2026-03-01 实施",
+      "stamp": "已替代",
+      "note": "585 种农药、10749 项限量，结束双版本并行"
+     },
+     "say": [
+      {
+       "zh": "农药残留，教材列的是 GB 2763—2021。后来 2022 年又出了一个增补版 GB 2763.1—2022，补充了 112 种农药的限量，两项一度并行。",
+       "en": "For pesticide residues the textbook lists GB 2763-2021. A 2022 supplement, GB 2763.1-2022, added limits for 112 pesticides, and the two ran in parallel."
+      },
+      {
+       "zh": "2026 年 2 月，国家卫生健康委、农业农村部和市场监管总局联合发布 GB 2763—2026，把两项整合成一项，3 月 1 日起实施。",
+       "en": "In February 2026, NHC, MARA and SAMR jointly issued GB 2763-2026, merging the two, effective 1 March."
+      },
+      {
+       "zh": "新版规定了 585 种农药的 10749 项最大残留限量，蔬菜和水果的限量占了一半以上。",
+       "en": "It sets 10,749 maximum residue limits for 585 pesticides, more than half for vegetables and fruit."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "兽药残留看两项标准",
+      "cards": [
+       {
+        "head": "GB 31650—2019",
+        "text": "食品中兽药最大残留限量，主体标准"
+       },
+       {
+        "head": "GB 31650.1—2022",
+        "text": "补充 41 种兽药限量，2023-02-01 实施"
+       },
+       {
+        "head": "检测方法",
+        "text": "由农业农村部等联合发布的配套方法标准"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "兽药残留由 GB 31650—2019《食品中兽药最大残留限量》管，2022 年又发布了 GB 31650.1—2022，补充了 41 种兽药的限量，2023 年 2 月 1 日实施。",
+       "en": "Veterinary drug residues fall under GB 31650-2019, supplemented by GB 31650.1-2022 with 41 more drugs, effective 1 February 2023."
+      },
+      {
+       "zh": "这两项目前都是现行的，查兽药限量要两项一起查。",
+       "en": "Both are current, so check both when looking up veterinary drug limits."
+      },
+      {
+       "zh": "你会发现一个规律：限量标准先出增补版，积累一段时间后再整合成新版，农药残留标准就是这么走过来的。",
+       "en": "Notice a pattern: limit standards first get supplements, which are later merged into a new version, as happened with pesticide residues."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Microbes",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "致病菌限量分两项",
+      "cards": [
+       {
+        "head": "GB 29921—2021",
+        "text": "预包装食品中致病菌限量，2021-11-22 实施"
+       },
+       {
+        "head": "GB 31607—2021",
+        "text": "散装即食食品中致病菌限量，2026 年有修改单"
+       },
+       {
+        "head": "常见致病菌",
+        "text": "沙门氏菌、金黄色葡萄球菌、单增李斯特氏菌等"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "微生物指标里，菌落总数、大肠菌群一般写在产品标准里，致病菌则有专门的通用标准。",
+       "en": "Among microbial indicators, plate count and coliforms usually appear in product standards, while pathogens have dedicated general standards."
+      },
+      {
+       "zh": "预包装食品看 GB 29921—2021《预包装食品中致病菌限量》，散装即食食品看 GB 31607—2021。",
+       "en": "Prepackaged food follows GB 29921-2021, and bulk ready-to-eat food follows GB 31607-2021."
+      },
+      {
+       "zh": "GB 31607 在 2026 年 8 月发布了第 1 号修改单，2027 年 3 月 16 日实施。教材讲的致病菌一般规定为不得检出，现在是按采样方案和限量值来判定。",
+       "en": "GB 31607 got Amendment No. 1 in August 2026, effective 16 March 2027. The textbook says pathogens must not be detected; now judgement follows sampling plans and limit values."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "过程控制比终检更有效",
+      "num": "04",
+      "head": "从终产品检验到过程控制",
+      "lines": [
+       "良好卫生规范打底",
+       "HACCP 控制关键环节",
+       "终产品指标作为验证"
+      ]
+     },
+     "say": [
+      {
+       "zh": "教材在这里讲了一个重要观点：只靠终产品检验来保证安全，效果有限。",
+       "en": "The textbook makes an important point here: relying only on end-product testing has limited effect."
+      },
+      {
+       "zh": "国际上越来越多的做法是控制原料、产品设计和加工过程，在全过程应用良好卫生规范和 HACCP。",
+       "en": "Internationally, the trend is to control raw materials, product design and processing, applying good hygiene practice and HACCP throughout."
+      },
+      {
+       "zh": "我国的思路也在往这个方向走。2025 年新版的食品生产通用卫生规范，就专门增加了 HACCP 原理及其应用指南。",
+       "en": "China is moving the same way: the 2025 general hygiene code for food production added a guide to HACCP principles and application."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hygiene",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "生产经营要符合的要求",
+      "items": [
+       "场所与有毒有害场所保持规定距离",
+       "设备设施与品种、数量相适应",
+       "有食品安全管理人员和规章制度",
+       "布局合理，防止交叉污染",
+       "餐饮具洗净消毒，人员个人卫生",
+       "用水符合生活饮用水卫生标准"
+      ],
+      "foot": "食品安全法第三十三条"
+     },
+     "say": [
+      {
+       "zh": "食品安全法第三十三条对生产经营提出了一系列要求，教材把它们作为生产经营过程的卫生要求来讲。",
+       "en": "Article 33 of the Food Safety Law sets requirements for production and trade, which the textbook treats as process hygiene requirements."
+      },
+      {
+       "zh": "包括场所要和污染源保持距离，设备设施要和品种、数量相适应，要有食品安全管理人员和规章制度，布局要防止交叉污染。",
+       "en": "Premises must be away from pollution sources, equipment must suit the products and volume, there must be safety managers and rules, and layout must prevent cross-contamination."
+      },
+      {
+       "zh": "第三十四条则列了十三类禁止生产经营的食品，比如超范围、超限量使用添加剂的食品，无标签的预包装食品，标注虚假日期的食品。",
+       "en": "Article 34 lists thirteen kinds of prohibited food, such as those with additives beyond scope or limits, unlabelled prepackaged food, and food with false dates."
+      },
+      {
+       "zh": "这两条在 2018、2021 年修正和 2025 年最新一次修正中都没有改动，2025 年那次主要增加了液态食品罐车运输许可和婴幼儿配方液态乳注册。",
+       "en": "Neither article changed in the 2018, 2021 or 2025 amendments; the 2025 one mainly added tanker transport licensing for liquid food and registration of infant formula liquid milk."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "通用卫生规范已换版",
+      "old": "GB 14881—2013《食品生产通用卫生规范》",
+      "now": "GB 14881—2025《食品安全国家标准 食品生产通用卫生规范》",
+      "date": "2025-09-02 发布，2026-09-02 实施",
+      "stamp": "已替代",
+      "note": "新增作业区划分、寄生虫控制、致敏物质管理和 HACCP 指南"
+     },
+     "say": [
+      {
+       "zh": "生产卫生规范的基础是食品生产通用卫生规范。原来的 GB 14881—2013 已被 GB 14881—2025 替代，2026 年 9 月 2 日起实施。",
+       "en": "The foundation of hygiene codes is the general hygiene code for food production. GB 14881-2013 has been replaced by GB 14881-2025, effective 2 September 2026."
+      },
+      {
+       "zh": "新版把作业区分成清洁作业区、准清洁作业区和一般作业区，区分接触食品用水和非接触食品用水。",
+       "en": "The new version divides work areas into clean, semi-clean and general zones, and distinguishes food-contact from non-contact water."
+      },
+      {
+       "zh": "还新增了寄生虫控制、致敏物质管理的要求，以及 HACCP 原理及其应用指南作为附录。",
+       "en": "It also adds requirements on parasite control and allergen management, and an annex on HACCP principles and application."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "专项规范现状举例",
+      "head": [
+       "教材所列",
+       "现行版本",
+       "实施"
+      ],
+      "rows": [
+       [
+        "GB 12693—2010 乳制品",
+        "GB 12693—2023",
+        "2024-09-06"
+       ],
+       [
+        "GB 17405—1998 保健食品",
+        "GB 17405—2025",
+        "2026-09-02"
+       ],
+       [
+        "GB 8951～8956 酒醋油等",
+        "2016、2018 版仍现行",
+        "—"
+       ],
+       [
+        "GB 17051—1997 二次供水",
+        "GB 17051—2025",
+        "2026-06-01"
+       ],
+       [
+        "GB 19821—2005 啤酒排放",
+        "GB 19821—2025",
+        "2026-01-01"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "各行业的专项规范也在更新。乳制品良好生产规范已是 GB 12693—2023，保健食品良好生产规范已是 GB 17405—2025。",
+       "en": "Sector codes are updating too: dairy GMP is now GB 12693-2023, and health food GMP is GB 17405-2025."
+      },
+      {
+       "zh": "蒸馏酒、啤酒、酱油、食醋、食用植物油、蜜饯这几项生产卫生规范，2016 年和 2018 年的版本目前仍然现行。",
+       "en": "The hygiene codes for spirits, beer, soy sauce, vinegar, edible oils and candied fruit, from 2016 and 2018, remain current."
+      },
+      {
+       "zh": "教材表里还有两项要说明：二次供水设施卫生规范已有 2025 年版；GB 19821 原来是啤酒工业污染物排放标准，现在改为酒类制造业水污染物排放标准，它属于环保标准，并不是食品安全标准。",
+       "en": "Two more notes: the secondary water supply code has a 2025 version, and GB 19821, formerly for beer industry pollutants, now covers water pollutants from all liquor making. It is an environmental standard, not a food safety standard."
+      },
+      {
+       "zh": "最后留一个问题：一家酱油厂同时要满足哪些标准？试着从通用卫生规范、专项规范、产品标准和通用限量标准四个层面列一列。",
+       "en": "A final question: which standards must a soy sauce factory meet? Try listing them at four levels: the general code, the sector code, the product standard and general limit standards.",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Summary",
+   "beats": [
+    {
+     "slide": {
+      "type": "summary",
+      "title": "本课小结",
+      "items": [
+       "国家标准才分强制与推荐，食品只有安全标准强制",
+       "标签看 GB 7718—2025，2027 年 3 月实施",
+       "营养标签新增饱和脂肪和糖的强制标示",
+       "添加剂看 GB 2760—2024，五不应、带入原则",
+       "污染物 GB 2762—2025，农残 GB 2763—2026",
+       "通用卫生规范已换为 GB 14881—2025"
+      ]
+     },
+     "say": [
+      {
+       "zh": "最后小结一下。按 2017 年修订的标准化法，只有国家标准分强制性和推荐性；在食品领域，只有食品安全标准是强制性的。",
+       "en": "To sum up: under the 2017 Standardization Law, only national standards are split into mandatory and recommended; in food, only food safety standards are mandatory."
+      },
+      {
+       "zh": "标签和营养标签都有 2025 年新版，2027 年 3 月 16 日实施，日期标示、致敏物质、配料强调和核心营养素都有明显变化。",
+       "en": "Labelling and nutrition labelling both have 2025 versions effective 16 March 2027, with clear changes to dates, allergens, ingredient claims and core nutrients."
+      },
+      {
+       "zh": "添加剂看 GB 2760—2024，记住五个不应和带入原则，定义里已经包括营养强化剂。",
+       "en": "For additives use GB 2760-2024; remember the five 'shall nots' and carry-over, and that the definition now includes fortifiers."
+      },
+      {
+       "zh": "限量标准里，污染物现在执行 GB 2762—2025，农药残留执行 GB 2763—2026，真菌毒素、兽药残留、致病菌的标准要连同修改单和增补版一起看。",
+       "en": "Among limit standards, contaminants follow GB 2762-2025 and pesticides GB 2763-2026; for mycotoxins, veterinary drugs and pathogens, read amendments and supplements too."
+      },
+      {
+       "zh": "这一章的标准还会继续更新。查标准时，最可靠的办法是到食品安全国家标准数据检索平台，核对版本号、发布日期和实施日期。",
+       "en": "These standards will keep changing. The most reliable way to check is the national food safety standards database, verifying number, publication and effective dates."
+      }
+     ]
+    }
+   ]
+  }
  ],
- "terms": [
-  {"term": "强制性标准", "def": "必须执行的标准；不符合强制性标准的产品、服务不得生产、销售、进口或者提供。现行法下只有国家标准设强制性。"},
-  {"term": "团体标准", "def": "由依法成立的社会团体协调相关市场主体共同制定的标准，由本团体成员约定采用或按规定供社会自愿采用。"},
-  {"term": "食品安全标准", "def": "依据食品安全法制定的强制执行标准，涵盖限量、添加剂、营养成分、标签、卫生规范、检验方法等，由国家卫生健康委会同市场监管总局发布。"}
+ "sections": [
+  {
+   "title": "第一节 食品强制性标准类别",
+   "scenes": [
+    "Hook",
+    "Title",
+    "StdLevels",
+    "MandatoryScope",
+    "FoodSafetyStd"
+   ],
+   "points": [
+    "《标准化法》2017 年修订、2018 年 1 月 1 日施行：标准分为**国家、行业、地方、团体、企业**五类，只有国家标准分强制性和推荐性，行业、地方标准均为推荐性",
+    "强制性国家标准限于保障人身健康和生命财产安全、国家安全、生态环境安全及满足经济社会管理基本需要的技术要求；配套规章为《强制性国家标准管理办法》（2020）与《国家标准管理办法》（2022）",
+    "**食品安全标准是强制执行的标准**，除食品安全标准外不得制定其他食品强制性标准（食品安全法第二十五条）",
+    "食品安全标准涵盖八项内容：有害物质限量、添加剂、特定人群营养成分、标签、生产经营卫生、质量要求、检验方法等（第二十六条）",
+    "现行体系可分为通用标准、产品标准、生产经营规范、检验方法四大块；查版本以食品安全国家标准数据检索平台为准"
+   ],
+   "laws": [
+    {
+     "old": "教材：2016 年《标准化法》修订草案征求意见稿（拟增加团体标准）",
+     "now": "《中华人民共和国标准化法》（2017 年修订，主席令第七十八号）",
+     "date": "2017-11-04 修订通过，2018-01-01 施行",
+     "status": "修订",
+     "note": "五类标准、只有国家标准有强制性的规定已成为正式法律；教材据草案的表述应改为引用现行法条。",
+     "src": "https://law.foodmate.net/show-192673.html",
+     "verified": true
+    },
+    {
+     "old": "教材：现行的《国家标准管理办法》第 3 条（1990 年）八类强制性国家标准",
+     "now": "《国家标准管理办法》（市场监管总局令第 59 号）；《强制性国家标准管理办法》（市场监管总局令第 25 号）",
+     "date": "分别于 2023-03-01、2020-06-01 施行",
+     "status": "替代",
+     "note": "1990 年办法的八类列举已不适用，强制性范围以标准化法第十条为准。",
+     "src": "https://law.foodmate.net/show-219437.html",
+     "verified": true
+    },
+    {
+     "old": "教材：2015 年实施的《食品安全法》",
+     "now": "《中华人民共和国食品安全法》（2015 年修订，2018、2021、2025 年修正）",
+     "date": "2025 年修正 2025-09-12 通过，2025-12-01 施行",
+     "status": "修订",
+     "note": "2025 年修正增加重点液态食品道路散装运输许可、婴幼儿配方液态乳注册；本章引用的第二十五至三十二、三十三、三十四、六十七至七十一、一百五十条序号未变。",
+     "src": "https://www.news.cn/politics/20250913/86071bc4b643476f98fac74fb3705f08/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：国家卫生计生委、卫生部、国家食品药品监督管理总局、农业部、国家质检总局",
+     "now": "国家卫生健康委员会、国家市场监督管理总局、农业农村部、海关总署",
+     "date": "2018 年国务院机构改革",
+     "status": "更名",
+     "note": "讲稿一律用现行机构名称；食品安全国家标准由国家卫生健康委会同市场监管总局发布。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
+    },
+    {
+     "old": "教材表 5-1：GB 7098—2015 罐头食品",
+     "now": "GB 7098—2025《食品安全国家标准 罐头食品》",
+     "date": "2025-03-16 发布，2026-03-16 实施",
+     "status": "替代",
+     "note": "表 5-1 其余产品标准（GB 2715—2016、GB 2707—2016、GB 2758—2012、GB 13104—2014、GB 2730—2015、GB 10136—2015、GB 7101—2022、GB 7096—2014）经检索仍为现行。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
+    },
+    {
+     "old": "教材表 5-1：GB 1351—2008 小麦、GB 1352—2009 大豆",
+     "now": "GB 1351—2023《小麦》、GB 1352—2023《大豆》",
+     "date": "2023-05-23 发布，2023-12-01 实施",
+     "status": "替代",
+     "note": "属标准化法框架下的强制性粮食质量标准，不是食品安全国家标准。",
+     "src": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p2=GB%201351-",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "强制性标准",
+     "def": "必须执行的标准；不符合强制性标准的产品、服务不得生产、销售、进口或者提供。现行法下只有国家标准设强制性。"
+    },
+    {
+     "term": "团体标准",
+     "def": "由依法成立的社会团体协调相关市场主体共同制定的标准，由本团体成员约定采用或按规定供社会自愿采用。"
+    },
+    {
+     "term": "食品安全标准",
+     "def": "依据食品安全法制定的强制执行标准，涵盖限量、添加剂、营养成分、标签、卫生规范、检验方法等，由国家卫生健康委会同市场监管总局发布。"
+    }
+   ],
+   "timeline": [
+    {
+     "year": "1988",
+     "text": "第一部《标准化法》通过（1989 年 4 月 1 日施行）"
+    },
+    {
+     "year": "2009",
+     "text": "《食品安全法》施行，统一为食品安全国家标准"
+    },
+    {
+     "year": "2015",
+     "text": "《食品安全法》修订，明确除食品安全标准外不得制定其他食品强制性标准"
+    },
+    {
+     "year": "2017",
+     "text": "《标准化法》修订，确立五类标准"
+    },
+    {
+     "year": "2025",
+     "text": "《食品安全法》第三次修正，2025 年 12 月 1 日施行"
+    }
+   ],
+   "demos": [
+    "sort-std"
+   ],
+   "check": {
+    "q": "按 2017 年修订的《标准化法》，下列哪类标准可以是强制性标准？",
+    "options": [
+     "行业标准",
+     "地方标准",
+     "国家标准",
+     "团体标准"
+    ],
+    "answer": 2,
+    "why": "只有国家标准分为强制性标准和推荐性标准，行业标准、地方标准是推荐性标准，团体、企业标准自愿制定。"
+   }
+  },
+  {
+   "title": "第二节 食品标签与标识标注",
+   "scenes": [
+    "LabelBasics",
+    "LabelHistory",
+    "LabelTerms",
+    "LabelMandatory",
+    "LabelRules",
+    "NutritionLabel"
+   ],
+   "points": [
+    "食品标签是食品包装上的文字、图形、符号及一切说明物；食品安全法第六十七条列出预包装食品标签的九项法定内容",
+    "**GB 7718—2025** 于 2025-03-16 发布、**2027-03-16** 实施，替代 GB 7718—2011；过渡期内仍可按 2011 版标示",
+    "2025 版主要变化：预包装食品定义扩至计量销售的食品；**同时标示生产日期和保质期到期日**；直接用作配料的**八大类致敏物质强制标示**；规范“无”“不添加”等配料强调；新增数字标签",
+    "《食品标识监督管理办法》（市场监管总局令第 100 号）2027-03-16 施行，同日废止《食品标识管理规定》；字号、日期区域、网售标签信息由办法规定",
+    "**GB 28050—2025** 同日实施：强制标示能量、蛋白质、脂肪、**饱和脂肪**、碳水化合物、**糖**、钠，并标示“儿童青少年应避免过量摄入盐油糖”",
+    "特殊膳食用食品标签仍执行 GB 13432—2013"
+   ],
+   "laws": [
+    {
+     "old": "教材：GB 7718—2011《预包装食品标签通则》",
+     "now": "GB 7718—2025《食品安全国家标准 预包装食品标签通则》",
+     "date": "2025-03-16 发布，2027-03-16 实施",
+     "status": "替代",
+     "note": "日期改为同时标示生产日期和保质期到期日；八大类致敏物质由推荐改为强制；规范配料强调，不得用“不添加”“零添加”等强调配料；新增数字标签和进口食品章节；字号、净含量等监管要求移入部门规章。",
+     "src": "https://www.cn-healthcare.com/article/20250328/content-585959.html",
+     "verified": true
+    },
+    {
+     "old": "教材：GB 28050—2011《预包装食品营养标签通则》（4 种核心营养素加能量）",
+     "now": "GB 28050—2025《食品安全国家标准 预包装食品营养标签通则》",
+     "date": "2025-03-16 发布，2027-03-16 实施",
+     "status": "替代",
+     "note": "强制标示增加饱和脂肪（酸）和糖，新增“盐油糖”提示语，更新 NRV，新增份量参考值附录。",
+     "src": "https://www.news.cn/20250327/52dbb02b20ba484ca208b7ffabe049a1/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品标识管理规定》（原国家质检总局令第 102 号，2008-09-01 施行，2009 年修正）",
+     "now": "《食品标识监督管理办法》（国家市场监督管理总局令第 100 号）",
+     "date": "2025-03-14 公布，2027-03-16 施行",
+     "status": "替代",
+     "note": "施行之日原规定废止；施行前原规定仍有效。教材所述“QS 标志”早已停用，现为 SC 开头的生产许可证编号。",
+     "src": "https://www.news.cn/fortune/20250327/73e8c80d5b904c35b87adebcf4501e93/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品营养标签管理规范》（卫监督发〔2007〕300号）",
+     "now": "已由 GB 28050 取代，规范性文件已废止",
+     "date": "食品伙伴网标注废止日期 2018-07-04",
+     "status": "废止",
+     "note": "教材第七部分把 GB 28050 写成“GB 7718-2011《预包装食品营养标签通则食品营养标签管理规范》”，且与 GB 7718—1994 比较，系删改痕迹未清理，第四版应改为 GB 28050 与该规范的比较。",
+     "src": "https://law.foodmate.net/show-98385.html",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "预包装食品",
+     "def": "预先包装或者制作在包装材料、容器中的食品（GB 7718—2025），包括以计量方式销售的此类食品。"
+    },
+    {
+     "term": "保质期到期日",
+     "def": "GB 7718—2025 要求与生产日期同时标示的日期，保质期本身改为可自愿标示。"
+    },
+    {
+     "term": "核心营养素",
+     "def": "营养标签上必须标示、对本国最具公共卫生意义的营养素；GB 28050—2025 为蛋白质、脂肪、饱和脂肪、碳水化合物、糖、钠，另加能量。"
+    },
+    {
+     "term": "营养素参考值（NRV）",
+     "def": "专用于食品营养标签、比较能量和营养成分含量多少的参考标准。"
+    },
+    {
+     "term": "数字标签",
+     "def": "食品包装上采用二维码等信息化手段展示的食品标签，扫码后一级页面应直接显示标签信息。"
+    }
+   ],
+   "timeline": [
+    {
+     "year": "1987",
+     "text": "GB 7718—87《食品标签通用标准》"
+    },
+    {
+     "year": "2004",
+     "text": "GB 7718—2004 更名为《预包装食品标签通则》"
+    },
+    {
+     "year": "2011",
+     "text": "GB 7718—2011、GB 28050—2011 发布"
+    },
+    {
+     "year": "2025",
+     "text": "GB 7718—2025、GB 28050—2025、食品标识监督管理办法发布"
+    },
+    {
+     "year": "2027",
+     "text": "3 月 16 日新标签国标与办法同日实施"
+    }
+   ],
+   "demos": [
+    "sort-label",
+    "case-label"
+   ],
+   "check": {
+    "q": "按 GB 7718—2025，下列哪项是直接用作配料时必须强制标示的内容？",
+    "options": [
+     "产品批号",
+     "食用方法",
+     "花生、大豆等八大类致敏物质",
+     "消费保存期"
+    ],
+    "answer": 2,
+    "why": "2025 版将直接用作配料的八大类致敏物质改为强制标示；批号、食用方法、消费保存期都属于可自愿标示的内容。"
+   }
+  },
+  {
+   "title": "第三节 食品添加剂",
+   "scenes": [
+    "AdditiveDef",
+    "AdditiveIntl",
+    "AdditiveRules",
+    "AdditivePrinciples",
+    "AdditiveAppendix"
+   ],
+   "points": [
+    "法定定义：为改善品质和色、香、味及防腐、保鲜和加工工艺需要而加入食品中的人工合成或者天然物质，**包括营养强化剂**（食品安全法第一百五十条）",
+    "**GB 2760—2024** 于 2025-02-08 实施，替代 GB 2760—2014：纳入历年公告品种，删除偶氮甲酰胺等无工艺必要性的品种，附录 A 表格合并，附录 D 增加营养强化剂类别",
+    "使用原则：**不应**危害健康、掩盖腐败、掩盖缺陷或掺假、降低营养价值，用量**尽可能低**；带入原则须同时满足配料允许、不超量、正常工艺、明显低于直接添加水平",
+    "国际上 JECFA 做安全性评价并确定 ADI，CCFA 制定规格和使用规定，经 CAC 公布",
+    "相关法规标准：新品种管理办法（2010，2017 修正）；GB 31647—2018 生产通用卫生规范；GB 14880—2012 仍现行；质量规格 GB 1886、GB 1903 系列持续更新"
+   ],
+   "laws": [
+    {
+     "old": "教材：GB 2760—2014《食品添加剂使用卫生标准》，2015 年 5 月 24 日实施",
+     "now": "GB 2760—2024《食品安全国家标准 食品添加剂使用标准》",
+     "date": "2024-02-08 发布，2025-02-08 实施",
+     "status": "替代",
+     "note": "定义纳入营养强化剂；附录 A 表 A.2、A.3 并入；删除落葵红、偶氮甲酰胺等及罐头食品中防腐剂规定；附录 D 增设营养强化剂（D.16）；教材表 5-5 篇幅比例需按新版重算。标准名称自 2011 年起已无“卫生”二字。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品添加剂生产企业卫生规范》（2002 年 7 月 3 日）",
+     "now": "GB 31647—2018《食品安全国家标准 食品添加剂生产通用卫生规范》",
+     "date": "原规范 2010-05-25 废止；GB 31647—2018 于 2019-06-21 实施",
+     "status": "替代",
+     "note": "教材称其为“国家强制性执行的法规”，现已失效。",
+     "src": "https://law.foodmate.net/show-164611.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品添加剂新品种管理办法》（2010 年 3 月 30 日）",
+     "now": "《食品添加剂新品种管理办法》（2017 年修正）",
+     "date": "2010-03-30 发布施行，2017 年修正",
+     "status": "修订",
+     "note": "仍有效；主管部门现为国家卫生健康委。2017 年修正的具体日期与令号未另查原文，待核实。",
+     "src": "https://law.foodmate.net/show-162446.html",
+     "verified": true
+    },
+    {
+     "old": "教材：GB 14880—2012《食品营养强化剂使用卫生标准》",
+     "now": "GB 14880—2012《食品安全国家标准 食品营养强化剂使用标准》仍现行（教材名称沿用 1994 版“使用卫生标准”）",
+     "date": "2012-03-15 发布，2013-01-01 实施；新版尚未发布",
+     "status": "更名",
+     "note": "检索平台核对 GB 14880—2012 为“现行有效”，未见新版；“食品营养强化剂使用卫生标准”是已废止的 GB 14880—1994 的名称。修订征求意见稿 2025-08 发布（见 ChemLinked 法规库），正式发布前仍执行 2012 版。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
+    },
+    {
+     "old": "教材：GB 4481.1—2010 食品添加剂 柠檬黄",
+     "now": "GB 4481.1—2010 及第 1 号修改单",
+     "date": "修改单 2026-08-18 发布实施",
+     "status": "修订",
+     "note": "2026 年第 6 号公告一并发布 20 项添加剂规格修改单；2026 年第 8 号公告又把果胶、明胶等旧编号规格改为 GB 1886 系列。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "每日允许摄入量（ADI）",
+     "def": "人终生每日摄入某物质而不产生可观察到的健康风险的量，以每千克体重计。"
+    },
+    {
+     "term": "带入原则",
+     "def": "食品添加剂可通过食品配料带入食品中的条件规定，要求配料允许使用、不超量、正常工艺、带入量明显低于直接添加所需水平。"
+    },
+    {
+     "term": "食品工业用加工助剂",
+     "def": "有助于食品加工顺利进行的物质，如助滤、澄清、脱模、提取溶剂等，与食品本身无关。"
+    }
+   ],
+   "flow": {
+    "title": "带入原则的判断",
+    "steps": [
+     {
+      "label": "配料允许",
+      "detail": "按 GB 2760，配料中允许使用该添加剂"
+     },
+     {
+      "label": "配料不超量",
+      "detail": "配料中该添加剂用量不超过最大使用量"
+     },
+     {
+      "label": "正常工艺",
+      "detail": "终产品中含量不超过由配料带入的水平"
+     },
+     {
+      "label": "明显偏低",
+      "detail": "带入量明显低于直接添加到该食品中通常所需水平"
+     }
+    ]
+   },
+   "check": {
+    "q": "下列哪种情况违反了 GB 2760 的食品添加剂使用原则？",
+    "options": [
+     "用抗氧化剂延缓油脂氧化",
+     "用香精掩盖已轻度变质原料的异味",
+     "在特殊膳食食品中添加必要成分",
+     "用乳化剂改善口感"
+    ],
+    "answer": 1,
+    "why": "使用原则规定食品添加剂不应掩盖食品腐败变质，用香精掩盖变质原料的异味属于违规。"
+   }
+  },
+  {
+   "title": "第四节 食品安全标准",
+   "scenes": [
+    "StdMaking",
+    "Indicators",
+    "Contaminants",
+    "Residues",
+    "Microbes",
+    "Hygiene",
+    "Summary"
+   ],
+   "points": [
+    "制定程序：以风险评估为依据、参照国际标准、草案公开征求意见、**审评委员会**审查，国家卫生健康委会同市场监管总局公布；配套规章为《食品安全标准管理办法》（2023）",
+    "技术指标分安全、营养、保健功能三类；产品标准常见感官、理化、微生物三类指标，感官具有优先否决权",
+    "污染物：**GB 2762—2025**（2026-09-02 实施）现行；**GB 2762—2026** 已发布，2027-12-01 实施",
+    "真菌毒素 GB 2761—2017 及第 1 号修改单；农药残留 **GB 2763—2026**（2026-03-01 实施）；兽药残留 GB 31650—2019 及 GB 31650.1—2022",
+    "致病菌：预包装食品 GB 29921—2021，散装即食食品 GB 31607—2021 及第 1 号修改单",
+    "生产卫生：食品安全法第三十三、三十四条；**GB 14881—2025** 2026-09-02 实施，新增 HACCP 指南"
+   ],
+   "laws": [
+    {
+     "old": "教材：GB 2762—2022《食品中污染物限量》",
+     "now": "GB 2762—2025（现行）；GB 2762—2026（已发布，待实施）",
+     "date": "2025 版 2025-09-02 发布、2026-09-02 实施；2026 版 2026-12-01 发布、2027-12-01 实施",
+     "status": "替代",
+     "note": "2025 版前言写明代替 GB 2762—2022：包装饮用水亚硝酸盐 0.1 mg/L，肉类干制品单设重金属限量。2026 版前言写明代替 GB 2762—2025：完善干制水产品、特医食品铅限量、新鲜香辛料归类。2025 版现行至 2027-11-30；检索平台列表把 2025 版标为“废止”属标注滞后，食品伙伴网标准库所列 2025 版废止日期为 2027-12-01，判定以实施日期为准。",
+     "src": "https://down.foodmate.net/info/sort/2/46977.html",
+     "verified": true
+    },
+    {
+     "old": "教材：GB 2761—2017《食品中真菌毒素限量》",
+     "now": "GB 2761—2017 及第 1 号修改单",
+     "date": "修改单 2026-12-01 发布，2027-12-01 实施",
+     "status": "修订",
+     "note": "特医食品黄曲霉毒素 B1、M1 按液态、其他状态分设限量。修改单正文写明“经 2026 年 12 月 1 日第 8 号公告批准，自 2027 年 12 月 1 日起实施”，检索平台实施日期一致；食品伙伴网转载公告附表备注“自 2026 年 12 月 1 日起发布实施”有误。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
+    },
+    {
+     "old": "教材：GB 2763—2021《食品中农药最大残留限量》",
+     "now": "GB 2763—2026《食品安全国家标准 食品中农药最大残留限量》",
+     "date": "2026-02-12 发布，2026-03-01 实施",
+     "status": "替代",
+     "note": "国家卫生健康委、农业农村部、市场监管总局 2026 年第 2 号公告。整合 GB 2763—2021 与 GB 2763.1—2022，585 种农药、10749 项限量（数字见香港食物安全中心标准概览及行业解读）。",
+     "src": "https://www.moa.gov.cn/govpublic/ncpzlaq/202602/t20260225_6481696.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：未提兽药残留限量标准",
+     "now": "GB 31650—2019 食品中兽药最大残留限量；GB 31650.1—2022 41 种兽药最大残留限量",
+     "date": "GB 31650.1—2022 于 2022-09-20 发布、2023-02-01 实施",
+     "status": "新发布",
+     "note": "两项并行，查限量须同时查阅。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
+    },
+    {
+     "old": "教材：致病菌指标一般规定为“不得检出”",
+     "now": "GB 29921—2021 预包装食品中致病菌限量；GB 31607—2021 散装即食食品中致病菌限量（含第 1 号修改单）",
+     "date": "GB 29921—2021 于 2021-11-22 实施；GB 31607 修改单 2027-03-16 实施",
+     "status": "新发布",
+     "note": "按采样方案（n、c、m、M）判定，不再一律“不得检出”。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
+    },
+    {
+     "old": "教材：未提《食品生产通用卫生规范》",
+     "now": "GB 14881—2025《食品安全国家标准 食品生产通用卫生规范》",
+     "date": "2025-09-02 发布，2026-09-02 实施（替代 GB 14881—2013）",
+     "status": "新发布",
+     "note": "新增清洁/准清洁/一般作业区、接触食品用水、寄生虫控制、致敏物质管理、HACCP 原理及其应用指南。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
+    },
+    {
+     "old": "教材表 5-1：GB 12693—2010 乳制品良好生产规范；GB 17405—1998 保健食品良好生产规范",
+     "now": "GB 12693—2023；GB 17405—2025",
+     "date": "分别于 2024-09-06、2026-09-02 实施",
+     "status": "替代",
+     "note": "教材表 5-1 中 GB 8951～8956—2016、GB 8953—2018、GB 17404—2016 经检索仍为现行。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
+    },
+    {
+     "old": "教材表 5-1：GB 17051—1997 二次供水设施卫生规范；GB 19821—2005 啤酒工业污染物排放标准",
+     "now": "GB 17051—2025 二次供水设施卫生规范；GB 19821—2025 酒类制造业水污染物排放标准",
+     "date": "分别于 2026-06-01、2026-01-01 实施",
+     "status": "替代",
+     "note": "二者均非食品安全国家标准，建议第四版从表 5-1“良好生产规范”类中移出或加注。",
+     "src": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p2=17051",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品安全国家标准管理办法》体系（2010）",
+     "now": "《食品安全标准管理办法》（国家卫生健康委令第 10 号）",
+     "date": "2023-11-30 公布，2023-12-01 施行",
+     "status": "替代",
+     "note": "规范食品安全国家标准、地方标准和企业标准备案管理。",
+     "src": "https://law.foodmate.net/show-225684.html",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "食品安全国家标准审评委员会",
+     "def": "由医学、农业、食品、营养、生物、环境等方面专家及有关部门、行业协会、消费者协会代表组成，审查标准草案的科学性和实用性。"
+    },
+    {
+     "term": "菌落总数",
+     "def": "食品检样在规定条件下培养后，单位质量、容积或表面积上生成的细菌菌落总数，反映生产过程卫生状况。"
+    },
+    {
+     "term": "最大残留限量（MRL）",
+     "def": "在食品或农产品内部或表面法定允许的农药、兽药最大浓度。"
+    }
+   ],
+   "demos": [
+    "sort-limit"
+   ],
+   "check": {
+    "q": "2026 年 12 月对一批香肠做铅含量判定，应依据哪个版本的污染物限量标准？",
+    "options": [
+     "GB 2762—2022",
+     "GB 2762—2025",
+     "GB 2762—2026",
+     "GB 2761—2017"
+    ],
+    "answer": 1,
+    "why": "GB 2762—2025 自 2026-09-02 起实施；GB 2762—2026 虽已于 2026-12-01 发布，但 2027-12-01 才实施；GB 2761 管真菌毒素。"
+   }
+  }
  ],
- "timeline": [
-  {"year": "1988", "text": "第一部《标准化法》通过（1989 年 4 月 1 日施行）"},
-  {"year": "2009", "text": "《食品安全法》施行，统一为食品安全国家标准"},
-  {"year": "2015", "text": "《食品安全法》修订，明确除食品安全标准外不得制定其他食品强制性标准"},
-  {"year": "2017", "text": "《标准化法》修订，确立五类标准"},
-  {"year": "2025", "text": "《食品安全法》第三次修正，2025 年 12 月 1 日施行"}
+ "demos": {
+  "sort-std": {
+   "type": "sort",
+   "title": "标准分拣台：属于哪一类标准",
+   "hint": "把每项标准放进它所属的类别。",
+   "neutral": true,
+   "bins": [
+    "通用标准",
+    "产品标准",
+    "生产经营规范",
+    "检验方法标准"
+   ],
+   "items": [
+    {
+     "text": "GB 2760—2024 食品添加剂使用标准",
+     "bin": 0,
+     "why": "适用于所有食品的添加剂使用规定，属于通用标准。"
+    },
+    {
+     "text": "GB 2762—2025 食品中污染物限量",
+     "bin": 0,
+     "why": "对各类食品规定污染物限量，属于通用标准。"
+    },
+    {
+     "text": "GB 7718—2025 预包装食品标签通则",
+     "bin": 0,
+     "why": "标签标准适用于所有预包装食品，属于通用标准。"
+    },
+    {
+     "text": "GB 7101—2022 饮料",
+     "bin": 1,
+     "why": "针对饮料这一类产品规定安全指标。"
+    },
+    {
+     "text": "GB 7098—2025 罐头食品",
+     "bin": 1,
+     "why": "针对罐头食品这一类产品。"
+    },
+    {
+     "text": "GB 14881—2025 食品生产通用卫生规范",
+     "bin": 2,
+     "why": "规定生产过程的卫生要求。"
+    },
+    {
+     "text": "GB 12693—2023 乳制品良好生产规范",
+     "bin": 2,
+     "why": "乳制品生产过程的专项规范。"
+    },
+    {
+     "text": "GB 4789.3—2025 大肠菌群计数",
+     "bin": 3,
+     "why": "微生物检验方法标准。"
+    },
+    {
+     "text": "GB 5009.3—2026 食品中水分的测定",
+     "bin": 3,
+     "why": "理化检验方法标准。"
+    }
+   ]
+  },
+  "sort-label": {
+   "type": "sort",
+   "title": "标签内容分拣台（按 GB 7718—2025 与标识办法）",
+   "hint": "判断每项内容在新规下是必须标、可以标，还是不得标。",
+   "neutral": true,
+   "bins": [
+    "必须标示",
+    "可自愿标示",
+    "不得标注"
+   ],
+   "items": [
+    {
+     "text": "生产日期和保质期到期日",
+     "bin": 0,
+     "why": "2025 版要求两者同时标示。"
+    },
+    {
+     "text": "直接用作配料的花生",
+     "bin": 0,
+     "why": "八大类致敏物质直接用作配料时必须标示。"
+    },
+    {
+     "text": "配料中添加剂的通用名称",
+     "bin": 0,
+     "why": "食品添加剂应标示 GB 2760 中的通用名称。"
+    },
+    {
+     "text": "保质期（已标生产日期和到期日时）",
+     "bin": 1,
+     "why": "新版中保质期在已标示生产日期和到期日的前提下可自愿标示。"
+    },
+    {
+     "text": "消费保存期",
+     "bin": 1,
+     "why": "为减少浪费，可自愿标示作为建议最后食用日期。"
+    },
+    {
+     "text": "数字标签二维码",
+     "bin": 1,
+     "why": "数字标签为推荐性要求，企业自行选择。"
+    },
+    {
+     "text": "“有助于降血压”（普通食品）",
+     "bin": 2,
+     "why": "不得明示或暗示预防、治疗疾病作用。"
+    },
+    {
+     "text": "“特供机关食堂”",
+     "bin": 2,
+     "why": "《食品标识监督管理办法》禁止标称特供、专供党政机关或军队。"
+    },
+    {
+     "text": "用“零添加”强调配料",
+     "bin": 2,
+     "why": "2025 版规范配料强调，不得用“不添加”“零添加”等用语强调配料。"
+    }
+   ]
+  },
+  "case-label": {
+   "type": "case",
+   "title": "你是饼干厂的质量负责人",
+   "intro": "练习情景：2026 年 12 月，公司准备推出一款花生夹心饼干，新包装 2027 年 5 月起上市。市场部交来的设计稿上写着“零添加防腐剂”，配料表写了花生，没有专门的致敏提示，日期栏只有“生产日期见封口，保质期 9 个月”。（练习情景作了简化）",
+   "nodes": {
+    "start": {
+     "text": "包装 2027 年 5 月上市，你先按哪一版标签标准审稿？",
+     "choices": [
+      {
+       "label": "按 GB 7718—2011，现在还没到 2027 年",
+       "to": "old"
+      },
+      {
+       "label": "按 GB 7718—2025，上市时新标准已实施",
+       "to": "new"
+      }
+     ]
+    },
+    "old": {
+     "text": "审稿时间虽在过渡期内，但这批包装上市时 GB 7718—2025 已于 2027-03-16 实施，按旧版设计的包装届时将不合规。",
+     "end": "bad",
+     "retry": "start"
+    },
+    "new": {
+     "text": "很好。设计稿上“零添加防腐剂”这句怎么处理？",
+     "choices": [
+      {
+       "label": "保留，因为确实没加防腐剂",
+       "to": "keep"
+      },
+      {
+       "label": "删除，新版不得用“零添加”强调配料",
+       "to": "claim"
+      }
+     ]
+    },
+    "keep": {
+     "text": "即使属实，GB 7718—2025 也规范了配料特别强调，不得用“不添加”“零添加”等用语，这句要删除。",
+     "end": "bad",
+     "retry": "new"
+    },
+    "claim": {
+     "text": "接下来是花生和日期。你怎么改？",
+     "choices": [
+      {
+       "label": "花生按致敏物质要求标示；同时标生产日期和保质期到期日",
+       "to": "good"
+      },
+      {
+       "label": "花生已在配料表里，不用再处理；日期保持原样",
+       "to": "date"
+      }
+     ]
+    },
+    "date": {
+     "text": "花生直接用作配料，须按新版附录 D 的形式标示致敏物质；日期须同时标示生产日期和保质期到期日（保质期 6 个月以上的也可仅标保质期和到期日），只写生产日期加保质期不再符合要求。",
+     "end": "bad",
+     "retry": "claim"
+    },
+    "good": {
+     "text": "审稿通过。新标签按 2025 版标示了花生致敏物质和到期日，删掉了零添加用语。别忘了营养标签也要按 GB 28050—2025 增加饱和脂肪和糖，并加上盐油糖提示语。",
+     "end": "good"
+    }
+   }
+  },
+  "sort-limit": {
+   "type": "sort",
+   "title": "限量标准分拣台：问题归哪项标准管",
+   "hint": "把每个检测项目放到管它的标准下。",
+   "neutral": true,
+   "bins": [
+    "GB 2762 污染物",
+    "GB 2761 真菌毒素",
+    "GB 2763 农药残留",
+    "GB 31650 兽药残留",
+    "GB 29921 致病菌"
+   ],
+   "items": [
+    {
+     "text": "大米中的镉",
+     "bin": 0,
+     "why": "镉属于污染物（重金属）。"
+    },
+    {
+     "text": "包装饮用水中的亚硝酸盐",
+     "bin": 0,
+     "why": "亚硝酸盐列在污染物限量中。"
+    },
+    {
+     "text": "花生油中的黄曲霉毒素 B1",
+     "bin": 1,
+     "why": "黄曲霉毒素是真菌毒素。"
+    },
+    {
+     "text": "苹果汁中的展青霉素",
+     "bin": 1,
+     "why": "展青霉素是真菌毒素。"
+    },
+    {
+     "text": "韭菜中的毒死蜱",
+     "bin": 2,
+     "why": "毒死蜱是农药。"
+    },
+    {
+     "text": "猪肉中的恩诺沙星",
+     "bin": 3,
+     "why": "恩诺沙星是兽药。"
+    },
+    {
+     "text": "熟肉制品中的沙门氏菌",
+     "bin": 4,
+     "why": "沙门氏菌为致病菌，预包装食品按 GB 29921。"
+    },
+    {
+     "text": "腊肉中的苯并[a]芘",
+     "bin": 0,
+     "why": "苯并[a]芘列在污染物限量中。"
+    }
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "q": "食品安全法规定，除食品安全标准外：",
+   "options": [
+    "可以制定推荐性食品强制标准",
+    "不得制定其他食品强制性标准",
+    "地方可制定食品强制性标准",
+    "企业标准自动成为强制标准"
+   ],
+   "answer": 1,
+   "why": "食品安全法第二十五条：食品安全标准是强制执行的标准，除食品安全标准外，不得制定其他食品强制性标准。"
+  },
+  {
+   "q": "GB 7718—2025 和 GB 28050—2025 的实施日期是：",
+   "options": [
+    "2025-03-16",
+    "2026-03-16",
+    "2026-09-02",
+    "2027-03-16"
+   ],
+   "answer": 3,
+   "why": "两项标准均于 2025-03-16 发布，2027-03-16 实施，与《食品标识监督管理办法》同日施行。"
+  },
+  {
+   "q": "GB 28050—2025 在原有能量和四种核心营养素之外，新增强制标示的是：",
+   "options": [
+    "膳食纤维和胆固醇",
+    "饱和脂肪（酸）和糖",
+    "反式脂肪和钙",
+    "维生素 A 和铁"
+   ],
+   "answer": 1,
+   "why": "新版强制标示饱和脂肪（酸）和糖，并增加“儿童青少年应避免过量摄入盐油糖”提示语。"
+  },
+  {
+   "q": "下列关于 GB 2760—2024 的说法，正确的是：",
+   "options": [
+    "2024 年 2 月 8 日起实施",
+    "食品添加剂定义中包括营养强化剂",
+    "保留了罐头食品中防腐剂的使用规定",
+    "名称为《食品添加剂使用卫生标准》"
+   ],
+   "answer": 1,
+   "why": "GB 2760—2024 于 2025-02-08 实施，定义纳入营养强化剂，删除了罐头食品中防腐剂的使用规定，名称为《食品添加剂使用标准》。"
+  },
+  {
+   "q": "食品添加剂通过配料带入食品，下列哪项不是带入原则的条件？",
+   "options": [
+    "配料中允许使用该添加剂",
+    "配料中用量不超过最大使用量",
+    "带入量明显低于直接添加所需水平",
+    "终产品标签上必须注明“带入”字样"
+   ],
+   "answer": 3,
+   "why": "带入原则要求配料允许、不超量、正常工艺、明显低于直接添加水平；标签注明“带入”不是条件。"
+  },
+  {
+   "q": "目前判定农产品中农药残留是否超标，应依据：",
+   "options": [
+    "GB 2763—2021",
+    "GB 2763.1—2022",
+    "GB 2763—2026",
+    "GB 31650—2019"
+   ],
+   "answer": 2,
+   "why": "GB 2763—2026 于 2026-03-01 实施，整合替代 GB 2763—2021 和 GB 2763.1—2022；GB 31650 管兽药。"
+  },
+  {
+   "q": "国际上负责食品添加剂安全性评价、确定 ADI 的是：",
+   "options": [
+    "CCFA",
+    "JECFA",
+    "CAC",
+    "WTO"
+   ],
+   "answer": 1,
+   "why": "FAO/WHO 食品添加剂联合专家委员会（JECFA）负责安全性评价并确定每日允许摄入量。"
+  },
+  {
+   "q": "产品标准中具有“优先否决权”的指标是：",
+   "options": [
+    "感官指标",
+    "理化指标",
+    "微生物指标",
+    "营养指标"
+   ],
+   "answer": 0,
+   "why": "感官指标不合格可直接判定该批产品不合格，无需再测其他指标。"
+  },
+  {
+   "q": "GB 14881—2025《食品生产通用卫生规范》新增的内容不包括：",
+   "options": [
+    "HACCP 原理及其应用指南",
+    "致敏物质管理要求",
+    "寄生虫控制要求",
+    "食品添加剂最大使用量"
+   ],
+   "answer": 3,
+   "why": "添加剂最大使用量由 GB 2760 规定；其余三项是 GB 14881—2025 新增内容。"
+  },
+  {
+   "q": "食品安全国家标准由谁制定、公布？",
+   "options": [
+    "国家标准化管理委员会单独发布",
+    "国家卫生健康委会同国家市场监督管理总局",
+    "农业农村部单独发布",
+    "各省卫生健康委"
+   ],
+   "answer": 1,
+   "why": "食品安全法第二十七条：由国务院卫生行政部门会同国务院食品安全监督管理部门制定、公布，标准化行政部门提供编号。"
+  }
  ],
- "demos": ["sort-std"],
- "check": {"q": "按 2017 年修订的《标准化法》，下列哪类标准可以是强制性标准？", "options": ["行业标准", "地方标准", "国家标准", "团体标准"], "answer": 2, "why": "只有国家标准分为强制性标准和推荐性标准，行业标准、地方标准是推荐性标准，团体、企业标准自愿制定。"}},
-{"title": "第二节 食品标签与标识标注",
- "scenes": ["LabelBasics", "LabelHistory", "LabelTerms", "LabelMandatory", "LabelRules", "NutritionLabel"],
- "points": [
-  "食品标签是食品包装上的文字、图形、符号及一切说明物；食品安全法第六十七条列出预包装食品标签的九项法定内容",
-  "**GB 7718—2025** 于 2025-03-16 发布、**2027-03-16** 实施，替代 GB 7718—2011；过渡期内仍可按 2011 版标示",
-  "2025 版主要变化：预包装食品定义扩至计量销售的食品；**同时标示生产日期和保质期到期日**；直接用作配料的**八大类致敏物质强制标示**；规范“无”“不添加”等配料强调；新增数字标签",
-  "《食品标识监督管理办法》（市场监管总局令第 100 号）2027-03-16 施行，同日废止《食品标识管理规定》；字号、日期区域、网售标签信息由办法规定",
-  "**GB 28050—2025** 同日实施：强制标示能量、蛋白质、脂肪、**饱和脂肪**、碳水化合物、**糖**、钠，并标示“儿童青少年应避免过量摄入盐油糖”",
-  "特殊膳食用食品标签仍执行 GB 13432—2013"
+ "exercises": [
+  {
+   "q": "强制性标准的分级及强制性标准限定的原则性内容有哪些？",
+   "kind": "简答",
+   "answer": [
+    "按 2017 年修订、2018 年 1 月 1 日施行的《标准化法》，标准分为国家标准、行业标准、地方标准、团体标准和企业标准；只有国家标准分强制性和推荐性，行业标准、地方标准是推荐性标准。",
+    "强制性国家标准的范围：保障人身健康和生命财产安全、国家安全、生态环境安全以及满足经济社会管理基本需要的技术要求（标准化法第十条）；管理依据为《强制性国家标准管理办法》（2020）。",
+    "强制性标准必须执行，不符合强制性标准的产品、服务不得生产、销售、进口或者提供；推荐性、团体、企业标准的技术要求不得低于强制性国家标准；禁止利用标准排除、限制市场竞争。",
+    "食品领域：食品安全标准是强制执行的标准，除食品安全标准外不得制定其他食品强制性标准；其内容为食品安全法第二十六条规定的八项。"
+   ]
+  },
+  {
+   "q": "食品标签的定义及食品标签强制性标示内容是什么？",
+   "kind": "简答",
+   "answer": [
+    "食品标签指食品包装上的文字、图形、符号及一切说明物。",
+    "现行 GB 7718—2011 的强制标示内容：食品名称、配料表、净含量和规格、生产者和（或）经销者的名称地址和联系方式、生产日期和保质期、贮存条件、食品生产许可证编号、产品标准代号及其他需要标示的内容。",
+    "2027 年 3 月 16 日起执行 GB 7718—2025：日期改为同时标示生产日期和保质期到期日；直接用作配料的八大类致敏物质须强制标示；配料强调不得使用“不添加”“零添加”等用语；字号、净含量等要求由《食品标识监督管理办法》规定。",
+    "食品安全法第六十七条同时规定了预包装食品标签的法定内容，特定人群主辅食品还应标明主要营养成分及含量。"
+   ]
+  },
+  {
+   "q": "什么是核心营养素，食品核心营养素有何意义？",
+   "kind": "简答",
+   "answer": [
+    "核心营养素是营养标签上必须标示、对本国最具公共卫生意义的营养素。",
+    "GB 28050—2011 规定能量和蛋白质、脂肪、碳水化合物、钠为强制标示内容；GB 28050—2025（2027-03-16 实施）增加饱和脂肪（酸）和糖。",
+    "意义：缺乏会导致营养不良、影响儿童生长发育，过量则导致肥胖和慢性病；强制标示便于消费者比较、选择，引导减盐、减油、减糖，也促使企业改进配方。",
+    "新版同时要求标示“儿童青少年应避免过量摄入盐油糖”，并以 NRV 百分比帮助消费者判断含量高低。"
+   ]
+  },
+  {
+   "q": "食品添加剂的强制性标准的主要内容有哪些？",
+   "kind": "简答",
+   "answer": [
+    "使用标准：GB 2760—2024《食品添加剂使用标准》（2025-02-08 实施），规定使用原则、允许使用的品种、使用范围及最大使用量或残留量，附录包括使用规定、食品用香料、加工助剂、功能类别和食品分类系统。",
+    "营养强化剂使用标准：GB 14880—2012（现行，修订稿已征求意见）。",
+    "质量规格标准：每种允许使用的添加剂、营养强化剂都有质量规格标准，如 GB 1886、GB 1903 系列。",
+    "生产卫生：GB 31647—2018《食品添加剂生产通用卫生规范》；标识：GB 29924《食品添加剂标识通则》。",
+    "相关规章：《食品添加剂新品种管理办法》（2017 年修正），新品种须经国家卫生健康委审查批准。"
+   ]
+  },
+  {
+   "q": "食品添加剂的使用原则是什么？",
+   "kind": "简答",
+   "answer": [
+    "基本要求：不应对人体产生任何健康危害；不应掩盖食品腐败变质；不应掩盖食品本身或加工过程中的质量缺陷或以掺杂、掺假、伪造为目的；不应降低食品本身的营养价值；在达到预期效果的前提下尽可能降低使用量。",
+    "可使用的情况：保持或提高营养价值；作为特殊膳食用食品的必要配料或成分；提高质量和稳定性、改进感官特性；便于生产、加工、包装、运输或者贮藏。",
+    "质量要求：所用添加剂应符合相应质量规格。",
+    "带入原则：配料中允许使用、配料中用量不超过最大使用量、正常工艺下带入量不超过配料带入水平、明显低于直接添加所需水平；为特定终产品生产的配料可添加终产品允许的添加剂，但需在配料标签上注明用途。"
+   ]
+  }
  ],
- "laws": [
-  {"old": "教材：GB 7718—2011《预包装食品标签通则》", "now": "GB 7718—2025《食品安全国家标准 预包装食品标签通则》", "date": "2025-03-16 发布，2027-03-16 实施", "status": "替代", "note": "日期改为同时标示生产日期和保质期到期日；八大类致敏物质由推荐改为强制；规范配料强调，不得用“不添加”“零添加”等强调配料；新增数字标签和进口食品章节；字号、净含量等监管要求移入部门规章。", "src": "https://www.cn-healthcare.com/article/20250328/content-585959.html", "verified": true},
-  {"old": "教材：GB 28050—2011《预包装食品营养标签通则》（4 种核心营养素加能量）", "now": "GB 28050—2025《食品安全国家标准 预包装食品营养标签通则》", "date": "2025-03-16 发布，2027-03-16 实施", "status": "替代", "note": "强制标示增加饱和脂肪（酸）和糖，新增“盐油糖”提示语，更新 NRV，新增份量参考值附录。", "src": "https://www.news.cn/20250327/52dbb02b20ba484ca208b7ffabe049a1/c.html", "verified": true},
-  {"old": "教材：《食品标识管理规定》（原国家质检总局令第 102 号，2008-09-01 施行，2009 年修正）", "now": "《食品标识监督管理办法》（国家市场监督管理总局令第 100 号）", "date": "2025-03-14 公布，2027-03-16 施行", "status": "替代", "note": "施行之日原规定废止；施行前原规定仍有效。教材所述“QS 标志”早已停用，现为 SC 开头的生产许可证编号。", "src": "https://www.news.cn/fortune/20250327/73e8c80d5b904c35b87adebcf4501e93/c.html", "verified": true},
-  {"old": "教材：GB 10344—2005《预包装饮料酒标签通则》于 2015 年 3 月 1 日起废止", "now": "饮料酒标签执行 GB 7718", "date": "2015-03-01 起", "status": "废止", "note": "教材表述与现状一致，仅作提示；废止日期未另查原始公告，待核实。", "src": "", "verified": false},
-  {"old": "教材：《食品营养标签管理规范》（卫监督发〔2007〕300号）", "now": "已由 GB 28050 取代，规范性文件已废止", "date": "食品伙伴网标注废止日期 2018-07-04", "status": "废止", "note": "教材第七部分把 GB 28050 写成“GB 7718-2011《预包装食品营养标签通则食品营养标签管理规范》”，且与 GB 7718—1994 比较，系删改痕迹未清理，第四版应改为 GB 28050 与该规范的比较。", "src": "https://law.foodmate.net/show-98385.html", "verified": true}
- ],
- "terms": [
-  {"term": "预包装食品", "def": "预先包装或者制作在包装材料、容器中的食品（GB 7718—2025），包括以计量方式销售的此类食品。"},
-  {"term": "保质期到期日", "def": "GB 7718—2025 要求与生产日期同时标示的日期，保质期本身改为可自愿标示。"},
-  {"term": "核心营养素", "def": "营养标签上必须标示、对本国最具公共卫生意义的营养素；GB 28050—2025 为蛋白质、脂肪、饱和脂肪、碳水化合物、糖、钠，另加能量。"},
-  {"term": "营养素参考值（NRV）", "def": "专用于食品营养标签、比较能量和营养成分含量多少的参考标准。"},
-  {"term": "数字标签", "def": "食品包装上采用二维码等信息化手段展示的食品标签，扫码后一级页面应直接显示标签信息。"}
- ],
- "timeline": [
-  {"year": "1987", "text": "GB 7718—87《食品标签通用标准》"},
-  {"year": "2004", "text": "GB 7718—2004 更名为《预包装食品标签通则》"},
-  {"year": "2011", "text": "GB 7718—2011、GB 28050—2011 发布"},
-  {"year": "2025", "text": "GB 7718—2025、GB 28050—2025、食品标识监督管理办法发布"},
-  {"year": "2027", "text": "3 月 16 日新标签国标与办法同日实施"}
- ],
- "demos": ["sort-label", "case-label"],
- "check": {"q": "按 GB 7718—2025，下列哪项是直接用作配料时必须强制标示的内容？", "options": ["产品批号", "食用方法", "花生、大豆等八大类致敏物质", "消费保存期"], "answer": 2, "why": "2025 版将直接用作配料的八大类致敏物质改为强制标示；批号、食用方法、消费保存期都属于可自愿标示的内容。"}},
-{"title": "第三节 食品添加剂",
- "scenes": ["AdditiveDef", "AdditiveIntl", "AdditiveRules", "AdditivePrinciples", "AdditiveAppendix"],
- "points": [
-  "法定定义：为改善品质和色、香、味及防腐、保鲜和加工工艺需要而加入食品中的人工合成或者天然物质，**包括营养强化剂**（食品安全法第一百五十条）",
-  "**GB 2760—2024** 于 2025-02-08 实施，替代 GB 2760—2014：纳入历年公告品种，删除偶氮甲酰胺等无工艺必要性的品种，附录 A 表格合并，附录 D 增加营养强化剂类别",
-  "使用原则：**不应**危害健康、掩盖腐败、掩盖缺陷或掺假、降低营养价值，用量**尽可能低**；带入原则须同时满足配料允许、不超量、正常工艺、明显低于直接添加水平",
-  "国际上 JECFA 做安全性评价并确定 ADI，CCFA 制定规格和使用规定，经 CAC 公布",
-  "相关法规标准：新品种管理办法（2010，2017 修正）；GB 31647—2018 生产通用卫生规范；GB 14880—2012 仍现行；质量规格 GB 1886、GB 1903 系列持续更新"
- ],
- "laws": [
-  {"old": "教材：GB 2760—2014《食品添加剂使用卫生标准》，2015 年 5 月 24 日实施", "now": "GB 2760—2024《食品安全国家标准 食品添加剂使用标准》", "date": "2024-02-08 发布，2025-02-08 实施", "status": "替代", "note": "定义纳入营养强化剂；附录 A 表 A.2、A.3 并入；删除落葵红、偶氮甲酰胺等及罐头食品中防腐剂规定；附录 D 增设营养强化剂（D.16）；教材表 5-5 篇幅比例需按新版重算。标准名称自 2011 年起已无“卫生”二字。", "src": "https://sppt.cfsa.net.cn:8086/db", "verified": true},
-  {"old": "教材：《食品添加剂生产企业卫生规范》（2002 年 7 月 3 日）", "now": "GB 31647—2018《食品安全国家标准 食品添加剂生产通用卫生规范》", "date": "原规范 2010-05-25 废止；GB 31647—2018 于 2019-06-21 实施", "status": "替代", "note": "教材称其为“国家强制性执行的法规”，现已失效。", "src": "https://law.foodmate.net/show-164611.html", "verified": true},
-  {"old": "教材：《食品添加剂新品种管理办法》（2010 年 3 月 30 日）", "now": "《食品添加剂新品种管理办法》（2017 年修正）", "date": "2010-03-30 发布施行，2017 年修正", "status": "修订", "note": "仍有效；主管部门现为国家卫生健康委。2017 年修正的具体日期与令号未另查原文，待核实。", "src": "https://law.foodmate.net/show-162446.html", "verified": true},
-  {"old": "教材：GB 14880—2012《食品营养强化剂使用卫生标准》", "now": "GB 14880—2012《食品安全国家标准 食品营养强化剂使用标准》仍现行；修订稿 2025 年征求意见", "date": "现行版 2013-01-01 实施；新版尚未发布", "status": "修订", "note": "新版拟整合 2012—2022 年公告；正式发布前仍执行 2012 版，新版发布情况待跟踪。", "src": "https://food.chemlinked.com/database/view/5961", "verified": false},
-  {"old": "教材：GB 4481.1—2010 食品添加剂 柠檬黄", "now": "GB 4481.1—2010 及第 1 号修改单", "date": "修改单 2026-08-18 发布实施", "status": "修订", "note": "2026 年第 6 号公告一并发布 20 项添加剂规格修改单；2026 年第 8 号公告又把果胶、明胶等旧编号规格改为 GB 1886 系列。", "src": "https://sppt.cfsa.net.cn:8086/db", "verified": true}
- ],
- "terms": [
-  {"term": "每日允许摄入量（ADI）", "def": "人终生每日摄入某物质而不产生可观察到的健康风险的量，以每千克体重计。"},
-  {"term": "带入原则", "def": "食品添加剂可通过食品配料带入食品中的条件规定，要求配料允许使用、不超量、正常工艺、带入量明显低于直接添加所需水平。"},
-  {"term": "食品工业用加工助剂", "def": "有助于食品加工顺利进行的物质，如助滤、澄清、脱模、提取溶剂等，与食品本身无关。"}
- ],
- "flow": {"title": "带入原则的判断", "steps": [{"label": "配料允许", "detail": "按 GB 2760，配料中允许使用该添加剂"}, {"label": "配料不超量", "detail": "配料中该添加剂用量不超过最大使用量"}, {"label": "正常工艺", "detail": "终产品中含量不超过由配料带入的水平"}, {"label": "明显偏低", "detail": "带入量明显低于直接添加到该食品中通常所需水平"}]},
- "check": {"q": "下列哪种情况违反了 GB 2760 的食品添加剂使用原则？", "options": ["用抗氧化剂延缓油脂氧化", "用香精掩盖已轻度变质原料的异味", "在特殊膳食食品中添加必要成分", "用乳化剂改善口感"], "answer": 1, "why": "使用原则规定食品添加剂不应掩盖食品腐败变质，用香精掩盖变质原料的异味属于违规。"}},
-{"title": "第四节 食品安全标准",
- "scenes": ["StdMaking", "Indicators", "Contaminants", "Residues", "Microbes", "Hygiene", "Summary"],
- "points": [
-  "制定程序：以风险评估为依据、参照国际标准、草案公开征求意见、**审评委员会**审查，国家卫生健康委会同市场监管总局公布；配套规章为《食品安全标准管理办法》（2023）",
-  "技术指标分安全、营养、保健功能三类；产品标准常见感官、理化、微生物三类指标，感官具有优先否决权",
-  "污染物：**GB 2762—2025**（2026-09-02 实施）现行；**GB 2762—2026** 已发布，2027-12-01 实施",
-  "真菌毒素 GB 2761—2017 及第 1 号修改单；农药残留 **GB 2763—2026**（2026-03-01 实施）；兽药残留 GB 31650—2019 及 GB 31650.1—2022",
-  "致病菌：预包装食品 GB 29921—2021，散装即食食品 GB 31607—2021 及第 1 号修改单",
-  "生产卫生：食品安全法第三十三、三十四条；**GB 14881—2025** 2026-09-02 实施，新增 HACCP 指南"
- ],
- "laws": [
-  {"old": "教材：GB 2762—2022《食品中污染物限量》", "now": "GB 2762—2025（现行）；GB 2762—2026（已发布，待实施）", "date": "2025 版 2025-09-02 发布、2026-09-02 实施；2026 版 2026-12-01 发布、2027-12-01 实施", "status": "替代", "note": "2025 版：包装饮用水亚硝酸盐 0.1 mg/L，肉类干制品单设重金属限量。2026 版：完善干制水产品、特医食品铅限量、新鲜香辛料归类。食品安全国家标准数据检索平台已将 2025 版标注为“废止”，但 2026 版尚未实施，判定时以实施日期为准。", "src": "https://down.foodmate.net/info/sort/2/46977.html", "verified": true},
-  {"old": "教材：GB 2761—2017《食品中真菌毒素限量》", "now": "GB 2761—2017 及第 1 号修改单", "date": "修改单 2026-12-01 发布，2027-12-01 实施", "status": "修订", "note": "特医食品黄曲霉毒素 B1、M1 按液态、其他状态分设限量。食品伙伴网标注修改单“自 2026 年 12 月 1 日起发布实施”，与检索平台不一致，以检索平台实施日期为准，待核对公告原文。", "src": "https://sppt.cfsa.net.cn:8086/db", "verified": true},
-  {"old": "教材：GB 2763—2021《食品中农药最大残留限量》", "now": "GB 2763—2026《食品安全国家标准 食品中农药最大残留限量》", "date": "2026-02-12 发布，2026-03-01 实施", "status": "替代", "note": "整合 GB 2763—2021 与 GB 2763.1—2022，585 种农药、10749 项限量。来源为香港食物安全中心标准概览及第三方资讯，官方公告原文待补链接。", "src": "https://www.cfs.gov.hk/sc_chi/export/export_fem/file/table3_20260817.pdf", "verified": true},
-  {"old": "教材：未提兽药残留限量标准", "now": "GB 31650—2019 食品中兽药最大残留限量；GB 31650.1—2022 41 种兽药最大残留限量", "date": "GB 31650.1—2022 于 2022-09-20 发布、2023-02-01 实施", "status": "新发布", "note": "两项并行，查限量须同时查阅。", "src": "https://sppt.cfsa.net.cn:8086/db", "verified": true},
-  {"old": "教材：致病菌指标一般规定为“不得检出”", "now": "GB 29921—2021 预包装食品中致病菌限量；GB 31607—2021 散装即食食品中致病菌限量（含第 1 号修改单）", "date": "GB 29921—2021 于 2021-11-22 实施；GB 31607 修改单 2027-03-16 实施", "status": "新发布", "note": "按采样方案（n、c、m、M）判定，不再一律“不得检出”。", "src": "https://sppt.cfsa.net.cn:8086/db", "verified": true},
-  {"old": "教材：未提《食品生产通用卫生规范》", "now": "GB 14881—2025《食品安全国家标准 食品生产通用卫生规范》", "date": "2025-09-02 发布，2026-09-02 实施（替代 GB 14881—2013）", "status": "新发布", "note": "新增清洁/准清洁/一般作业区、接触食品用水、寄生虫控制、致敏物质管理、HACCP 原理及其应用指南。", "src": "https://sppt.cfsa.net.cn:8086/db", "verified": true},
-  {"old": "教材表 5-1：GB 12693—2010 乳制品良好生产规范；GB 17405—1998 保健食品良好生产规范", "now": "GB 12693—2023；GB 17405—2025", "date": "分别于 2024-09-06、2026-09-02 实施", "status": "替代", "note": "教材表 5-1 中 GB 8951～8956—2016、GB 8953—2018、GB 17404—2016 经检索仍为现行。", "src": "https://sppt.cfsa.net.cn:8086/db", "verified": true},
-  {"old": "教材表 5-1：GB 17051—1997 二次供水设施卫生规范；GB 19821—2005 啤酒工业污染物排放标准", "now": "GB 17051—2025 二次供水设施卫生规范；GB 19821—2025 酒类制造业水污染物排放标准", "date": "分别于 2026-06-01、2026-01-01 实施", "status": "替代", "note": "二者均非食品安全国家标准，建议第四版从表 5-1“良好生产规范”类中移出或加注。", "src": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p2=17051", "verified": true},
-  {"old": "教材：《食品安全国家标准管理办法》体系（2010）", "now": "《食品安全标准管理办法》（国家卫生健康委令第 10 号）", "date": "2023-11-30 公布，2023-12-01 施行", "status": "替代", "note": "规范食品安全国家标准、地方标准和企业标准备案管理。", "src": "https://law.foodmate.net/show-225684.html", "verified": true}
- ],
- "terms": [
-  {"term": "食品安全国家标准审评委员会", "def": "由医学、农业、食品、营养、生物、环境等方面专家及有关部门、行业协会、消费者协会代表组成，审查标准草案的科学性和实用性。"},
-  {"term": "菌落总数", "def": "食品检样在规定条件下培养后，单位质量、容积或表面积上生成的细菌菌落总数，反映生产过程卫生状况。"},
-  {"term": "最大残留限量（MRL）", "def": "在食品或农产品内部或表面法定允许的农药、兽药最大浓度。"}
- ],
- "demos": ["sort-limit"],
- "check": {"q": "2026 年 12 月对一批香肠做铅含量判定，应依据哪个版本的污染物限量标准？", "options": ["GB 2762—2022", "GB 2762—2025", "GB 2762—2026", "GB 2761—2017"], "answer": 1, "why": "GB 2762—2025 自 2026-09-02 起实施；GB 2762—2026 虽已于 2026-12-01 发布，但 2027-12-01 才实施；GB 2761 管真菌毒素。"}}
-],
-"demos": {
- "sort-std": {"type": "sort", "title": "标准分拣台：属于哪一类标准", "hint": "把每项标准放进它所属的类别。", "neutral": true,
-  "bins": ["通用标准", "产品标准", "生产经营规范", "检验方法标准"],
-  "items": [
-   {"text": "GB 2760—2024 食品添加剂使用标准", "bin": 0, "why": "适用于所有食品的添加剂使用规定，属于通用标准。"},
-   {"text": "GB 2762—2025 食品中污染物限量", "bin": 0, "why": "对各类食品规定污染物限量，属于通用标准。"},
-   {"text": "GB 7718—2025 预包装食品标签通则", "bin": 0, "why": "标签标准适用于所有预包装食品，属于通用标准。"},
-   {"text": "GB 7101—2022 饮料", "bin": 1, "why": "针对饮料这一类产品规定安全指标。"},
-   {"text": "GB 7098—2025 罐头食品", "bin": 1, "why": "针对罐头食品这一类产品。"},
-   {"text": "GB 14881—2025 食品生产通用卫生规范", "bin": 2, "why": "规定生产过程的卫生要求。"},
-   {"text": "GB 12693—2023 乳制品良好生产规范", "bin": 2, "why": "乳制品生产过程的专项规范。"},
-   {"text": "GB 4789.3—2025 大肠菌群计数", "bin": 3, "why": "微生物检验方法标准。"},
-   {"text": "GB 5009.3—2026 食品中水分的测定", "bin": 3, "why": "理化检验方法标准。"}
-  ]},
- "sort-label": {"type": "sort", "title": "标签内容分拣台（按 GB 7718—2025 与标识办法）", "hint": "判断每项内容在新规下是必须标、可以标，还是不得标。", "neutral": true,
-  "bins": ["必须标示", "可自愿标示", "不得标注"],
-  "items": [
-   {"text": "生产日期和保质期到期日", "bin": 0, "why": "2025 版要求两者同时标示。"},
-   {"text": "直接用作配料的花生", "bin": 0, "why": "八大类致敏物质直接用作配料时必须标示。"},
-   {"text": "配料中添加剂的通用名称", "bin": 0, "why": "食品添加剂应标示 GB 2760 中的通用名称。"},
-   {"text": "保质期（已标生产日期和到期日时）", "bin": 1, "why": "新版中保质期在已标示生产日期和到期日的前提下可自愿标示。"},
-   {"text": "消费保存期", "bin": 1, "why": "为减少浪费，可自愿标示作为建议最后食用日期。"},
-   {"text": "数字标签二维码", "bin": 1, "why": "数字标签为推荐性要求，企业自行选择。"},
-   {"text": "“有助于降血压”（普通食品）", "bin": 2, "why": "不得明示或暗示预防、治疗疾病作用。"},
-   {"text": "“特供机关食堂”", "bin": 2, "why": "《食品标识监督管理办法》禁止标称特供、专供党政机关或军队。"},
-   {"text": "用“零添加”强调配料", "bin": 2, "why": "2025 版规范配料强调，不得用“不添加”“零添加”等用语强调配料。"}
-  ]},
- "case-label": {"type": "case", "title": "你是饼干厂的质量负责人", "intro": "练习情景：2026 年 12 月，公司准备推出一款花生夹心饼干，新包装 2027 年 5 月起上市。市场部交来的设计稿上写着“零添加防腐剂”，配料表写了花生，没有专门的致敏提示，日期栏只有“生产日期见封口，保质期 9 个月”。（练习情景作了简化）",
-  "nodes": {
-   "start": {"text": "包装 2027 年 5 月上市，你先按哪一版标签标准审稿？", "choices": [{"label": "按 GB 7718—2011，现在还没到 2027 年", "to": "old"}, {"label": "按 GB 7718—2025，上市时新标准已实施", "to": "new"}]},
-   "old": {"text": "审稿时间虽在过渡期内，但这批包装上市时 GB 7718—2025 已于 2027-03-16 实施，按旧版设计的包装届时将不合规。", "end": "bad", "retry": "start"},
-   "new": {"text": "很好。设计稿上“零添加防腐剂”这句怎么处理？", "choices": [{"label": "保留，因为确实没加防腐剂", "to": "keep"}, {"label": "删除，新版不得用“零添加”强调配料", "to": "claim"}]},
-   "keep": {"text": "即使属实，GB 7718—2025 也规范了配料特别强调，不得用“不添加”“零添加”等用语，这句要删除。", "end": "bad", "retry": "new"},
-   "claim": {"text": "接下来是花生和日期。你怎么改？", "choices": [{"label": "花生按致敏物质要求标示；同时标生产日期和保质期到期日", "to": "good"}, {"label": "花生已在配料表里，不用再处理；日期保持原样", "to": "date"}]},
-   "date": {"text": "花生直接用作配料，须按新版附录 D 的形式标示致敏物质；日期须同时标示生产日期和保质期到期日（保质期 6 个月以上的也可仅标保质期和到期日），只写生产日期加保质期不再符合要求。", "end": "bad", "retry": "claim"},
-   "good": {"text": "审稿通过。新标签按 2025 版标示了花生致敏物质和到期日，删掉了零添加用语。别忘了营养标签也要按 GB 28050—2025 增加饱和脂肪和糖，并加上盐油糖提示语。", "end": "good"}
-  }},
- "sort-limit": {"type": "sort", "title": "限量标准分拣台：问题归哪项标准管", "hint": "把每个检测项目放到管它的标准下。", "neutral": true,
-  "bins": ["GB 2762 污染物", "GB 2761 真菌毒素", "GB 2763 农药残留", "GB 31650 兽药残留", "GB 29921 致病菌"],
-  "items": [
-   {"text": "大米中的镉", "bin": 0, "why": "镉属于污染物（重金属）。"},
-   {"text": "包装饮用水中的亚硝酸盐", "bin": 0, "why": "亚硝酸盐列在污染物限量中。"},
-   {"text": "花生油中的黄曲霉毒素 B1", "bin": 1, "why": "黄曲霉毒素是真菌毒素。"},
-   {"text": "苹果汁中的展青霉素", "bin": 1, "why": "展青霉素是真菌毒素。"},
-   {"text": "韭菜中的毒死蜱", "bin": 2, "why": "毒死蜱是农药。"},
-   {"text": "猪肉中的恩诺沙星", "bin": 3, "why": "恩诺沙星是兽药。"},
-   {"text": "熟肉制品中的沙门氏菌", "bin": 4, "why": "沙门氏菌为致病菌，预包装食品按 GB 29921。"},
-   {"text": "腊肉中的苯并[a]芘", "bin": 0, "why": "苯并[a]芘列在污染物限量中。"}
-  ]}
-},
-"quiz": [
- {"q": "食品安全法规定，除食品安全标准外：", "options": ["可以制定推荐性食品强制标准", "不得制定其他食品强制性标准", "地方可制定食品强制性标准", "企业标准自动成为强制标准"], "answer": 1, "why": "食品安全法第二十五条：食品安全标准是强制执行的标准，除食品安全标准外，不得制定其他食品强制性标准。"},
- {"q": "GB 7718—2025 和 GB 28050—2025 的实施日期是：", "options": ["2025-03-16", "2026-03-16", "2026-09-02", "2027-03-16"], "answer": 3, "why": "两项标准均于 2025-03-16 发布，2027-03-16 实施，与《食品标识监督管理办法》同日施行。"},
- {"q": "GB 28050—2025 在原有能量和四种核心营养素之外，新增强制标示的是：", "options": ["膳食纤维和胆固醇", "饱和脂肪（酸）和糖", "反式脂肪和钙", "维生素 A 和铁"], "answer": 1, "why": "新版强制标示饱和脂肪（酸）和糖，并增加“儿童青少年应避免过量摄入盐油糖”提示语。"},
- {"q": "下列关于 GB 2760—2024 的说法，正确的是：", "options": ["2024 年 2 月 8 日起实施", "食品添加剂定义中包括营养强化剂", "保留了罐头食品中防腐剂的使用规定", "名称为《食品添加剂使用卫生标准》"], "answer": 1, "why": "GB 2760—2024 于 2025-02-08 实施，定义纳入营养强化剂，删除了罐头食品中防腐剂的使用规定，名称为《食品添加剂使用标准》。"},
- {"q": "食品添加剂通过配料带入食品，下列哪项不是带入原则的条件？", "options": ["配料中允许使用该添加剂", "配料中用量不超过最大使用量", "带入量明显低于直接添加所需水平", "终产品标签上必须注明“带入”字样"], "answer": 3, "why": "带入原则要求配料允许、不超量、正常工艺、明显低于直接添加水平；标签注明“带入”不是条件。"},
- {"q": "目前判定农产品中农药残留是否超标，应依据：", "options": ["GB 2763—2021", "GB 2763.1—2022", "GB 2763—2026", "GB 31650—2019"], "answer": 2, "why": "GB 2763—2026 于 2026-03-01 实施，整合替代 GB 2763—2021 和 GB 2763.1—2022；GB 31650 管兽药。"},
- {"q": "国际上负责食品添加剂安全性评价、确定 ADI 的是：", "options": ["CCFA", "JECFA", "CAC", "WTO"], "answer": 1, "why": "FAO/WHO 食品添加剂联合专家委员会（JECFA）负责安全性评价并确定每日允许摄入量。"},
- {"q": "产品标准中具有“优先否决权”的指标是：", "options": ["感官指标", "理化指标", "微生物指标", "营养指标"], "answer": 0, "why": "感官指标不合格可直接判定该批产品不合格，无需再测其他指标。"},
- {"q": "GB 14881—2025《食品生产通用卫生规范》新增的内容不包括：", "options": ["HACCP 原理及其应用指南", "致敏物质管理要求", "寄生虫控制要求", "食品添加剂最大使用量"], "answer": 3, "why": "添加剂最大使用量由 GB 2760 规定；其余三项是 GB 14881—2025 新增内容。"},
- {"q": "食品安全国家标准由谁制定、公布？", "options": ["国家标准化管理委员会单独发布", "国家卫生健康委会同国家市场监督管理总局", "农业农村部单独发布", "各省卫生健康委"], "answer": 1, "why": "食品安全法第二十七条：由国务院卫生行政部门会同国务院食品安全监督管理部门制定、公布，标准化行政部门提供编号。"}
-],
-"exercises": [
- {"q": "强制性标准的分级及强制性标准限定的原则性内容有哪些？", "kind": "简答", "answer": [
-  "按 2017 年修订、2018 年 1 月 1 日施行的《标准化法》，标准分为国家标准、行业标准、地方标准、团体标准和企业标准；只有国家标准分强制性和推荐性，行业标准、地方标准是推荐性标准。",
-  "强制性国家标准的范围：保障人身健康和生命财产安全、国家安全、生态环境安全以及满足经济社会管理基本需要的技术要求（标准化法第十条）；管理依据为《强制性国家标准管理办法》（2020）。",
-  "强制性标准必须执行，不符合强制性标准的产品、服务不得生产、销售、进口或者提供；推荐性、团体、企业标准的技术要求不得低于强制性国家标准；禁止利用标准排除、限制市场竞争。",
-  "食品领域：食品安全标准是强制执行的标准，除食品安全标准外不得制定其他食品强制性标准；其内容为食品安全法第二十六条规定的八项。"
- ]},
- {"q": "食品标签的定义及食品标签强制性标示内容是什么？", "kind": "简答", "answer": [
-  "食品标签指食品包装上的文字、图形、符号及一切说明物。",
-  "现行 GB 7718—2011 的强制标示内容：食品名称、配料表、净含量和规格、生产者和（或）经销者的名称地址和联系方式、生产日期和保质期、贮存条件、食品生产许可证编号、产品标准代号及其他需要标示的内容。",
-  "2027 年 3 月 16 日起执行 GB 7718—2025：日期改为同时标示生产日期和保质期到期日；直接用作配料的八大类致敏物质须强制标示；配料强调不得使用“不添加”“零添加”等用语；字号、净含量等要求由《食品标识监督管理办法》规定。",
-  "食品安全法第六十七条同时规定了预包装食品标签的法定内容，特定人群主辅食品还应标明主要营养成分及含量。"
- ]},
- {"q": "什么是核心营养素，食品核心营养素有何意义？", "kind": "简答", "answer": [
-  "核心营养素是营养标签上必须标示、对本国最具公共卫生意义的营养素。",
-  "GB 28050—2011 规定能量和蛋白质、脂肪、碳水化合物、钠为强制标示内容；GB 28050—2025（2027-03-16 实施）增加饱和脂肪（酸）和糖。",
-  "意义：缺乏会导致营养不良、影响儿童生长发育，过量则导致肥胖和慢性病；强制标示便于消费者比较、选择，引导减盐、减油、减糖，也促使企业改进配方。",
-  "新版同时要求标示“儿童青少年应避免过量摄入盐油糖”，并以 NRV 百分比帮助消费者判断含量高低。"
- ]},
- {"q": "食品添加剂的强制性标准的主要内容有哪些？", "kind": "简答", "answer": [
-  "使用标准：GB 2760—2024《食品添加剂使用标准》（2025-02-08 实施），规定使用原则、允许使用的品种、使用范围及最大使用量或残留量，附录包括使用规定、食品用香料、加工助剂、功能类别和食品分类系统。",
-  "营养强化剂使用标准：GB 14880—2012（现行，修订稿已征求意见）。",
-  "质量规格标准：每种允许使用的添加剂、营养强化剂都有质量规格标准，如 GB 1886、GB 1903 系列。",
-  "生产卫生：GB 31647—2018《食品添加剂生产通用卫生规范》；标识：GB 29924《食品添加剂标识通则》。",
-  "相关规章：《食品添加剂新品种管理办法》（2017 年修正），新品种须经国家卫生健康委审查批准。"
- ]},
- {"q": "食品添加剂的使用原则是什么？", "kind": "简答", "answer": [
-  "基本要求：不应对人体产生任何健康危害；不应掩盖食品腐败变质；不应掩盖食品本身或加工过程中的质量缺陷或以掺杂、掺假、伪造为目的；不应降低食品本身的营养价值；在达到预期效果的前提下尽可能降低使用量。",
-  "可使用的情况：保持或提高营养价值；作为特殊膳食用食品的必要配料或成分；提高质量和稳定性、改进感官特性；便于生产、加工、包装、运输或者贮藏。",
-  "质量要求：所用添加剂应符合相应质量规格。",
-  "带入原则：配料中允许使用、配料中用量不超过最大使用量、正常工艺下带入量不超过配料带入水平、明显低于直接添加所需水平；为特定终产品生产的配料可添加终产品允许的添加剂，但需在配料标签上注明用途。"
- ]}
-],
-"authored": true
+ "authored": true
 }

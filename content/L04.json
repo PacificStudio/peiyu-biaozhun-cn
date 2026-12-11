@@ -784,8 +784,8 @@
        "en": "After the 2015 revision another round followed; by August 2022 there were 1455 national food safety standards."
       },
       {
-       "zh": "此后几乎每年都有新的一批发布，总数还在增加，最新的一批是 2026 年 12 月 1 日发布的。",
-       "en": "New batches have appeared almost every year since; the latest was published on 1 December 2026."
+       "zh": "此后几乎每年都有新的一批发布，到 2026 年 10 月，累计已经发布 1775 项。",
+       "en": "New batches have appeared almost every year since; by October 2026 the total had reached 1,775."
       }
      ]
     },
@@ -1053,7 +1053,7 @@
       "now": "现行 GB 2762—2025；2026 版已发布",
       "date": "2025 版 2026-09-02 实施；2026 版 2027-12-01 实施",
       "stamp": "已替代",
-      "note": "GB 2761 仍为 2017 版，2026 年发布第 1 号修改单"
+      "note": "GB 2761 仍为 2017 版，第 1 号修改单 2027-12-01 实施"
      },
      "say": [
       {
@@ -1069,8 +1069,8 @@
        "en": "GB 2762-2026 was published on 1 December 2026 and takes effect only on 1 December 2027."
       },
       {
-       "zh": "真菌毒素限量 GB 2761 仍是 2017 版，2026 年 12 月 1 日发布了第一号修改单。",
-       "en": "The mycotoxin standard GB 2761 is still the 2017 edition, with Amendment No. 1 published on 1 December 2026."
+       "zh": "真菌毒素限量 GB 2761 仍是 2017 版，2026 年 12 月 1 日发布了第一号修改单，2027 年 12 月 1 日起实施。",
+       "en": "The mycotoxin standard GB 2761 is still the 2017 edition; Amendment No. 1, published on 1 December 2026, takes effect on 1 December 2027."
       }
      ]
     },
@@ -1415,12 +1415,12 @@
     },
     {
      "old": "教材：ISO/IEC 指南 2—1991 的标准化与标准定义",
-     "now": "ISO/IEC Guide 2 现行版为 2004 年第 8 版，GB/T 20000.1—2014 与之对应",
-     "date": "2004 年发布",
+     "now": "ISO/IEC Guide 2:2004《标准化和相关活动的通用词汇》；我国 GB/T 20000.1—2014 修改采用该指南",
+     "date": "GB/T 20000.1—2014：2014-12-31 发布，2015-06-01 实施，2025-05-30 复审继续有效",
      "status": "修订",
-     "note": "待核实：ISO 官网对本机返回 403，未能直接查到版本页。",
-     "src": "",
-     "verified": false
+     "note": "全国标准信息公共服务平台采标信息：GB/T 20000.1—2014 修改采用 ISO/IEC Guide 2:2004。教材所引 1991 版指南已被 2004 版取代。ISO 官网对本机返回 403，Guide 2:2004 在 ISO 的现行状态依我国采标与复审信息判断。",
+     "src": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7F147D3A7E05397BE0A0AB82A",
+     "verified": true
     }
    ],
    "check": {
@@ -1637,12 +1637,12 @@
     },
     {
      "old": "教材：截至 2022 年 8 月共发布食品安全国家标准 1455 项",
-     "now": "此后国家卫健委、市场监管总局又发布 2023 年第 6 号、2024 年第 1 号、2025 年第 2 号和第 6 号、2026 年第 6 号和第 8 号等多批标准公告，总数已明显增加",
-     "date": "最新一批 2026-12-01 发布",
+     "now": "截至 2026 年 10 月累计发布食品安全国家标准 1775 项",
+     "date": "2026-10-18 国家卫生健康委公布",
      "status": "修订",
-     "note": "待核实：未查到官方公布的最新总数，第四版修订时请以国家卫健委最新口径替换 1455 项。",
-     "src": "https://sppt.cfsa.net.cn:8086/db",
-     "verified": false
+     "note": "2026 年 5 月 25 日国家卫生健康委发布会公布为 1750 项，2026 年 10 月 18 日全国食品安全宣传周国家卫生健康委主题日公布为 1775 项；此后 2026-12-01 又发布 2026 年第 8 号公告（23 项标准和修改单）。第四版以国家卫生健康委最新口径替换 1455 项。",
+     "src": "https://www.stdaily.com/web/gdxw/2026-10/18/content_598373.html",
+     "verified": true
     },
     {
      "old": "教材：GB 7718—2011、GB 28050—2011",
@@ -1658,7 +1658,7 @@
      "now": "现行 GB 2762—2025；GB 2762—2026 已于 2026-12-01 发布",
      "date": "2025 版 2026-09-02 实施；2026 版 2027-12-01 实施",
      "status": "替代",
-     "note": "教材正文与二维码标题年份互相颠倒：GB 2761 现行仍为 2017 版，2026-12-01 发布其第 1 号修改单；GB 2762 已两次换版。",
+     "note": "教材正文与二维码标题年份互相颠倒。GB 2762—2026 前言写明代替 GB 2762—2025；2025 版现行至 2027-11-30。GB 2761 现行仍为 2017 版，其第 1 号修改单 2026-12-01 发布、2027-12-01 实施。检索平台列表把 2025 版标为“废止”、把已被代替的 2022 版标为“现行有效”，标注滞后，以公告和标准文本为准。",
      "src": "https://sppt.cfsa.net.cn:8086/db",
      "verified": true
     },
@@ -1716,36 +1716,36 @@
      "now": "缩写应为 SAC（Standardization Administration of China）",
      "date": "",
      "status": "更名",
-     "note": "教材缩写笔误。待核实：ISO 官网对本机返回 403。ISO 政策委员会中的 INFCO 已撤销，现为 CASCO、COPOLCO、DEVCO 三个，也待核实。",
+     "note": "教材缩写笔误。待核实：缺 ISO 官网成员页原文（iso.org 对本机返回 403）。检索摘要显示 ISO 中国成员体为 SAC，政策制定委员会为 CASCO、COPOLCO、DEVCO 三个，均未能抓取原页面确认。",
      "src": "",
      "verified": false
     },
     {
      "old": "教材：食品添加剂和污染物委员会由荷兰主持，农药残留委员会由荷兰主持",
      "now": "食品添加剂法典委员会 CCFA、农药残留法典委员会 CCPR 由中国主持，污染物法典委员会 CCCF 由荷兰主持",
-     "date": "CCFA、CCPR 约自 2006—2007 年起由中国主持",
+     "date": "CCPR 自 2005 年起、CCFA 自 2006 年（原 CCFAC 分设）起由中国主持",
      "status": "修订",
-     "note": "待核实：Codex 官网为动态页面，未能抓取委员会主持国列表。教材同节已写明两个秘书处设在我国，与“荷兰主持”自相矛盾。",
-     "src": "",
-     "verified": false
+     "note": "Codex 官网委员会页面：CCFA “Since then (2006), CCFA has been hosted by China”；CCPR 自 2005 年由荷兰移交中国主持；CCCF 在荷兰王国主持下工作。教材同节已写明两个秘书处设在我国，与“荷兰主持”自相矛盾。",
+     "src": "https://codex.fao.org/codex-committees/general-subject-committees/CCFA",
+     "verified": true
     },
     {
      "old": "教材：CAC 大会每两年召开一次；五个地区性法典委员会",
      "now": "CAC 大会现为每年召开；地区协调委员会为六个，含近东",
      "date": "",
      "status": "修订",
-     "note": "待核实：依据 Codex 公开资料记忆，官网未能抓取。CODEX STAN 编号现写作 CXS，如 CXS 192-1995 每年都有修订，“近年来相关标准变化较少”的说法宜删除。",
-     "src": "",
-     "verified": false
+     "note": "Codex 官网：CAC “meets in regular session once a year, usually alternating between Geneva and Rome”；“There are six Codex regions, each represented by a joint FAO/WHO coordinating committee”（CCAFRICA、CCASIA、CCEURO、CCLAC、CCNASWP、CCNE）。CAC 现有 189 个成员（188 国 + 欧盟）。",
+     "src": "https://codex.fao.org/codex-committees/CAC",
+     "verified": true
     },
     {
      "old": "教材：OIV 称国际葡萄与葡萄酒局，46 个成员国，总部巴黎；IFOAM 108 国 750 团体；WHO 193 个成员国",
-     "now": "OIV 现名国际葡萄与葡萄酒组织；各组织成员数均已变化",
+     "now": "OIV 现名国际葡萄与葡萄酒组织（International Organisation of Vine and Wine），总部在第戎；WHO 现有 194 个会员国；各组织成员数均已变化",
      "date": "",
      "status": "修订",
-     "note": "待核实：OIV 2001 年协定改名，近年总部迁至第戎；IFOAM 现称 IFOAM–Organics International。成员数变化快，建议第四版删去具体数字或注明统计时点。",
-     "src": "",
-     "verified": false
+     "note": "OIV 官网署名与地址为 International Organisation of Vine and Wine，1 rue Monge, 21000 Dijon；WHO 官网称“WHO is an organization of 194 Member States”。IFOAM 现行名称与成员数本次未能从官网核实，第四版宜删去各组织具体成员数或注明统计时点。",
+     "src": "https://www.oiv.int/who-we-are",
+     "verified": true
     }
    ],
    "terms": [
