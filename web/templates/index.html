@@ -1,0 +1,32 @@
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <span class="eyebrow">食品标准与法规 · {{N}} 堂整课</span>
+      <h1>食品安全有法可依，<br><em>每一项标准都对得上现行版本</em>。</h1>
+      <p class="lead">依据教材第三版与原课件，用 AI 生成的整课视频与互动讲义。讲稿逐句对应视频时间；凡教材出版后修订、替代、废止或新发布的标准法规，都在视频和讲义里标出并给出来源；每课配随堂一问、课末小测和教材思考题参考要点。</p>
+      <div class="hero-stats" id="stats"></div>
+    </div>
+    <div class="card search-panel" id="search">
+      <h2>搜遍 {{N}} 堂课的每一句话</h2>
+      <p class="muted" style="margin:0 0 12px;font-size:14.5px">输入一个词，直接跳到视频里讲它的那一秒。</p>
+      <label class="searchbox"><span class="sr">搜索讲稿</span><input id="q" type="search" placeholder="例如：GB 2760、召回、保健食品" autocomplete="off"></label>
+      <div class="search-tips" id="tips"></div>
+      <div class="results" id="results"></div>
+    </div>
+  </section>
+  <div id="continue"></div>
+  <section class="track" id="updates-strip">
+    <div class="track-head"><span class="num">新</span><h2>教材第三版以来的标准法规更新</h2><a href="updates/" class="muted" style="font-size:14.5px">查看全部 <b id="upd-count"></b> 条 →</a></div>
+    <div class="upd-strip" id="upd-strip"></div>
+  </section>
+  <div id="lessons"></div>
+  <section class="track">
+    <div class="track-head"><span class="num">查</span><h2>查询现行标准与法规</h2><span class="muted" style="font-size:14.5px">课程里的标准法规以这些平台的最新发布为准。</span></div>
+    <div class="resources">
+      <a class="card" href="https://www.foodmate.net/" target="_blank" rel="noopener"><b>食品伙伴网</b><small>现行食品标准、法规查询，含标准文本与修订动态</small></a>
+      <a class="card" href="http://114.242.183.147:8081/#/nqi_web/home_v3" target="_blank" rel="noopener"><b>NQI 国际贸易标准法规平台</b><small>国际贸易相关标准与法规，以及最新通报和案例</small></a>
+      <a class="card" href="https://sppt.cfsa.net.cn:8086/db" target="_blank" rel="noopener"><b>食品安全国家标准数据检索平台</b><small>国家食品安全风险评估中心，食品安全国家标准全文</small></a>
+      <a class="card" href="https://flk.npc.gov.cn/" target="_blank" rel="noopener"><b>国家法律法规数据库</b><small>全国人大常委会办公厅，法律、行政法规现行有效文本</small></a>
+    </div>
+  </section>
+</main>

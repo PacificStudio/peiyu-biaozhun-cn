@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 720px; overflow: hidden; }
+  body { font-family: 'Noto Sans CJK SC', sans-serif; background: #faf8f3; color: #23302b; position: relative; }
+  .kicker { position: absolute; left: 64px; top: 34px; font-size: 21px; color: #7b847f; letter-spacing: .04em; }
+  .title { position: absolute; left: 64px; top: 70px; right: 64px; font-size: 44px; font-weight: 700; color: #1f4d3f; line-height: 1.25; }
+  .rule { position: absolute; left: 64px; top: 134px; width: 76px; height: 5px; background: #c27a1f; border-radius: 2px; }
+  .body { position: absolute; left: 64px; right: 64px; top: 170px; bottom: 56px; display: flex; flex-direction: column; justify-content: center; }
+  .foot { position: absolute; right: 64px; bottom: 24px; font-size: 17px; color: #9aa19d; }
+  b, strong { color: #b36a12; font-weight: 700; }
+  /* cover */
+  .cover { position: absolute; inset: 0; background: #1f4d3f; color: #fff; padding: 0 110px; display: flex; flex-direction: column; justify-content: center; }
+  .cover .k { font-size: 26px; color: #e9c48a; letter-spacing: .1em; }
+  .cover h1 { font-size: 72px; font-weight: 700; margin: 26px 0 30px; line-height: 1.2; }
+  .cover .bar { width: 96px; height: 6px; background: #c27a1f; margin-bottom: 30px; }
+  .cover p { font-size: 30px; color: #d7e2dc; line-height: 1.6; max-width: 980px; }
+  /* point */
+  .point { display: flex; align-items: center; gap: 70px; padding-left: 40px; }
+  .point .num { font-size: 76px; color: #c27a1f; font-weight: 500; min-width: 120px; }
+  .point h2 { font-size: 46px; color: #1f4d3f; margin-bottom: 26px; line-height: 1.3; }
+  .point p { font-size: 32px; line-height: 1.65; color: #33403b; }
+  /* list */
+  ul.list { list-style: none; }
+  ul.list li { font-size: 32px; line-height: 1.5; padding: 13px 0 13px 46px; position: relative; }
+  ul.list li::before { content: ''; position: absolute; left: 8px; top: 30px; width: 14px; height: 14px; border-radius: 50%; background: #c27a1f; }
+  ul.list.dense li { font-size: 28px; padding: 9px 0 9px 42px; }
+  ul.list.dense li::before { top: 24px; }
+  /* grid */
+  .grid { display: grid; gap: 26px; }
+  .grid .c { background: #fff; border: 1.5px solid #e3ddd0; border-radius: 14px; padding: 26px 28px; }
+  .grid .c h3 { font-size: 31px; color: #1f4d3f; margin-bottom: 12px; }
+  .grid .c p { font-size: 25px; line-height: 1.55; color: #44504b; }
+  /* law */
+  .law { display: grid; grid-template-columns: 1fr 80px 1.15fr; align-items: center; gap: 10px; }
+  .law .old, .law .now { border-radius: 16px; padding: 24px 30px; min-height: 200px; display: flex; flex-direction: column; justify-content: center; }
+  .law .old { background: #efece5; color: #6d726f; }
+  .law .old .tag, .law .now .tag { font-size: 21px; letter-spacing: .08em; margin-bottom: 14px; }
+  .law .old .t { font-size: 31px; line-height: 1.45; text-decoration: line-through; text-decoration-color: #b9534a88; }
+  .law .arrow { font-size: 60px; color: #c27a1f; text-align: center; }
+  .law .now { background: #fff; border: 2.5px solid #1f4d3f; position: relative; }
+  .law .now .tag { color: #1f4d3f; }
+  .law .now .t { font-size: 34px; line-height: 1.4; font-weight: 700; color: #1f4d3f; }
+  .law .now .d { font-size: 24px; color: #b36a12; margin-top: 14px; }
+  .stamp { position: absolute; right: 12px; top: -20px; background: #b9534a; color: #fff; font-size: 23px; font-weight: 700; padding: 6px 18px; border-radius: 8px; transform: rotate(4deg); }
+  .law-note { margin-top: 20px; font-size: 25px; color: #55605b; line-height: 1.5; text-align: center; }
+  /* timeline */
+  .tl { display: flex; gap: 0; position: relative; }
+  .tl::before { content: ''; position: absolute; left: 0; right: 0; top: 72px; height: 4px; background: #d9d2c2; }
+  .tl .e { flex: 1; padding: 0 14px; position: relative; }
+  .tl .y { font-size: 32px; color: #c27a1f; font-weight: 700; height: 56px; }
+  .tl .dot { width: 22px; height: 22px; border-radius: 50%; background: #1f4d3f; margin: 5px 0 22px; position: relative; z-index: 1; }
+  .tl .x { font-size: 24px; line-height: 1.5; color: #33403b; }
+  /* image */
+  .img { display: flex; gap: 56px; align-items: center; }
+  .img figure { flex: 0 0 auto; max-width: 600px; text-align: center; }
+  .img img { max-width: 600px; max-height: 420px; border-radius: 10px; box-shadow: 0 4px 18px #0002; }
+  .img figcaption { font-size: 20px; color: #7b847f; margin-top: 12px; }
+  .img .t h2 { font-size: 40px; color: #1f4d3f; margin-bottom: 22px; }
+  .img .t p { font-size: 29px; line-height: 1.65; }
+  /* quote */
+  .quote { background: #fff; border-left: 10px solid #1f4d3f; border-radius: 6px; padding: 36px 44px; }
+  .quote p { font-size: 33px; line-height: 1.7; }
+  .quote .src { margin-top: 20px; font-size: 23px; color: #7b847f; text-align: right; }
+  /* ask */
+  .ask { text-align: center; padding: 0 60px; }
+  .ask .q { font-size: 30px; color: #c27a1f; letter-spacing: .3em; margin-bottom: 26px; }
+  .ask p { font-size: 42px; line-height: 1.55; color: #1f4d3f; font-weight: 700; }
+  /* flow */
+  .flow { display: flex; align-items: stretch; gap: 0; }
+  .flow .s { flex: 1; background: #fff; border: 1.5px solid #e3ddd0; border-radius: 12px; padding: 22px 16px; text-align: center; }
+  .flow .s .n { font-size: 22px; color: #c27a1f; font-weight: 700; }
+  .flow .s h3 { font-size: 28px; color: #1f4d3f; margin: 8px 0; line-height: 1.3; }
+  .flow .s p { font-size: 21px; color: #55605b; line-height: 1.45; }
+  .flow .ar { align-self: center; font-size: 34px; color: #c27a1f; padding: 0 8px; }
+  /* table */
+  table { border-collapse: collapse; width: 100%; font-size: 26px; background: #fff; }
+  th { background: #1f4d3f; color: #fff; padding: 14px 18px; text-align: left; font-weight: 700; }
+  td { padding: 13px 18px; border-bottom: 1.5px solid #e9e4d8; line-height: 1.4; vertical-align: top; }
+  table.dense { font-size: 22px; } table.dense td, table.dense th { padding: 10px 14px; }
+  /* summary */
+  .sum { counter-reset: k; }
+  .sum div { font-size: 31px; line-height: 1.45; padding: 14px 0 14px 70px; position: relative; }
+  .sum div::before { counter-increment: k; content: counter(k, decimal-leading-zero); position: absolute; left: 0; top: 10px; font-size: 34px; color: #c27a1f; font-weight: 700; }
+</style></head>
+<body><div id="root"></div>
+<script>
+const esc = (s) => String(s ?? '').replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+const lines = (a) => (a || []).map((x) => `<p>${esc(x)}</p>`).join('');
+function render(S, ctx) {
+  const head = `<div class="kicker">${esc(ctx.kicker)}</div><div class="title">${esc(S.title)}</div><div class="rule"></div><div class="foot">${esc(S.foot || '')}</div>`;
+  let body = '';
+  switch (S.type) {
+    case 'cover':
+      return `<div class="cover"><div class="k">${esc(S.kicker || ctx.kicker)}</div><h1>${esc(S.title)}</h1><div class="bar"></div><p>${esc(S.sub || '')}</p></div>`;
+    case 'point':
+      body = `<div class="point">${S.num ? `<div class="num">${esc(S.num)}</div>` : ''}<div><h2>${esc(S.head)}</h2>${lines(S.lines)}</div></div>`; break;
+    case 'list': {
+      const dense = (S.items || []).length > 5 || (S.items || []).some((x) => x.length > 34);
+      body = `<ul class="list${dense ? ' dense' : ''}">${S.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`; break; }
+    case 'grid': {
+      const n = S.cards.length, cols = n === 4 ? 2 : Math.min(n, 3);
+      body = `<div class="grid" style="grid-template-columns:repeat(${cols},1fr)">${S.cards.map((c) => `<div class="c"><h3>${esc(c.head)}</h3><p>${esc(c.text)}</p></div>`).join('')}</div>`; break; }
+    case 'law':
+      body = `<div class="law"><div class="old"><div class="tag">教材第三版</div><div class="t">${esc(S.old)}</div></div><div class="arrow">→</div>
+        <div class="now"><span class="stamp">${esc(S.stamp || '已更新')}</span><div class="tag">现行规定</div><div class="t">${esc(S.now)}</div><div class="d">${esc(S.date || '')}</div></div></div>
+        ${S.note ? `<div class="law-note">${esc(S.note)}</div>` : ''}`; break;
+    case 'timeline':
+      body = `<div class="tl">${S.items.map((e) => `<div class="e"><div class="y">${esc(e.year)}</div><div class="dot"></div><div class="x">${esc(e.text)}</div></div>`).join('')}</div>`; break;
+    case 'image':
+      body = `<div class="img"><figure><img src="${ctx.media}/${S.img}"><figcaption>${esc(S.caption || '原课件图片')}</figcaption></figure><div class="t">${S.head ? `<h2>${esc(S.head)}</h2>` : ''}${lines(S.lines)}</div></div>`; break;
+    case 'quote':
+      body = `<div class="quote"><p>${esc(S.text)}</p>${S.src ? `<div class="src">—— ${esc(S.src)}</div>` : ''}</div>`; break;
+    case 'ask':
+      body = `<div class="ask"><div class="q">想 一 想</div><p>${esc(S.q)}</p></div>`; break;
+    case 'flow':
+      body = `<div class="flow">${S.steps.map((s, i) => `${i ? '<div class="ar">›</div>' : ''}<div class="s"><div class="n">${i + 1}</div><h3>${esc(s.label)}</h3>${s.text ? `<p>${esc(s.text)}</p>` : ''}</div>`).join('')}</div>`; break;
+    case 'table': {
+      const dense = S.rows.length > 4 || S.head.length > 3;
+      body = `<table class="${dense ? 'dense' : ''}"><tr>${S.head.map((x) => `<th>${esc(x)}</th>`).join('')}</tr>${S.rows.map((r) => `<tr>${r.map((x) => `<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</table>`; break; }
+    case 'summary':
+      body = `<div class="sum">${S.items.map((x) => `<div>${esc(x)}</div>`).join('')}</div>`; break;
+    default: throw new Error('unknown slide type ' + S.type);
+  }
+  return head + `<div class="body">${body}</div>`;
+}
+window.show = (S, ctx) => { document.getElementById('root').innerHTML = render(S, ctx); return document.fonts.ready.then(() => Promise.all([...document.images].map((i) => i.complete ? 0 : new Promise((r) => { i.onload = i.onerror = r; })))); };
+window.overflow = () => { const b = document.querySelector('.body'); if (!b) return 0; return Math.max(0, b.scrollHeight - b.clientHeight, b.scrollWidth - b.clientWidth); };
+</script></body></html>
