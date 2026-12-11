@@ -1,0 +1,2638 @@
+{
+ "id": "L07",
+ "chapter": "第七章",
+ "title": "食品安全应急、食品召回及生产经营许可管理",
+ "track": "supervision",
+ "summary": "事故怎样分级应对，不安全食品怎样召回，生产经营怎样取得许可。",
+ "tags": [
+  "食品安全事故",
+  "应急预案",
+  "食品召回",
+  "生产许可",
+  "经营许可",
+  "备案",
+  "SC编号"
+ ],
+ "objectives": [
+  "说出食品安全事故的四个级别和对应的应急响应主体",
+  "按 2026 年施行的召回办法判断召回级别、启动和完成时限",
+  "说明食品生产许可的条件、程序、时限和 SC 编号含义",
+  "区分食品经营许可与仅销售预包装食品备案，说出主体业态和经营项目分类"
+ ],
+ "scenes": [
+  {
+   "name": "Hook",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "一顿午餐之后",
+      "num": "练习情景",
+      "head": "多名学生腹痛腹泻",
+      "lines": [
+       "某校食堂午餐后两小时",
+       "陆续有学生到校医室就诊",
+       "症状相似，人数还在增加"
+      ]
+     },
+     "say": [
+      {
+       "zh": "先看一个练习情景。某校食堂午餐后两个小时，陆续有二十多名学生腹痛、腹泻，到校医室就诊。",
+       "en": "Let's start with a practice scenario. Two hours after lunch at a school canteen, more than twenty students came to the clinic with stomach pain and diarrhea."
+      },
+      {
+       "zh": "症状很相似，而且人数还在增加。食堂用的一批熟肉制品，是从一家本地食品厂进的货。",
+       "en": "The symptoms are similar and the number keeps rising. A batch of cooked meat products used by the canteen came from a local food factory."
+      },
+      {
+       "zh": "如果你是学校的负责人、监管部门的工作人员，或者那家食品厂的质量负责人，此刻第一件事该做什么？",
+       "en": "If you were the school administrator, a regulator, or the quality manager of that factory, what should you do first?",
+       "ask": true
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "三条制度线同时启动",
+      "cards": [
+       {
+        "head": "应急管理",
+        "text": "报告、定级、救治、流调，控制事态"
+       },
+       {
+        "head": "食品召回",
+        "text": "同批次问题食品停售、召回、处理"
+       },
+       {
+        "head": "生产经营许可",
+        "text": "事前把关，事后追查许可条件是否还满足"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "这个情景里，至少有三条制度线会同时动起来。第一条是食品安全事故的应急管理，要报告、定级、救治、调查。",
+       "en": "In this scenario at least three systems are activated at once. The first is emergency management: report, grade, treat and investigate."
+      },
+      {
+       "zh": "第二条是食品召回，同一批次的熟肉可能还在别的学校、超市里，要尽快停售、召回。",
+       "en": "The second is food recall. The same batch may still be in other schools and supermarkets, so it must be stopped and recalled quickly."
+      },
+      {
+       "zh": "第三条是生产经营许可。食品厂和食堂能开张，是因为事先取得了许可；出了事，还要回头看许可条件是否还满足。",
+       "en": "The third is licensing. The factory and canteen could operate because they held licences; after an incident, regulators check whether licence conditions are still met."
+      },
+      {
+       "zh": "这三条线，正好是第七章的三节内容。",
+       "en": "These three lines are exactly the three sections of Chapter 7."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "beats": [
+    {
+     "slide": {
+      "type": "cover",
+      "title": "食品安全应急、食品召回及生产经营许可管理",
+      "sub": "第七章 · 三节"
+     },
+     "say": [
+      {
+       "zh": "这一课是第七章，食品安全应急、食品召回及生产经营许可管理。",
+       "en": "This is Chapter 7: food safety emergency management, food recall, and production and business licensing."
+      },
+      {
+       "zh": "全课分三节：第一节讲食品安全应急管理，第二节讲食品召回管理，第三节讲食品生产经营许可管理。",
+       "en": "There are three sections: emergency management, food recall management, and production and business licensing."
+      },
+      {
+       "zh": "教材的要求是：掌握生产经营许可的主要规定，了解应急管理和召回管理的主要制度。",
+       "en": "The textbook asks you to master the main licensing rules and understand the main systems of emergency and recall management."
+      },
+      {
+       "zh": "这一章的规章近几年变化很大，召回办法、经营许可办法都换了新版，我们会逐一标出来。",
+       "en": "The regulations in this chapter have changed a lot recently. The recall measures and business licensing measures both have new versions, and we will flag each change."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EmergencyBasis",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "什么是食品安全应急管理",
+      "num": "01",
+      "head": "事前准备 + 事中处置",
+      "lines": [
+       "依据事先制定的**应急预案**",
+       "避免或减少危害后果",
+       "是食品安全体系的重要一环"
+      ]
+     },
+     "say": [
+      {
+       "zh": "先说概念。食品安全应急管理，是监管部门在对风险充分准备的基础上，依据事先制定的应急预案，应对食品安全事故的一整套制度和措施。",
+       "en": "First, the concept. Food safety emergency management is the set of systems and measures regulators use, based on prior preparation and pre-made plans, to respond to food safety incidents."
+      },
+      {
+       "zh": "它的目标很朴素：有效预防、积极应对，最大限度减少事故对公众健康和生命安全的危害。",
+       "en": "Its goal is simple: prevent effectively, respond actively, and minimize harm to public health and life."
+      },
+      {
+       "zh": "教材列出了这套制度的依据：突发事件应对法、食品安全法、农产品质量安全法、食品安全法实施条例和突发公共卫生事件应急条例等。",
+       "en": "The textbook lists its legal bases: the Emergency Response Law, the Food Safety Law, the Agricultural Product Quality Safety Law, the Food Safety Law implementing regulations, and the Public Health Emergency Regulations."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "上位法与总体预案已更新",
+      "old": "突发事件应对法（2007）；国家突发公共事件总体应急预案（2005）",
+      "now": "突发事件应对法 2024 年修订；《国家突发事件总体应急预案》2025 年印发",
+      "date": "法律 2024-11-01 施行；总体预案 2025-02 印发",
+      "stamp": "已修订",
+      "note": "专项预案要与新的上位法、总体预案衔接"
+     },
+     "say": [
+      {
+       "zh": "这里有两处上位依据已经更新。突发事件应对法在 2024 年 6 月完成首次修订，2024 年 11 月 1 日起施行。",
+       "en": "Two higher-level bases have been updated. The Emergency Response Law was revised for the first time in June 2024 and took effect on November 1, 2024."
+      },
+      {
+       "zh": "2025 年 2 月，中共中央、国务院印发了新的《国家突发事件总体应急预案》，2005 年那套总体预案的实施决定同时废止。",
+       "en": "In February 2025 a new National Overall Emergency Plan was issued, and the 2005 decision implementing the old overall plan was repealed."
+      },
+      {
+       "zh": "教材里的其他几部法规也要按现行版本看：食品安全法实施条例是 2019 年修订、当年 12 月 1 日施行的版本。",
+       "en": "Other regulations should also be read in their current versions: the Food Safety Law implementing regulations were revised in 2019 and took effect on December 1 that year."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "国家专项预案正在修订",
+      "old": "《国家食品安全事故应急预案》2011 年 10 月 5 日修订发布",
+      "now": "2011 年版仍为现行国家预案；市场监管总局 2025 年 12 月发布修订征求意见稿",
+      "date": "征求意见截止 2026-01-02",
+      "stamp": "修订中",
+      "note": "正式新版以国务院印发为准"
+     },
+     "say": [
+      {
+       "zh": "教材讲的核心文件，是国务院 2011 年 10 月修订发布的《国家食品安全事故应急预案》。",
+       "en": "The core document in the textbook is the National Food Safety Incident Emergency Plan, revised and issued in October 2011."
+      },
+      {
+       "zh": "到今天为止，国家层面现行的仍是 2011 年版。2025 年 12 月，市场监管总局发布了修订征求意见稿。",
+       "en": "As of today, the 2011 version is still the national plan in force. In December 2025 the market regulator released a revised draft for comment, open until January 2, 2026."
+      },
+      {
+       "zh": "征求意见稿仍把事故分为四级，并强调统一指挥、专常兼备、反应灵敏、上下联动。新版正式印发后，要以正式文本为准。",
+       "en": "The draft keeps four incident levels and stresses unified command and coordinated response. Once the new plan is formally issued, the official text prevails."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IncidentLevels",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "食品安全事故",
+      "num": "02",
+      "head": "源于食品、危害健康",
+      "lines": [
+       "食物中毒、食源性疾病、食品污染",
+       "对人体健康有危害或可能有危害",
+       "按性质、危害程度、范围分级"
+      ]
+     },
+     "say": [
+      {
+       "zh": "什么叫食品安全事故？食品安全法的定义是：食源性疾病、食品污染等源于食品，对人体健康有危害或者可能有危害的事故。",
+       "en": "What is a food safety incident? It is an incident originating from food, such as foodborne disease or contamination, that harms or may harm human health."
+      },
+      {
+       "zh": "注意“可能有危害”这几个字。还没有人生病，但已经发现一批食品被污染，同样可以构成事故、需要处置。",
+       "en": "Note the words 'may harm'. Even if nobody is ill yet, a contaminated batch already counts as an incident that needs handling."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "四级事故与四级响应",
+      "head": [
+       "事故级别",
+       "响应级别",
+       "由谁组织处置"
+      ],
+      "rows": [
+       [
+        "特别重大",
+        "Ⅰ级",
+        "国家层面，经国务院批准"
+       ],
+       [
+        "重大",
+        "Ⅱ级",
+        "省级人民政府"
+       ],
+       [
+        "较大",
+        "Ⅲ级",
+        "市级人民政府"
+       ],
+       [
+        "一般",
+        "Ⅳ级",
+        "县级人民政府"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "按照性质、危害程度和涉及范围，食品安全事故分为四级：特别重大、重大、较大和一般。",
+       "en": "By nature, severity and scope, incidents are graded into four levels: especially major, major, large, and ordinary."
+      },
+      {
+       "zh": "对应的应急响应也分四级，Ⅰ级最高。特别重大事故经国务院批准，在国家层面启动响应。",
+       "en": "The responses also have four levels, with Level I the highest. Especially major incidents trigger a national response with State Council approval."
+      },
+      {
+       "zh": "重大、较大和一般事故，分别由事故发生地的省、市、县级人民政府启动响应、成立指挥机构。",
+       "en": "Major, large and ordinary incidents are handled by provincial, municipal and county governments respectively, each setting up a command body."
+      },
+      {
+       "zh": "开头那个情景，二十多名学生发病，你觉得一开始应当由哪一级政府来牵头处置？",
+       "en": "In our opening scenario, with over twenty students ill, which level of government should take the lead at first?",
+       "ask": true
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "四条处置原则",
+      "items": [
+       "**以人为本，减少危害**：救人是首要任务",
+       "**统一领导，分级负责**：属地管理为主",
+       "**科学评估，依法处置**：用好监测、评估和预警",
+       "**居安思危，预防为主**：预防与应急相结合"
+      ]
+     },
+     "say": [
+      {
+       "zh": "处置事故要遵循四条原则。第一，以人为本、减少危害，把保障公众健康和生命安全放在首位。",
+       "en": "Four principles guide the response. First, people first: protecting public health and life is the top priority."
+      },
+      {
+       "zh": "第二，统一领导、分级负责，坚持综合协调、分类管理、属地管理为主。",
+       "en": "Second, unified leadership with graded responsibility, emphasizing coordination, classified management and local jurisdiction."
+      },
+      {
+       "zh": "第三，科学评估、依法处置；第四，居安思危、预防为主，平时就把监测、评估、预警和宣传培训做好。",
+       "en": "Third, scientific assessment and lawful handling; fourth, vigilance and prevention, doing monitoring, assessment, warning and training in normal times."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Command",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "预案体系与组织机构",
+      "steps": [
+       {
+        "label": "国务院",
+        "text": "制定国家食品安全事故应急预案"
+       },
+       {
+        "label": "地方政府",
+        "text": "县级以上制定本地预案并报上级备案"
+       },
+       {
+        "label": "企业",
+        "text": "制定事故处置方案，定期排查隐患"
+       },
+       {
+        "label": "指挥机构",
+        "text": "启动预案时立即成立"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "先看预案体系。国务院组织制定国家预案；县级以上地方政府根据上级预案和本地实际制定本地预案，报上一级政府备案。",
+       "en": "First the plan system. The State Council makes the national plan; local governments at county level and above make their own and file them with the next level up."
+      },
+      {
+       "zh": "食品生产经营企业也要制定食品安全事故处置方案，定期检查防范措施的落实情况，及时消除隐患。",
+       "en": "Food businesses must also prepare incident handling plans, regularly check their preventive measures and remove hazards in time."
+      },
+      {
+       "zh": "发生事故需要启动预案时，县级以上人民政府要立即成立事故处置指挥机构。",
+       "en": "When an incident requires activating the plan, the government at county level or above must immediately set up a command body."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "四类应急组织",
+      "cards": [
+       {
+        "head": "国家指挥部",
+        "text": "特别重大事故经国务院批准成立，统一领导指挥"
+       },
+       {
+        "head": "指挥部办公室",
+        "text": "承担日常工作，会商、发文、信息发布、督查"
+       },
+       {
+        "head": "地方指挥机构",
+        "text": "省、市、县分别处置重大、较大、一般事故"
+       },
+       {
+        "head": "专业技术机构",
+        "text": "医疗、疾控和检验机构，提供技术支撑"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "组织机构分四类。特别重大事故，经国务院批准成立国家特别重大食品安全事故应急处置指挥部，统一领导和指挥。",
+       "en": "There are four kinds of bodies. For especially major incidents, a national command headquarters is set up with State Council approval."
+      },
+      {
+       "zh": "指挥部成员包括卫生健康、市场监管、农业农村、公安等部门；涉及境外或港澳台的，再增加外交部、港澳办、台办等单位。",
+       "en": "Members include health, market regulation, agriculture and public security departments; foreign affairs and Hong Kong, Macao and Taiwan offices join when relevant."
+      },
+      {
+       "zh": "指挥部下设事故调查、危害控制、医疗救治、监测评估、维护稳定、新闻宣传和专家组等工作组。",
+       "en": "Under it are working groups for investigation, hazard control, medical treatment, monitoring, stability, publicity and experts."
+      },
+      {
+       "zh": "医疗、疾病预防控制和检验等技术机构，是应急处置的专业力量，在卫生健康和监管部门组织下工作。",
+       "en": "Medical, disease control and testing institutions are the professional force, working under health and regulatory departments."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "机构名称按现行讲",
+      "old": "卫生部、国家食品药品监督管理总局、农业部、国家质检总局",
+      "now": "国家卫生健康委员会、国家市场监督管理总局、农业农村部、海关总署等",
+      "date": "2018 年国务院机构改革",
+      "stamp": "已更名",
+      "note": "食品安全监管职责主要由市场监管部门承担"
+     },
+     "say": [
+      {
+       "zh": "教材第三版和 2011 年预案里出现的卫生部、食药监总局、农业部、质检总局，经过 2018 年机构改革已经调整。",
+       "en": "The Ministry of Health, the food and drug administration, the Ministry of Agriculture and the quality inspection administration named in older texts were reorganized in 2018."
+      },
+      {
+       "zh": "现在分别是国家卫生健康委员会、国家市场监督管理总局、农业农村部；出入境检验检疫职责划入海关总署。",
+       "en": "They are now the National Health Commission, the State Administration for Market Regulation and the Ministry of Agriculture and Rural Affairs; entry-exit inspection moved to the General Administration of Customs."
+      },
+      {
+       "zh": "这一课讲到“监管部门”，指的都是县级以上的市场监督管理部门。",
+       "en": "In this lesson, 'regulators' means market regulation departments at county level and above."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WarningReport",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "应急保障",
+      "cards": [
+       {
+        "head": "信息保障",
+        "text": "统一信息网络，设报告和举报电话"
+       },
+       {
+        "head": "医疗保障",
+        "text": "医疗救治体系，迅速救治伤病员"
+       },
+       {
+        "head": "人员技术",
+        "text": "专家队伍、能力培训、技术研发"
+       },
+       {
+        "head": "物资经费",
+        "text": "应急处置、抽样检验经费列入预算"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "应急要靠平时的保障。教材归纳为信息、医疗、人员和技术、物资与经费几个方面。",
+       "en": "Emergency response depends on preparation: information, medical care, personnel and technology, and materials and funding."
+      },
+      {
+       "zh": "比如抽样、检验所需的经费，要列入年度财政预算；专业机构要培训人员、健全专家队伍。",
+       "en": "For example, sampling and testing costs go into the annual budget, and institutions must train staff and build expert pools."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "flow",
+      "title": "监测预警—报告—评估",
+      "steps": [
+       {
+        "label": "风险监测",
+        "text": "食源性疾病、污染和有害因素"
+       },
+       {
+        "label": "预警",
+        "text": "综合分析，发布风险警示"
+       },
+       {
+        "label": "报告",
+        "text": "事故单位、医疗机构及时报告"
+       },
+       {
+        "label": "评估",
+        "text": "核定级别，确定措施"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "监测预警是应急管理的第一环。国家建立食品安全风险监测制度，对食源性疾病、食品污染和食品中的有害因素进行监测。",
+       "en": "Monitoring and warning come first. The state monitors foodborne disease, contamination and harmful factors in food."
+      },
+      {
+       "zh": "监测结果提示可能存在隐患的，卫生健康部门要通报市场监管等部门；对风险较高的食品，要发布风险警示信息。",
+       "en": "When monitoring suggests a hazard, the health department notifies market regulators, and risk warnings are issued for higher-risk foods."
+      },
+      {
+       "zh": "报告环节，发生事故的单位和接收病人的医疗机构，要及时向事故发生地县级市场监管部门和卫生健康部门报告。",
+       "en": "For reporting, the unit where the incident occurred and the hospitals treating patients must promptly report to county market regulation and health departments."
+      },
+      {
+       "zh": "教材和不少地方预案要求两小时内报告。任何单位和个人都不得隐瞒、谎报、缓报，不得隐匿、伪造、毁灭证据。",
+       "en": "The textbook and many local plans require reporting within two hours. No one may conceal, falsify or delay reports, or destroy evidence."
+      },
+      {
+       "zh": "事故评估是为了核定级别、确定措施，要看健康损害的范围、后果和严重程度，以及蔓延趋势。",
+       "en": "Assessment determines the level and measures, considering the scope, consequences and severity of harm and how it may spread."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Response",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "应急处置的主要措施",
+      "items": [
+       "立即救治患者",
+       "疾控机构开展流行病学调查",
+       "抽样检验，查找事故原因",
+       "封存相关食品、原料和工具用具",
+       "对污染食品召回、停止经营并销毁",
+       "清洗消毒，消除污染"
+      ]
+     },
+     "say": [
+      {
+       "zh": "应急响应中最核心的是处置措施。第一位永远是救治病人。",
+       "en": "The core of the response is the set of handling measures, and treating patients always comes first."
+      },
+      {
+       "zh": "同时，疾控机构开展流行病学调查，检验机构抽样检验，尽快查明原因。",
+       "en": "Meanwhile, disease control agencies conduct epidemiological investigations and labs test samples to find the cause."
+      },
+      {
+       "zh": "可能导致事故的食品、原料和被污染的工具用具要先封存；确认被污染的食品，要召回、停止经营并销毁。",
+       "en": "Suspect food, ingredients and contaminated utensils are sealed first; confirmed contaminated food is recalled, withdrawn and destroyed."
+      },
+      {
+       "zh": "你会发现，召回本身就是应急处置的一项措施，这正是我们下一节的主题。",
+       "en": "Notice that recall is itself one of the emergency measures, which is our next section's topic."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "升级、降级与终止",
+      "num": "03",
+      "head": "响应级别随事态调整",
+      "lines": [
+       "事态扩大：及时提高响应级别",
+       "得到控制：可以降低响应级别",
+       "符合条件：评估后终止响应"
+      ]
+     },
+     "say": [
+      {
+       "zh": "响应级别不是一成不变的。事件继续扩大时要及时升级，参与单位和调动的资源都会增加；得到有效控制时可以降级。",
+       "en": "Response levels are not fixed. They are raised if the event escalates, bringing in more agencies and resources, and lowered once it is under control."
+      },
+      {
+       "zh": "什么时候可以终止？教材给的条件是：伤病员全部得到救治，原患者病情稳定二十四小时以上，且无新的急性病例。",
+       "en": "When can it end? The conditions include: all patients treated, existing patients stable for over 24 hours, and no new acute cases."
+      },
+      {
+       "zh": "食源性感染性疾病，还要在末例患者之后经过最长潜伏期，没有新病例出现；现场和受污染食品得到有效控制。",
+       "en": "For foodborne infections, the longest incubation period must pass after the last case with no new cases, and the site and contaminated food must be under control."
+      },
+      {
+       "zh": "事后还有善后：做好赔偿受害人等工作，对有贡献的单位和个人表彰，对失职、渎职的依法追责。",
+       "en": "Afterwards comes recovery: compensating victims, commending contributors, and holding negligent officials accountable."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "ask",
+      "title": "想一想",
+      "q": "为什么响应终止要等过“最长潜伏期”，而不是病人一出院就结束？"
+     },
+     "say": [
+      {
+       "zh": "留一个问题给大家：为什么终止响应要等过最长潜伏期，而不是最后一个病人出院就宣布结束？",
+       "en": "A question for you: why wait for the longest incubation period before ending the response, rather than ending when the last patient is discharged?",
+       "ask": true
+      },
+      {
+       "zh": "提示一下，想想那些已经吃了问题食品、但还没发病的人。",
+       "en": "Hint: think about people who have eaten the food but have not yet fallen ill."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RecallHistory",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "什么是食品召回",
+      "num": "04",
+      "head": "让不安全食品退出市场",
+      "lines": [
+       "不符合食品安全标准",
+       "或有证据证明可能危害健康",
+       "停止生产经营、召回、处理"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第二节，食品召回。召回制度的作用，是让不安全食品尽快退出市场，防止事故发生或者阻止事态扩大。",
+       "en": "Section two: food recall. Its purpose is to remove unsafe food from the market quickly, preventing incidents or stopping them from spreading."
+      },
+      {
+       "zh": "什么食品要召回？食品安全法第六十三条说得很清楚：不符合食品安全标准，或者有证据证明可能危害人体健康的食品。",
+       "en": "Which food must be recalled? Article 63 of the Food Safety Law says: food that fails safety standards or is shown by evidence to possibly endanger health."
+      },
+      {
+       "zh": "召回不是目的。通过召回识别和管控风险，防止同类问题再次发生，才是最终目标。",
+       "en": "Recall is not the goal in itself. Identifying and controlling risk to prevent recurrence is the real goal."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "我国食品召回制度沿革",
+      "items": [
+       {
+        "year": "1995",
+        "text": "食品卫生法：公告收回，召回雏形"
+       },
+       {
+        "year": "2007",
+        "text": "质检总局《食品召回管理规定》"
+       },
+       {
+        "year": "2009",
+        "text": "食品安全法确立食品召回制度"
+       },
+       {
+        "year": "2015",
+        "text": "食品安全法修订；召回办法出台"
+       },
+       {
+        "year": "2020",
+        "text": "召回办法随部分规章修改"
+       },
+       {
+        "year": "2026",
+        "text": "新《食品召回管理办法》施行"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "我国的召回制度起步较晚。1995 年的食品卫生法规定问题食品要公告收回，这是召回制度的雏形。",
+       "en": "China's recall system started late. The 1995 Food Hygiene Law required public withdrawal of problem food, the prototype of recall."
+      },
+      {
+       "zh": "2007 年，原国家质检总局发布《食品召回管理规定》，召回制度框架基本形成；2009 年的食品安全法正式确立了食品召回制度。",
+       "en": "In 2007 the former quality inspection administration issued recall provisions, and the 2009 Food Safety Law formally established the recall system."
+      },
+      {
+       "zh": "2015 年食品安全法修订，召回范围扩大到“有证据证明可能危害人体健康”的食品；同年出台《食品召回管理办法》。",
+       "en": "The 2015 revision expanded recall scope to food shown to possibly endanger health; that year the recall measures were issued, and amended in 2020."
+      },
+      {
+       "zh": "最新的一步发生在 2026 年：新修订的《食品召回管理办法》已经在 12 月 1 日起施行。",
+       "en": "The latest step came in 2026: the newly revised Food Recall Measures took effect on December 1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RecallNewRule",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "召回办法已全面修订",
+      "old": "《食品召回管理办法》原食药监总局令第 12 号，2015 年 9 月 1 日施行，2020 年修改",
+      "now": "《食品召回管理办法》市场监管总局令第 122 号",
+      "date": "2026-01-27 公布，2026-12-01 施行",
+      "stamp": "已替代",
+      "note": "2015 年版同时废止；分级、时限、监管层级都有变化"
+     },
+     "say": [
+      {
+       "zh": "教材第三版讲的是 2015 年的《食品召回管理办法》，也就是原食药监总局令第 12 号，2020 年作过修改。",
+       "en": "The textbook covers the 2015 Food Recall Measures, Order No. 12, amended in 2020."
+      },
+      {
+       "zh": "2026 年 1 月 27 日，市场监管总局以第 122 号令公布新的召回办法，2026 年 12 月 1 日起施行，旧办法同时废止。",
+       "en": "On January 27, 2026, the market regulator issued new Food Recall Measures as Order No. 122, effective December 1, 2026, repealing the old version."
+      },
+      {
+       "zh": "这是一次全面修订。下面讲召回，我们一律按新办法讲，同时指出和教材不一样的地方。",
+       "en": "This is a full revision. From here on we follow the new measures and point out where they differ from the textbook."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "新办法的四个变化",
+      "cards": [
+       {
+        "head": "压实主体责任",
+        "text": "生产经营者要建立并实施食品召回管理制度"
+       },
+       {
+        "head": "提级监管",
+        "text": "召回由省级、设区的市级监管部门监督"
+       },
+       {
+        "head": "分级与时限",
+        "text": "按危害后果分三级，启动时限 24/36/48 小时"
+       },
+       {
+        "head": "相关方义务",
+        "text": "市场开办者、网络平台等须配合，违者可罚"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "新办法的变化可以归纳为四点。第一，压实主体责任，要求食品生产经营者建立并实施食品召回管理制度。",
+       "en": "The changes fall into four points. First, businesses must establish and implement a food recall management system."
+      },
+      {
+       "zh": "第二，提级监管。省级监管部门监督本级和设区的市级许可的企业召回，设区的市级部门监督县级许可、备案的企业。",
+       "en": "Second, higher-level supervision: provincial regulators oversee firms licensed at provincial and city level; city regulators oversee county-licensed firms."
+      },
+      {
+       "zh": "第三，召回分级和时限重新设定，我们马上细讲。",
+       "en": "Third, recall levels and time limits were redefined, which we'll cover next."
+      },
+      {
+       "zh": "第四，集中交易市场开办者、柜台出租者、展销会举办者、网络食品交易第三方平台都有配合义务，不配合要处罚。",
+       "en": "Fourth, market operators, counter lessors, fair organizers and online platforms must cooperate, with penalties for failing to do so."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RecallScope",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "谁来召回",
+      "items": [
+       "生产者发现问题：立即停止生产，**主动召回**",
+       "经营者发现问题：停止经营，通知生产者和消费者",
+       "因经营者自身原因：由**经营者**主动召回",
+       "委托生产的食品：由**委托方**召回，受托方配合",
+       "不主动召回：设区的市级以上监管部门**责令召回**"
+      ]
+     },
+     "say": [
+      {
+       "zh": "谁来召回？食品生产者通过自查、投诉、通知等方式发现自己的产品有问题，应当立即停止生产，主动召回。",
+       "en": "Who recalls? A producer that learns of a problem through self-checks, complaints or notices must stop production and recall voluntarily."
+      },
+      {
+       "zh": "经营者发现所经营的食品有问题，要立即停止经营，通知相关生产经营者和消费者，并做好记录。",
+       "en": "A seller that finds a problem must stop selling, notify the producer and consumers, and keep records."
+      },
+      {
+       "zh": "如果问题是经营者自己造成的，比如贮存温度不当导致变质，就由经营者主动召回。",
+       "en": "If the seller caused the problem, for example through improper storage temperature, the seller recalls it."
+      },
+      {
+       "zh": "新办法还明确了委托生产的情形：由委托方实施召回，受托方配合。",
+       "en": "The new measures also cover contract manufacturing: the commissioning party recalls, and the contractor cooperates."
+      },
+      {
+       "zh": "应当主动召回而不召回的，设区的市级以上地方市场监管部门可以发出责令召回通知书。",
+       "en": "If a firm fails to recall voluntarily, regulators at city level and above may issue a mandatory recall order."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "停止经营与配合义务",
+      "num": "05",
+      "head": "召回不只是生产者的事",
+      "lines": [
+       "经营者：下架、转发通知、张贴公告",
+       "市场开办者等：醒目位置张贴公告",
+       "网络平台：停止销售、督促刊载"
+      ]
+     },
+     "say": [
+      {
+       "zh": "召回不只是生产者一家的事。经营者知道所售食品在召回范围内，要立即停售，转发召回通知，在店堂或网店首页显著位置张贴公告。",
+       "en": "Recall is not just the producer's job. Sellers must stop selling, forward the notice, and post the announcement prominently in store or online."
+      },
+      {
+       "zh": "集中交易市场开办者、柜台出租者、展销会举办者，要在经营场所醒目位置张贴召回公告。",
+       "en": "Market operators, counter lessors and fair organizers must post recall notices prominently."
+      },
+      {
+       "zh": "网络食品交易第三方平台要采取措施停止相关食品在平台销售，并督促入网商家在主页面刊载召回公告。",
+       "en": "Online platforms must stop the food being sold on the platform and urge vendors to post the notice on their main pages."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RecallLevels",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "三级召回：现行规定",
+      "head": [
+       "级别",
+       "适用情形",
+       "启动时限",
+       "完成时限"
+      ],
+      "rows": [
+       [
+        "一级",
+        "急性、亚急性中毒或严重损害",
+        "24 小时内",
+        "10 日内"
+       ],
+       [
+        "二级",
+        "慢性中毒、一般健康损害",
+        "36 小时内",
+        "20 日内"
+       ],
+       [
+        "三级",
+        "其他不符合食品安全标准",
+        "48 小时内",
+        "30 日内"
+       ]
+      ],
+      "foot": "启动自发现风险起；完成自报送召回计划起"
+     },
+     "say": [
+      {
+       "zh": "召回分三级，依据是食品安全风险的严重和紧急程度。",
+       "en": "There are three recall levels, based on the severity and urgency of the risk."
+      },
+      {
+       "zh": "可能导致急性中毒、亚急性中毒、严重健康损害甚至死亡的，启动一级召回，发现风险后二十四小时内完成召回启动。",
+       "en": "Food that may cause acute or subacute poisoning, serious harm or death triggers a Level 1 recall, launched within 24 hours of discovering the risk."
+      },
+      {
+       "zh": "可能导致慢性中毒、一般健康损害的，启动二级召回，三十六小时内完成启动。",
+       "en": "Food that may cause chronic poisoning or general harm triggers Level 2, launched within 36 hours."
+      },
+      {
+       "zh": "存在其他不符合食品安全标准情形的，启动三级召回，四十八小时内完成启动。",
+       "en": "Other non-compliance with food safety standards triggers Level 3, launched within 48 hours."
+      },
+      {
+       "zh": "完成时限是从报送召回计划之日起算，一级十日、二级二十日、三级三十日；情况复杂的，经监管部门同意可以适当延长。",
+       "en": "Completion is counted from submission of the recall plan: 10, 20 and 30 days respectively, extendable with regulator approval in complex cases."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "召回分级与时限变了",
+      "old": "一、二、三级分别 24、48、72 小时内启动；10、20、30 个工作日内完成；三级针对标签虚假标注",
+      "now": "24、36、48 小时内完成召回启动；自报送召回计划起 10、20、30 日内完成；三级为其他不符合食品安全标准情形",
+      "date": "2026-12-01 起施行",
+      "stamp": "已修订"
+     },
+     "say": [
+      {
+       "zh": "和教材对照一下。教材写的是二十四、四十八、七十二小时内启动，现在二级、三级分别缩短到三十六小时和四十八小时。",
+       "en": "Compare with the textbook: it says launch within 24, 48 and 72 hours; now Levels 2 and 3 are shortened to 36 and 48 hours."
+      },
+      {
+       "zh": "教材写完成时限是十、二十、三十个工作日，新办法写的是“日”，从报送召回计划之日起算。",
+       "en": "The textbook gives 10, 20 and 30 working days for completion; the new measures say calendar days, counted from submitting the plan."
+      },
+      {
+       "zh": "教材把三级召回界定为标签、标识虚假标注；新办法改为按健康危害后果分级，三级是其他不符合食品安全标准的情形。",
+       "en": "The textbook defined Level 3 as false labelling; the new measures grade by health consequence, with Level 3 covering other non-compliance."
+      },
+      {
+       "zh": "那么，一款饮料的营养成分表数值标错了，但不会造成健康损害，按现行规定该怎么处理？",
+       "en": "So if a drink's nutrition table has wrong values but poses no health harm, how should it be handled under current rules?",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RecallProcess",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "召回怎样一步步做",
+      "steps": [
+       {
+        "label": "定级",
+        "text": "确定召回等级"
+       },
+       {
+        "label": "计划",
+        "text": "制定计划，报告监管部门"
+       },
+       {
+        "label": "通知公告",
+        "text": "通知相关方，发布公告"
+       },
+       {
+        "label": "实施",
+        "text": "在时限内完成召回"
+       },
+       {
+        "label": "处理",
+        "text": "无害化处理或销毁并记录"
+       },
+       {
+        "label": "报告",
+        "text": "结束后 5 日内报告县级部门"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "召回的步骤是：确定等级，制定召回计划，向相关生产经营者发出召回通知，向社会发布召回公告，并把召回计划报告监管部门。",
+       "en": "The steps: set the level, make a plan, notify related businesses, publish an announcement, and report the plan to regulators."
+      },
+      {
+       "zh": "如果能确认食品还没卖到消费者手里、靠通知就能收回，可以不向社会发布公告。",
+       "en": "If the food has not reached consumers and notices alone can retrieve it, a public announcement may be skipped."
+      },
+      {
+       "zh": "召回计划要写清企业信息、食品名称、批号、数量、召回原因和危害后果、等级时限、处理措施和费用支付方式等内容。",
+       "en": "The plan must state company details, product name, batch, quantity, reason and hazard, level and timeline, disposal and who pays."
+      },
+      {
+       "zh": "监管部门收到召回计划后，要及时在官方网站公示召回信息。",
+       "en": "On receiving the plan, regulators must promptly publish the recall on their official website."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "召回食品怎样处理",
+      "cards": [
+       {
+        "head": "无害化处理或销毁",
+        "text": "防止再次流入市场；处理前向县级部门报告"
+       },
+       {
+        "head": "标签问题可补救",
+        "text": "补救后能保证安全的，可继续销售并明示"
+       },
+       {
+        "head": "记录",
+        "text": "保存不少于保质期满后 6 个月，且不少于 2 年"
+       },
+       {
+        "head": "报告",
+        "text": "一级每日报告，二级每 5 日，三级每 10 日"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "召回来的食品怎么办？要采取无害化处理、销毁等措施，防止再次流入市场；处理之前要向所在地县级监管部门报告，必要时监管部门到场监督。",
+       "en": "Recalled food must be rendered harmless or destroyed to keep it off the market; firms report beforehand, and regulators may supervise on site."
+      },
+      {
+       "zh": "因标签、标志或说明书不符合标准而召回的，采取补救措施且能保证安全的，可以继续销售，但要向消费者明示补救措施。",
+       "en": "Food recalled for labelling defects may be sold again after remediation if safety is assured, but the remedy must be disclosed to consumers."
+      },
+      {
+       "zh": "补救不能涂改生产日期、保质期等重要信息，不能欺瞒消费者。",
+       "en": "Remediation must not alter production dates or shelf life, and must not deceive consumers."
+      },
+      {
+       "zh": "召回和处理都要如实记录，留存现场图像和视频。记录保存期限不少于保质期到期后六个月，且不少于两年。",
+       "en": "Everything must be recorded, with photos and video. Records are kept at least six months past shelf life and no less than two years."
+      },
+      {
+       "zh": "召回结束后五日内向县级部门报告；过程中一级召回每日报告，二级每五日、三级每十日报告一次，主动实施二级、三级召回的可以免予过程报告。",
+       "en": "Firms report within five days after finishing; during recall, Level 1 reports daily, Level 2 every five days, Level 3 every ten, though voluntary Level 2 and 3 recalls may skip interim reports."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RecallSupport",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "召回的配套制度",
+      "items": [
+       "**食品安全标准**：判定是否安全的依据",
+       "**风险评估**：确定召回必要性和级别",
+       "**全程追溯**：没有追溯就谈不上召回",
+       "**责任保险**：鼓励企业投保，减轻负担",
+       "**信用监管**：责令召回和处罚记入信用档案"
+      ]
+     },
+     "say": [
+      {
+       "zh": "召回要落地，离不开配套制度。食品安全国家标准是判定食品是否安全的依据，风险评估是确定召回级别的基础。",
+       "en": "Recall needs supporting systems. National food safety standards are the yardstick, and risk assessment underpins the recall level."
+      },
+      {
+       "zh": "更关键的是追溯。食品安全法第四十二条规定，国家建立食品安全全程追溯制度。没有追溯，就不知道问题批次卖到了哪里，召回也就无从谈起。",
+       "en": "Traceability is even more critical. Article 42 establishes full-chain traceability; without it, nobody knows where a batch went and recall is impossible."
+      },
+      {
+       "zh": "教材举了婴幼儿配方乳粉追溯的例子：以批生产记录为主线，用条码、二维码和电子标签，做到可记录、可追溯、可召回。",
+       "en": "The textbook's example is infant formula traceability: built on batch records, using barcodes, QR codes and RFID so products can be traced and recalled."
+      },
+      {
+       "zh": "新办法还鼓励企业参加食品召回相关的安全责任保险，并把责令召回和处罚信息记入信用档案、向社会公示。",
+       "en": "The new measures encourage recall liability insurance and record mandatory recalls and penalties in public credit files."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "不召回的法律后果",
+      "head": [
+       "违法行为",
+       "处理依据或罚则"
+      ],
+      "rows": [
+       [
+        "未建立召回管理制度",
+        "食品安全法第一百二十六条"
+       ],
+       [
+        "责令召回后拒不召回",
+        "食品安全法第一百二十四条"
+       ],
+       [
+        "被责令召回时程序不合规",
+        "限期改正；逾期罚 5 千至 5 万元"
+       ],
+       [
+        "经营者不配合召回",
+        "限期改正；逾期罚 1 万至 5 万元"
+       ],
+       [
+        "平台、市场等不配合",
+        "限期改正；逾期罚 1 万至 3 万元"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "未建立召回管理制度的，依照食品安全法第一百二十六条处罚；责令召回后仍拒不召回的，依照很重的第一百二十四条处罚。",
+       "en": "Lacking a recall system is penalized under Article 126; refusing an ordered recall falls under Article 124, one of the heaviest penalty tiers."
+      },
+      {
+       "zh": "新办法同时规定，主动召回和处理的，依法从轻、减轻或者不予处罚。",
+       "en": "Conversely, voluntary recall and disposal can lead to lighter, reduced or no penalties."
+      },
+      {
+       "zh": "一边是拒不召回的重罚，一边是主动召回的从轻，这样的设计想鼓励企业做什么？",
+       "en": "Heavy penalties for refusing, leniency for volunteering: what behaviour is this design meant to encourage?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LicenseOverview",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "为什么要许可",
+      "num": "06",
+      "head": "事前把关",
+      "lines": [
+       "从事食品生产、销售、餐饮服务",
+       "应当依法取得许可",
+       "不具备条件的挡在门外"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第三节，食品生产经营许可。食品安全法规定，国家对食品生产经营实行许可制度，从事食品生产、食品销售、餐饮服务，应当依法取得许可。",
+       "en": "Section three: licensing. The Food Safety Law requires licences for food production, sales and catering."
+      },
+      {
+       "zh": "许可是事前把关：不能保证安全的，挡在门外；已经进门的，要督促它把设备设施和管理制度完善起来。",
+       "en": "Licensing is a gatekeeper: those who cannot ensure safety are kept out, and those admitted are pushed to improve facilities and management."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "生产许可的扩展",
+      "items": [
+       {
+        "year": "2002",
+        "text": "小麦粉、大米等 5 类食品实施许可"
+       },
+       {
+        "year": "此后",
+        "text": "逐步扩展到 28 大类食品"
+       },
+       {
+        "year": "2015",
+        "text": "生产许可办法施行，分类调为 32 类"
+       },
+       {
+        "year": "2020",
+        "text": "现行生产许可办法施行"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "我国从 2002 年起，先在小麦粉、大米、食用植物油、酱油、食醋五类食品实施生产许可，后来逐步扩展到二十八大类。",
+       "en": "From 2002, licensing started with five foods: wheat flour, rice, edible oil, soy sauce and vinegar, later expanding to 28 categories."
+      },
+      {
+       "zh": "2015 年 10 月 1 日施行的《食品生产许可管理办法》把分类调整为三十二大类，基本覆盖了全部食品。",
+       "en": "The 2015 Food Production Licensing Measures adjusted the scheme to 32 categories, covering nearly all foods."
+      },
+      {
+       "zh": "2020 年 3 月 1 日，市场监管总局的新版生产许可办法施行，这是现行版本。",
+       "en": "On March 1, 2020, the market regulator's new production licensing measures took effect; that is the current version."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ProductionLicense",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "生产许可办法已换版",
+      "old": "《食品生产许可管理办法》原食药监总局 2015 年公布，2017 年修正",
+      "now": "《食品生产许可管理办法》市场监管总局令第 24 号",
+      "date": "2020-01-02 公布，2020-03-01 施行",
+      "stamp": "已替代",
+      "note": "审批提速、证书载明事项精简、全程网办"
+     },
+     "say": [
+      {
+       "zh": "教材叙述以 2015 年版办法为主。现行的是市场监管总局令第 24 号，2020 年 3 月 1 日起施行，旧版同时废止。",
+       "en": "The textbook is based on the 2015 measures. The current version is Order No. 24, published January 2, 2020 and effective March 1, repealing the 2015 one."
+      },
+      {
+       "zh": "新版最直观的变化是提速：审批时限、现场核查时限、发证时限都缩短了，还推行全流程网上办理和电子证书。",
+       "en": "The most visible change is speed: deadlines for approval, inspection and issuance were all shortened, with fully online processing and e-certificates."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "分类许可与审批层级",
+      "cards": [
+       {
+        "head": "一企一证",
+        "text": "同一生产者只取得一个生产许可证"
+       },
+       {
+        "head": "分类许可",
+        "text": "按风险程度，结合原料、工艺分类"
+       },
+       {
+        "head": "省级审批",
+        "text": "保健食品、特医食品、婴配食品、婴幼儿辅食、食盐"
+       },
+       {
+        "head": "其余食品",
+        "text": "省级部门确定市、县级审批权限"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "生产许可实行一企一证：同一个食品生产者，只取得一个食品生产许可证。",
+       "en": "Production licensing follows 'one firm, one licence'."
+      },
+      {
+       "zh": "市场监管部门按照食品的风险程度，结合原料、生产工艺等因素分类许可。粮食加工品、乳制品、饮料、保健食品等三十一类食品，再加上食品添加剂。",
+       "en": "Regulators license by risk, considering ingredients and processes: thirty-one food categories such as grain products, dairy, beverages and health food, plus food additives."
+      },
+      {
+       "zh": "保健食品、特殊医学用途配方食品、婴幼儿配方食品、婴幼儿辅助食品、食盐的生产许可，由省级市场监管部门负责；比教材多了婴幼儿辅助食品。",
+       "en": "Licences for health food, medical-purpose formula, infant formula, infant complementary food and salt are handled at provincial level; infant complementary food is new compared with the textbook."
+      },
+      {
+       "zh": "其他食品，由省级部门根据类别和风险，确定市、县级部门的审批权限。",
+       "en": "For other foods, provincial regulators decide which city or county authorities approve them."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "申请条件与材料",
+      "items": [
+       "与品种数量相适应的场所、设备设施",
+       "保健食品有提取纯化工序的，要有前处理设备",
+       "食品安全专业技术人员、管理人员和制度",
+       "合理的设备布局和工艺流程",
+       "材料：申请书、布局图、工艺流程图、设备清单等"
+      ]
+     },
+     "say": [
+      {
+       "zh": "申请生产许可，先要取得营业执照等合法主体资格，再具备几项条件：相适应的场所和设备设施，专业技术人员、管理人员和管理制度，合理的布局和工艺流程。",
+       "en": "Applicants first need a business licence, then suitable premises and equipment, qualified staff and rules, and a reasonable layout and process flow."
+      },
+      {
+       "zh": "保健食品生产工艺有原料提取、纯化等前处理工序的，还要有相应的前处理设备或设施。",
+       "en": "Health food makers with extraction or purification steps also need pre-treatment equipment."
+      },
+      {
+       "zh": "申请材料包括申请书、设备布局图和工艺流程图、主要设备设施清单，以及人员信息和管理制度。",
+       "en": "Materials include the application, layout and process diagrams, equipment lists, and staff and management documents."
+      },
+      {
+       "zh": "申请保健食品、特医食品、婴幼儿配方食品生产许可的，还要提交生产质量管理体系文件和相关的注册、备案文件。",
+       "en": "For health food, medical formula and infant formula, quality management system files and registration or filing documents are also required."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ProductionReview",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "生产许可的审查时限",
+      "head": [
+       "环节",
+       "教材写法",
+       "现行规定"
+      ],
+      "rows": [
+       [
+        "材料不全告知",
+        "5 个工作日内",
+        "5 个工作日内"
+       ],
+       [
+        "现场核查",
+        "10 个工作日内",
+        "5 个工作日内"
+       ],
+       [
+        "许可决定",
+        "20 个工作日内",
+        "10 个工作日，可延 5 日"
+       ],
+       [
+        "颁发证书",
+        "10 个工作日内",
+        "5 个工作日内"
+       ],
+       [
+        "有效期",
+        "5 年",
+        "5 年"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "材料不齐全的，监管部门要当场或者五个工作日内一次告知需要补正的全部内容。",
+       "en": "If materials are incomplete, regulators must state everything needed at once, on the spot or within five working days."
+      },
+      {
+       "zh": "现场核查不少于两人，现行规定要在接受任务五个工作日内完成；教材写的是十个工作日。",
+       "en": "On-site inspection involves at least two inspectors and must finish within five working days under current rules; the textbook says ten."
+      },
+      {
+       "zh": "许可决定，现行规定是受理后十个工作日内作出，特殊情况经批准可延长五个工作日；教材写的二十个工作日已经过时。",
+       "en": "The decision now comes within ten working days of acceptance, extendable by five; the textbook's twenty working days is outdated."
+      },
+      {
+       "zh": "准予许可的，五个工作日内发证，证书有效期五年。",
+       "en": "Certificates are issued within five working days and are valid for five years."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "审查通则已更新",
+      "old": "食品生产许可审查通则 2016 年征求意见稿；审查记录表 37 项",
+      "now": "《食品生产许可审查通则（2022版）》",
+      "date": "2022-10-08 发布，2022-11-01 施行",
+      "stamp": "新发布",
+      "note": "现场核查重点看生产条件；细则按类别陆续修订"
+     },
+     "say": [
+      {
+       "zh": "现场核查按什么标准查？教材介绍了 2016 年的审查通则征求意见稿和旧的审查记录表。",
+       "en": "What standard guides inspections? The textbook describes a 2016 draft general rule and the old checklist."
+      },
+      {
+       "zh": "现在用的是 2022 年 11 月 1 日施行的《食品生产许可审查通则》2022 版，新增了追溯体系、运输交付、设备维护等核查内容。",
+       "en": "Now the 2022 General Rules for Production Licence Review apply, issued in October and effective November 1, 2022, adding checks on traceability, transport and equipment maintenance."
+      },
+      {
+       "zh": "各类食品的审查细则也在陆续修订，比如 2025 年发布了蛋制品生产许可审查细则 2025 版。",
+       "en": "Category-specific rules are also being revised, for example the 2025 egg products review rules."
+      },
+      {
+       "zh": "有一点没有变：现场核查要对照食品生产通用卫生规范 GB 14881 等标准，看厂区、车间、库房和设备是否达标。",
+       "en": "One thing is unchanged: inspections check plants, workshops, storage and equipment against standards such as GB 14881."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SCNumber",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "SC 编号怎么读",
+      "num": "07",
+      "head": "SC + 14 位数字",
+      "lines": [
+       "3 位食品类别 + 2 位省 + 2 位市",
+       "+ 2 位县 + 4 位顺序码",
+       "+ 1 位校验码"
+      ]
+     },
+     "say": [
+      {
+       "zh": "生产许可证编号印在食品标签上，由 SC 和十四位数字组成，SC 是“生产”的拼音缩写。",
+       "en": "The production licence number printed on labels is SC plus fourteen digits; SC abbreviates the Chinese for 'production'."
+      },
+      {
+       "zh": "十四位数字依次是：三位食品类别编码、两位省代码、两位市代码、两位县代码、四位顺序码和一位校验码。",
+       "en": "The digits are: a three-digit food category code, two each for province, city and county, a four-digit serial number and a check digit."
+      },
+      {
+       "zh": "类别编码第一位，一代表食品、二代表食品添加剂。教材举的乳制品企业例子，开头的一零五，就是食品里的乳制品类。",
+       "en": "In the category code, 1 means food and 2 means additives. The textbook's dairy example starts with 105, the dairy category."
+      },
+      {
+       "zh": "拿起手边一包饼干，看看它的 SC 编号，你能读出它是在哪个省生产的吗？",
+       "en": "Pick up a packet of biscuits and find its SC number. Can you tell which province it was made in?",
+       "ask": true
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "变更、延续与注销",
+      "head": [
+       "事项",
+       "时限",
+       "要点"
+      ],
+      "rows": [
+       [
+        "变更",
+        "变化后 10 个工作日内",
+        "编号不变，有效期不变"
+       ],
+       [
+        "迁址",
+        "重新申请",
+        "全面核查，有效期重算"
+       ],
+       [
+        "延续",
+        "届满 30 个工作日前",
+        "条件未变可不核查"
+       ],
+       [
+        "注销",
+        "20 个工作日内申请",
+        "编号不得再次使用"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "证书正本要悬挂在生产场所显著位置，不得伪造、涂改、倒卖、出租、出借、转让。",
+       "en": "The original certificate must be displayed and may not be forged, altered, resold, rented, lent or transferred."
+      },
+      {
+       "zh": "名称、设备布局和工艺流程、主要设备、食品类别等许可事项变化的，要在十个工作日内申请变更；生产场所迁址的，要重新申请。",
+       "en": "Changes to name, layout, main equipment or category require an application within ten working days; relocation requires a new application."
+      },
+      {
+       "zh": "延续要在有效期届满三十个工作日前申请，声明条件未变的可以不再现场核查。",
+       "en": "Renewal must be applied for thirty working days before expiry; if conditions are unchanged, inspection can be waived."
+      },
+      {
+       "zh": "终止生产或许可被撤回、撤销的，现行规定是二十个工作日内申请注销，教材写的是三十个工作日。",
+       "en": "When production ends or a licence is withdrawn, deregistration is due within twenty working days under current rules; the textbook says thirty."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NewProductionRules",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "委托生产有了专门规章",
+      "old": "无食品委托生产的专门规章",
+      "now": "《食品委托生产监督管理办法》市场监管总局令第 113 号",
+      "date": "2025-12-12 公布，2026-12-01 施行",
+      "stamp": "新发布",
+      "note": "委托方须有许可或备案，受托方许可范围须覆盖受托品种"
+     },
+     "say": [
+      {
+       "zh": "生产许可这块，还有两项新规值得补充。第一项是《食品委托生产监督管理办法》，2025 年 12 月公布，2026 年 12 月 1 日起施行。",
+       "en": "Two new rules are worth adding. The first is the Food Contract Manufacturing Measures, published December 2025 and effective December 1, 2026."
+      },
+      {
+       "zh": "它要求委托方依法取得生产经营许可或者备案，受托方的生产许可范围要覆盖受托生产的食品类别和品种。",
+       "en": "The commissioning party must hold a licence or filing, and the contractor's licence must cover the commissioned categories."
+      },
+      {
+       "zh": "委托方对委托生产的食品安全负责，要监督受托方；这和刚才讲的召回规则一致，委托生产的食品由委托方召回。",
+       "en": "The commissioning party is responsible for safety and must supervise the contractor, consistent with the recall rule we just covered."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "液态食品散装运输许可",
+      "old": "食品安全法 2015 年修订，2018、2021 年修正",
+      "now": "食品安全法 2025 年修正：重点液态食品道路散装运输实行许可；婴幼儿配方液态乳纳入注册",
+      "date": "2025-12-01 施行",
+      "stamp": "已修订",
+      "note": "准运管理办法等 2026 年 2 月发布，2026-07-01 起须持证运输"
+     },
+     "say": [
+      {
+       "zh": "第二项是食品安全法本身的修改。2025 年 9 月，全国人大常委会对食品安全法作了“小切口”修正，2025 年 12 月 1 日起施行。",
+       "en": "The second is a targeted amendment to the Food Safety Law in September 2025, effective December 1, 2025."
+      },
+      {
+       "zh": "背景是 2024 年媒体曝光的罐车运输食用植物油乱象。修正后，国家对重点液态食品道路散装运输实行许可，承运方要取得准运证。",
+       "en": "It followed 2024 media reports on tanker trucks used for edible oil. Bulk road transport of key liquid foods now requires a permit."
+      },
+      {
+       "zh": "配套的准运管理办法和重点液态食品目录在 2026 年 2 月发布，目录涵盖植物油、调味品、酒类、食糖、淀粉糖五大类。",
+       "en": "Supporting measures and a catalogue were issued in February 2026, covering vegetable oils, condiments, alcoholic drinks, sugar and starch syrups."
+      },
+      {
+       "zh": "从 2026 年 7 月 1 日起，没有准运证的道路运输经营者，不得从事目录内液态食品的散装运输。",
+       "en": "Since July 1, 2026, transport operators without the permit may not carry listed liquid foods in bulk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BusinessLicense",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "经营许可办法已替代",
+      "old": "《食品经营许可管理办法》原食药监总局令第 17 号，2015 年",
+      "now": "《食品经营许可和备案管理办法》市场监管总局令第 78 号",
+      "date": "2023-06-15 公布，2023-12-01 施行",
+      "stamp": "已替代",
+      "note": "仅销售预包装食品改为备案；经营项目重新分类"
+     },
+     "say": [
+      {
+       "zh": "再看经营许可。教材依据的是 2015 年的《食品经营许可管理办法》。",
+       "en": "Now business licensing. The textbook relies on the 2015 Food Business Licensing Measures."
+      },
+      {
+       "zh": "2023 年 6 月，市场监管总局公布《食品经营许可和备案管理办法》，2023 年 12 月 1 日起施行。名字里多了“备案”两个字。",
+       "en": "On June 15, 2023, the regulator issued the Food Business Licensing and Filing Measures, effective December 1, 2023; note the added word 'filing'."
+      },
+      {
+       "zh": "这两个字就是最大的变化：仅销售预包装食品的，不再办许可，改为向县级以上监管部门备案。",
+       "en": "That word is the biggest change: businesses selling only prepackaged food now file a record instead of obtaining a licence."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "哪些不需要经营许可",
+      "cards": [
+       {
+        "head": "销售食用农产品",
+        "text": "不需要食品经营许可"
+       },
+       {
+        "head": "仅售预包装食品",
+        "text": "不需许可，但要**备案**，含特殊食品"
+       },
+       {
+        "head": "生产者自销",
+        "text": "在生产场所或网上卖自产食品"
+       },
+       {
+        "head": "特定全营养",
+        "text": "医疗机构、药店销售特定全营养配方食品"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "现行办法列出了不需要取得经营许可的情形：销售食用农产品；仅销售预包装食品；已取得生产许可的生产者在生产场所或网上卖自己生产的食品。",
+       "en": "No business licence is needed for: selling edible farm products; selling only prepackaged food; or producers selling their own food on site or online."
+      },
+      {
+       "zh": "还有医疗机构、药品零售企业销售特殊医学用途配方食品中的特定全营养配方食品。",
+       "en": "Also exempt: hospitals and pharmacies selling specific complete-nutrition medical formulas."
+      },
+      {
+       "zh": "要注意，仅销售预包装食品虽然不用许可，但要备案，而且这里的预包装食品包括保健食品、婴幼儿配方乳粉这样的特殊食品。",
+       "en": "Note that selling only prepackaged food still requires filing, and this includes special foods like health food and infant formula."
+      },
+      {
+       "zh": "教材把销售食品仓储、运输也列为不需要经营许可；现行办法没有单列这一项，仓储运输服务商纳入监督检查范围。",
+       "en": "The textbook lists storage and transport as exempt; the current measures do not list it separately, and such providers are subject to inspection."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BusinessCategories",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "主体业态：三类",
+      "cards": [
+       {
+        "head": "食品销售经营者",
+        "text": "批发、自动设备经营要括号标注"
+       },
+       {
+        "head": "餐饮服务经营者",
+        "text": "中央厨房、集体用餐配送要括号标注"
+       },
+       {
+        "head": "集中用餐单位食堂",
+        "text": "学校、托幼机构食堂要括号标注"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "经营许可按主体业态和经营项目分类。主体业态有三类：食品销售经营者、餐饮服务经营者、集中用餐单位食堂。",
+       "en": "Business licences are classified by business type and item. There are three types: food sellers, catering operators, and canteens of group-dining units."
+      },
+      {
+       "zh": "教材写的是“单位食堂”，现行办法改为“集中用餐单位食堂”，学校、托幼机构的食堂还要在业态后括号标注。",
+       "en": "The textbook says 'unit canteen'; the current term is 'group-dining unit canteen', with schools and kindergartens marked in brackets."
+      },
+      {
+       "zh": "从事批发、中央厨房、集体用餐配送、用自动设备经营的，也要在业态后括号标注。主体业态按主要项目确定，不能复选。",
+       "en": "Wholesale, central kitchens, group meal delivery and vending machines are also marked. Only one business type may be chosen."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "经营项目：三大类",
+      "head": [
+       "大类",
+       "包括",
+       "教材对应"
+      ],
+      "rows": [
+       [
+        "食品销售",
+        "散装食品；散装和预包装",
+        "预包装、散装、特殊食品销售"
+       ],
+       [
+        "餐饮服务",
+        "热食、冷食、生食、半成品、自制饮品",
+        "热食、冷食、生食、糕点、饮品"
+       ],
+       [
+        "食品经营管理",
+        "销售连锁、餐饮连锁、餐饮服务管理",
+        "无"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "经营项目分三大类，可以复选。第一类食品销售，包括散装食品销售，以及散装食品和预包装食品销售。",
+       "en": "Business items fall into three groups, and several may be chosen. Food sales cover bulk food, and bulk plus prepackaged food."
+      },
+      {
+       "zh": "第二类餐饮服务，包括热食类、冷食类、生食类、半成品和自制饮品制售，其中半成品制售只限中央厨房申请。",
+       "en": "Catering covers hot, cold, raw, semi-finished and self-made drinks, with semi-finished food limited to central kitchens."
+      },
+      {
+       "zh": "第三类是新增的食品经营管理，包括食品销售连锁管理、餐饮服务连锁管理和餐饮服务管理，比如连锁总部和承包食堂的管理公司。",
+       "en": "The new third group is food business management: retail chain, catering chain and catering service management, such as chain headquarters."
+      },
+      {
+       "zh": "一家奶茶店现做现卖，同时卖几种袋装零食，它该申请哪类业态、哪些项目？",
+       "en": "A milk tea shop makes drinks to order and also sells packaged snacks. Which business type and items should it apply for?",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BusinessProcess",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "经营许可：时限对照",
+      "head": [
+       "环节",
+       "教材写法",
+       "现行规定"
+      ],
+      "rows": [
+       [
+        "现场核查",
+        "10 个工作日内",
+        "5 个工作日内"
+       ],
+       [
+        "许可决定",
+        "20 日，可延 10 日",
+        "10 日，可延 5 日"
+       ],
+       [
+        "颁发证书",
+        "10 个工作日内",
+        "5 个工作日内"
+       ],
+       [
+        "延续申请",
+        "届满 30 个工作日前",
+        "届满前 90 至 15 个工作日"
+       ],
+       [
+        "有效期",
+        "5 年",
+        "5 年"
+       ]
+      ],
+      "foot": "表中“日”均指工作日"
+     },
+     "say": [
+      {
+       "zh": "申请经营许可的条件和教材基本一致：相适应的场所、设备设施、合理布局和流程，只是管理人员明确为食品安全总监、食品安全员等。",
+       "en": "Conditions match the textbook: suitable premises, equipment, layout and process, with management staff now specified as food safety directors and officers."
+      },
+      {
+       "zh": "时限明显缩短了：现场核查五个工作日，许可决定十个工作日、可延长五个工作日，发证五个工作日。",
+       "en": "Deadlines are shorter: five working days for inspection, ten for the decision with a five-day extension, and five for issuance."
+      },
+      {
+       "zh": "申请里有预包装食品销售项目的，这一项不需要现场核查。",
+       "en": "Prepackaged food sales items need no on-site inspection."
+      },
+      {
+       "zh": "延续申请要在有效期届满前九十个工作日到十五个工作日之间提出；晚于十五个工作日才申请的，期满后要暂停经营，等批准后再继续。",
+       "en": "Renewal must be filed between ninety and fifteen working days before expiry; if filed later, business must pause after expiry until approved."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "JY 许可证与 YB 备案号",
+      "cards": [
+       {
+        "head": "JY + 14 位",
+        "text": "1 位业态、2 位省、2 位市、2 位县、6 位顺序码、1 位校验码"
+       },
+       {
+        "head": "YB + 14 位",
+        "text": "1 位业态类型：1 批发、2 零售，其余结构相同"
+       },
+       {
+        "head": "一地一证",
+        "text": "不同经营场所分别许可或备案"
+       },
+       {
+        "head": "变更报告",
+        "text": "许可事项变化 10 个工作日内申请变更"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "许可证编号是 JY 加十四位数字：一位主体业态代码、两位省、两位市、两位县、六位顺序码和一位校验码，这和教材一致。",
+       "en": "The licence number is JY plus fourteen digits: business type, province, city, county, a six-digit serial and a check digit, as in the textbook."
+      },
+      {
+       "zh": "备案实行唯一编号，是 YB 加十四位数字，第一位是业态类型，一代表批发，二代表零售。",
+       "en": "Filings get a unique number: YB plus fourteen digits, where the first digit means wholesale or retail."
+      },
+      {
+       "zh": "许可仍然坚持在不同经营场所分别取得；但用自动设备经营的，取得一个场所的许可后，可以在本省其他地点经营。",
+       "en": "Separate sites still need separate licences, but vending machine operators licensed at one site may operate elsewhere in the province."
+      },
+      {
+       "zh": "经营场所、主体业态、经营项目这三项是许可事项，变化后十个工作日内要申请变更；迁址的要重新申请。",
+       "en": "Premises, business type and items are licensed matters; changes require an application within ten working days, and relocation a new licence."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "经营许可审查通则",
+      "old": "《食品经营许可审查通则（试行）》及各省实施细则",
+      "now": "《食品经营许可审查通则》2024 年修订",
+      "date": "2024-04-30 发布，自发布之日起实施",
+      "stamp": "已修订",
+      "note": "强化学校、托幼机构等集中用餐单位食堂许可审查"
+     },
+     "say": [
+      {
+       "zh": "经营许可的审查依据也换了。2024 年 4 月，市场监管总局修订发布《食品经营许可审查通则》，自发布之日起实施。",
+       "en": "The review rules changed too. In April 2024 the regulator issued revised General Rules for Business Licence Review, effective immediately."
+      },
+      {
+       "zh": "新通则特别强化了学校、托幼机构等集中用餐单位食堂的许可审查。各省还会据此制定本省的实施细则。",
+       "en": "They strengthen review of school and kindergarten canteens, and provinces issue their own implementing rules accordingly."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Liability",
+   "beats": [
+    {
+     "slide": {
+      "type": "quote",
+      "title": "无证生产经营的罚则",
+      "text": "未取得食品生产经营许可从事食品生产经营活动……没收违法所得和违法生产经营的食品……货值金额不足一万元的，并处五万元以上十万元以下罚款；货值金额一万元以上的，并处货值金额十倍以上二十倍以下罚款。",
+      "src": "《食品安全法》第一百二十二条"
+     },
+     "say": [
+      {
+       "zh": "最后看法律责任。食品安全法第一百二十二条规定，未取得许可从事食品生产经营，要没收违法所得、违法生产经营的食品以及工具、设备、原料。",
+       "en": "Finally, liability. Article 122 says unlicensed operators forfeit illegal gains, products, tools, equipment and raw materials."
+      },
+      {
+       "zh": "货值不足一万元的，并处五万元以上十万元以下罚款；一万元以上的，并处货值十倍以上二十倍以下罚款。",
+       "en": "Fines are 50,000 to 100,000 yuan if goods are worth under 10,000 yuan, or ten to twenty times the value otherwise."
+      },
+      {
+       "zh": "明知是无证生产经营，还为其提供场所或其他条件的，也要罚款，造成消费者损害的，承担连带责任。",
+       "en": "Those who knowingly provide premises to unlicensed operators are also fined and jointly liable for consumer harm."
+      },
+      {
+       "zh": "另外，生产的食品不属于许可证上载明的类别，视为未取得许可。超范围生产，就等于无证生产。",
+       "en": "Producing food outside the licensed categories counts as unlicensed production."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "许可的监督检查",
+      "items": [
+       "建立食品安全信用档案，依法公示",
+       "有不良信用记录的增加检查频次",
+       "隐瞒真实情况申请：警告，1 年内不得再申请",
+       "欺骗、贿赂取得：撤销，3 年内不得再申请",
+       "监管人员接受企业和社会监督"
+      ]
+     },
+     "say": [
+      {
+       "zh": "许可之后还有监督检查。监管部门要建立食品安全信用档案并依法公示，对有不良信用记录的增加检查频次。",
+       "en": "After licensing comes supervision: regulators keep public credit files and inspect poor-record firms more often."
+      },
+      {
+       "zh": "申请时隐瞒真实情况或提供虚假材料的，给予警告，一年内不得再申请；以欺骗、贿赂等手段取得许可的，撤销许可并罚款，三年内不得再申请。",
+       "en": "False applications bring a warning and a one-year ban; licences obtained by fraud or bribery are revoked with a fine and a three-year ban."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Summary",
+   "beats": [
+    {
+     "slide": {
+      "type": "summary",
+      "title": "本课小结",
+      "items": [
+       "事故分四级，响应分四级，属地管理为主",
+       "国家预案现行 2011 年版，修订稿已征求意见",
+       "召回按令 122 号：24/36/48 小时启动",
+       "完成时限 10/20/30 日，记录至少 2 年",
+       "生产许可令 24 号：10 个工作日决定",
+       "仅售预包装食品改备案，令 78 号"
+      ]
+     },
+     "say": [
+      {
+       "zh": "我们来小结。食品安全事故分四级，应急响应也分四级，统一领导、分级负责、属地管理为主。国家预案现行的是 2011 年版，修订稿已征求意见。",
+       "en": "To sum up: incidents and responses have four levels, with unified leadership and local management. The 2011 national plan is in force, and a revision has been drafted."
+      },
+      {
+       "zh": "召回按 2026 年 12 月施行的新办法：三级召回分别在二十四、三十六、四十八小时内完成启动，十、二十、三十日内完成。",
+       "en": "Recalls follow the new measures effective December 2026: launch within 24, 36 or 48 hours, finish within 10, 20 or 30 days."
+      },
+      {
+       "zh": "生产许可按 2020 年版办法，一企一证、分类许可，十个工作日内作出决定，SC 编号可以读出类别和产地。",
+       "en": "Production licences follow the 2020 measures: one licence per firm, risk-based categories, decisions within ten working days, and SC numbers revealing category and origin."
+      },
+      {
+       "zh": "经营许可按 2023 年的许可和备案管理办法，仅销售预包装食品改为备案，经营项目分为销售、餐饮和经营管理三类。",
+       "en": "Business licences follow the 2023 measures: prepackaged-only sellers file records, and items are sales, catering and business management."
+      },
+      {
+       "zh": "回到开头的食堂情景，现在你应该能说清：谁报告、谁定级、谁召回，以及事后要查哪一张许可证了。",
+       "en": "Back to the canteen scenario: you should now be able to say who reports, who grades, who recalls, and which licences to check afterwards."
+      },
+      {
+       "zh": "下一课，我们进入第八章，保健食品的安全和监管。",
+       "en": "Next lesson, Chapter 8: safety and regulation of health food."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "第一节 食品安全应急管理",
+   "scenes": [
+    "Hook",
+    "Title",
+    "EmergencyBasis",
+    "IncidentLevels",
+    "Command",
+    "WarningReport",
+    "Response"
+   ],
+   "points": [
+    "食品安全事故指食源性疾病、食品污染等源于食品、对人体健康有危害或可能有危害的事故，分为**特别重大、重大、较大、一般**四级。",
+    "应急响应对应分为Ⅰ—Ⅳ级：Ⅰ级经国务院批准在国家层面启动，Ⅱ、Ⅲ、Ⅳ级分别由省、市、县级人民政府启动。",
+    "处置原则：以人为本减少危害；统一领导分级负责；科学评估依法处置；居安思危预防为主。",
+    "预案体系：国务院制定国家预案；县级以上地方政府制定本地预案并报上级备案；企业制定事故处置方案。",
+    "应急管理链条：应急保障 → 监测预警 → 报告与评估 → 分级响应与处置 → 响应终止 → 后期处置。",
+    "国家层面现行仍为 **2011 年版**《国家食品安全事故应急预案》；市场监管总局 2025 年 12 月已发布修订征求意见稿。"
+   ],
+   "laws": [
+    {
+     "old": "教材：《国家食品安全事故应急预案》（2011 年 10 月 5 日修订）",
+     "now": "2011 年版仍为现行国家预案；市场监管总局发布《国家食品安全事故应急预案（征求意见稿）》",
+     "date": "征求意见稿 2025-12-02 发布，意见截止 2026-01-02",
+     "status": "修订",
+     "note": "修订尚在进行，正式印发前仍执行 2011 年版；征求意见稿保留四级分级，完善组织指挥体系。新版是否已正式印发待核实。",
+     "src": "https://www.samr.gov.cn/hd/zjdc/art/2025/art_a5091c235459423d99b4d863e72c7a12.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《中华人民共和国突发事件应对法》（2007）",
+     "now": "《中华人民共和国突发事件应对法》2024 年修订（主席令第二十五号）",
+     "date": "2024-06-28 修订通过，2024-11-01 施行",
+     "status": "修订",
+     "note": "首次修订，章节结构调整为八章；作为应急预案的上位法依据。",
+     "src": "https://www.qstheory.cn/qshyjx/2024-07/02/c_1130172468.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：《国家突发公共事件总体应急预案》（2005）",
+     "now": "《国家突发事件总体应急预案》（中共中央、国务院印发）",
+     "date": "2025-02 印发",
+     "status": "替代",
+     "note": "国发〔2005〕11 号同时废止；突发事件仍分四级，预警分红橙黄蓝四级。",
+     "src": "https://www.gov.cn/zhengce/202502/content_7005637.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：《中华人民共和国食品安全法实施条例》",
+     "now": "《中华人民共和国食品安全法实施条例》2019 年修订（国务院令第 721 号）",
+     "date": "2019-10-11 公布，2019-12-01 施行",
+     "status": "修订",
+     "note": "教材引用时应注明现行版本。",
+     "src": "https://www.gov.cn/zhengce/content/2019-10/31/content_5447142.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：卫生部、国家食品药品监督管理总局、农业部、国家质检总局",
+     "now": "国家卫生健康委员会、国家市场监督管理总局、农业农村部、海关总署",
+     "date": "2018 年国务院机构改革",
+     "status": "更名",
+     "note": "讲稿一律使用现行机构名称；食品安全监管职责主要由市场监管部门承担。",
+     "src": "https://www.gov.cn/guowuyuan/2018-03/17/content_5275116.htm",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "食品安全事故",
+     "def": "食源性疾病、食品污染等源于食品，对人体健康有危害或者可能有危害的事故。"
+    },
+    {
+     "term": "应急响应",
+     "def": "事故发生后按核定级别启动的处置过程，分Ⅰ—Ⅳ级，可随事态升级或降级。"
+    },
+    {
+     "term": "属地管理为主",
+     "def": "事故主要由发生地人民政府组织处置，上级政府必要时派工作组指导协助。"
+    }
+   ],
+   "flow": {
+    "title": "应急管理链条",
+    "steps": [
+     {
+      "label": "应急保障",
+      "detail": "信息、医疗、人员技术、物资经费保障"
+     },
+     {
+      "label": "监测预警",
+      "detail": "风险监测，对高风险食品发布警示"
+     },
+     {
+      "label": "报告评估",
+      "detail": "及时报告，评估核定事故级别"
+     },
+     {
+      "label": "分级响应",
+      "detail": "救治、流调、检验、封存、召回"
+     },
+     {
+      "label": "响应终止",
+      "detail": "病情稳定、过最长潜伏期、污染已控制"
+     },
+     {
+      "label": "后期处置",
+      "detail": "善后赔偿、表彰奖励、追责"
+     }
+    ]
+   },
+   "check": {
+    "q": "某县发生一起食品安全事故，经评估为“较大”级别。通常由哪一级人民政府启动响应？",
+    "options": [
+     "国务院",
+     "省级人民政府",
+     "设区的市级人民政府",
+     "县级人民政府"
+    ],
+    "answer": 2,
+    "why": "重大、较大、一般事故分别由事故发生地的省、市、县级人民政府启动Ⅱ、Ⅲ、Ⅳ级响应，较大事故对应市级。"
+   }
+  },
+  {
+   "title": "第二节 食品召回管理",
+   "scenes": [
+    "RecallHistory",
+    "RecallNewRule",
+    "RecallScope",
+    "RecallLevels",
+    "RecallProcess",
+    "RecallSupport"
+   ],
+   "points": [
+    "召回范围：不符合食品安全标准，或者有证据证明可能危害人体健康的食品（食品安全法第六十三条）。",
+    "现行依据为市场监管总局令第 122 号《食品召回管理办法》，**2026 年 12 月 1 日起施行**，2015 年版同时废止。",
+    "三级召回：一级（急性、亚急性中毒或严重损害）24 小时内启动；二级（慢性中毒、一般损害）36 小时；三级（其他不符合标准）48 小时。",
+    "完成时限自报送召回计划起：一级 10 日、二级 20 日、三级 30 日；结束后 5 日内向县级部门报告。",
+    "召回食品应无害化处理或销毁；标签问题经补救能保证安全的可继续销售并明示；记录保存不少于保质期满后 6 个月且不少于 2 年。",
+    "经营者、市场开办者、网络平台均有配合召回义务；主动召回可依法从轻、减轻或不予处罚。"
+   ],
+   "laws": [
+    {
+     "old": "教材：《食品召回管理办法》（原国家食品药品监督管理总局令第 12 号，2015-09-01 施行，2020 年修改）",
+     "now": "《食品召回管理办法》（国家市场监督管理总局令第 122 号）",
+     "date": "2026-01-27 公布，2026-12-01 施行",
+     "status": "替代",
+     "note": "全面修订：压实主体责任、提级监管、重设分级与时限、增加平台等相关方配合义务与罚则；2015 年版同时废止。",
+     "src": "https://www.gov.cn/gongbao/2026/issue_12686/202604/content_7066099.html",
+     "verified": true
+    },
+    {
+     "old": "教材：一、二、三级召回分别在 24、48、72 小时内启动，10、20、30 个工作日内完成；三级为标签虚假标注",
+     "now": "24、36、48 小时内完成召回启动；自报送召回计划之日起 10、20、30 日内完成；三级为“其他不符合食品安全标准的情形”",
+     "date": "2026-12-01 施行",
+     "status": "修订",
+     "note": "分级依据改为健康危害后果；完成时限由“工作日”改为“日”且自报送计划起算；原“标签瑕疵可自愿召回”的表述新办法未再规定。",
+     "src": "https://www.gov.cn/gongbao/2026/issue_12686/202604/content_7066099.html",
+     "verified": true
+    },
+    {
+     "old": "教材：召回结束后 5 个工作日内书面报告；记录保存不少于 2 年",
+     "now": "召回和处理结束后 5 日内报告县级部门，一级每日、二级每 5 日、三级每 10 日过程报告；记录保存不少于保质期满后 6 个月且不少于 2 年",
+     "date": "2026-12-01 施行",
+     "status": "修订",
+     "note": "主动实施二级、三级召回可免予过程报告；处理前须向县级部门报告，留存图像视频。",
+     "src": "https://www.gov.cn/gongbao/2026/issue_12686/202604/content_7066099.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《中华人民共和国食品安全法》2015 年修订（及 2018、2021 年修正）",
+     "now": "《中华人民共和国食品安全法》2025 年修正",
+     "date": "2025-09-12 通过，2025-12-01 施行",
+     "status": "修订",
+     "note": "“小切口”修改：重点液态食品道路散装运输许可；婴幼儿配方液态乳纳入注册。召回（第六十三条）、追溯（第四十二条）条文未变。",
+     "src": "https://www.news.cn/politics/20250913/86071bc4b643476f98fac74fb3705f08/c.html",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "不安全食品",
+     "def": "不符合食品安全标准或者有证据证明可能危害人体健康的食品。"
+    },
+    {
+     "term": "主动召回",
+     "def": "生产经营者发现问题后自行停止生产经营并实施召回。"
+    },
+    {
+     "term": "责令召回",
+     "def": "应召回而未主动召回的，由设区的市级以上地方市场监管部门发出责令召回通知书。"
+    }
+   ],
+   "timeline": [
+    {
+     "year": "1995",
+     "text": "食品卫生法规定公告收回问题食品"
+    },
+    {
+     "year": "2007",
+     "text": "原质检总局《食品召回管理规定》"
+    },
+    {
+     "year": "2009",
+     "text": "食品安全法确立食品召回制度"
+    },
+    {
+     "year": "2015",
+     "text": "食品安全法修订；原食药监总局令第 12 号召回办法"
+    },
+    {
+     "year": "2020",
+     "text": "召回办法随市场监管总局令第 31 号修改"
+    },
+    {
+     "year": "2026",
+     "text": "市场监管总局令第 122 号新召回办法 12 月 1 日施行"
+    }
+   ],
+   "demos": [
+    "case-recall",
+    "sort-recall-level"
+   ],
+   "check": {
+    "q": "按 2026 年 12 月 1 日起施行的《食品召回管理办法》，二级召回应在发现食品安全风险后多长时间内完成召回启动？",
+    "options": [
+     "24 小时",
+     "36 小时",
+     "48 小时",
+     "72 小时"
+    ],
+    "answer": 1,
+    "why": "新办法第十一条：一级 24 小时、二级 36 小时、三级 48 小时内完成召回启动。教材的 48、72 小时是旧规定。"
+   }
+  },
+  {
+   "title": "第三节 食品生产经营许可管理",
+   "scenes": [
+    "LicenseOverview",
+    "ProductionLicense",
+    "ProductionReview",
+    "SCNumber",
+    "NewProductionRules",
+    "BusinessLicense",
+    "BusinessCategories",
+    "BusinessProcess",
+    "Liability",
+    "Summary"
+   ],
+   "points": [
+    "生产许可现行依据：市场监管总局令第 24 号《食品生产许可管理办法》（2020-03-01 施行），**一企一证**、按风险分类许可。",
+    "保健食品、特医食品、婴幼儿配方食品、婴幼儿辅助食品、食盐的生产许可由**省级**部门负责。",
+    "生产许可时限：现场核查 5 个工作日，决定 10 个工作日（可延 5 日），发证 5 个工作日，有效期 5 年；SC + 14 位数字。",
+    "经营许可现行依据：市场监管总局令第 78 号《食品经营许可和备案管理办法》（2023-12-01 施行），**仅销售预包装食品改为备案**（YB 编号）。",
+    "经营主体业态：食品销售经营者、餐饮服务经营者、集中用餐单位食堂；经营项目：食品销售、餐饮服务、食品经营管理。",
+    "无证生产经营依食品安全法第一百二十二条处罚：货值不足 1 万元罚 5 万—10 万元，1 万元以上罚货值 10—20 倍。"
+   ],
+   "laws": [
+    {
+     "old": "教材：《食品生产许可管理办法》（原国家食品药品监督管理总局 2015 年公布，2015-10-01 施行）",
+     "now": "《食品生产许可管理办法》（国家市场监督管理总局令第 24 号）",
+     "date": "2020-01-02 公布，2020-03-01 施行",
+     "status": "替代",
+     "note": "审批 20→10 个工作日，现场核查 10→5 个工作日，发证 10→5 个工作日，注销申请 30→20 个工作日；证书不再载明日常监管机构和人员；婴幼儿辅助食品纳入省级审批。",
+     "src": "https://www.gov.cn/gongbao/content/2020/content_5509732.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品生产许可审查通则（征求意见稿）》（2016）及审查记录表",
+     "now": "《食品生产许可审查通则（2022版）》（市场监管总局公告 2022 年第 33 号）",
+     "date": "2022-10-08 发布，2022-11-01 施行",
+     "status": "替代",
+     "note": "增加追溯体系、运输交付、设备维护保养等核查内容；各类食品审查细则陆续修订（如蛋制品 2025 版）。",
+     "src": "https://gkml.samr.gov.cn/nsjg/spscs/202210/t20221021_350963.html",
+     "verified": true
+    },
+    {
+     "old": "教材：无",
+     "now": "《食品委托生产监督管理办法》（国家市场监督管理总局令第 113 号）",
+     "date": "2025-12-12 公布，2026-12-01 施行",
+     "status": "新发布",
+     "note": "首部食品委托生产专门规章；委托方对委托生产食品安全负责，受托方许可范围须覆盖受托品种。",
+     "src": "https://www.gov.cn/gongbao/2026/issue_12646/202603/content_7064120.html",
+     "verified": true
+    },
+    {
+     "old": "教材：无",
+     "now": "重点液态食品道路散装运输许可（食品安全法 2025 年修正第四十一条；《重点液态食品道路散装运输准运管理办法》等）",
+     "date": "法律 2025-12-01 施行；配套文件 2026-02-09 发布；2026-07-01 起须持准运证",
+     "status": "新发布",
+     "note": "目录含植物油、调味品、酒类、食糖、淀粉糖 5 大类 14 小类。准运管理办法的令号未在本次核对中确认。",
+     "src": "https://www.news.cn/politics/20260209/21361c086471404bb4a7269f65c9c51a/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品经营许可管理办法》（原国家食品药品监督管理总局令第 17 号，2015）",
+     "now": "《食品经营许可和备案管理办法》（国家市场监督管理总局令第 78 号）",
+     "date": "2023-06-15 公布，2023-12-01 施行",
+     "status": "替代",
+     "note": "仅销售预包装食品改备案；业态“单位食堂”改为“集中用餐单位食堂”；项目改为食品销售、餐饮服务、食品经营管理三类；审批 10 个工作日，延续在届满前 90 至 15 个工作日申请。",
+     "src": "https://www.gov.cn/gongbao/2023/issue_10606/202307/content_6894763.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品经营许可审查通则（试行）》",
+     "now": "《食品经营许可审查通则》（2024 年修订）",
+     "date": "2024-04-30 发布，自发布之日起实施",
+     "status": "修订",
+     "note": "强化学校、托幼机构等集中用餐单位食堂的许可审查。",
+     "src": "https://www.gov.cn/zhengce/202405/content_6949772.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：GB 14881—2013《食品安全国家标准 食品生产通用卫生规范》",
+     "now": "GB 14881—2013（本次未查到替代版本）",
+     "date": "待核实",
+     "status": "修订",
+     "note": "待核实：本次核对未能检索确认 GB 14881 是否已有新版，请以食品安全国家标准数据检索平台为准。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": false
+    }
+   ],
+   "terms": [
+    {
+     "term": "一企一证",
+     "def": "同一个食品生产者从事食品生产活动，只取得一个食品生产许可证。"
+    },
+    {
+     "term": "SC 编号",
+     "def": "SC + 14 位数字：3 位食品类别、2 位省、2 位市、2 位县、4 位顺序码、1 位校验码。"
+    },
+    {
+     "term": "仅销售预包装食品备案",
+     "def": "只卖预包装食品的经营者无需许可，向县级以上市场监管部门备案，取得 YB 编号。"
+    },
+    {
+     "term": "食品经营管理",
+     "def": "2023 年新增的经营项目，包括食品销售连锁管理、餐饮服务连锁管理、餐饮服务管理。"
+    }
+   ],
+   "flow": {
+    "title": "生产许可办理流程（现行）",
+    "steps": [
+     {
+      "label": "取得主体资格",
+      "detail": "先取得营业执照"
+     },
+     {
+      "label": "提交申请",
+      "detail": "向县级以上市场监管部门提交材料"
+     },
+     {
+      "label": "受理",
+      "detail": "材料不全 5 个工作日内一次告知"
+     },
+     {
+      "label": "现场核查",
+      "detail": "不少于 2 人，5 个工作日内完成"
+     },
+     {
+      "label": "许可决定",
+      "detail": "受理后 10 个工作日内，可延长 5 个工作日"
+     },
+     {
+      "label": "发证",
+      "detail": "决定后 5 个工作日内，有效期 5 年"
+     }
+    ]
+   },
+   "demos": [
+    "sort-license"
+   ],
+   "check": {
+    "q": "一家社区便利店只销售预包装食品（包括婴幼儿配方乳粉），按现行规定它应当如何办理手续？",
+    "options": [
+     "取得食品经营许可，项目为特殊食品销售",
+     "向县级以上市场监管部门备案",
+     "无需任何手续",
+     "取得食品生产许可"
+    ],
+    "answer": 1,
+    "why": "《食品经营许可和备案管理办法》规定仅销售预包装食品（含特殊食品）不需要许可，但应当备案。"
+   }
+  }
+ ],
+ "demos": {
+  "case-recall": {
+   "type": "case",
+   "title": "你是食品厂的质量负责人",
+   "intro": "练习情景（已简化）：你所在的工厂生产熟肉制品。周一上午，一所学校反映午餐后多名学生腹泻，食堂用的是你厂上周五生产的一批卤牛肉。该批次已发往三所学校和两家超市，还有一部分在网店销售。",
+   "nodes": {
+    "start": {
+     "text": "接到学校电话后，你第一步怎么做？",
+     "choices": [
+      {
+       "label": "先等疾控的检验结果出来，确认是我们的问题再说",
+       "to": "wait"
+      },
+      {
+       "label": "立即停止该批次生产销售，排查风险，准备召回",
+       "to": "stop"
+      }
+     ]
+    },
+    "wait": {
+     "text": "等待会让风险扩大。法律要求的是“有证据证明可能危害人体健康”就要停止生产经营并召回，不需要等到最终定论；隐瞒、拖延还可能承担更重的责任。",
+     "end": "bad",
+     "retry": "start"
+    },
+    "stop": {
+     "text": "研判后，你认为这批卤牛肉可能导致急性肠胃炎类的中毒。应当定为几级召回？",
+     "choices": [
+      {
+       "label": "一级召回",
+       "to": "level1"
+      },
+      {
+       "label": "三级召回，因为还没确定原因",
+       "to": "level3"
+      }
+     ]
+    },
+    "level3": {
+     "text": "三级召回适用于“其他不符合食品安全标准”的情形。可能导致急性中毒的，属于一级召回，要在 24 小时内完成召回启动。",
+     "end": "bad",
+     "retry": "stop"
+    },
+    "level1": {
+     "text": "定为一级召回。召回启动要在多长时间内完成？",
+     "choices": [
+      {
+       "label": "发现风险后 24 小时内",
+       "to": "t24"
+      },
+      {
+       "label": "72 小时内，留足时间核实",
+       "to": "t72"
+      }
+     ]
+    },
+    "t72": {
+     "text": "72 小时是旧办法里三级召回的时限。现行办法下一级召回要在发现风险后 24 小时内完成启动。",
+     "end": "bad",
+     "retry": "level1"
+    },
+    "t24": {
+     "text": "召回启动包括哪些工作？网店那部分怎么处理？",
+     "choices": [
+      {
+       "label": "制定召回计划并报告监管部门，通知下游，发布公告；通知网络平台停止销售",
+       "to": "plan"
+      },
+      {
+       "label": "只通知三所学校和两家超市，网店悄悄下架就行",
+       "to": "partial"
+      }
+     ]
+    },
+    "partial": {
+     "text": "召回启动要制定召回计划并报告监管部门、发出召回通知、向社会发布公告。产品已卖到消费者手中，必须公告；网络平台也有义务停止销售、督促刊载召回公告。",
+     "end": "bad",
+     "retry": "t24"
+    },
+    "plan": {
+     "text": "召回来的卤牛肉怎么处理？",
+     "choices": [
+      {
+       "label": "改个包装、换个生产日期，降价处理",
+       "to": "relabel"
+      },
+      {
+       "label": "提前报告县级部门，无害化处理或销毁，详细记录并留存影像",
+       "to": "good"
+      }
+     ]
+    },
+    "relabel": {
+     "text": "涂改生产日期是严重违法行为。可能导致急性中毒的召回食品必须无害化处理或销毁，防止再次流入市场。",
+     "end": "bad",
+     "retry": "plan"
+    },
+    "good": {
+     "text": "做得对。还要记住：一级召回过程中每日报告，自报送召回计划起 10 日内完成召回，结束后 5 日内向县级部门报告；记录至少保存到保质期满后 6 个月，且不少于 2 年。",
+     "end": "good"
+    }
+   }
+  },
+  "sort-recall-level": {
+   "type": "sort",
+   "title": "召回分级台",
+   "hint": "按 2026 年施行的《食品召回管理办法》，把每种情形放进对应的召回级别。",
+   "neutral": false,
+   "bins": [
+    "一级召回（24 小时启动）",
+    "二级召回（36 小时启动）",
+    "三级召回（48 小时启动）"
+   ],
+   "items": [
+    {
+     "text": "凉拌菜检出可致急性食物中毒的致病菌",
+     "bin": 0,
+     "why": "可能导致急性中毒，属于一级。"
+    },
+    {
+     "text": "饮料中检出非食用物质，可能致严重健康损害",
+     "bin": 0,
+     "why": "可能导致严重健康损害，属于一级。"
+    },
+    {
+     "text": "大米镉含量超标，长期食用可能慢性中毒",
+     "bin": 1,
+     "why": "可能导致慢性中毒，属于二级。"
+    },
+    {
+     "text": "饼干某项污染物轻度超标，可能一般健康损害",
+     "bin": 1,
+     "why": "可能导致一般健康损害，属于二级。"
+    },
+    {
+     "text": "食品添加剂超范围使用但不致健康损害",
+     "bin": 2,
+     "why": "属于其他不符合食品安全标准的情形，三级。"
+    },
+    {
+     "text": "营养标签数值不符合标准要求",
+     "bin": 2,
+     "why": "标签不符合食品安全标准，可经补救后继续销售，属于三级情形。"
+    }
+   ]
+  },
+  "sort-license": {
+   "type": "sort",
+   "title": "许可还是备案",
+   "hint": "按现行《食品生产许可管理办法》和《食品经营许可和备案管理办法》，判断每个主体需要办理什么。",
+   "neutral": true,
+   "bins": [
+    "食品生产许可",
+    "食品经营许可",
+    "仅销售预包装食品备案",
+    "不需要许可或备案"
+   ],
+   "items": [
+    {
+     "text": "新建一家生产饼干和糕点的工厂",
+     "bin": 0,
+     "why": "从事食品生产，应取得食品生产许可，一企一证。"
+    },
+    {
+     "text": "生产复配食品添加剂的企业",
+     "bin": 0,
+     "why": "食品添加剂生产许可也按生产许可办法颁发食品生产许可证并标注食品添加剂。"
+    },
+    {
+     "text": "现做现卖的奶茶店",
+     "bin": 1,
+     "why": "自制饮品制售属于餐饮服务，需要经营许可。"
+    },
+    {
+     "text": "学校食堂",
+     "bin": 1,
+     "why": "集中用餐单位食堂应当依法取得食品经营许可。"
+    },
+    {
+     "text": "称重销售散装坚果的零售店",
+     "bin": 1,
+     "why": "散装食品销售需要经营许可。"
+    },
+    {
+     "text": "只卖瓶装饮料和袋装零食的便利店",
+     "bin": 2,
+     "why": "仅销售预包装食品，办理备案即可。"
+    },
+    {
+     "text": "只卖预包装保健食品的门店",
+     "bin": 2,
+     "why": "仅销售预包装食品含特殊食品，同样适用备案。"
+    },
+    {
+     "text": "农贸市场里卖新鲜蔬菜的摊主",
+     "bin": 3,
+     "why": "销售食用农产品不需要食品经营许可。"
+    },
+    {
+     "text": "饼干厂在自己厂区门市卖自产饼干",
+     "bin": 3,
+     "why": "已取得生产许可的生产者在生产场所销售自产食品，不需要经营许可，也不需另行备案。"
+    }
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "q": "根据食品安全法，下列关于食品安全事故的说法正确的是：",
+   "options": [
+    "只有造成人员死亡才算食品安全事故",
+    "源于食品、对健康有危害或可能有危害的事故都属于食品安全事故",
+    "只包括食物中毒",
+    "只包括食品污染"
+   ],
+   "answer": 1,
+   "why": "食品安全事故指食源性疾病、食品污染等源于食品，对人体健康有危害或者可能有危害的事故。"
+  },
+  {
+   "q": "特别重大食品安全事故的应急响应级别是：",
+   "options": [
+    "Ⅳ级",
+    "Ⅲ级",
+    "Ⅱ级",
+    "Ⅰ级"
+   ],
+   "answer": 3,
+   "why": "特别重大、重大、较大、一般事故分别对应Ⅰ、Ⅱ、Ⅲ、Ⅳ级响应。"
+  },
+  {
+   "q": "截至 2026 年 12 月，国家层面现行的食品安全事故应急预案是：",
+   "options": [
+    "2011 年版《国家食品安全事故应急预案》",
+    "2006 年《国家重大食品安全事故应急预案》",
+    "2025 年征求意见稿",
+    "各省预案即为国家预案"
+   ],
+   "answer": 0,
+   "why": "2011 年版仍现行；2025 年 12 月市场监管总局发布的是修订征求意见稿，尚待正式印发。"
+  },
+  {
+   "q": "现行《食品召回管理办法》的施行日期是：",
+   "options": [
+    "2015 年 9 月 1 日",
+    "2020 年 10 月 23 日",
+    "2026 年 12 月 1 日",
+    "2026 年 1 月 27 日"
+   ],
+   "answer": 2,
+   "why": "市场监管总局令第 122 号 2026 年 1 月 27 日公布，2026 年 12 月 1 日起施行。"
+  },
+  {
+   "q": "按现行召回办法，可能导致慢性中毒的食品应启动：",
+   "options": [
+    "一级召回",
+    "二级召回",
+    "三级召回",
+    "无需召回"
+   ],
+   "answer": 1,
+   "why": "可能导致慢性中毒、一般健康损害的，启动二级召回。"
+  },
+  {
+   "q": "现行召回办法规定，召回记录保存期限是：",
+   "options": [
+    "不少于 1 年",
+    "不少于 2 年",
+    "不少于保质期满后 6 个月，且不少于 2 年",
+    "保存至召回结束"
+   ],
+   "answer": 2,
+   "why": "新办法第二十三条：不得少于食品保质期到期日后 6 个月，且不得少于 2 年。"
+  },
+  {
+   "q": "下列食品的生产许可由省级市场监管部门负责的是：",
+   "options": [
+    "饼干",
+    "婴幼儿辅助食品",
+    "饮料",
+    "糕点"
+   ],
+   "answer": 1,
+   "why": "保健食品、特医食品、婴幼儿配方食品、婴幼儿辅助食品、食盐的生产许可由省级部门负责。"
+  },
+  {
+   "q": "按现行《食品生产许可管理办法》，监管部门应自受理之日起多少个工作日内作出许可决定？",
+   "options": [
+    "5 个",
+    "10 个",
+    "20 个",
+    "30 个"
+   ],
+   "answer": 1,
+   "why": "现行第二十二条为 10 个工作日，可延长 5 个工作日；教材的 20 个工作日是 2015 年版规定。"
+  },
+  {
+   "q": "食品生产许可证编号中，SC 后第一组 3 位数字表示：",
+   "options": [
+    "省份代码",
+    "顺序码",
+    "食品类别编码",
+    "校验码"
+   ],
+   "answer": 2,
+   "why": "SC 后依次为 3 位食品类别编码、2 位省、2 位市、2 位县、4 位顺序码、1 位校验码。"
+  },
+  {
+   "q": "下列哪一项是 2023 年《食品经营许可和备案管理办法》新增的经营项目大类？",
+   "options": [
+    "食品销售",
+    "餐饮服务",
+    "食品经营管理",
+    "特殊食品销售"
+   ],
+   "answer": 2,
+   "why": "现行经营项目分为食品销售、餐饮服务、食品经营管理三类，后者为新增。"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "简述国家食品安全事故应急预案的主要内容。",
+   "kind": "简答",
+   "answer": [
+    "适用范围与分级：食品安全事故分为特别重大、重大、较大、一般四级，对应Ⅰ—Ⅳ级应急响应。",
+    "处置原则：以人为本、减少危害；统一领导、分级负责；科学评估、依法处置；居安思危、预防为主。",
+    "组织机构：国家特别重大食品安全事故应急处置指挥部及其办公室、地方各级应急处置指挥机构、应急处置专业技术机构；成员单位按现行机构名称为卫生健康、市场监管、农业农村、公安等部门。",
+    "应急保障：信息、医疗、人员及技术、物资与经费保障，以及社会动员和宣传培训。",
+    "监测预警、报告与评估：风险监测与警示，事故单位和医疗机构及时报告，不得隐瞒、谎报、缓报；评估核定事故级别。",
+    "应急响应与后期处置：分级响应、救治、流行病学调查、检验、封存、召回等处置措施，满足条件后终止响应，做好善后、奖惩和总结。",
+    "现行情况：国家层面仍执行 2011 年版预案，市场监管总局已于 2025 年 12 月发布修订征求意见稿；上位的突发事件应对法 2024 年修订，总体应急预案 2025 年重新印发。"
+   ]
+  },
+  {
+   "q": "什么情况下需要对食品进行召回，简述食品召回制度的主要内容。",
+   "kind": "简答",
+   "answer": [
+    "召回情形：食品不符合食品安全标准，或者有证据证明可能危害人体健康（食品安全法第六十三条）。",
+    "召回主体：生产者主动召回；因经营者原因造成的由经营者召回；委托生产的由委托方召回；不主动召回的，设区的市级以上市场监管部门责令召回。",
+    "召回分级（市场监管总局令第 122 号，2026-12-01 施行）：一级（可能急性、亚急性中毒或严重损害）24 小时内、二级（慢性中毒、一般损害）36 小时内、三级（其他不符合食品安全标准）48 小时内完成召回启动。",
+    "召回程序：确定等级、制定并报告召回计划、发出召回通知、发布召回公告；自报送计划起 10/20/30 日内完成。",
+    "召回处理：无害化处理或销毁；标签问题经补救能保证安全的可继续销售并明示；如实记录并保存不少于保质期满后 6 个月且不少于 2 年；结束后 5 日内报告。",
+    "监督与责任：提级监管、信息公示、信用档案；拒不召回依食品安全法第一百二十四条处罚，主动召回可从轻、减轻或不予处罚。"
+   ]
+  },
+  {
+   "q": "简述实施食品召回制度的目的和意义，为了做好食品召回工作，你有什么建议？",
+   "kind": "论述",
+   "answer": [
+    "目的：使不安全食品尽快退出市场，防止事故发生或扩大，保护公众健康和生命安全。",
+    "意义：落实生产经营者主体责任；是食品安全风险控制体系的重要一环；通过召回识别和管控风险、防止问题再发；维护消费者信心和社会稳定。",
+    "建议一：完善追溯体系，运用条码、二维码、电子标签等信息化手段，做到可追溯、可召回。",
+    "建议二：企业建立并演练召回管理制度，明确召回负责人和流程，按 24/36/48 小时要求快速启动。",
+    "建议三：发挥食品安全标准、风险评估和专家研判的支撑作用，科学定级。",
+    "建议四：推广食品召回相关责任保险；落实电商平台、集中交易市场等相关方配合义务；加强信用惩戒，对主动召回依法从轻。"
+   ]
+  },
+  {
+   "q": "为什么实施食品生产许可制度？简述我国食品生产许可管理办法主要内容。",
+   "kind": "简答",
+   "answer": [
+    "原因：通过事前审查把关，把不具备保障食品安全条件的生产者挡在门外，督促企业完善设备设施和管理制度，是重要的预防性措施。",
+    "现行依据：市场监管总局令第 24 号《食品生产许可管理办法》，2020 年 3 月 1 日施行。",
+    "基本原则：一企一证；按风险程度结合原料、工艺分类许可；保健食品、特医食品、婴幼儿配方食品、婴幼儿辅助食品、食盐由省级部门许可。",
+    "申请条件与材料：合法主体资格；相适应的场所、设备设施；专业技术和管理人员及制度；合理布局和工艺流程；提交申请书、布局图、工艺流程图、设备清单等。",
+    "审查与决定：材料审查和现场核查（不少于 2 人、5 个工作日内完成），受理后 10 个工作日内决定（可延 5 个工作日），5 个工作日内发证，有效期 5 年；审查依据《食品生产许可审查通则（2022版）》和细则。",
+    "证书管理：SC + 14 位数字编号；变更在 10 个工作日内申请，迁址重新申请，延续在届满 30 个工作日前申请，注销在 20 个工作日内申请。",
+    "法律责任：无证生产依食品安全法第一百二十二条处罚；超出许可类别生产视为无证。"
+   ]
+  },
+  {
+   "q": "我国食品经营主体业态有哪些？经营项目分为哪几类？简述申请食品经营许可证应达到的条件。",
+   "kind": "简答",
+   "answer": [
+    "现行依据：市场监管总局令第 78 号《食品经营许可和备案管理办法》，2023 年 12 月 1 日施行；仅销售预包装食品改为备案。",
+    "主体业态：食品销售经营者、餐饮服务经营者、集中用餐单位食堂；批发、中央厨房、集体用餐配送、自动设备经营、学校和托幼机构食堂需括号标注。",
+    "经营项目：食品销售（散装食品销售；散装食品和预包装食品销售）、餐饮服务（热食、冷食、生食、半成品、自制饮品制售等）、食品经营管理（销售连锁管理、餐饮连锁管理、餐饮服务管理）。",
+    "条件一：与经营品种、数量相适应的原料处理、加工、销售、贮存场所，环境整洁，与污染源保持规定距离。",
+    "条件二：相应的设备设施，包括消毒、更衣、盥洗、采光、照明、通风、防腐、防尘、防蝇、防鼠、防虫、洗涤及废水、垃圾处理设施。",
+    "条件三：食品安全总监、食品安全员等管理人员和保证食品安全的规章制度。",
+    "条件四：合理的设备布局和工艺流程，防止交叉污染；以及法律法规规定的其他条件。"
+   ]
+  }
+ ],
+ "authored": true
+}

@@ -1,0 +1,2090 @@
+{
+ "id": "L11",
+ "chapter": "第十一章",
+ "title": "进出口食品的检验与管理",
+ "track": "supervision",
+ "summary": "海关怎样管进出口食品：合格评定、企业注册备案、出口监管、法规体系与申报检验",
+ "tags": [
+  "进出口食品安全管理办法",
+  "合格评定",
+  "境外生产企业注册",
+  "进出口商备案",
+  "出口食品备案",
+  "海关申报",
+  "SPS/TBT"
+ ],
+ "objectives": [
+  "说出我国进出口食品安全管理的原则、主管部门和基本制度",
+  "列举进口食品合格评定活动和出口食品监督管理措施",
+  "说明境外生产企业注册、进出口商备案的现行规定及 2025—2026 年的修订",
+  "了解进出口食品检验管理的法律法规体系和 WTO SPS/TBT 规则",
+  "掌握进出口食品的申报时限、随附单证和检验依据"
+ ],
+ "scenes": [
+  {
+   "name": "Hook",
+   "beats": [
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "日本水产品输华的变化",
+      "items": [
+       {
+        "year": "2023",
+        "text": "8月24日 全面暂停进口日本水产品"
+       },
+       {
+        "year": "2025",
+        "text": "6月29日 有条件恢复，10个都县除外"
+       },
+       {
+        "year": "条件",
+        "text": "重新注册，随附卫生、放射性和产区证明"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "2023 年 8 月 24 日，日本开始将福岛核污染水排海。同一天，海关总署宣布全面暂停进口原产地为日本的水产品。",
+       "en": "On August 24, 2023, Japan began discharging Fukushima nuclear-contaminated water into the sea. The same day, the General Administration of Customs suspended all imports of aquatic products originating in Japan."
+      },
+      {
+       "zh": "将近两年后，2025 年 6 月 29 日，海关总署发布公告，有条件恢复日本部分地区水产品进口，但福岛、宫城、东京等十个都县仍然除外。",
+       "en": "Almost two years later, on June 29, 2025, Customs announced a conditional resumption of imports from parts of Japan, still excluding ten prefectures including Fukushima, Miyagi and Tokyo."
+      },
+      {
+       "zh": "恢复的条件很具体：日本企业要重新申请在华注册，每批货要随附日本官方的卫生证书、放射性物质检测合格证明和产区证明。",
+       "en": "The conditions were specific: Japanese firms had to reapply for registration in China, and each consignment needed official Japanese health certificates, radioactivity test certificates and certificates of production area."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "ask",
+      "title": "先想一想",
+      "q": "一个国家的食品能不能卖到中国，由谁说了算？靠哪些制度一层层把关？"
+     },
+     "say": [
+      {
+       "zh": "一个国家的食品能不能卖到中国，由谁说了算？又靠哪些制度一层层把关？",
+       "en": "Who decides whether a country's food may be sold in China, and what layers of control are in place?",
+       "ask": true
+      },
+      {
+       "zh": "注册、证书、检测，这些要求分别来自哪些法律法规？",
+       "en": "Registration, certificates, testing: which laws and regulations do these requirements come from?"
+      },
+      {
+       "zh": "这一课，我们就来看进出口食品的检验与管理。",
+       "en": "This lesson looks at the inspection and management of imported and exported food."
+      },
+      {
+       "zh": "学完以后，你再回头看这个案例，会发现它几乎用上了进口监管的每一个环节。",
+       "en": "By the end, looking back at this case, you will see that it touches almost every link in import control."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "beats": [
+    {
+     "slide": {
+      "type": "cover",
+      "title": "进出口食品的检验与管理",
+      "sub": "第十一章 · 合格评定 · 注册备案 · 申报与检验"
+     },
+     "say": [
+      {
+       "zh": "这一课是第十一章，进出口食品的检验与管理。",
+       "en": "This is Chapter 11: Inspection and Management of Imported and Exported Food."
+      },
+      {
+       "zh": "内容分五部分：管理体系，进口食品的监管，出口食品的监管，法律法规体系，以及申报和检验流程。",
+       "en": "It has five parts: the management system, import control, export control, the legal framework, and declaration and inspection procedures."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "学完这一课，你能",
+      "items": [
+       "说出进出口食品安全管理的原则和体系",
+       "列举进口合格评定和出口监管措施",
+       "说明境外企业注册和进出口商备案的新规",
+       "了解法律法规体系与SPS/TBT规则",
+       "掌握申报时限、随附单证与检验依据"
+      ]
+     },
+     "say": [
+      {
+       "zh": "学完以后，你要能说出进口食品合格评定包括哪些活动，出口食品有哪些监督管理措施。",
+       "en": "You should be able to list the conformity assessment activities for imported food and the supervision measures for exported food."
+      },
+      {
+       "zh": "还要了解进出口食品的申报时限、随附单证和检验依据。",
+       "en": "You should also know the declaration deadlines, accompanying documents and inspection bases."
+      },
+      {
+       "zh": "这一章的法规更新很多，2025 年以后，海关总署修订了境外生产企业注册和进出口商备案的规定，我们会逐一标出来。",
+       "en": "Many rules here have been updated; since 2025 Customs has revised the rules on overseas manufacturer registration and importer and exporter filing, and we will flag each change."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "System",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "进出口食品安全的原则",
+      "num": "原则",
+      "head": "安全第一 国际共治",
+      "lines": [
+       "安全第一、预防为主、风险管理",
+       "全程控制、国际共治",
+       "海关依法实施监督管理"
+      ]
+     },
+     "say": [
+      {
+       "zh": "根据食品安全法和进出口商品检验法，海关对进出口食品安全实施监督管理。",
+       "en": "Under the Food Safety Law and the Import and Export Commodity Inspection Law, Customs supervises the safety of imported and exported food."
+      },
+      {
+       "zh": "进出口食品安全工作坚持五项原则：安全第一、预防为主、风险管理、全程控制、国际共治。",
+       "en": "Five principles apply: safety first, prevention, risk management, whole-process control, and international co-governance."
+      },
+      {
+       "zh": "这五项原则写在海关总署第 249 号令《进出口食品安全管理办法》第三条，这部规章 2022 年 1 月 1 日起施行。",
+       "en": "They are set out in Article 3 of Customs Order No. 249, the Administrative Measures on Import and Export Food Safety, in force since January 1, 2022."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "进口与出口的标准要求",
+      "cards": [
+       {
+        "head": "进口食品",
+        "text": "应当符合我国食品安全国家标准"
+       },
+       {
+        "head": "尚无国标",
+        "text": "提交所执行标准，卫健委审查后暂予适用"
+       },
+       {
+        "head": "新原料新品种",
+        "text": "须取得国务院卫生行政部门许可"
+       },
+       {
+        "head": "出口食品",
+        "text": "符合进口国标准或合同；都无要求则符合我国国标"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "进口的食品、食品添加剂、食品相关产品，应当符合我国食品安全国家标准。",
+       "en": "Imported food, food additives and food-related products must meet China's national food safety standards."
+      },
+      {
+       "zh": "进口尚无食品安全国家标准的食品，由境外出口商、境外生产企业或其委托的进口商，向国务院卫生行政部门提交所执行的标准，审查后决定暂予适用。",
+       "en": "For food without a national standard, the overseas exporter, manufacturer or authorized importer submits the standard applied to the health authority of the State Council, which may approve it for provisional use."
+      },
+      {
+       "zh": "利用新的食品原料生产的食品，或者食品添加剂新品种、食品相关产品新品种，要先取得国务院卫生行政部门的许可。",
+       "en": "Food made from new raw materials, and new varieties of additives or food-related products, first need a licence from the State Council health authority."
+      },
+      {
+       "zh": "出口则反过来：出口食品要符合进口国家或地区的标准或者合同要求；都没有要求的，符合我国食品安全国家标准。",
+       "en": "Exports work the other way: they must meet the importing country's standards or the contract; where neither sets requirements, they must meet Chinese national standards."
+      },
+      {
+       "zh": "此外还有几项基础制度：境外生产企业注册、出口食品原料种植养殖场备案、年度风险监测计划和突发事件应急预案。",
+       "en": "Other basic systems include overseas manufacturer registration, filing of export raw material farms, annual risk monitoring plans and emergency response plans."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agencies",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "检验检疫职能划入海关",
+      "old": "国家质检总局、出入境检验检疫机构",
+      "now": "海关总署及各级海关",
+      "date": "2018年国务院机构改革",
+      "stamp": "更名",
+      "note": "出入境检验检疫职责和队伍划入海关总署；报检并入海关申报"
+     },
+     "say": [
+      {
+       "zh": "先理清机构。教材里还有国家质检总局、出入境检验检疫机构的说法，这是 2018 年以前的体制。",
+       "en": "First, the agencies. The textbook still mentions AQSIQ and entry-exit inspection and quarantine bureaus, the pre-2018 setup."
+      },
+      {
+       "zh": "2018 年国务院机构改革，把原质检总局的出入境检验检疫管理职责和队伍划入海关总署，原来的报检也并入了向海关的统一申报。",
+       "en": "The 2018 State Council reform moved AQSIQ's entry-exit inspection and quarantine functions and staff into the General Administration of Customs, and inspection applications were merged into a single customs declaration."
+      },
+      {
+       "zh": "所以今天讲进出口食品，主管部门就是海关总署和各级海关，讲稿里一律用现行名称。",
+       "en": "So today the competent authorities for imported and exported food are the General Administration of Customs and local customs, and we use current names throughout."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "谁在管进出口食品",
+      "cards": [
+       {
+        "head": "进出口食品安全局",
+        "text": "海关总署内设，拟订制度，承担企业注册和检验检疫"
+       },
+       {
+        "head": "直属与隶属海关",
+        "text": "直属海关管一定区域，隶属海关办理具体业务"
+       },
+       {
+        "head": "标法中心",
+        "text": "承担WTO TBT、SPS国家通报咨询中心工作"
+       },
+       {
+        "head": "卫健委与市场监管总局",
+        "text": "制定国标、审查新原料；综合协调与特殊食品注册"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "海关总署主管全国进出口食品安全监督管理工作，内设的进出口食品安全局负责拟订制度，承担进口食品企业注册和检验检疫、监督管理工作。",
+       "en": "Customs is in charge nationwide; its Import and Export Food Safety Bureau drafts rules and handles registration of food enterprises, inspection, quarantine and supervision."
+      },
+      {
+       "zh": "各级海关分直属海关和隶属海关；直属海关直接由海关总署领导，管理一定区域的海关业务，隶属海关办理具体业务。",
+       "en": "Local customs are either directly-affiliated customs, led by headquarters and covering a region, or subordinate customs handling day-to-day operations."
+      },
+      {
+       "zh": "海关总署国际检验检疫标准与技术法规研究中心，简称标法中心，承担 WTO 两个协定的中国国家通报咨询中心工作。",
+       "en": "The Customs research center for international inspection and quarantine standards and technical regulations serves as China's national notification and enquiry point under two WTO agreements."
+      },
+      {
+       "zh": "其他部门也参与：国家卫生健康委制定食品安全国家标准，审查新食品原料和新品种；国家市场监督管理总局负责综合协调和特殊食品注册备案。",
+       "en": "Other bodies take part: the National Health Commission sets national food safety standards and reviews new materials and varieties; SAMR coordinates overall and handles registration and filing of special foods."
+      },
+      {
+       "zh": "在打击走私、查处违法方面，海关还要和市场监管、公安、海警等部门协作。",
+       "en": "In fighting smuggling and violations, Customs also works with market regulators, the police and the coast guard."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ImportAssess",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "进口食品合格评定活动",
+      "items": [
+       "境外国家食品安全管理体系评估和审查",
+       "境外生产企业注册",
+       "进出口商备案和合格保证",
+       "进境动植物检疫审批",
+       "随附合格证明检查、单证审核",
+       "现场查验、监督抽检、进口和销售记录检查"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第二部分看进口。海关对进口食品实施合格评定，这是理解进口监管的核心概念。",
+       "en": "Part two is imports. Customs applies conformity assessment to imported food, the core concept of import control."
+      },
+      {
+       "zh": "合格评定活动包括：对境外国家或地区食品安全管理体系的评估和审查，境外生产企业注册，进出口商备案和合格保证，进境动植物检疫审批。",
+       "en": "It includes evaluation and review of the exporting country's food safety system, registration of overseas manufacturers, filing and assurance by importers and exporters, and entry animal and plant quarantine approval."
+      },
+      {
+       "zh": "还包括随附合格证明检查、单证审核、现场查验、监督抽检、进口和销售记录检查，以及这些措施的组合。",
+       "en": "It also includes checking accompanying certificates, document review, on-site inspection, supervisory sampling, checking import and sales records, and combinations of these."
+      },
+      {
+       "zh": "进口食品经海关合格评定合格的，准予进口。",
+       "en": "Imported food that passes conformity assessment is admitted."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "ask",
+      "title": "想一想",
+      "q": "肉类、乳品的境外工厂，为什么要由所在国官方推荐注册？"
+     },
+     "say": [
+      {
+       "zh": "想一想：同样是境外工厂，为什么肉类、乳品这类食品，要由所在国主管当局向海关总署推荐注册，而不是工厂自己申请？",
+       "en": "Think about it: why must overseas plants making meat or dairy be recommended for registration by their country's authority rather than applying on their own?",
+       "ask": true
+      },
+      {
+       "zh": "因为这类食品风险高，只看一家工厂不够，还要看所在国的兽医卫生体系和官方监管是否可靠，这就是基于风险管理的准入制度。",
+       "en": "Because these foods are high risk, looking at one plant is not enough; the reliability of the country's veterinary system and official controls also matters. This is risk-based market access."
+      },
+      {
+       "zh": "生物安全法也规定，国家建立首次进境或者暂停后恢复进境的动植物、动植物产品、高风险生物因子国家准入制度。",
+       "en": "The Biosecurity Law likewise establishes national access for animals, plants, their products and high-risk biological factors entering for the first time or resuming after suspension."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ImportSystems",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "进口食品监管的五项制度",
+      "items": [
+       "风险管理：企业注册全覆盖、准入与检疫审批",
+       "检验监管：口岸查验，存放于指定场所",
+       "质量监控：重点监控、风险预警",
+       "后续监管：进口和销售记录、召回、约谈",
+       "打击非法进口：国门守护行动，打击走私"
+      ]
+     },
+     "say": [
+      {
+       "zh": "教材把进口食品监管概括为五方面制度。第一是科学的风险管理：境外生产企业注册全覆盖，高风险食品实行准入。",
+       "en": "The textbook sums up import control in five systems. First, science-based risk management: registration of all overseas manufacturers and market access for high-risk foods."
+      },
+      {
+       "zh": "需要检疫审批的，进口商要在签订贸易合同或者协议前取得进境动植物检疫许可。",
+       "en": "Where quarantine approval is needed, the importer must obtain the entry permit before signing the trade contract."
+      },
+      {
+       "zh": "第二是严格的检验监管：进口食品运达口岸后，存放在海关指定或认可的场所，未经允许不得移动，海关根据需要实施现场查验。",
+       "en": "Second, strict inspection: on arrival, imported food is stored at places designated or approved by Customs, may not be moved without permission, and is inspected on site as needed."
+      },
+      {
+       "zh": "第三是质量安全监控：对问题多的食品发布风险预警，提高抽样比例、增加检测项目，必要时暂停进口。",
+       "en": "Third, quality monitoring: risk alerts for problem foods, higher sampling rates, more test items and, if necessary, suspension of imports."
+      },
+      {
+       "zh": "第四是进口后的后续监管：进口商建立进口和销售记录，问题产品及时召回，还有不良记录和约谈制度。",
+       "en": "Fourth, post-import control: importers keep import and sales records, recall problem products promptly, and are subject to bad-record and interview systems."
+      },
+      {
+       "zh": "第五是严厉打击非法进口：海关与市场监管、公安、海警协作，持续开展国门守护行动，打击食品走私。",
+       "en": "Fifth, a crackdown on illegal imports: Customs works with market regulators, police and coast guard in the Guarding the Gate campaign against food smuggling."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ImporterDuty",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "食品进口商的主体责任",
+      "items": [
+       "向住所地海关备案，变更60日内办理",
+       "审核境外出口商、境外生产企业",
+       "建立进口和销售记录",
+       "记录保存至保质期满后至少6个月",
+       "无明确保质期的，销售后2年以上"
+      ]
+     },
+     "say": [
+      {
+       "zh": "进口食品安全的第一责任人是食品进口商。第 249 号令给进口商规定了一系列义务。",
+       "en": "The food importer bears primary responsibility for imported food safety. Order No. 249 sets out a series of obligations."
+      },
+      {
+       "zh": "进口商向住所地海关备案，境外出口商或代理商向海关总署备案；备案内容变更的，要在六十日内办理变更。",
+       "en": "Importers file with the customs where they are domiciled, and overseas exporters or agents with headquarters; changes must be filed within sixty days."
+      },
+      {
+       "zh": "进口商要建立境外出口商、境外生产企业审核制度，重点审核对方的风险控制措施，以及能否保证食品符合我国法律法规和国家标准。",
+       "en": "Importers must audit overseas exporters and manufacturers, focusing on their risk controls and their ability to ensure compliance with Chinese law and national standards."
+      },
+      {
+       "zh": "进口商还要建立进口和销售记录，如实记录品名、规格、数量、生产日期、批号、保质期、境外出口商和购货者等信息。",
+       "en": "Importers must also keep import and sales records showing name, specification, quantity, production date, lot, shelf life, overseas exporter and buyers."
+      },
+      {
+       "zh": "记录和凭证保存期限不得少于食品保质期满后六个月；没有明确保质期的，保存到销售后二年以上。",
+       "en": "Records and vouchers must be kept for at least six months after the shelf life expires, or for more than two years after sale where there is no clear shelf life."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "包装与标签",
+      "num": "标签",
+      "head": "中文标签 符合国标",
+      "lines": [
+       "标签标识符合我国法律和国家标准",
+       "鲜冻肉类标注生产企业注册编号",
+       "外包装标明目的地为中华人民共和国"
+      ]
+     },
+     "say": [
+      {
+       "zh": "进口食品的包装和标签标识要符合我国法律法规和食品安全国家标准；依法应当有说明书的，还要有中文说明书。",
+       "en": "Packaging and labels of imported food must comply with Chinese law and national standards, with Chinese instructions where instructions are required."
+      },
+      {
+       "zh": "进口鲜冻肉类，内外包装要有中英文或中文和出口国文字的标识，标明产地国、品名、生产企业注册编号和生产批号。",
+       "en": "Fresh and frozen meat must be labeled in Chinese and English or in Chinese and the exporting country's language, showing country of origin, name, manufacturer registration number and lot."
+      },
+      {
+       "zh": "外包装还要用中文标明规格、产地、生产日期、保质期、储存温度等，必须标注目的地为中华人民共和国，并加施出口国官方检验检疫标识。",
+       "en": "Outer packaging must state in Chinese the specification, origin, production date, shelf life and storage temperature, mark the destination as the People's Republic of China, and bear the exporting country's official inspection mark."
+      },
+      {
+       "zh": "海关还可以根据风险管理需要，规定某些食品只能从指定口岸进口、在指定监管场地检查。",
+       "en": "Customs may also require certain foods to enter only through designated ports and be inspected at designated sites."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ControlLadder",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "进口食品的风险控制措施",
+      "steps": [
+       {
+        "label": "提高抽检",
+        "text": "提高监督抽检比例"
+       },
+       {
+        "label": "逐批报告",
+        "text": "再次不合格，逐批交检验报告"
+       },
+       {
+        "label": "暂停禁止",
+        "text": "重大隐患，暂停或禁止进口"
+       },
+       {
+        "label": "解除",
+        "text": "风险降到可控后评估解除"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "发现问题后，海关的控制措施是一级一级加码的。",
+       "en": "Once problems appear, Customs escalates its controls step by step."
+      },
+      {
+       "zh": "境外发生食品安全事件，或者口岸发现不合格进口食品，海关总署和经授权的直属海关可以先提高监督抽检比例。",
+       "en": "If a food safety incident occurs abroad or nonconforming food is found at the port, headquarters or authorized customs may first raise the sampling rate."
+      },
+      {
+       "zh": "提高抽检比例后再次发现不合格，或者有证据显示存在重大安全隐患的，可以要求进口商逐批提交有资质检验机构出具的检验报告。",
+       "en": "If nonconformity recurs, or there is evidence of a major hazard, the importer may be required to submit a report from a qualified laboratory for every consignment."
+      },
+      {
+       "zh": "出口国发生重大动植物疫情、食品安全体系发生重大变化无法保证输华食品安全，或者境外企业严重违法的，可以暂停或者禁止进口。",
+       "en": "If the exporting country has a major animal or plant epidemic, its food safety system changes so much that safety cannot be assured, or an overseas firm seriously breaks the law, imports may be suspended or banned."
+      },
+      {
+       "zh": "风险降低到可控水平后，经评估可以解除相应措施。措施的强度要和风险的大小相称，这就是风险管理。",
+       "en": "When risk falls to a controllable level, measures may be lifted after assessment. Matching the strength of measures to the size of the risk is what risk management means."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "不合格进口食品怎么办",
+      "cards": [
+       {
+        "head": "安全健康环保项目",
+        "text": "书面通知进口商，责令销毁或者退运"
+       },
+       {
+        "head": "其他项目",
+        "text": "经技术处理符合要求的，方准进口"
+       },
+       {
+        "head": "处理不成",
+        "text": "期限内未完成或仍不合格，销毁或者退运"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "单批货物评定不合格的，海关出具不合格证明，处置分两种情况。",
+       "en": "When a consignment fails assessment, Customs issues a certificate of nonconformity, and there are two outcomes."
+      },
+      {
+       "zh": "涉及安全、健康、环境保护项目不合格的，书面通知进口商，责令销毁或者退运。",
+       "en": "If safety, health or environmental items fail, the importer is notified in writing and ordered to destroy or return the goods."
+      },
+      {
+       "zh": "其他项目不合格的，比如某些标签问题，经技术处理符合要求的，才准进口；规定时间内处理不完或者处理后仍不合格的，仍要销毁或者退运。",
+       "en": "If other items fail, such as some labeling problems, the goods may enter only after technical treatment brings them into compliance; otherwise they must still be destroyed or returned."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Registration",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "境外企业注册新规施行",
+      "old": "海关总署令第248号（2022年施行）",
+      "now": "海关总署令第280号《海关进口食品境外生产企业注册管理规定》",
+      "date": "2025-10-14 公布，2026-06-01 施行",
+      "stamp": "已替代",
+      "note": "四章三十三条；增设清单注册；5年有效期届满可自动延续"
+     },
+     "say": [
+      {
+       "zh": "进口食品境外生产企业注册，是这几年变化最大的制度。",
+       "en": "Registration of overseas manufacturers of imported food is the system that has changed most in recent years."
+      },
+      {
+       "zh": "教材写的是 2021 年海关总署令第 248 号，2022 年 1 月 1 日施行，从那时起所有进口食品的境外生产企业都要在华注册。",
+       "en": "The textbook cites Customs Order No. 248 of 2021, in force from January 1, 2022, from which date all overseas manufacturers of imported food had to register in China."
+      },
+      {
+       "zh": "2025 年 10 月 14 日，海关总署公布第 280 号令，替代第 248 号令。",
+       "en": "On October 14, 2025, Customs issued Order No. 280 to replace Order No. 248."
+      },
+      {
+       "zh": "新的注册管理规定自 2026 年 6 月 1 日起施行，第 248 号令同时废止。",
+       "en": "The new registration rules took effect on June 1, 2026, and Order No. 248 was repealed at the same time."
+      },
+      {
+       "zh": "据海关总署介绍，旧规定施行四年多，已有 178 个国家和地区的九万六千多家食品企业在华注册。",
+       "en": "According to Customs, in just over four years under the old rules, more than 96,000 food companies from 178 countries and regions registered in China."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "第280号令的主要变化",
+      "cards": [
+       {
+        "head": "目录推荐",
+        "text": "列入目录的食品，须经所在国主管当局推荐"
+       },
+       {
+        "head": "清单注册",
+        "text": "体系获认可的国家，可按清单批量推荐"
+       },
+       {
+        "head": "自动延续",
+        "text": "有效期5年，期满原则上自动延续5年"
+       },
+       {
+        "head": "标注编号",
+        "text": "标在华注册编号或所在国批准的编号"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "新规定按风险管理对企业分类：列入官方推荐注册目录的食品，境外企业要经所在国主管当局推荐，目录由海关总署另行公布。",
+       "en": "The new rules classify firms by risk: for foods on the official recommendation list, overseas firms need a recommendation from their competent authority, and Customs publishes the list separately."
+      },
+      {
+       "zh": "新增清单注册方式：所在国食品安全管理体系获认可、满足合作条件的，主管当局可以按清单批量推荐企业。",
+       "en": "A new list-based registration lets authorities whose food safety systems are recognized and who meet cooperation conditions recommend firms in batches."
+      },
+      {
+       "zh": "注册有效期五年，期满原则上自动延续五年；但列入不予自动延续清单的食品、正在整改的企业等除外。",
+       "en": "Registration lasts five years and is in principle renewed automatically for five more, except for foods on the no-automatic-renewal list or firms under rectification."
+      },
+      {
+       "zh": "出口到中国的食品，包装上要标注在华注册编号，或者所在国主管当局批准的注册编号。",
+       "en": "Food exported to China must bear either its Chinese registration number or the number approved by the exporting country's authority."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "进出口商备案规定修订",
+      "old": "原质检总局2012年第55号公告附件",
+      "now": "海关总署公告2026年第150号《进口食品进出口商备案管理规定》",
+      "date": "2026-10-23 发布施行",
+      "stamp": "已修订",
+      "note": "境外出口商向海关总署备案，境内进口商向住所地海关备案，备案长期有效"
+     },
+     "say": [
+      {
+       "zh": "和注册配套的进出口商备案也修订了，原规定是 2012 年发布的。",
+       "en": "Filing of importers and exporters, under rules dating from 2012, has been revised too."
+      },
+      {
+       "zh": "2026 年 10 月 23 日，海关总署发布新的《进口食品进出口商备案管理规定》，原规定同时废止。",
+       "en": "On October 23, 2026, Customs issued new filing rules for imported food, repealing the old ones."
+      },
+      {
+       "zh": "境外出口商或代理商向海关总署备案，境内进口商向住所地海关备案，可以和进出口货物收发货人备案一并办理，备案长期有效。",
+       "en": "Overseas exporters or agents file with headquarters and domestic importers with their local customs, which can be done together with consignee and consignor filing; filings remain valid indefinitely."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "JapanCase",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "一个案例串起合格评定",
+      "steps": [
+       {
+        "label": "风险措施",
+        "text": "出现风险，暂停进口"
+       },
+       {
+        "label": "体系评估",
+        "text": "监测无异常，有条件恢复"
+       },
+       {
+        "label": "企业注册",
+        "text": "日本企业重新在华注册"
+       },
+       {
+        "label": "随附证明",
+        "text": "卫生、放射性、产区证明"
+       },
+       {
+        "label": "口岸把关",
+        "text": "查验、抽检，不合格处置"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "回到开头的日本水产品案例，把刚才讲的这些制度串起来看。",
+       "en": "Back to the Japanese seafood case from the start, let us link these systems together."
+      },
+      {
+       "zh": "暂停进口，用的是风险管理措施：输华国家发生可能影响食品安全的问题时，海关可以暂停或禁止相关食品进口。",
+       "en": "Suspension was a risk management measure: when problems affecting food safety arise in an exporting country, Customs may suspend or ban the relevant imports."
+      },
+      {
+       "zh": "恢复进口时，企业要重新在华注册，这是境外生产企业注册制度；进口申报要随附官方证书，这是随附合格证明检查。",
+       "en": "On resumption, firms had to re-register in China, which is manufacturer registration, and declarations had to carry official certificates, which is the check of accompanying certificates."
+      },
+      {
+       "zh": "口岸还要实施查验和监督抽检，进口后发现问题还要召回。一个案例，几乎用上了合格评定的全部环节。",
+       "en": "Inspection and sampling at the port follow, and recalls if problems appear later. One case uses almost every element of conformity assessment."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "ask",
+      "title": "你是进口商",
+      "q": "想进口恢复范围内的日本扇贝，签合同前要先确认哪些事？"
+     },
+     "say": [
+      {
+       "zh": "如果你是一家进口商，想进口恢复范围内的日本扇贝，签订合同之前，你应该先确认哪些事？",
+       "en": "If you were an importer wanting to import Japanese scallops within the resumed scope, what would you confirm before signing a contract?",
+       "ask": true
+      },
+      {
+       "zh": "至少要确认：境外企业已经在华重新注册，自己已经完成进口商备案，产区不在除外的十个都县，并能拿到三份官方证明。",
+       "en": "At least: the overseas firm has re-registered in China, you have completed importer filing, the production area is outside the ten excluded prefectures, and the three official certificates are available."
+      },
+      {
+       "zh": "还要注意，这类贸易受监管和外交形势影响很大，进口前一定要以海关总署的最新公告为准。",
+       "en": "Note too that such trade is strongly affected by regulatory and diplomatic developments, so always follow the latest Customs announcements before importing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ExportModel",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "一个模式",
+      "num": "出口",
+      "head": "公司加基地加标准化",
+      "lines": [
+       "源头严防、过程严管、风险严控",
+       "肉类、水产、蔬菜基本实现",
+       "出口食品质量的重要保障"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第三部分看出口。我国按照源头严防、过程严管、风险严控的原则，建立了以一个模式、十项制度为主要内容的出口食品安全管理体系。",
+       "en": "Part three is exports. Following strict prevention at the source, strict control of the process and strict risk control, China built an export food safety system of one model and ten systems."
+      },
+      {
+       "zh": "一个模式，就是公司加基地加标准化的生产管理模式，主要出口食品，特别是肉类、水产、蔬菜这些高风险食品，基本实现了这一模式。",
+       "en": "The one model is company plus base plus standardization; most exported food, especially high-risk meat, aquatic products and vegetables, now follows it."
+      },
+      {
+       "zh": "企业有自己的原料基地，按标准化方式种植养殖，原料来源清楚，出了问题也能追溯到地块和栏舍。",
+       "en": "Companies have their own raw material bases farmed in a standardized way, so sources are clear and problems can be traced back to plots and pens."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "十项制度",
+      "cards": [
+       {
+        "head": "源头监管三项",
+        "text": "基地备案、疫情疫病监测、农兽药残留监控"
+       },
+       {
+        "head": "工厂监管三项",
+        "text": "企业备案、分类管理、产品风险分级"
+       },
+       {
+        "head": "产品监管三项",
+        "text": "法定检验检疫、追溯与召回、风险预警"
+       },
+       {
+        "head": "诚信建设一项",
+        "text": "企业信用管理，红黑名单"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "十项制度分四组。源头监管三项：种植养殖基地备案、疫情疫病监测、农兽药残留监控。",
+       "en": "The ten systems form four groups. Three at the source: farm filing, epidemic monitoring and control of pesticide and veterinary drug residues."
+      },
+      {
+       "zh": "工厂监管三项：出口食品生产企业备案、企业分类管理、产品风险分级。",
+       "en": "Three at the factory: filing of export food manufacturers, enterprise classification and product risk grading."
+      },
+      {
+       "zh": "产品监管三项：法定检验检疫、质量追溯与不合格品召回、风险预警与快速反应。",
+       "en": "Three for products: statutory inspection and quarantine, traceability and recall, and risk alert and rapid response."
+      },
+      {
+       "zh": "诚信建设一项：对出口企业实施信用管理，诚信好的给予便利，严重违规的列入违规企业名单并公布。",
+       "en": "One for integrity: credit management of exporters, with facilitation for good performers and publication of serious violators on a blacklist."
+      },
+      {
+       "zh": "教材举过一个例子：禽流感高发期间，实施备案管理的出口禽类养殖场，能够做到疫情不传播、不扩散，病例早发现、早处置。",
+       "en": "The textbook gives an example: during avian influenza outbreaks, registered export poultry farms kept the disease from spreading and detected and handled cases early."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ExportMeasures",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "出口食品监督管理措施",
+      "items": [
+       "出口食品原料种植养殖场备案",
+       "出口食品生产企业备案、企业核查",
+       "单证审核、现场查验、监督抽检",
+       "口岸抽查、境外通报核查"
+      ]
+     },
+     "say": [
+      {
+       "zh": "按照第 249 号令，出口食品的监督管理措施，首先是原料种植养殖场备案和生产企业备案。",
+       "en": "Under Order No. 249, export food controls start with filing of raw material farms and of manufacturers."
+      },
+      {
+       "zh": "还有企业核查、单证审核、现场查验、监督抽检、口岸抽查、境外通报核查，以及它们的组合。",
+       "en": "They also include enterprise verification, document review, on-site inspection, sampling, port spot checks, verification of foreign notifications, and combinations of these."
+      },
+      {
+       "zh": "原料种植养殖场向所在地海关备案，名单由海关总署统一公布；出口食品生产企业向住所地海关备案，教材旧称卫生注册登记。",
+       "en": "Farms file with local customs and headquarters publishes the list; manufacturers file with customs where they are located, which the textbook calls by its old name, sanitary registration."
+      },
+      {
+       "zh": "出口前，企业向产地或组货地海关提出出口申报前监管申请，海关实施现场检查和监督抽检，符合要求的出具证书，准予出口。",
+       "en": "Before export, firms apply to the customs at the place of production or consolidation for pre-declaration supervision; Customs inspects and samples, and issues certificates if requirements are met."
+      },
+      {
+       "zh": "运输包装上要标注生产企业备案号、产品品名、生产批号和生产日期；货到离境口岸，口岸海关还要查验，不合格的不准出口。",
+       "en": "Shipping packages must show the manufacturer's filing number, product name, lot and production date; the exit port may inspect again, and nonconforming goods may not leave."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "出口监管规章已整合",
+      "old": "出口食品生产企业备案管理规定、进出境肉类和水产品检验检疫管理办法等",
+      "now": "并入海关总署令第249号《进出口食品安全管理办法》",
+      "date": "2022-01-01 起",
+      "stamp": "已废止",
+      "note": "原进出口食品安全、肉类、水产品、乳品、出口蜂蜜、出口企业备案6部规章同时废止"
+     },
+     "say": [
+      {
+       "zh": "教材列举的进出境肉类、水产品检验检疫管理办法，以及出口食品生产企业备案管理规定，现在都已经废止。",
+       "en": "The textbook's measures on meat and aquatic product inspection and the rules on filing of export food manufacturers have all been repealed."
+      },
+      {
+       "zh": "2022 年 1 月 1 日第 249 号令施行，原进出口食品安全管理办法等六部规章同时废止。",
+       "en": "When Order No. 249 took effect on January 1, 2022, six earlier rules, including the old import and export food safety measures, were repealed."
+      },
+      {
+       "zh": "肉类、水产品、乳品、出口蜂蜜和出口企业备案的规定，都整合进了新办法。",
+       "en": "The rules on meat, aquatic products, dairy, export honey and exporter filing were all merged into the new measures."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ExportNotify",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "境外通报核查",
+      "steps": [
+       {
+        "label": "被通报",
+        "text": "国际组织或境外官方通报"
+       },
+       {
+        "label": "核查",
+        "text": "海关总署组织核查"
+       },
+       {
+        "label": "加严",
+        "text": "调整抽检比例、逐批检验报告"
+       },
+       {
+        "label": "撤回推荐",
+        "text": "必要时撤回对外注册推荐"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "出口食品如果在境外出了问题，会怎样处理？这就是境外通报核查。",
+       "en": "What happens if exported food runs into problems abroad? That is verification of foreign notifications."
+      },
+      {
+       "zh": "出口食品因安全问题被国际组织、境外政府机构通报的，海关总署要组织核查。",
+       "en": "When exported food is notified for safety problems by international organizations or foreign governments, Customs headquarters organizes verification."
+      },
+      {
+       "zh": "根据需要，可以调整监督抽检比例，要求出口商逐批提交有资质检验机构的检验报告，甚至撤回向境外官方主管机构的注册推荐。",
+       "en": "As needed, it may adjust sampling rates, require reports from qualified laboratories for every consignment, or even withdraw its registration recommendation to the foreign authority."
+      },
+      {
+       "zh": "出口食品存在安全问题、可能危害人体健康的，生产经营者要立即采取措施，并向所在地海关报告。",
+       "en": "Where exported food has safety problems that may harm health, operators must act immediately and report to local customs."
+      },
+      {
+       "zh": "另外，进口国要求企业注册、需要海关总署推荐的，出口企业向住所地海关申请，初核后由海关总署对外推荐。",
+       "en": "Also, where an importing country requires registration with a recommendation from Customs, the exporter applies to local customs, which pre-checks before headquarters recommends it abroad."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "ask",
+      "title": "练习情景",
+      "q": "出口冻菠菜被进口国通报农残超标，企业和海关各该做什么？"
+     },
+     "say": [
+      {
+       "zh": "来看一个练习情景：一家企业出口的冻菠菜被进口国官方通报农药残留超标。企业和海关各该做什么？",
+       "en": "A practice scenario: a company's exported frozen spinach is officially notified by the importing country for excessive pesticide residues. What should the company and Customs each do?",
+       "ask": true
+      },
+      {
+       "zh": "企业要立即查明原因，追溯原料来自哪个备案基地、用了什么药，控制同批产品并报告海关。",
+       "en": "The company must find the cause at once, trace which registered farm the raw material came from and which pesticide was used, control the same lot and report to Customs."
+      },
+      {
+       "zh": "海关要组织核查，对这家企业提高抽检比例或要求逐批检验报告；问题严重的，可以撤回对外注册推荐，等于暂时失去这个市场。",
+       "en": "Customs verifies, raises sampling or requires per-lot reports; in serious cases it may withdraw the registration recommendation, effectively closing that market for a time."
+      },
+      {
+       "zh": "这也说明，原料基地备案和农兽药残留监控对出口企业为什么那么重要。",
+       "en": "This shows why farm filing and residue monitoring matter so much to exporters."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LawSystem",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "法律法规体系三层次",
+      "cards": [
+       {
+        "head": "法律",
+        "text": "食品安全法、海关法、进出口商品检验法、动植物检疫法等"
+       },
+       {
+        "head": "行政法规",
+        "text": "食品安全法实施条例、商检法实施条例等"
+       },
+       {
+        "head": "部门规章",
+        "text": "第249号、第280号令，进出境粮食检验检疫办法等"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "第四部分是法律法规体系，分法律、行政法规、部门规章三个层次。",
+       "en": "Part four is the legal framework, in three tiers: laws, administrative regulations and departmental rules."
+      },
+      {
+       "zh": "法律有食品安全法、海关法、生物安全法、产品质量法、标准化法、计量法、消费者权益保护法。",
+       "en": "Laws include the Food Safety Law, Customs Law, Biosecurity Law, Product Quality Law, Standardization Law, Metrology Law and Consumer Protection Law."
+      },
+      {
+       "zh": "还有农产品质量安全法、刑法、进出口商品检验法、进出境动植物检疫法、国境卫生检疫法和动物防疫法等。",
+       "en": "Also the Agricultural Product Quality Safety Law, Criminal Law, Commodity Inspection Law, Animal and Plant Quarantine Law, Frontier Health and Quarantine Law and Animal Epidemic Prevention Law."
+      },
+      {
+       "zh": "行政法规有食品安全法实施条例、进出口商品检验法实施条例、进出境动植物检疫法实施条例、认证认可条例、兽药和农药管理条例等。",
+       "en": "Administrative regulations include the implementing regulations of the Food Safety Law, the Commodity Inspection Law and the Quarantine Law, the Certification and Accreditation Regulations, and the regulations on veterinary drugs and pesticides."
+      },
+      {
+       "zh": "部门规章包括进出口食品安全管理办法、进口食品境外生产企业注册管理规定、进出境粮食检验检疫监督管理办法等。",
+       "en": "Departmental rules include the Measures on Import and Export Food Safety, the rules on overseas manufacturer registration, and the measures on entry-exit grain inspection and quarantine."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "近年主要法律法规修改",
+      "items": [
+       {
+        "year": "2021",
+        "text": "进出口商品检验法第五次修正"
+       },
+       {
+        "year": "2024",
+        "text": "国境卫生检疫法修订；生物安全法修正"
+       },
+       {
+        "year": "2025",
+        "text": "食品安全法修正，12月1日施行"
+       },
+       {
+        "year": "2026",
+        "text": "商检法实施条例修订，8月15日施行"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "这些法律这几年改动不少。进出口商品检验法 1989 年制定，2021 年 4 月 29 日完成第五次修正，是现行版本。",
+       "en": "These laws have changed a lot. The Commodity Inspection Law of 1989 was amended a fifth time on April 29, 2021, the current version."
+      },
+      {
+       "zh": "商检法实施条例 2022 年修订后，2026 年 8 月再次修订，删去可用作原料的固体废物等内容。",
+       "en": "Its implementing regulations, revised in 2022, were revised again in August 2026, deleting provisions on solid waste usable as raw material."
+      },
+      {
+       "zh": "国境卫生检疫法 2024 年修订，2025 年 1 月 1 日施行，明确由海关在口岸履行卫生检疫职责。",
+       "en": "The Frontier Health and Quarantine Law was revised in 2024, effective January 1, 2025, assigning health quarantine at ports to Customs."
+      },
+      {
+       "zh": "食品安全法 2025 年 9 月 12 日再次修正，12 月 1 日起施行，重点是液态食品散装运输和液态乳注册。",
+       "en": "The Food Safety Law was amended again on September 12, 2025, effective December 1, focusing on bulk transport of liquid food and registration of liquid formula."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "教材所列旧规章多已失效",
+      "old": "食品卫生许可证管理办法、食品添加剂卫生管理办法、流通领域食品安全管理办法等",
+      "now": "已废止，由食品安全法体系下的新规章取代",
+      "date": "按各文件废止决定",
+      "stamp": "已废止",
+      "note": "出口货物原产地规则已由进出口货物原产地条例取代"
+     },
+     "say": [
+      {
+       "zh": "还要提醒：教材规章清单里的食品卫生许可证管理办法、食品添加剂卫生管理办法都已废止。",
+       "en": "Note that the textbook's rules on food hygiene licences and on food additive hygiene have been repealed."
+      },
+      {
+       "zh": "流通领域食品安全管理办法、食品生产加工企业质量安全监督管理实施细则，也已经废止。",
+       "en": "So have the measures on food safety in circulation and the detailed rules on quality supervision of food processors."
+      },
+      {
+       "zh": "行政法规里的出口货物原产地规则，也已被进出口货物原产地条例取代。引用法规之前，一定先核对现行有效性。",
+       "en": "Among regulations, the Rules of Origin for Export Goods have been replaced by the Regulations on the Origin of Import and Export Goods. Always check whether a regulation is in force before citing it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TradeMeasures",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "SPS与TBT",
+      "cards": [
+       {
+        "head": "SPS协定",
+        "text": "卫生与植物卫生措施，保护人和动植物生命健康"
+       },
+       {
+        "head": "TBT协定",
+        "text": "技术法规、标准和合格评定程序"
+       },
+       {
+        "head": "通报义务",
+        "text": "拟采取影响贸易的新措施须向WTO通报"
+       },
+       {
+        "head": "通报咨询中心",
+        "text": "海关总署标法中心承担中国的通报咨询"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "进出口食品绕不开国际贸易规则，世界贸易组织有两个协定和食品关系最密切。",
+       "en": "Food trade cannot avoid international trade rules, and two WTO agreements matter most."
+      },
+      {
+       "zh": "一个是实施卫生与植物卫生措施协定，简称 SPS 协定，管的是为保护人和动植物生命健康采取的措施，比如农残限量、检疫要求。",
+       "en": "One is the Agreement on Sanitary and Phytosanitary Measures, covering measures to protect human, animal and plant life and health, such as residue limits and quarantine requirements."
+      },
+      {
+       "zh": "另一个是技术性贸易壁垒协定，简称 TBT 协定，管的是技术法规、标准和合格评定程序，比如标签要求。",
+       "en": "The other is the Agreement on Technical Barriers to Trade, covering technical regulations, standards and conformity assessment, such as labeling requirements."
+      },
+      {
+       "zh": "成员拟采取可能影响贸易的新措施，要向 WTO 通报，给其他成员留出评议时间；我国的通报咨询工作由海关总署标法中心承担。",
+       "en": "Members must notify the WTO of proposed measures that may affect trade, leaving time for comments; in China the notification and enquiry work is done by the Customs standards center."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "跟踪国外技术性贸易措施",
+      "num": "实务",
+      "head": "先看进口国规定",
+      "lines": [
+       "关注进口国限量、标签、注册新规",
+       "利用WTO通报和官方平台检索",
+       "合同约定不能低于强制性要求"
+      ]
+     },
+     "say": [
+      {
+       "zh": "对出口企业来说，最常见的风险是不了解进口国的新规定，比如某个农药的限量突然收严。",
+       "en": "For exporters, the most common risk is not knowing an importing country's new rules, such as a sudden tightening of a pesticide limit."
+      },
+      {
+       "zh": "所以要经常跟踪 WTO 通报和进口国官方发布，国家质量基础设施相关的技术性贸易措施预警平台也汇集了这类信息。",
+       "en": "So they should follow WTO notifications and official releases of importing countries; technical trade measure alert platforms linked to the national quality infrastructure also collect such information."
+      },
+      {
+       "zh": "在进口端也一样：第 249 号令要求海关收集的进出口食品安全信息，包括境外食品技术性贸易措施信息。",
+       "en": "The same holds on the import side: the information Customs must collect under Order No. 249 includes foreign technical trade measures on food."
+      },
+      {
+       "zh": "进口和出口两端，用的是同一套风险管理思路。",
+       "en": "Import and export rely on the same risk management logic."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Procedure",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "进口食品监管程序",
+      "steps": [
+       {
+        "label": "准入",
+        "text": "国家准入、企业注册、检疫审批"
+       },
+       {
+        "label": "申报",
+        "text": "运输工具申报进境14日内"
+       },
+       {
+        "label": "合格评定",
+        "text": "单证审核、查验、抽检"
+       },
+       {
+        "label": "处置",
+        "text": "不合格销毁、退运或技术处理"
+       },
+       {
+        "label": "放行",
+        "text": "合格准予进口"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "第五部分讲申报和检验。进口食品的管理程序，主要由准入审批、进口申报、合格评定、处置和放行几个环节组成。",
+       "en": "Part five covers declaration and inspection. Import procedures consist of market access approval, declaration, conformity assessment, disposal and release."
+      },
+      {
+       "zh": "准入审批在前：国家准入、境外企业注册、检疫审批，都要在货物启运前完成。",
+       "en": "Market access comes first: country access, manufacturer registration and quarantine approval must all be done before shipment."
+      },
+      {
+       "zh": "货到以后申报，海关实施合格评定，合格的放行，不合格的依法处置。",
+       "en": "After arrival the goods are declared, Customs carries out conformity assessment, conforming goods are released and nonconforming goods are dealt with by law."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "flow",
+      "title": "出口食品监管程序",
+      "steps": [
+       {
+        "label": "备案",
+        "text": "种植养殖场、生产企业备案"
+       },
+       {
+        "label": "监管申请",
+        "text": "申报前提出监管申请"
+       },
+       {
+        "label": "检查抽检",
+        "text": "现场检查、监督抽检"
+       },
+       {
+        "label": "出证申报",
+        "text": "出具证书，装货24小时前申报"
+       },
+       {
+        "label": "口岸放行",
+        "text": "口岸查验后放行"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "出口食品的程序是：企业先备案，出口申报前提出监管申请，海关实施现场检查和监督抽检，合格的出具证书。",
+       "en": "For exports: firms file first, apply for pre-declaration supervision, Customs inspects and samples, and certificates are issued for conforming goods."
+      },
+      {
+       "zh": "然后办理出口申报，货物到了离境口岸，海关查验后放行。",
+       "en": "Then comes export declaration; at the exit port Customs inspects and releases the goods."
+      },
+      {
+       "zh": "教材流程图里的报检，在 2018 年关检融合后已经并入海关统一申报，企业不再分别向两个部门报检、报关。",
+       "en": "The inspection application in the textbook's flowcharts has been merged into a single customs declaration since the 2018 integration, so firms no longer apply to two agencies."
+      },
+      {
+       "zh": "记住一个对比：进口是先准入、后申报、再评定；出口是先备案、先监管、再申报。",
+       "en": "Remember the contrast: imports go access, declaration, assessment; exports go filing, supervision, declaration."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Declaration",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "申报的基本要求",
+      "head": [
+       "项目",
+       "要求"
+      ],
+      "rows": [
+       [
+        "进口时限",
+        "运输工具申报进境之日起14日内"
+       ],
+       [
+        "出口时限",
+        "运抵监管区后、装货24小时以前"
+       ],
+       [
+        "逾期申报",
+        "按规定征收滞报金"
+       ],
+       [
+        "申报形式",
+        "电子数据报关单为主，两者均有法律效力"
+       ],
+       [
+        "申报日期",
+        "海关接受申报数据的日期"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "依照海关法，进出口食品的收发货人或受委托的报关企业，要在规定的期限、地点向海关如实申报，并对申报内容的真实性、准确性、完整性和规范性负责。",
+       "en": "Under the Customs Law, consignees, consignors or their customs brokers must declare truthfully within set time limits and places, and are responsible for the accuracy, completeness and conformity of declarations."
+      },
+      {
+       "zh": "进口食品，自运输工具申报进境之日起十四日内申报；出口食品，在货物运抵海关监管区后、装货的二十四小时以前申报。",
+       "en": "Imports must be declared within fourteen days of the means of transport declaring entry; exports after arrival in the customs control area and at least twenty-four hours before loading."
+      },
+      {
+       "zh": "超过时限未申报的，海关按规定征收滞报金。",
+       "en": "Late declarations incur late fees."
+      },
+      {
+       "zh": "申报以电子数据报关单为主，电子数据和纸质报关单都具有法律效力；申报日期是海关接受申报数据的日期。",
+       "en": "Declarations are mainly electronic; electronic and paper forms are both legally valid, and the declaration date is the date Customs accepts the data."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "进出口食品的特殊单证",
+      "items": [
+       "预包装食品：标签样张和翻译件",
+       "保健食品：注册证书或备案凭证",
+       "无国标食品、新食品原料：卫健委许可文件",
+       "官方检疫证书、卫生证书、原产地证书",
+       "检疫审批许可证编号",
+       "合格证明材料，如首次输华乳品检测报告"
+      ]
+     },
+     "say": [
+      {
+       "zh": "一般随附单证包括合同、发票、装箱清单、提运单、进出口许可证件、载货清单和代理报关授权委托协议等。",
+       "en": "Standard documents include the contract, invoice, packing list, bill of lading, import and export licences, manifest and brokerage authorization."
+      },
+      {
+       "zh": "进口动植物源性食品和特殊食品还有专门要求：预包装食品被查验时要提供标签样张和翻译件，保健食品要有注册证书或备案凭证。",
+       "en": "Foods of animal or plant origin and special foods have extra requirements: label samples and translations for prepackaged food when inspected, and registration or filing certificates for health foods."
+      },
+      {
+       "zh": "进口尚无国标的食品或新食品原料，要有国务院卫生行政部门的许可文件；需要检疫审批的，要提供审批许可证编号。",
+       "en": "Food without a national standard or made from new raw materials needs a licence from the State Council health authority, and quarantine-approved goods need the permit number."
+      },
+      {
+       "zh": "还要随附输出国官方的检疫证书、卫生证书、原产地证书，以及合格证明材料，比如首次输华乳品的检测报告。",
+       "en": "Official quarantine, health and origin certificates from the exporting country are also required, together with conformity evidence, such as test reports for dairy exported to China for the first time."
+      },
+      {
+       "zh": "出口方面，冰鲜水产品要提供养殖许可证或海域使用证，涉及濒危物种的要有允许进出口证明书，供港澳冰鲜冷冻禽肉要附官方兽医签发的卫生证书。",
+       "en": "For exports, chilled aquatic products need aquaculture or sea-area use permits, endangered species need import-export permits, and chilled or frozen poultry for Hong Kong and Macao needs health certificates signed by official veterinarians."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "申报以后",
+      "num": "修撤",
+      "head": "退回重报 修撤有规",
+      "lines": [
+       "被计算机退回，视为不接受申报",
+       "接受申报后原则上不得修改撤销",
+       "符合规定情形按修撤办法办理"
+      ]
+     },
+     "say": [
+      {
+       "zh": "电子报关单被海关计算机退回的，视为不接受申报，要按要求修改后重新申报。",
+       "en": "If the customs system returns an electronic declaration, it is treated as not accepted and must be corrected and resubmitted."
+      },
+      {
+       "zh": "海关接受申报后，报关单原则上不得修改或撤销；符合规定情形的，按报关单修改和撤销管理办法办理。",
+       "en": "Once accepted, declarations may in principle not be amended or withdrawn; qualifying cases follow the measures on amendment and withdrawal of declarations."
+      },
+      {
+       "zh": "教材思考题问到什么情况下要重新报检。按原来的报检规定，超过检验检疫有效期、变更输入国家且检疫要求不同、改换包装或重新拼装的，都要重新报检。",
+       "en": "The review question asks when re-application is needed. Under the former rules, expiry of the inspection validity period, change of destination country with different requirements, or repacking or reassembly all required a new application."
+      },
+      {
+       "zh": "关检融合后，这些情形通过修改、撤销报关单或者重新申报来处理，道理是一样的：货物或者要求变了，检验结论就要重新确认。",
+       "en": "Since the integration, these cases are handled by amending, withdrawing or resubmitting the declaration; the logic is the same: if the goods or requirements change, the inspection result must be reconfirmed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InspectionBasis",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "进出口食品的检验依据",
+      "cards": [
+       {
+        "head": "强制性依据",
+        "text": "进口国法律法规、政府间双边协议"
+       },
+       {
+        "head": "约定依据",
+        "text": "合同、信用证约定的条款"
+       },
+       {
+        "head": "我国规定",
+        "text": "法律法规、食品安全国家标准、海关总署规定"
+       },
+       {
+        "head": "兽医卫生",
+        "text": "双边检疫协定；不得含有有害物质"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "最后是检验依据。进出口商品的品质检验，首先依据强制性规定：进口国法律法规规定的标准，以及国家或政府间双边协议的规定。",
+       "en": "Finally, inspection bases. Quality inspection first follows mandatory requirements: standards set by the importing country's laws and bilateral government agreements."
+      },
+      {
+       "zh": "其次是合法的约定依据，比如合同、信用证；对尚未制定标准的新商品，按有关规定和实际情况处理。",
+       "en": "Next come lawful contractual bases such as contracts and letters of credit; new goods without standards are handled under relevant rules and actual conditions."
+      },
+      {
+       "zh": "进出口食品、畜产品的兽医卫生检验，依据包括我国法律行政法规、合同信用证、我国安全卫生标准、海关总署的规定，以及双边检疫协定。",
+       "en": "Veterinary health inspection of food and animal products relies on Chinese laws and regulations, contracts and letters of credit, Chinese safety and hygiene standards, Customs rules and bilateral quarantine agreements."
+      },
+      {
+       "zh": "除规定的检验项目外，产品还不得含有有害物质。",
+       "en": "Beyond the specified test items, products must not contain harmful substances."
+      },
+      {
+       "zh": "换句话说，强制性要求是底线，合同约定只能在底线之上加码，不能降低要求。",
+       "en": "In other words, mandatory requirements are the floor; contracts can only add to them, never lower them."
+      },
+      {
+       "zh": "这也呼应了出口的原则：先满足进口国要求，进口国没有要求的，才回到我国的国家标准。",
+       "en": "This echoes the export principle: meet the importing country's requirements first, and fall back on Chinese national standards only where it has none."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Summary",
+   "beats": [
+    {
+     "slide": {
+      "type": "summary",
+      "title": "本课小结",
+      "items": [
+       "海关总署主管进出口食品，五项原则",
+       "进口：合格评定，准入、申报、评定、放行",
+       "境外企业注册：第280号令2026年6月施行",
+       "出口：一个模式十项制度，备案与出证",
+       "申报：进口14日内，出口装货24小时前",
+       "法规常更新，引用前先查现行版本"
+      ]
+     },
+     "say": [
+      {
+       "zh": "小结一下。进出口食品由海关总署主管，坚持安全第一、预防为主、风险管理、全程控制、国际共治。",
+       "en": "To sum up: Customs is in charge of imported and exported food under the principles of safety first, prevention, risk management, whole-process control and international co-governance."
+      },
+      {
+       "zh": "进口食品实行合格评定，境外生产企业注册从 2026 年 6 月 1 日起按第 280 号令执行，进出口商备案规定也在 2026 年修订。",
+       "en": "Imported food is subject to conformity assessment; overseas manufacturer registration follows Order No. 280 from June 1, 2026, and the filing rules for importers and exporters were revised in 2026."
+      },
+      {
+       "zh": "出口食品靠一个模式、十项制度，原料基地和生产企业备案，经检查抽检合格出具证书。",
+       "en": "Exports rely on one model and ten systems, with farm and manufacturer filing, and certificates after inspection and sampling."
+      },
+      {
+       "zh": "申报方面，进口十四日内、出口装货二十四小时以前；检验依据以强制性规定为底线。",
+       "en": "Imports are declared within fourteen days and exports at least twenty-four hours before loading; mandatory requirements are the floor for inspection."
+      },
+      {
+       "zh": "这一领域的法规更新很快，引用前一定先查现行版本。",
+       "en": "Rules in this field change quickly, so always check the current version before citing them."
+      },
+      {
+       "zh": "课后请完成教材的三道思考题，下一课我们继续。",
+       "en": "After class, please complete the three review questions in the textbook; we continue next lesson."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "第一节 我国进出口食品安全管理体系",
+   "scenes": [
+    "Hook",
+    "Title",
+    "System",
+    "Agencies"
+   ],
+   "points": [
+    "海关依据食品安全法、进出口商品检验法等对进出口食品安全实施监督管理；原则：**安全第一、预防为主、风险管理、全程控制、国际共治**（海关总署令第 249 号第三条）",
+    "进口食品应当符合我国食品安全国家标准；尚无国标的，提交所执行标准，经国务院卫生行政部门审查**暂予适用**；新原料、新品种须取得许可",
+    "出口食品符合**进口国标准或合同要求**；都无要求的，符合我国食品安全国家标准",
+    "2018 年机构改革：原质检总局出入境检验检疫职责和队伍划入**海关总署**，报检并入海关申报",
+    "海关总署进出口食品安全局、直属与隶属海关、标法中心各有分工；国家卫生健康委、市场监管总局等部门协作"
+   ],
+   "terms": [
+    {
+     "term": "标法中心",
+     "def": "海关总署国际检验检疫标准与技术法规研究中心，在京直属事业单位，承担 WTO TBT 协定和 SPS 协定中国国家通报咨询中心工作。"
+    }
+   ],
+   "laws": [
+    {
+     "old": "教材：国家质检总局、出入境检验检疫机构负责进出口食品检验检疫",
+     "now": "海关总署及各级海关",
+     "date": "2018 年国务院机构改革",
+     "status": "更名",
+     "note": "出入境检验检疫管理职责和队伍划入海关总署",
+     "src": "https://www.gov.cn/guowuyuan/2018-03/17/content_5275116.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：《中华人民共和国食品安全法》（2015 年修订，2018、2021 年修正）",
+     "now": "《中华人民共和国食品安全法》2025 年修正",
+     "date": "2025-09-12 修正，2025-12-01 施行",
+     "status": "修订",
+     "note": "重点液态食品道路散装运输实行许可；婴幼儿配方液态乳纳入注册管理",
+     "src": "https://www.news.cn/politics/20250913/86071bc4b643476f98fac74fb3705f08/c.html",
+     "verified": true
+    }
+   ],
+   "check": {
+    "q": "我国进出口食品安全工作的原则不包括下列哪一项？",
+    "options": [
+     "预防为主",
+     "风险管理",
+     "国际共治",
+     "先放行后检验"
+    ],
+    "answer": 3,
+    "why": "五项原则是安全第一、预防为主、风险管理、全程控制、国际共治。"
+   }
+  },
+  {
+   "title": "第二节 进口食品的监管",
+   "scenes": [
+    "ImportAssess",
+    "ImportSystems",
+    "ImporterDuty",
+    "ControlLadder",
+    "Registration",
+    "JapanCase"
+   ],
+   "points": [
+    "进口食品**合格评定**：境外体系评估审查、境外生产企业注册、进出口商备案和合格保证、检疫审批、随附合格证明检查、单证审核、现场查验、监督抽检、进口和销售记录检查及其组合",
+    "进口商须备案、审核境外出口商和生产企业、建立进口和销售记录（保存至保质期满后**至少 6 个月**，无明确保质期的销售后 2 年以上）",
+    "控制措施逐级加码：提高抽检比例 → 逐批提交检验报告 → 暂停或禁止进口；风险可控后评估解除",
+    "不合格：安全健康环保项目**销毁或退运**；其他项目经技术处理合格方准进口",
+    "境外生产企业注册：**海关总署令第 280 号**（2026-06-01 施行）代替第 248 号令；增设清单注册，有效期 5 年、原则上自动延续",
+    "进出口商备案：海关总署公告 **2026 年第 150 号**修订发布，备案长期有效"
+   ],
+   "terms": [
+    {
+     "term": "合格评定",
+     "def": "海关依据进出口商品检验相关法律法规，对进口食品是否符合要求进行的一系列评估、审查、注册、备案、检查、查验和抽检活动及其组合。"
+    },
+    {
+     "term": "清单注册",
+     "def": "第 280 号令新增的注册方式：所在国家（地区）食品安全管理体系获认可并满足合作条件的，其主管当局可按清单批量推荐企业注册。"
+    }
+   ],
+   "laws": [
+    {
+     "old": "教材：《进口食品境外生产企业注册管理规定》（海关总署令第 248 号，2022-01-01 施行）",
+     "now": "《中华人民共和国海关进口食品境外生产企业注册管理规定》（海关总署令第 280 号）",
+     "date": "2025-10-14 公布，2026-06-01 施行",
+     "status": "替代",
+     "note": "四章三十三条；目录内食品须官方推荐；新增清单注册；有效期 5 年原则上自动延续（肉类及其制品、燕窝等列入不予自动延续清单的除外）；包装标注在华注册编号或所在国批准编号",
+     "src": "https://www.gov.cn/gongbao/2025/issue_12426/202511/content_7049741.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《进口食品进出口商备案管理规定》（原质检总局 2012 年第 55 号公告附件 1）",
+     "now": "《进口食品进出口商备案管理规定》（海关总署公告 2026 年第 150 号）",
+     "date": "2026-10-23 发布施行",
+     "status": "修订",
+     "note": "境外出口商或代理商向海关总署备案，境内进口商向住所地海关备案，3 个工作日内备案，长期有效",
+     "src": "https://law.foodmate.net/show-239437.html",
+     "verified": true
+    },
+    {
+     "old": "教材：未涉及",
+     "now": "海关总署公告 2025 年第 140 号：有条件恢复日本部分地区水产品进口",
+     "date": "2025-06-29",
+     "status": "新发布",
+     "note": "福岛等 10 个都县除外；企业重新注册，随附卫生证书、放射性物质检测合格证明和产区证明；2023 年第 103 号公告同时废止。据媒体报道，2025 年 11 月中方再度暂停，未见海关总署正式公告，待核实",
+     "src": "https://www.gov.cn/zhengce/zhengceku/202507/content_7031581.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：《中华人民共和国生物安全法》第二十三条（2020 年版）",
+     "now": "《中华人民共和国生物安全法》2024 年修正",
+     "date": "2024-04-26 修正",
+     "status": "修订",
+     "note": "第二十三条国家准入制度表述未受影响（未逐条比对，待核实）",
+     "src": "https://law.foodmate.net/show-204675.html",
+     "verified": true
+    }
+   ],
+   "demos": [
+    "case-import"
+   ],
+   "check": {
+    "q": "按第280号令，境外生产企业注册有效期届满后一般如何处理？",
+    "options": [
+     "自动失效",
+     "原则上自动延续5年",
+     "延续3年",
+     "须重新提交全部材料"
+    ],
+    "answer": 1,
+    "why": "注册有效期 5 年，届满原则上自动延续 5 年；列入不予自动延续清单的食品、整改期间的企业等除外。"
+   }
+  },
+  {
+   "title": "第三节 出口食品的监管",
+   "scenes": [
+    "ExportModel",
+    "ExportMeasures",
+    "ExportNotify"
+   ],
+   "points": [
+    "原则：源头严防、过程严管、风险严控；**一个模式**（公司+基地+标准化）、**十项制度**（源头三项、工厂三项、产品三项、诚信一项）",
+    "出口食品监督管理措施：原料种植养殖场备案、生产企业备案、企业核查、单证审核、现场查验、监督抽检、口岸抽查、境外通报核查及其组合",
+    "出口申报前向产地或组货地海关提出**出口申报前监管申请**；合格的由海关出具证书",
+    "运输包装标注生产企业备案号、产品品名、生产批号和生产日期",
+    "被境外通报的，海关总署组织核查，可调整抽检比例、要求逐批检验报告、撤回对外注册推荐"
+   ],
+   "laws": [
+    {
+     "old": "教材：《进出境肉类产品检验检疫管理办法》《进出境水产品检验检疫管理办法》、出口食品生产企业卫生注册登记／备案管理规定",
+     "now": "并入《中华人民共和国进出口食品安全管理办法》（海关总署令第 249 号）",
+     "date": "2021-04-12 公布，2022-01-01 施行",
+     "status": "废止",
+     "note": "原质检总局令第 144 号、135 号、136 号、152 号、192 号及原检验检疫局令第 20 号同时废止；249 号令至今未见修改",
+     "src": "https://law.foodmate.net/show-207904.html",
+     "verified": true
+    }
+   ],
+   "demos": [
+    "sort-import-export"
+   ],
+   "check": {
+    "q": "下列哪一项属于出口食品监督管理措施，而不是进口合格评定活动？",
+    "options": [
+     "境外生产企业注册",
+     "进境动植物检疫审批",
+     "出口食品原料种植养殖场备案",
+     "进口和销售记录检查"
+    ],
+    "answer": 2,
+    "why": "原料种植养殖场备案是出口措施；其余三项都属于进口食品合格评定活动。"
+   }
+  },
+  {
+   "title": "第四节 法律法规体系与国际贸易规则",
+   "scenes": [
+    "LawSystem",
+    "TradeMeasures"
+   ],
+   "points": [
+    "法律：食品安全法、海关法、生物安全法、产品质量法、标准化法、计量法、消费者权益保护法、农产品质量安全法、刑法、进出口商品检验法、进出境动植物检疫法、国境卫生检疫法、动物防疫法等",
+    "进出口商品检验法 **2021 年 4 月 29 日**第五次修正；实施条例 2022 年修订后 **2026 年 8 月**再修订",
+    "国境卫生检疫法 **2024 年修订、2025 年 1 月 1 日**施行；食品安全法 **2025 年修正、2025 年 12 月 1 日**施行",
+    "教材所列食品卫生许可证管理办法、食品添加剂卫生管理办法、流通领域食品安全管理办法、出口货物原产地规则等已失效",
+    "WTO **SPS 协定**管卫生与植物卫生措施，**TBT 协定**管技术法规、标准和合格评定；拟采取新措施须通报，标法中心承担中国通报咨询工作"
+   ],
+   "terms": [
+    {
+     "term": "SPS 协定",
+     "def": "《实施卫生与植物卫生措施协定》，规范成员为保护人类、动物、植物生命或健康而采取的措施，如残留限量、检疫要求。"
+    },
+    {
+     "term": "TBT 协定",
+     "def": "《技术性贸易壁垒协定》，规范技术法规、标准和合格评定程序，防止其成为不必要的贸易障碍。"
+    }
+   ],
+   "timeline": [
+    {
+     "year": "2018",
+     "text": "出入境检验检疫职责划入海关总署"
+    },
+    {
+     "year": "2021",
+     "text": "进出口商品检验法第五次修正；第 248、249 号令公布"
+    },
+    {
+     "year": "2024",
+     "text": "国境卫生检疫法修订；生物安全法修正"
+    },
+    {
+     "year": "2025",
+     "text": "食品安全法修正；第 280 号令公布"
+    },
+    {
+     "year": "2026",
+     "text": "第 280 号令施行；商检法实施条例修订；进出口商备案规定修订"
+    }
+   ],
+   "laws": [
+    {
+     "old": "教材：《中华人民共和国进出口商品检验法》（未注版本）",
+     "now": "《中华人民共和国进出口商品检验法》2021 年修正版",
+     "date": "2021-04-29 第五次修正",
+     "status": "修订",
+     "note": "截至 2026-12-11 未查到新的修改",
+     "src": "https://www.fadada.com/article/detail-14316",
+     "verified": true
+    },
+    {
+     "old": "教材：《中华人民共和国进出口商品检验法实施条例》（未注版本）",
+     "now": "《中华人民共和国进出口商品检验法实施条例》2026 年修订版",
+     "date": "2022-03-29 第五次修订；2026 年 8 月第六次修订，2026-08-15 施行",
+     "status": "修订",
+     "note": "2026 年修订为配合生态环境法典，删去“可用作原料的固体废物”等条款，与食品检验无直接关系",
+     "src": "https://www.news.cn/politics/20260813/5d1adf2593f046b0a6cf349cc62d6885/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《中华人民共和国国境卫生检疫法》（未注版本）",
+     "now": "《中华人民共和国国境卫生检疫法》2024 年修订版",
+     "date": "2024-06-28 修订，2025-01-01 施行",
+     "status": "修订",
+     "note": "明确海关在口岸履行检疫查验、传染病监测、卫生监督和应急处置职责",
+     "src": "https://www.news.cn/politics/20241231/de156110e7dc4df3b5b421424b7d1630/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《中华人民共和国出口货物原产地规则》",
+     "now": "《中华人民共和国进出口货物原产地条例》（国务院令第 416 号）",
+     "date": "2004 年公布（施行日期待核实）",
+     "status": "替代",
+     "note": "",
+     "src": "https://law.foodmate.net/show-1705.html",
+     "verified": false
+    },
+    {
+     "old": "教材：《无照经营查处取缔办法》",
+     "now": "《无证无照经营查处办法》（国务院令第 684 号）",
+     "date": "2017-08-06 公布，2017-10-01 施行",
+     "status": "替代",
+     "note": "教材已并列新旧名称",
+     "src": "https://law.foodmate.net/show-192093.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品卫生许可证管理办法》《食品添加剂卫生管理办法》《流通领域食品安全管理办法》《食品生产加工企业质量安全监督管理实施细则（试行）》",
+     "now": "均已废止",
+     "date": "各自废止日期待逐项核实",
+     "status": "废止",
+     "note": "食品伙伴网法规库均标注为已废止",
+     "src": "https://law.foodmate.net/show-163356.html",
+     "verified": true
+    }
+   ],
+   "check": {
+    "q": "我国 WTO SPS/TBT 国家通报咨询中心的工作由哪个机构承担？",
+    "options": [
+     "国家卫生健康委",
+     "国家市场监督管理总局",
+     "海关总署标法中心",
+     "农业农村部"
+    ],
+    "answer": 2,
+    "why": "海关总署国际检验检疫标准与技术法规研究中心（标法中心）承担 TBT、SPS 中国国家通报咨询中心工作。"
+   }
+  },
+  {
+   "title": "第五节 进出口食品申报和检验流程",
+   "scenes": [
+    "Procedure",
+    "Declaration",
+    "InspectionBasis",
+    "Summary"
+   ],
+   "points": [
+    "进口程序：准入审批 → 申报 → 合格评定 → 处置 → 放行；出口程序：备案 → 申报前监管申请 → 现场检查和监督抽检 → 出证、申报 → 口岸查验放行",
+    "申报时限：进口自运输工具申报进境之日起 **14 日内**；出口在运抵海关监管区后、**装货 24 小时以前**；逾期征收滞报金",
+    "电子数据报关单与纸质报关单均具有法律效力；申报日期为海关接受申报数据的日期",
+    "进口特殊单证：标签样张和翻译件、保健食品注册或备案凭证、卫健委许可文件、官方证书、检疫审批许可证编号、合格证明材料",
+    "检验依据：进口国法律法规和双边协议等强制性规定为底线，合同、信用证为约定依据；兽医卫生检验还依据我国标准和双边检疫协定"
+   ],
+   "flow": {
+    "title": "进口食品监管程序",
+    "steps": [
+     {
+      "label": "准入",
+      "detail": "国家（地区）准入、境外生产企业注册、进境动植物检疫审批，在签订合同前完成"
+     },
+     {
+      "label": "申报",
+      "detail": "运输工具申报进境之日起 14 日内，随附官方证书和合格证明材料"
+     },
+     {
+      "label": "合格评定",
+      "detail": "单证审核、现场查验、监督抽检"
+     },
+     {
+      "label": "处置",
+      "detail": "安全健康环保项目不合格的销毁或退运；其他项目技术处理合格后进口"
+     },
+     {
+      "label": "放行",
+      "detail": "合格的准予进口；进口商建立进口和销售记录"
+     }
+    ]
+   },
+   "laws": [
+    {
+     "old": "教材：报检与报关分别办理（入境、出境货物检验检疫流程图）",
+     "now": "关检融合，统一向海关申报",
+     "date": "2018 年起",
+     "status": "更名",
+     "note": "具体启用日期本次未核实",
+     "src": "https://www.gov.cn/guowuyuan/2018-03/17/content_5275116.htm",
+     "verified": false
+    }
+   ],
+   "check": {
+    "q": "进口食品应自运输工具申报进境之日起多少日内向海关申报？",
+    "options": [
+     "7日",
+     "10日",
+     "14日",
+     "30日"
+    ],
+    "answer": 2,
+    "why": "依照海关法，进口货物自运输工具申报进境之日起十四日内申报。"
+   }
+  }
+ ],
+ "demos": {
+  "case-import": {
+   "type": "case",
+   "title": "你是食品进口商的合规经理",
+   "intro": "练习情景：你的公司准备首次从某国进口一批冷冻牛肉，再分销给国内超市。（练习情景作了简化）",
+   "nodes": {
+    "start": {
+     "text": "供应商报价很有吸引力，催你尽快签合同。签约前你最先确认什么？",
+     "choices": [
+      {
+       "label": "先签合同，货到了再说",
+       "to": "a1"
+      },
+      {
+       "label": "确认该国牛肉已获准入、工厂已在华注册，并取得进境动植物检疫许可",
+       "to": "b1"
+      }
+     ]
+    },
+    "a1": {
+     "text": "风险很大。需要检疫审批的进口食品，进口商应当在签订贸易合同前取得进境动植物检疫许可；工厂未注册或国家未获准入，货到口岸也进不来。",
+     "end": "bad",
+     "retry": "start"
+    },
+    "b1": {
+     "text": "准入、注册、检疫许可都已确认，你公司也完成了进口商备案。货物到港，申报时要随附什么？",
+     "choices": [
+      {
+       "label": "只需合同和发票",
+       "to": "a2"
+      },
+      {
+       "label": "一般单证外，还要输出国官方兽医卫生证书、原产地证书和检疫许可证编号",
+       "to": "b2"
+      }
+     ]
+    },
+    "a2": {
+     "text": "不够。动物源性食品须随附输出国官方出具的检疫或卫生证书、原产地证书，并提供检疫审批许可证编号。",
+     "end": "bad",
+     "retry": "b1"
+    },
+    "b2": {
+     "text": "海关抽检发现这批牛肉的标签缺少中文的储存温度，其他项目合格。会怎样处理？",
+     "choices": [
+      {
+       "label": "整批必须销毁",
+       "to": "a3"
+      },
+      {
+       "label": "属于其他项目不合格，可技术处理，合格后方准进口",
+       "to": "b3"
+      }
+     ]
+    },
+    "a3": {
+     "text": "不一定。只有涉及安全、健康、环境保护项目不合格的，才责令销毁或者退运；标签等其他项目可以技术处理，合格后进口。",
+     "end": "bad",
+     "retry": "b2"
+    },
+    "b3": {
+     "text": "货物放行后分销给了超市。你还要做什么？",
+     "choices": [
+      {
+       "label": "什么都不用做了",
+       "to": "a4"
+      },
+      {
+       "label": "建立进口和销售记录，至少保存至保质期满后 6 个月",
+       "to": "good"
+      }
+     ]
+    },
+    "a4": {
+     "text": "进口商要建立食品进口和销售记录，如实记录品名、批号、保质期、购货者等，保存期限不少于保质期满后 6 个月，一旦出问题才能召回。",
+     "end": "bad",
+     "retry": "b3"
+    },
+    "good": {
+     "text": "完整走了一遍：准入和注册、进口商备案、检疫许可、随附证书、合格评定、不合格处置、进口和销售记录。这就是进口商的主体责任。",
+     "end": "good"
+    }
+   }
+  },
+  "sort-import-export": {
+   "type": "sort",
+   "title": "进口还是出口？",
+   "hint": "把每项措施放进它所属的环节。",
+   "neutral": true,
+   "bins": [
+    "进口食品合格评定",
+    "出口食品监督管理"
+   ],
+   "items": [
+    {
+     "text": "境外国家食品安全管理体系评估和审查",
+     "bin": 0,
+     "why": "海关总署对向中国出口食品的国家（地区）开展评估审查，属于进口合格评定。"
+    },
+    {
+     "text": "境外生产企业注册",
+     "bin": 0,
+     "why": "进口食品境外生产企业须在华注册。"
+    },
+    {
+     "text": "进境动植物检疫审批",
+     "bin": 0,
+     "why": "进口商在签订合同前取得检疫许可。"
+    },
+    {
+     "text": "进口和销售记录检查",
+     "bin": 0,
+     "why": "进口商记录制度的检查属于进口合格评定。"
+    },
+    {
+     "text": "原料种植养殖场备案",
+     "bin": 1,
+     "why": "只有备案基地的原料才能用于加工出口食品。"
+    },
+    {
+     "text": "出口申报前监管申请",
+     "bin": 1,
+     "why": "出口企业向产地或组货地海关提出。"
+    },
+    {
+     "text": "境外通报核查",
+     "bin": 1,
+     "why": "出口食品被境外通报后由海关总署组织核查。"
+    },
+    {
+     "text": "口岸抽查",
+     "bin": 1,
+     "why": "离境口岸对出口食品的抽查。"
+    }
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "q": "我国进出口食品安全的主管部门是？",
+   "options": [
+    "国家市场监督管理总局",
+    "海关总署",
+    "国家卫生健康委员会",
+    "农业农村部"
+   ],
+   "answer": 1,
+   "why": "2018 年机构改革后，出入境检验检疫职责划入海关总署，海关总署主管全国进出口食品安全监督管理工作。"
+  },
+  {
+   "q": "现行《进出口食品安全管理办法》是？",
+   "options": [
+    "原质检总局令第144号",
+    "海关总署令第248号",
+    "海关总署令第249号",
+    "海关总署令第280号"
+   ],
+   "answer": 2,
+   "why": "海关总署令第 249 号，2022 年 1 月 1 日施行；第 280 号令是境外生产企业注册管理规定。"
+  },
+  {
+   "q": "第280号令《海关进口食品境外生产企业注册管理规定》的施行日期是？",
+   "options": [
+    "2022年1月1日",
+    "2025年10月14日",
+    "2026年6月1日",
+    "2026年10月23日"
+   ],
+   "answer": 2,
+   "why": "2025 年 10 月 14 日公布，2026 年 6 月 1 日施行。"
+  },
+  {
+   "q": "需要进境动植物检疫审批的进口食品，进口商应当在何时取得检疫许可？",
+   "options": [
+    "货物到港后",
+    "申报时",
+    "签订贸易合同或者协议前",
+    "放行后"
+   ],
+   "answer": 2,
+   "why": "第 249 号令规定食品进口商应当在签订贸易合同或者协议前取得进境动植物检疫许可。"
+  },
+  {
+   "q": "食品进口商的进口和销售记录，保存期限不得少于？",
+   "options": [
+    "销售后6个月",
+    "保质期满后6个月",
+    "保质期满后1年",
+    "进口后1年"
+   ],
+   "answer": 1,
+   "why": "不得少于食品保质期满后 6 个月；没有明确保质期的，销售后 2 年以上。"
+  },
+  {
+   "q": "进口食品涉及安全、健康、环境保护项目不合格的，海关如何处理？",
+   "options": [
+    "技术处理后进口",
+    "降级销售",
+    "责令销毁或者退运",
+    "补交检验报告即可"
+   ],
+   "answer": 2,
+   "why": "此类不合格由海关书面通知进口商，责令销毁或者退运；其他项目不合格才可技术处理。"
+  },
+  {
+   "q": "出口食品的运输包装上不要求标注的是？",
+   "options": [
+    "生产企业备案号",
+    "产品品名",
+    "生产批号和生产日期",
+    "出口商的银行账号"
+   ],
+   "answer": 3,
+   "why": "应标注生产企业备案号、产品品名、生产批号和生产日期。"
+  },
+  {
+   "q": "出口食品应当在何时向海关申报？",
+   "options": [
+    "货物离港后",
+    "运抵海关监管区后、装货的24小时以前",
+    "装货后24小时内",
+    "合同签订当天"
+   ],
+   "answer": 1,
+   "why": "出口货物在运抵海关监管区后、装货的二十四小时以前申报。"
+  },
+  {
+   "q": "关于“一个模式、十项制度”，下列说法正确的是？",
+   "options": [
+    "一个模式指“工厂+市场”",
+    "十项制度中诚信建设有三项",
+    "源头监管包括基地备案、疫情疫病监测和农兽药残留监控",
+    "十项制度只适用于进口食品"
+   ],
+   "answer": 2,
+   "why": "一个模式是公司+基地+标准化；十项制度为源头三项、工厂三项、产品三项、诚信一项，适用于出口食品。"
+  },
+  {
+   "q": "2025年修正的《食品安全法》何时施行？",
+   "options": [
+    "2025年9月12日",
+    "2025年10月1日",
+    "2025年12月1日",
+    "2026年1月1日"
+   ],
+   "answer": 2,
+   "why": "2025 年 9 月 12 日修正通过，自 2025 年 12 月 1 日起施行。"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "进口食品合格评定活动包括哪些？入境和出境货物检验检疫流程有哪些？",
+   "kind": "简答",
+   "answer": [
+    "合格评定活动（海关总署令第 249 号第十条）：境外国家（地区）食品安全管理体系评估和审查、境外生产企业注册（现行依据海关总署令第 280 号）、进出口商备案和合格保证、进境动植物检疫审批、随附合格证明检查、单证审核、现场查验、监督抽检、进口和销售记录检查以及各项的组合。",
+    "入境流程：准入审批（国家准入、企业注册、检疫审批）→ 自运输工具申报进境之日起 14 日内向海关申报 → 海关实施合格评定（单证审核、现场查验、监督抽检）→ 不合格的销毁、退运或技术处理 → 合格放行；进口商建立进口和销售记录。",
+    "出境流程：原料种植养殖场和生产企业备案 → 向产地或组货地海关提出出口申报前监管申请 → 现场检查和监督抽检 → 合格的出具证书 → 运抵监管区后、装货 24 小时以前申报 → 口岸查验 → 放行。",
+    "2018 年关检融合后，原报检环节并入海关统一申报。"
+   ]
+  },
+  {
+   "q": "出口食品监督管理措施包括哪些？进出口食品的检验依据是什么？",
+   "kind": "简答",
+   "answer": [
+    "出口食品监督管理措施（第 249 号令第三十九条）：出口食品原料种植养殖场备案、出口食品生产企业备案、企业核查、单证审核、现场查验、监督抽检、口岸抽查、境外通报核查以及各项的组合。",
+    "体系上表现为“一个模式、十项制度”：公司+基地+标准化；源头三项、工厂三项、产品三项、诚信一项。",
+    "品质检验依据：强制性依据（进口国法律法规规定的标准、政府间双边协议）；合法约定依据（合同、信用证）；尚无标准的新商品按有关规定和实际情况处理。",
+    "兽医卫生检验依据：我国法律行政法规、合同信用证、我国安全卫生标准、海关总署有关规定、进口国兽医卫生法规与双边检疫协定；除规定项目外不得含有有害物质。",
+    "出口食品须符合进口国标准或合同要求；都无要求的，符合我国食品安全国家标准。"
+   ]
+  },
+  {
+   "q": "什么情况下进出口企业要重新报检？进出口食品的检验依据是什么？",
+   "kind": "简答",
+   "answer": [
+    "按原出入境检验检疫报检规定，一般在以下情形重新报检：超过检验检疫有效期限；变更输入国家或地区且检验检疫要求不同；改换包装或重新拼装；已撤销报检后又需出入境。（原规定条文本次未核实原文，答题时以授课为准）",
+    "关检融合后，上述情形通过报关单修改、撤销或重新申报办理：电子数据报关单被海关计算机退回的视为不接受申报，须修改后重新申报；接受申报后原则上不得修改或撤销，符合规定情形的按《海关进出口货物报关单修改和撤销管理办法》办理。",
+    "检验依据：同第 2 题，即强制性规定（进口国法规、双边协议）为底线，合同、信用证为约定依据；兽医卫生检验另依据我国标准、海关总署规定和双边检疫协定。"
+   ]
+  }
+ ],
+ "authored": true
+}

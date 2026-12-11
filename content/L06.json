@@ -1,0 +1,2234 @@
+{
+ "id": "L06",
+ "chapter": "第六章",
+ "title": "食品标准的制定",
+ "track": "standard",
+ "summary": "食品标准的制定原则、制定程序、结构层次和各要素的编写方法。",
+ "tags": [
+  "标准制定",
+  "GB/T 1.1—2020",
+  "制定程序",
+  "企业标准",
+  "规范性引用文件",
+  "检验规则",
+  "食品安全标准管理办法"
+ ],
+ "objectives": [
+  "说出食品标准制修订的主要原则",
+  "按现行规定描述国家标准和食品安全国家标准的制定程序",
+  "按 GB/T 1.1—2020 搭出食品产品标准的结构框架",
+  "写出要求、试验方法、检验规则等核心内容并避开常见错误"
+ ],
+ "scenes": [
+  {
+   "name": "Hook",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "一款新产品没有标准",
+      "num": "?",
+      "head": "即食燕麦杯怎么定标准",
+      "lines": [
+       "没有对应的产品国标",
+       "要在包装上标执行标准",
+       "企业标准从哪里**写起**？"
+      ]
+     },
+     "say": [
+      {
+       "zh": "设想你在一家食品公司做技术员，公司要上市一款即食燕麦杯，找了一圈，没有完全对应的产品标准。",
+       "en": "Imagine you are a technician at a food company launching an instant oat cup, and no product standard quite fits."
+      },
+      {
+       "zh": "老板说，那就自己写一个企业标准。可是一份标准该有哪些章节？指标怎么定？写完要不要报批？",
+       "en": "Your boss says to write an enterprise standard. But what sections does a standard need? How are limits set? Does it need approval?"
+      },
+      {
+       "zh": "如果让你现在动笔，你会先写哪一部分？",
+       "en": "If you had to start writing now, which part would you write first?",
+       "ask": true
+      },
+      {
+       "zh": "这一课讲食品标准的制定：制定原则、制定程序、标准的结构，以及每个要素怎么写。",
+       "en": "This lesson covers how food standards are made: principles, procedures, structure, and how to write each element."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "beats": [
+    {
+     "slide": {
+      "type": "cover",
+      "title": "第六章 食品标准的制定",
+      "sub": "原则 · 程序 · 结构 · 要素编写"
+     },
+     "say": [
+      {
+       "zh": "这一课是第六章，食品标准的制定。",
+       "en": "This is Chapter 6: Drafting Food Standards."
+      },
+      {
+       "zh": "教材这一章的编写依据是 GB/T 1.1—2009，这项标准已经被 2020 年版替代，所以结构和要素部分我们按现行版本讲。",
+       "en": "The textbook chapter follows GB/T 1.1-2009, which has been replaced by the 2020 edition, so we teach structure and elements by the current version."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "本课五节",
+      "items": [
+       "一、制定原则与企业标准的制定范围",
+       "二、制定程序：从立项到复审",
+       "三、标准的结构：要素与层次",
+       "四、核心技术要素的编写",
+       "五、其他要素：名称、范围、引用、前言等"
+      ]
+     },
+     "say": [
+      {
+       "zh": "全课分五节：制定原则，制定程序，标准的结构，核心技术要素的编写，以及其他要素的编写。",
+       "en": "Five sections: principles, procedure, structure, writing the core technical elements, and writing the other elements."
+      },
+      {
+       "zh": "学完以后，你要能按现行规则搭出一份食品产品标准的框架，并说清它从立项到发布要走哪些程序。",
+       "en": "Afterwards you should be able to outline a food product standard under current rules and explain the steps from proposal to publication."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdContent",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "食品产品标准写什么",
+      "items": [
+       "核心：**食品安全要求**和**营养质量要求**",
+       "原辅料要求",
+       "检测方法",
+       "标志、标签",
+       "贮藏运输条件",
+       "规范性引用文件"
+      ]
+     },
+     "say": [
+      {
+       "zh": "食品标准种类很多，这一章重点讲食品产品标准。它的核心是两类要求：食品安全要求和营养质量要求。",
+       "en": "There are many kinds of food standards; this chapter focuses on product standards, whose core is safety requirements and nutritional quality requirements."
+      },
+      {
+       "zh": "光有核心还不够。要保证质量，得规定原辅料；要判断是否合格，得规定检测方法。",
+       "en": "The core is not enough. Quality needs raw material requirements, and judging conformity needs test methods."
+      },
+      {
+       "zh": "消费者看不出食品的卫生和营养，只能靠标志标签；要让产品到消费者手里还合格，得规定贮存运输条件。",
+       "en": "Consumers cannot see hygiene or nutrition and rely on labels; to stay compliant until it reaches them, storage and transport conditions are needed."
+      },
+      {
+       "zh": "最后，任何标准都不是孤立的，往往要引用其他标准，所以还要有规范性引用文件。",
+       "en": "Finally, no standard stands alone; it cites others, so it needs normative references."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LawBasis",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "原则一：符合法律法规",
+      "num": "01",
+      "head": "标准不得与法律法规相抵触",
+      "lines": [
+       "食品安全法 · 标准化法",
+       "产品质量法 · 农产品质量安全法",
+       "计量法 · 消费者权益保护法"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第一条原则，必须贯彻国家有关政策和法律法规，标准中的任何规定都不能与法律法规相违背。",
+       "en": "Principle one: follow national policy, laws and regulations; nothing in a standard may contradict them."
+      },
+      {
+       "zh": "与食品标准关系最密切的法律有食品安全法、标准化法、产品质量法、农产品质量安全法、计量法和消费者权益保护法。",
+       "en": "The laws most relevant to food standards are the Food Safety, Standardization, Product Quality, Agricultural Product Quality Safety, Metrology and Consumer Protection laws."
+      },
+      {
+       "zh": "这里有更新：食品安全法 2025 年第三次修正，农产品质量安全法 2022 年修订，2023 年 1 月 1 日起施行。",
+       "en": "Updates: the Food Safety Law was amended a third time in 2025, and the Agricultural Product Quality Safety Law was revised in 2022, effective 1 January 2023."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "教材所列规章多已废止",
+      "old": "食品添加剂卫生管理办法、食品新资源卫生管理办法等",
+      "now": "食品添加剂新品种管理办法、新食品原料安全性审查管理办法等",
+      "date": "现行版本为 2017—2022 年修正",
+      "stamp": "已废止",
+      "note": "保健食品、有机产品等规章也已更新"
+     },
+     "say": [
+      {
+       "zh": "教材列的几部卫生管理办法，比如食品添加剂卫生管理办法、食品新资源卫生管理办法、转基因食品卫生管理办法，都已经废止了。",
+       "en": "Several hygiene measures in the textbook, on additives, novel food resources and GM food, have all been repealed."
+      },
+      {
+       "zh": "现在对应的是食品添加剂新品种管理办法、新食品原料安全性审查管理办法、保健食品注册与备案管理办法等。",
+       "en": "Their successors include the measures on new food additive varieties, on safety review of new food raw materials, and on registration and filing of health foods."
+      },
+      {
+       "zh": "有机食品认证管理办法也早已改为有机产品认证管理办法，现行是 2022 年修正版。",
+       "en": "The organic food certification measures became the organic product certification measures, now in the 2022 amended version."
+      },
+      {
+       "zh": "写标准时引用的法规一旦过时，整份标准都会被质疑，所以动笔前先查现行有效性，这是基本功。",
+       "en": "If a standard relies on an outdated regulation the whole document is questioned, so checking current validity is a basic skill."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Principles",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "原则二：采用国际标准",
+      "old": "GB/T 20000.2—2009 采用国际标准",
+      "now": "GB/T 1.2—2020；采用国际标准管理办法",
+      "date": "办法 2025-06-01 施行",
+      "stamp": "已替代",
+      "note": "采用程度只有 IDT、MOD；NEQ 不属于采用"
+     },
+     "say": [
+      {
+       "zh": "第二条原则，积极采用国际标准，同时注意标准之间的协调。",
+       "en": "Principle two: adopt international standards actively and keep standards consistent."
+      },
+      {
+       "zh": "采用国际标准相当于技术引进，能减少贸易技术壁垒。但要考虑国情，出于安全、健康、环保或技术原因，保留差异是必要的。",
+       "en": "Adopting international standards is like importing technology and reduces trade barriers, but national conditions matter and justified differences are necessary."
+      },
+      {
+       "zh": "教材依据的 GB/T 20000.2—2009 已经废止，现在的起草规则是 GB/T 1.2—2020。",
+       "en": "GB/T 20000.2-2009 cited in the textbook is repealed; the current drafting rule is GB/T 1.2-2020."
+      },
+      {
+       "zh": "市场监管总局 2025 年还公布了《采用国际标准管理办法》，6 月 1 日起施行。",
+       "en": "SAMR also issued the Measures on Adopting International Standards in 2025, effective 1 June."
+      },
+      {
+       "zh": "办法规定，采用程度只有两种：等同采用，代号 IDT；修改采用，代号 MOD。非等效 NEQ 不算采用国际标准。",
+       "en": "The measures recognize two degrees: identical, IDT, and modified, MOD. Not equivalent, NEQ, does not count as adoption."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "其他几条原则",
+      "cards": [
+       {
+        "head": "协调与统一",
+        "text": "与现行标准协调配套；结构、文体、术语保持一致"
+       },
+       {
+        "head": "兼顾使用与生产",
+        "text": "安全性、营养性、嗜好性、方便性，并能被生产实现"
+       },
+       {
+        "head": "先进与合理",
+        "text": "反映先进成果，又要经济上合理，不盲目追高"
+       },
+       {
+        "head": "科学与复审",
+        "text": "以试验和实践为依据；适时复审，周期一般不超过五年"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "协调性讲的是标准之间：术语、单位、符号、检验方法要与基础标准一致，不能与现行标准抵触。",
+       "en": "Consistency concerns relations between standards: terms, units, symbols and methods must match basic standards and not conflict with existing ones."
+      },
+      {
+       "zh": "统一性讲的是标准内部：结构统一、文体统一、术语统一，同一个概念从头到尾用同一个词。",
+       "en": "Uniformity concerns the inside of a standard: consistent structure, style and terms, using one word for one concept throughout."
+      },
+      {
+       "zh": "还要兼顾使用要求和生产实际：先安全，再方便，再色香味和营养，同时要保证企业的工艺能做到。",
+       "en": "Balance use and production: safety first, then convenience, then flavour and nutrition, and make sure the process can achieve it."
+      },
+      {
+       "zh": "技术上先进、经济上合理，以科学试验和实践经验为基础，这几条体现的正是上一课讲的标准的科学性。",
+       "en": "Technically advanced, economically reasonable, grounded in tests and experience: these reflect the scientific nature of standards from Chapter 4."
+      },
+      {
+       "zh": "最后是适时复审。现行标准化法规定复审周期一般不超过五年；教材说企业标准不超过三年，那条依据的旧办法已经废止。",
+       "en": "Finally, timely review: the Standardization Law sets a cycle of generally no more than five years; the three-year rule for enterprise standards came from repealed measures."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EntScope",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "企业标准的制定范围",
+      "num": "02",
+      "head": "什么时候要制定企业标准",
+      "lines": [
+       "没有国标、行标、地标的产品",
+       "鼓励**严于**国家、行业、地方标准",
+       "可引用或补充上级标准条款"
+      ]
+     },
+     "say": [
+      {
+       "zh": "企业标准什么时候要制定？企业生产的产品没有国家标准、行业标准和地方标准的，应当制定企业标准，作为组织生产的依据。",
+       "en": "When must a company make its own standard? When its product has no national, sector or local standard, as a basis for production."
+      },
+      {
+       "zh": "已经有上级标准的，国家鼓励企业制定更严的企业标准，提高产品质量、促进技术进步。",
+       "en": "Where such standards exist, companies are encouraged to set stricter ones to raise quality and drive innovation."
+      },
+      {
+       "zh": "企业标准可以引用国家标准、行业标准的条款，也可以在此基础上补充，范围包括技术标准、管理标准和工作标准。",
+       "en": "Enterprise standards may cite or supplement national and sector standards, and cover technical, management and work standards."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "编写规则已换版",
+      "old": "GB/T 1.1—2009 标准的结构和编写",
+      "now": "GB/T 1.1—2020 标准化文件的结构和起草规则",
+      "date": "2020-10-01 实施",
+      "stamp": "已替代",
+      "note": "产品标准另参照 GB/T 20001.10—2014"
+     },
+     "say": [
+      {
+       "zh": "写标准要遵守编写规则。最基础的是 GB/T 1.1，教材用的是 2009 版，2020 年 3 月发布了新版，10 月 1 日实施。",
+       "en": "Drafting follows rules. The most basic is GB/T 1.1; the textbook uses 2009, and a new edition was published in March 2020, effective 1 October."
+      },
+      {
+       "zh": "新版名称改为标准化文件的结构和起草规则，正文里用文件代替了标准，所以条文会写成本文件规定了什么。",
+       "en": "The new title speaks of standardizing documents, and the text uses document instead of standard, so clauses read: this document specifies."
+      },
+      {
+       "zh": "GB/T 20001 系列给出各类标准的起草规则，教材说共十一部分，现在新修订的部分已改称标准起草规则。",
+       "en": "The GB/T 20001 series gives drafting rules by type; newly revised parts are now titled standard drafting rules."
+      },
+      {
+       "zh": "写食品产品标准，最直接的参考是 GB/T 20001.10—2014 产品标准，这项我核对过仍然现行。",
+       "en": "For food product standards the most direct reference is GB/T 20001.10-2014 on product standards, which I confirmed is still current."
+      },
+      {
+       "zh": "编写时还要做到三点：在范围内按需要力求完整，用词准确逻辑严谨，内容便于实施、易于被引用。",
+       "en": "Three more points: be complete within the scope as needed, use precise and logical wording, and make content easy to apply and cite."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Procedure",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "国家标准的制定程序",
+      "steps": [
+       {
+        "label": "预备",
+        "text": "提出项目建议"
+       },
+       {
+        "label": "立项",
+        "text": "审查、下达计划"
+       },
+       {
+        "label": "起草",
+        "text": "调研试验，形成征求意见稿"
+       },
+       {
+        "label": "征求意见",
+        "text": "公开征求意见，形成送审稿"
+       },
+       {
+        "label": "审查",
+        "text": "技术委员会会议审查"
+       },
+       {
+        "label": "批准发布",
+        "text": "编号、批准、发布，复审"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "第二节讲制定程序。我国参照 WTO、ISO 和 IEC 的阶段划分，确立了国家标准的制定程序。",
+       "en": "Section two: procedure. China set its national standard procedure with reference to the stages used by the WTO, ISO and IEC."
+      },
+      {
+       "zh": "教材分为预备、立项、起草、征求意见、审查、批准、复审七个阶段，行业、地方和企业标准可以参照，适当简化。",
+       "en": "The textbook lists seven stages: preparation, proposal, drafting, comment, review, approval and review again; other levels may follow a simplified version."
+      },
+      {
+       "zh": "现行《国家标准管理办法》用的说法是：项目提出、立项、组织起草、征求意见、技术审查、对外通报、编号、批准发布。",
+       "en": "The current Measures for National Standards list: proposal, approval of the project, drafting, comment, technical review, notification, numbering, and publication."
+      },
+      {
+       "zh": "这部办法是市场监管总局 2022 年公布、2023 年 3 月 1 日施行的，1990 年的旧办法同时废止。",
+       "en": "These measures were issued by SAMR in 2022 and took effect on 1 March 2023, repealing the 1990 version."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "预备与立项",
+      "num": "03",
+      "head": "立项是为了避免重复交叉",
+      "lines": [
+       "任何单位、个人都可提建议",
+       "立项前**公开征求意见**",
+       "推荐性国标一般 18 个月内报批"
+      ]
+     },
+     "say": [
+      {
+       "zh": "预备阶段就是提出项目建议，各部门、单位、组织甚至个人都可以提。",
+       "en": "Preparation means proposing a project; departments, organizations and even individuals may propose."
+      },
+      {
+       "zh": "建议要写明标准名称和范围、制定依据和意义、国内外相关标准情况、进度和经费等。",
+       "en": "A proposal states the title and scope, rationale, related domestic and foreign standards, schedule and budget."
+      },
+      {
+       "zh": "立项的目的是保证标准的统一协调，避免交叉重复。现行办法要求，拟立项的国家标准要向社会公开征求意见，一般不少于三十日。",
+       "en": "Approval keeps standards coherent and avoids overlap; the current measures require public comment on proposed projects, generally at least thirty days."
+      },
+      {
+       "zh": "立项后有时限：强制性国家标准从计划下达到报批一般不超过二十四个月，推荐性国家标准不超过十八个月。",
+       "en": "Deadlines follow: generally within 24 months from plan to submission for mandatory standards and 18 months for voluntary ones."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DraftComment",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "起草：调研与编制说明",
+      "items": [
+       "收集国内外标准、法规、科技成果、生产数据",
+       "技术指标必须以**试验数据**为依据",
+       "编制说明：必要性、过程、指标依据",
+       "说明与国际标准的一致性、与法规的关系",
+       "说明标准性质建议、有争议条款处理"
+      ]
+     },
+     "say": [
+      {
+       "zh": "计划下达后，组建起草工作组。成员要熟悉生产、检验和安全，有实践经验，也要有文字功底。",
+       "en": "Once the plan is issued, a drafting group is formed of people who know production, testing and safety and can write well."
+      },
+      {
+       "zh": "起草阶段的核心是调查研究：收集国内外标准和法规、最新科技成果、生产实践资料。",
+       "en": "The heart of drafting is research: collecting domestic and foreign standards and laws, the latest science, and production data."
+      },
+      {
+       "zh": "最关键的是试验数据，写进标准的每一项技术指标，都要经过反复的试验验证。",
+       "en": "Most crucial are test data; every limit in the standard must be verified by repeated testing."
+      },
+      {
+       "zh": "起草组要同时编写编制说明，交代任务来源、制定过程、主要指标的确定依据、与国际标准和现行法规的关系。",
+       "en": "The group also writes an explanatory note covering the project source, drafting process, basis for key limits, and relation to international standards and law."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "征求意见期限",
+      "old": "征求意见期限一般不超过三个月",
+      "now": "国家标准公开征求意见一般不少于六十日",
+      "date": "国家标准管理办法 2023-03-01 施行",
+      "stamp": "已修订",
+      "note": "地方标准不少于三十日"
+     },
+     "say": [
+      {
+       "zh": "征求意见是制定标准的重要环节。教材写的是期限一般不超过三个月，这是旧办法的上限规定。",
+       "en": "Public comment is a key step. The textbook says generally no more than three months, the cap in the old measures."
+      },
+      {
+       "zh": "现行《国家标准管理办法》改为下限：征求意见稿和编制说明要通过网站和全国标准信息公共服务平台公开征求意见，一般不少于六十日。",
+       "en": "The current measures set a floor instead: the draft and note are published online for comment for generally at least sixty days."
+      },
+      {
+       "zh": "强制性国家标准还要按世界贸易组织的要求对外通报，地方标准公开征求意见不少于三十日。",
+       "en": "Mandatory national standards must also be notified to the WTO; local standards need at least thirty days of public comment."
+      },
+      {
+       "zh": "起草组对收到的意见要逐条处理，填写意见汇总处理表，修改后形成送审稿。",
+       "en": "The group handles every comment, records it in a comment summary table, and revises the draft into a version for review."
+      },
+      {
+       "zh": "为什么规定的是不少于而不是不超过？你觉得这个变化想解决什么问题？",
+       "en": "Why set a minimum instead of a maximum? What problem do you think the change addresses?",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ReviewApprove",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "审查与批准发布",
+      "cards": [
+       {
+        "head": "审查内容",
+        "text": "是否与法律法规、强制性标准抵触；技术是否科学合理"
+       },
+       {
+        "head": "审查形式",
+        "text": "国家标准由技术委员会**会议审查**，协商一致"
+       },
+       {
+        "head": "表决规则",
+        "text": "专家组表决四分之三以上同意为通过，起草人不参加"
+       },
+       {
+        "head": "批准发布",
+        "text": "国务院标准化行政主管部门；强制性国标由国务院批准或授权"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "审查阶段主要审两件事：有没有与法律法规、强制性标准相抵触；技术内容是否科学、先进、合理，是否符合市场需要。",
+       "en": "Review checks two things: conflict with laws or mandatory standards, and whether the content is scientific, advanced, reasonable and meets market needs."
+      },
+      {
+       "zh": "教材说审查可以会审也可以函审。现行办法要求技术委员会采用会议形式审查国家标准送审稿。",
+       "en": "The textbook allows meetings or written review; the current measures require technical committees to review national standards in meetings."
+      },
+      {
+       "zh": "没有技术委员会的，要成立不少于十五人的审查专家组，协商一致；需要表决的，四分之三以上同意为通过，起草人员不得参加审查。",
+       "en": "Without a committee, a panel of at least fifteen experts reviews by consensus; any vote needs three quarters, and drafters may not review."
+      },
+      {
+       "zh": "审查通过后形成报批稿。国家标准由国务院标准化行政主管部门批准发布，也就是国家市场监督管理总局，对外称国家标准化管理委员会。",
+       "en": "Then comes the approval draft. National standards are approved by the national standardization authority, SAMR, known externally as the Standardization Administration."
+      },
+      {
+       "zh": "教材写的报国家质量技术监督局，是 1998 年以前的机构名称。强制性国家标准则由国务院批准发布或者授权批准发布。",
+       "en": "The textbook's State Bureau of Quality and Technical Supervision is a pre-1998 name. Mandatory national standards are approved by the State Council or under its authorization."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FoodProcedure",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "食品安全国家标准的发布",
+      "old": "审评委员会审查后由标准化部门编号、批准、发布",
+      "now": "卫健委会同市场监管总局制定公布，标准化部门提供编号",
+      "date": "食品安全法第二十七、二十八条",
+      "stamp": "已修订",
+      "note": "程序见《食品安全标准管理办法》，2023-12-01 施行"
+     },
+     "say": [
+      {
+       "zh": "食品安全国家标准的程序有专门规定，这里要更正教材的一句话。",
+       "en": "National food safety standards follow special rules, and one textbook sentence needs correcting."
+      },
+      {
+       "zh": "教材说，食品安全国家标准经审评委员会审查后，由标准化行政主管部门统一编号、批准、发布。",
+       "en": "The textbook says that after review by the evaluation committee, the standardization authority numbers, approves and publishes it."
+      },
+      {
+       "zh": "按食品安全法，食品安全国家标准由国家卫生健康委会同国家市场监督管理总局制定、公布，标准化部门只提供编号。",
+       "en": "Under the Food Safety Law, the NHC and SAMR set and publish it; the standardization authority only assigns the number."
+      },
+      {
+       "zh": "草案要依据风险评估结果，向社会公布征求意见，再经食品安全国家标准审评委员会审查通过。",
+       "en": "Drafts must rest on risk assessment, be published for comment, and pass the national food safety standard evaluation committee."
+      },
+      {
+       "zh": "具体程序看国家卫健委 2023 年公布的《食品安全标准管理办法》，它替代了 2010 年原卫生部的《食品安全国家标准管理办法》。",
+       "en": "Details are in the NHC's 2023 Measures on Food Safety Standards, which replaced the former Ministry of Health's 2010 measures."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "其他各级标准的发布与备案",
+      "head": [
+       "标准",
+       "谁批准发布",
+       "备案或公开"
+      ],
+      "rows": [
+       [
+        "行业标准",
+        "国务院有关部门",
+        "60 日内报国家备案"
+       ],
+       [
+        "地方标准",
+        "省级或设区的市级部门",
+        "60 日内报国家备案"
+       ],
+       [
+        "食品安全地方标准",
+        "省级卫生健康部门",
+        "报国家卫健委备案"
+       ],
+       [
+        "团体标准",
+        "社会团体",
+        "自我声明公开"
+       ],
+       [
+        "企业标准",
+        "企业",
+        "自我声明公开"
+       ],
+       [
+        "食品安全企业标准",
+        "企业",
+        "报省级卫健部门备案"
+       ]
+      ],
+      "foot": "依据：标准化法、食品安全法、各级标准管理办法"
+     },
+     "say": [
+      {
+       "zh": "其他各级标准的发布和备案，可以看这张表。",
+       "en": "This table shows publication and filing for the other levels."
+      },
+      {
+       "zh": "行业标准由国务院有关部门发布，地方标准由省级或经批准的设区的市级标准化部门发布，都要在发布后六十日内报国家备案。",
+       "en": "Sector standards are issued by ministries and local standards by provincial or approved city authorities; both are filed nationally within sixty days."
+      },
+      {
+       "zh": "食品安全地方标准由省级卫生健康部门制定公布，报国家卫健委备案，只适用于地方特色食品。",
+       "en": "Local food safety standards are issued by provincial health authorities, filed with the NHC, and only cover local specialty foods."
+      },
+      {
+       "zh": "团体标准和一般企业标准实行自我声明公开，不再备案。",
+       "en": "Association standards and ordinary enterprise standards are self-declared rather than filed."
+      },
+      {
+       "zh": "回到开头的燕麦杯：如果企业标准里的安全指标比国家标准更严，作为食品安全企业标准，它还要做什么？",
+       "en": "Back to the oat cup: if its safety limits are stricter than the national standard, what else must the company do as a food safety enterprise standard?",
+       "ask": true
+      },
+      {
+       "zh": "答案是报省级卫生健康部门备案，这是食品安全法第三十条的规定，教材写的审查通过并备案，准确说法只是备案。",
+       "en": "File it with the provincial health authority under Article 30 of the Food Safety Law; the textbook's approved and filed is more precisely just filed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Recheck",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "复审",
+      "num": "04",
+      "head": "继续有效、修订或废止",
+      "lines": [
+       "复审周期一般**不超过五年**",
+       "确认有效：编号年代号不变",
+       "废止前须公开征求意见"
+      ]
+     },
+     "say": [
+      {
+       "zh": "标准发布实施后，还要根据科技发展、生产进步和消费需求变化进行复审。",
+       "en": "After publication, standards are reviewed as science, production and consumer needs change."
+      },
+      {
+       "zh": "复审结论有三种：继续有效、修订、废止。国家、行业、地方标准的复审周期，现行规定都是一般不超过五年。",
+       "en": "Review leads to one of three outcomes: confirm, revise or withdraw. National, sector and local standards are generally reviewed at least every five years."
+      },
+      {
+       "zh": "确认继续有效的，标准编号和年代号不变；需要修订的，列入制修订计划；要废止的，国家标准先公开征求意见不少于六十日，再公告废止。",
+       "en": "Confirmed standards keep their number and year; revisions enter the plan; withdrawals of national standards need at least sixty days of public comment first."
+      },
+      {
+       "zh": "企业标准则要在执行标准发生变化时，及时更新自我声明公开的内容。",
+       "en": "For enterprise standards, the self-declaration must be updated whenever the applicable standard changes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ElementsOld",
+   "beats": [
+    {
+     "slide": {
+      "type": "image",
+      "title": "教材的要素分类图",
+      "img": "p14-0.jpg",
+      "caption": "教材图 6.1，按 GB/T 1.1—2009 绘制",
+      "head": "2009 版的四分法",
+      "lines": [
+       "资料性概述要素",
+       "资料性补充要素",
+       "规范性一般要素",
+       "规范性技术要素"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第三节讲标准的结构。先看教材的图 6.1，它把要素分成资料性要素和规范性要素，又各分两类，一共四类。",
+       "en": "Section three: structure. Textbook Figure 6.1 splits elements into informative and normative, each in two groups, four in all."
+      },
+      {
+       "zh": "规范性要素是声明符合标准时必须遵守的；资料性要素只是标识、介绍标准，或者提供附加信息。",
+       "en": "Normative elements must be met to claim conformity; informative ones only identify, introduce or add information."
+      },
+      {
+       "zh": "这张图是按 GB/T 1.1—2009 画的。2020 年新版对要素的划分做了调整，我们看看改了什么。",
+       "en": "This figure follows GB/T 1.1-2009. The 2020 edition changed the classification; let us see how."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ElementsNew",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "要素划分已调整",
+      "old": "规范性一般/技术要素、资料性概述/补充要素",
+      "now": "按作用分规范性、资料性；按状态分必备、可选",
+      "date": "GB/T 1.1—2020，2020-10-01 实施",
+      "stamp": "已修订",
+      "note": "四分法的名称不再使用"
+     },
+     "say": [
+      {
+       "zh": "GB/T 1.1—2020 不再使用规范性一般要素、规范性技术要素这套名称。",
+       "en": "GB/T 1.1-2020 no longer uses names like general normative elements or technical normative elements."
+      },
+      {
+       "zh": "它从两个角度划分要素：按要素所起的作用，分规范性要素和资料性要素；按存在状态，分必备要素和可选要素。",
+       "en": "It classifies elements two ways: by function, normative or informative; by presence, required or optional."
+      },
+      {
+       "zh": "标准正文的主体，产品标准里的要求、试验方法、检验规则这些，新版称为核心技术要素。",
+       "en": "The main body of a product standard, such as requirements, test methods and inspection rules, is called the core technical element in the new edition."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "GB/T 1.1—2020 的要素",
+      "head": [
+       "要素",
+       "作用",
+       "状态"
+      ],
+      "rows": [
+       [
+        "封面、前言",
+        "资料性",
+        "必备"
+       ],
+       [
+        "目次、引言",
+        "资料性",
+        "可选"
+       ],
+       [
+        "范围",
+        "规范性",
+        "必备"
+       ],
+       [
+        "规范性引用文件",
+        "资料性",
+        "必备"
+       ],
+       [
+        "术语和定义",
+        "规范性",
+        "必备"
+       ],
+       [
+        "核心技术要素",
+        "规范性",
+        "必备"
+       ]
+      ],
+      "foot": "其余如符号缩略语、参考文献、索引为可选"
+     },
+     "say": [
+      {
+       "zh": "这张表列出新版中主要要素的属性。封面和前言是必备的资料性要素，目次和引言是可选的。",
+       "en": "This table shows the main elements. Cover and foreword are required informative elements; contents and introduction are optional."
+      },
+      {
+       "zh": "范围是必备的规范性要素。和教材最大的不同是，规范性引用文件和术语和定义两章变成了必备的。",
+       "en": "Scope is a required normative element. The biggest difference from the textbook is that normative references and terms and definitions are now required chapters."
+      },
+      {
+       "zh": "没有可引用的文件，也要保留这一章，写上本文件没有规范性引用文件；没有要定义的术语，就写本文件没有需要界定的术语和定义。",
+       "en": "With nothing to cite, keep the chapter and state that there are no normative references; likewise state that no terms need defining."
+      },
+      {
+       "zh": "规范性引用文件这一要素本身只是列出清单，属于资料性要素；被引文件的约束力，来自正文中的规范性提及。",
+       "en": "The normative references element itself only lists documents and is informative; the binding force comes from normative mentions in the text."
+      },
+      {
+       "zh": "这些细节我建议对照标准原文再核一遍，我已在更新清单里注明。",
+       "en": "I suggest checking these details against the original text; I have flagged this in the update list."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Layers",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "标准的层次",
+      "cards": [
+       {
+        "head": "部分",
+        "text": "同一顺序号下分别发布，如 GB 4789.1、GB 4789.2"
+       },
+       {
+        "head": "章、条",
+        "text": "章从范围起用 1 编号；条最多分五层，如 5.1.1"
+       },
+       {
+        "head": "段、列项",
+        "text": "段不编号，避免悬置段；列项用破折号或 a) b)"
+       },
+       {
+        "head": "附录",
+        "text": "按提及顺序编 A、B、C，标明规范性或资料性"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "再看层次。标准可以分为部分、章、条、段、列项和附录。",
+       "en": "Now the layers: part, clause, subclause, paragraph, list and annex."
+      },
+      {
+       "zh": "部分是同一个顺序号下分开发布的文件。比如食品微生物学检验系列，GB 4789.1 是总则，GB 4789.2 是菌落总数测定。",
+       "en": "Parts are documents issued separately under one number; in the food microbiology series, GB 4789.1 is the general principles and GB 4789.2 the aerobic plate count."
+      },
+      {
+       "zh": "顺带更新一下：教材这里的年份有修改痕迹，现行 GB 4789.1 是 2016 版，4789.2 是 2022 版。",
+       "en": "An update: the years here show editing traces; current GB 4789.1 is the 2016 edition and 4789.2 the 2022 edition."
+      },
+      {
+       "zh": "大肠菌群计数 GB 4789.3 已经更新为 2025 版，2025 年 9 月 16 日起实施。",
+       "en": "GB 4789.3 on coliform counts has been updated to a 2025 edition, effective 16 September 2025."
+      },
+      {
+       "zh": "章是基本单元，第一章总是范围；条是章的细分，最多分到第五层，编号用阿拉伯数字加下脚点。",
+       "en": "Clauses are the basic unit, the first always being scope; subclauses go up to five levels, numbered with Arabic numerals and dots."
+      },
+      {
+       "zh": "段不编号，要避免悬置段，也就是章或条的标题下、下一层条之前那段无法被引用的文字。",
+       "en": "Paragraphs are unnumbered; avoid hanging paragraphs, text under a heading before the next subclause that cannot be cited."
+      },
+      {
+       "zh": "附录按在正文中被提及的先后编为附录 A、附录 B，新版在编号下标注规范性或资料性，规范性附录和正文一样要遵守。",
+       "en": "Annexes are lettered A, B in order of mention; the new edition marks each normative or informative, and normative annexes bind like the main text."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Terms",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "术语和定义、符号",
+      "num": "05",
+      "head": "只定义容易误解的术语",
+      "lines": [
+       "众所周知的词不定义",
+       "不给商品名、俗称下定义",
+       "先查其他标准有无定义"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第四节讲核心技术要素怎么写，先看术语和定义。",
+       "en": "Section four: writing the core technical elements, starting with terms and definitions."
+      },
+      {
+       "zh": "只有不定义就容易误解的术语才需要定义，一看就懂的不用定义，商品名、俗称、品牌名也不要下定义。",
+       "en": "Define only terms that would otherwise be misunderstood; skip obvious ones, and never define trade names, colloquial names or brands."
+      },
+      {
+       "zh": "下定义前先查其他标准里有没有，避免同一个概念出现两种解释；定义里不能重复术语本身。",
+       "en": "Check other standards first to avoid two definitions of one concept, and do not repeat the term in its definition."
+      },
+      {
+       "zh": "引导语现在写作：下列术语和定义适用于本文件。符号和缩略语的写法类似，少的话可以和术语合为一章。",
+       "en": "The lead-in now reads: for the purposes of this document, the following terms and definitions apply. Symbols and abbreviations are similar and may be merged if few."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Requirements",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "选择要求的四条原则",
+      "cards": [
+       {
+        "head": "目的性",
+        "text": "按制定标准的目的选择特性，不求面面俱到"
+       },
+       {
+        "head": "性能特性",
+        "text": "优先用性能特性，不足时再用描述特性"
+       },
+       {
+        "head": "可证实性",
+        "text": "只列入能被检验证实的要求"
+       },
+       {
+        "head": "量化",
+        "text": "尽量用数值表示，给出极限值或标称值及偏差"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "要求是核心技术要素中最核心的部分，选择要求有四条原则。",
+       "en": "Requirements are the heart of the core technical elements, chosen by four principles."
+      },
+      {
+       "zh": "目的性原则：产品特性很多，只选与标准目的相关的写进去。",
+       "en": "Purpose: a product has many traits; include only those relevant to the standard's aim."
+      },
+      {
+       "zh": "性能特性原则：尽量用使用时才显示出来的性能来规定；表达不了时，再用大小、色泽、形态这样的描述特性。",
+       "en": "Performance: specify by performance in use where possible, and fall back on descriptive traits such as size, colour and shape."
+      },
+      {
+       "zh": "可证实性原则：没有办法在较短时间内检验的要求，就不应该写进标准。",
+       "en": "Verifiability: requirements that cannot be tested in reasonable time should not be included."
+      },
+      {
+       "zh": "量化原则：尽量用数值，给出最大值、最小值或者标称值加偏差，有效位数要全部写出。",
+       "en": "Quantification: use numbers, maximum, minimum or nominal with tolerance, giving all significant digits."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "食品产品标准的要求",
+      "items": [
+       "**原料要求**：有现行标准的直接引用",
+       "**感官要求**：外形、色泽、气味、滋味、组织形态",
+       "**理化要求**：水分、蛋白质、添加剂、重金属等",
+       "**微生物要求**：明确限量",
+       "安全指标**不得低于**食品安全国家标准"
+      ]
+     },
+     "say": [
+      {
+       "zh": "具体到食品，要求一般分四块：原料要求、感官要求、理化要求和微生物要求。",
+       "en": "For food, requirements usually fall into four blocks: raw materials, sensory, physico-chemical and microbiological."
+      },
+      {
+       "zh": "原料有现行标准的直接引用；感官要求规定外形、色泽、气味、滋味和组织状态，表达的是嗜好性。",
+       "en": "Cite existing standards for raw materials; sensory requirements set appearance, colour, odour, taste and texture, expressing palatability."
+      },
+      {
+       "zh": "理化要求包括水分、灰分、蛋白质等质量指标，也包括添加剂、重金属、农药残留等安全指标。",
+       "en": "Physico-chemical requirements include quality indicators such as moisture, ash and protein, and safety ones such as additives, heavy metals and pesticide residues."
+      },
+      {
+       "zh": "给燕麦杯写理化要求，铅的限量能不能比 GB 2762 宽松一点？",
+       "en": "Writing the oat cup's requirements, could the lead limit be looser than GB 2762?",
+       "ask": true
+      },
+      {
+       "zh": "不能。企业标准的安全指标不得低于食品安全国家标准，教材的说法是有害微生物和有毒有害成分指标必须严于或至少不低于强制性标准。",
+       "en": "No. Safety limits may not be lower than the national food safety standards; the textbook says harmful microbes and toxic substances must be at least as strict as mandatory standards."
+      },
+      {
+       "zh": "要求一章的条款顺序，最好和试验方法、检验项目的顺序一致，方便对照；方法简单时可以合成要求与试验方法一章。",
+       "en": "Order the requirements to match the test methods and inspection items; if methods are simple, merge them into one chapter of requirements and test methods."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SamplingTest",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "抽样与试验方法",
+      "items": [
+       "抽样：条件、方法、样品数量、样品保存",
+       "抽样一般排在试验方法之前",
+       "试验方法：原理、试剂、仪器、步骤、结果计算",
+       "**优先引用**现行国家标准方法",
+       "一项要求一般只规定一种方法"
+      ]
+     },
+     "say": [
+      {
+       "zh": "食品检测后样品就没了，不能逐个检验，只能抽样，用样本结果推断整批，所以抽样一章很重要。",
+       "en": "Food samples are consumed in testing, so we sample and infer the batch from the sample, which makes the sampling chapter important."
+      },
+      {
+       "zh": "抽样要规定抽样条件、方法、数量，易变质的产品还要规定样品容器和保存条件，一般排在试验方法之前。",
+       "en": "Sampling sets conditions, methods and quantities, and for perishables, containers and storage; it usually comes before test methods."
+      },
+      {
+       "zh": "试验方法要写清原理、试剂、仪器、试样制备、试验步骤、结果计算和允许误差，有危险的步骤要写明防护措施。",
+       "en": "Test methods state principle, reagents, apparatus, sample preparation, procedure, calculation and tolerances, with safety precautions for hazardous steps."
+      },
+      {
+       "zh": "已有国家标准方法的，地方标准和企业标准要优先引用，比如直接引用 GB 5009、GB 4789 系列。",
+       "en": "Where national methods exist, local and enterprise standards should cite them, such as the GB 5009 and GB 4789 series."
+      },
+      {
+       "zh": "仪器只规定名称、精度和性能，不写厂商和商标；同一份样品做多项试验时，还要考虑试验的先后顺序。",
+       "en": "Specify instruments by name, accuracy and performance, not maker or brand; when one sample serves several tests, consider their order."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Inspection",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "检验规则",
+      "cards": [
+       {
+        "head": "出厂检验",
+        "text": "每批交货前必检，如感官、净含量、水分、菌落总数"
+       },
+       {
+        "head": "型式检验",
+        "text": "全项目检验：新品投产、工艺变化、停产恢复、监管要求等"
+       },
+       {
+        "head": "组批",
+        "text": "同班次、同生产线、同品种规格为一批"
+       },
+       {
+        "head": "判定与复验",
+        "text": "不合格项可加倍抽样复检，微生物指标不得复检"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "检验规则规定怎样判定一批产品合格，一般包括检验分类、检验项目、组批规则、判定和复验规则。",
+       "en": "Inspection rules define how a batch is judged, covering inspection types, items, batching, and judgement and retest rules."
+      },
+      {
+       "zh": "出厂检验是每批产品交货前都要做的，项目在标准里列清楚，食品常见的有感官、净含量、水分、菌落总数、大肠菌群。",
+       "en": "Release inspection is done on every batch before delivery, with items listed in the standard, commonly sensory, net content, moisture, aerobic count and coliforms."
+      },
+      {
+       "zh": "型式检验是对标准全部要求的全面考核，在新产品投产、原料工艺有较大改变、长期停产后恢复生产，或监管部门提出要求时进行。",
+       "en": "Type inspection tests every requirement, when a product is launched, materials or process change significantly, production resumes after a long stop, or regulators require it."
+      },
+      {
+       "zh": "判定上，食品一般规定：全部合格判为合格；有项目不合格的，可以从原批次加倍抽样复检，但微生物指标不得复检。",
+       "en": "For food, all items passing means the batch passes; failures may be retested on a doubled sample from the same batch, but microbiological items may not be retested."
+      },
+      {
+       "zh": "那么，为什么微生物指标不允许复检呢？",
+       "en": "Why may microbiological results not be retested?",
+       "ask": true
+      },
+      {
+       "zh": "因为微生物在样品中分布不均，还会随时间增殖或死亡，复检结果不能代表原来的状态，允许复检就等于给不合格品第二次机会。",
+       "en": "Because microbes are unevenly distributed and grow or die over time, a retest does not reflect the original state and would give failing goods a second chance."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LabelPack",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "标签标准换版",
+      "old": "GB 7718—2011、GB 28050—2011",
+      "now": "GB 7718—2025、GB 28050—2025",
+      "date": "2027-03-16 实施",
+      "stamp": "已替代",
+      "note": "GB 13432—2013 仍现行"
+     },
+     "say": [
+      {
+       "zh": "标志、标签与包装是可选要素，但食品产品标准几乎都有。",
+       "en": "Marking, labelling and packaging are optional elements, but almost every food product standard has them."
+      },
+      {
+       "zh": "食品标签一般直接引用强制性标准。教材写的是 GB 7718—2011 和 GB 28050—2011。",
+       "en": "Food labels usually cite mandatory standards. The textbook cites the 2011 editions of GB 7718 and GB 28050."
+      },
+      {
+       "zh": "这两项已经发布了 2025 年版，2027 年 3 月 16 日起实施。",
+       "en": "Both have 2025 editions, effective 16 March 2027."
+      },
+      {
+       "zh": "预包装特殊膳食用食品标签 GB 13432—2013 仍然现行，教材写的通则二字是 2004 年旧版的名称。",
+       "en": "GB 13432-2013 on special dietary food labels is still current; the word general in the textbook's title belongs to the 2004 edition."
+      },
+      {
+       "zh": "所以新写的标准，标签条款宜写成应符合 GB 7718 的规定这样不注日期的引用，旧版到新版过渡时不用改标准。",
+       "en": "So in a new standard, write the label clause as an undated reference to GB 7718, so no change is needed when editions switch."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "包装、运输与贮存",
+      "items": [
+       "包装：材料、形式、内装物要求",
+       "有国家标准的直接引用",
+       "运输：方式、条件、注意事项",
+       "贮存：场所、条件、期限、同存物品"
+      ]
+     },
+     "say": [
+      {
+       "zh": "包装方面，要说明包装形式、包装材料和对内装物的要求，有国家标准的直接引用。",
+       "en": "For packaging, state the form, materials and contents requirements, citing national standards where they exist."
+      },
+      {
+       "zh": "运输要规定方式、条件和装卸注意事项，比如冷链产品的车厢温度；贮存要规定场所、条件、期限和不能同存的物品。",
+       "en": "Transport sets mode, conditions and handling, such as truck temperature for cold-chain goods; storage sets place, conditions, duration and incompatible goods."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FiguresTables",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "图和表的编排",
+      "cards": [
+       {
+        "head": "编号",
+        "text": "图 1、表 1 连续编号；附录中为图 A.1、表 A.1"
+       },
+       {
+        "head": "位置",
+        "text": "图题在图下方居中；表题在表上方居中"
+       },
+       {
+        "head": "注与脚注",
+        "text": "注不得含要求；脚注可以包含要求"
+       },
+       {
+        "head": "表的禁忌",
+        "text": "不允许表中有表，不用斜线分栏"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "最后是图和表。每幅图、每个表都要编号，只有一个也要编为图 1、表 1，附录里的加附录字母，比如表 A.1。",
+       "en": "Finally figures and tables. Each is numbered, even a single one as Figure 1 or Table 1; in annexes add the letter, as in Table A.1."
+      },
+      {
+       "zh": "图的编号和图题放在图的下方，表的编号和表题放在表的上方。",
+       "en": "Figure numbers and titles go below the figure; table numbers and titles go above the table."
+      },
+      {
+       "zh": "注和脚注要分清：图注、表注不能包含要求，图表的脚注可以包含要求。",
+       "en": "Distinguish notes from footnotes: notes to figures and tables may not contain requirements, but footnotes may."
+      },
+      {
+       "zh": "表里不能再套表，也不能用斜线来区分栏目。",
+       "en": "No tables inside tables, and no diagonal lines to separate headings."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NameScope",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "标准名称",
+      "num": "06",
+      "head": "引导 + 主体 + 补充",
+      "lines": [
+       "主体要素**必备**",
+       "引导、补充要素可选",
+       "例：食品安全国家标准 · 食品微生物学检验 · 菌落总数测定"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第五节讲其他要素，先看名称。标准名称由引导要素、主体要素和补充要素组成，按这个顺序排列。",
+       "en": "Section five covers other elements, starting with the title, made of introductory, main and complementary elements in that order."
+      },
+      {
+       "zh": "主体要素是必备的，说明标准的对象；引导要素说明所属领域，补充要素说明对象的特定方面。",
+       "en": "The main element is required and names the subject; the introductory element gives the field, and the complementary element a specific aspect."
+      },
+      {
+       "zh": "比如食品安全国家标准、食品微生物学检验、菌落总数测定，就是三段式名称；分部分的标准，各部分只有补充要素不同。",
+       "en": "For example, national food safety standard, food microbiology, aerobic plate count is a three-part title; parts of one standard differ only in the complementary element."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "范围",
+      "num": "07",
+      "head": "第 1 章永远是范围",
+      "lines": [
+       "本文件**规定了**……",
+       "本文件**适用于**……",
+       "完整、规范、简洁"
+      ]
+     },
+     "say": [
+      {
+       "zh": "范围是必备要素，永远是第 1 章，界定标准规定了什么、适用于什么。",
+       "en": "Scope is required and always chapter 1, stating what the standard specifies and what it applies to."
+      },
+      {
+       "zh": "现行写法是：本文件规定了什么，本文件适用于什么。教材里还写作本标准，按 2020 版统一改为本文件。",
+       "en": "The current wording is: this document specifies, and this document applies to; the textbook's this standard becomes this document under the 2020 edition."
+      },
+      {
+       "zh": "范围要起到内容提要的作用，做到完整、规范、简洁。",
+       "en": "Scope should work as a summary: complete, standard and concise."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NormRefs",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "规范性引用文件",
+      "cards": [
+       {
+        "head": "注日期引用",
+        "text": "只适用所注版本，以后的修订不适用"
+       },
+       {
+        "head": "不注日期引用",
+        "text": "最新版本，含所有修改单，都适用"
+       },
+       {
+        "head": "排序",
+        "text": "国家标准、行业标准、地方标准、国内文件，再到国际标准"
+       },
+       {
+        "head": "不得引用",
+        "text": "法律法规和政策文件、标准草案、已废止文件"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "引用分规范性引用和资料性引用。规范性引用的文件构成标准不可缺少的一部分，条文里要写应符合、应按照，而不是参见。",
+       "en": "References are normative or informative. Normatively cited documents become indispensable parts of the standard, phrased as shall comply with, not see."
+      },
+      {
+       "zh": "规范性引用又分注日期和不注日期两种。注日期的只认那一版；不注日期的，最新版本包括所有修改单都适用。",
+       "en": "Normative references are dated or undated. Dated ones apply only to that edition; undated ones apply to the latest edition with all amendments."
+      },
+      {
+       "zh": "这就是刚才说标签条款宜用不注日期引用的原因，GB 7718 一换版，你的标准自动跟上。",
+       "en": "That is why the label clause should use an undated reference: when GB 7718 changes, your standard follows automatically."
+      },
+      {
+       "zh": "现行引导语是：下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。",
+       "en": "The current lead-in says the content of the following documents constitutes indispensable provisions of this document through normative reference in the text."
+      },
+      {
+       "zh": "其后说明注日期和不注日期引用各自适用哪个版本，和教材的意思一样，措辞有调整。",
+       "en": "It then explains which edition applies for dated and undated references; the meaning matches the textbook, the wording differs."
+      },
+      {
+       "zh": "还要注意，标准里不应引用法律法规和政策文件，也不能引用已被代替或废止的文件，国家标准和地方标准不能引用企业标准。",
+       "en": "Standards should not cite laws, regulations or policy papers, nor replaced or repealed documents, and national and local standards may not cite enterprise standards."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FrontMatter",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "标准编号与封面",
+      "head": [
+       "标准类型",
+       "代号示例"
+      ],
+      "rows": [
+       [
+        "强制性国家标准",
+        "GB"
+       ],
+       [
+        "推荐性国家标准",
+        "GB/T"
+       ],
+       [
+        "行业标准",
+        "如 NY/T、SN/T、QB/T"
+       ],
+       [
+        "地方标准",
+        "DB + 行政区划代码"
+       ],
+       [
+        "团体标准",
+        "T/ + 社会团体代号"
+       ],
+       [
+        "企业标准",
+        "Q/ + 企业代号"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "资料性概述要素包括封面、目次、前言和引言。封面是必备的，标出标准类型、编号、ICS 号、名称、发布和实施日期、发布单位等。",
+       "en": "Informative preliminary elements include cover, contents, foreword and introduction. The cover is required and shows type, number, ICS code, title, dates and issuer."
+      },
+      {
+       "zh": "标准编号由代号、顺序号和年份号组成。教材说我国标准分国家、地方和企业标准三类，现在应是五级，还要加上行业标准和团体标准。",
+       "en": "A standard number has a code, sequence number and year. The textbook names three types; there are now five, adding sector and association standards."
+      },
+      {
+       "zh": "国家标准封面的发布单位，现在是国家市场监督管理总局和中国国家标准化管理委员会，不再是国家质检总局。",
+       "en": "The issuer on national standard covers is now SAMR and the Standardization Administration of China, no longer AQSIQ."
+      },
+      {
+       "zh": "与国际标准一致性程度的标识，现在只有 IDT 和 MOD 两种属于采用。",
+       "en": "For consistency with international standards, only IDT and MOD now count as adoption."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "前言与引言",
+      "items": [
+       "前言必备：代替关系、主要技术变化",
+       "提出、归口、起草单位、起草人、历次版本",
+       "前言**不写**意义、立项过程、要求和图表",
+       "引言可选：编制原因、特殊技术信息"
+      ]
+     },
+     "say": [
+      {
+       "zh": "前言是必备要素，要说明与其他文件的关系、代替了哪些文件、和前一版相比有哪些主要技术变化。",
+       "en": "The foreword is required: it states relations to other documents, what it replaces, and the main technical changes from the previous edition."
+      },
+      {
+       "zh": "还要写明标准的提出单位、归口单位、起草单位、主要起草人和历次版本发布情况。",
+       "en": "It also names the proposer, the responsible committee, the drafting organizations and people, and the edition history."
+      },
+      {
+       "zh": "前言里不能讲标准的重要意义，不能写立项过程，不能有要求，也不能放图和表。",
+       "en": "The foreword may not discuss significance, describe how the project began, contain requirements, or include figures and tables."
+      },
+      {
+       "zh": "引言是可选的，用来说明编制标准的原因，以及有关技术内容的特殊信息。",
+       "en": "The introduction is optional and explains why the standard was written and any special technical information."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Supplementary",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "资料性附录、参考文献、注和示例",
+      "items": [
+       "资料性附录：依据说明、参考资料、示例",
+       "参考文献：资料性引用的文件，置于附录之后",
+       "索引：可选，作为最后一个要素",
+       "注和示例**不得包含要求**"
+      ]
+     },
+     "say": [
+      {
+       "zh": "最后是补充性的内容。资料性附录提供帮助理解的附加信息，比如重要规定的依据、参考资料和使用示例。",
+       "en": "Last come supplementary items. Informative annexes give extra help, such as the basis for key provisions, reference material and examples."
+      },
+      {
+       "zh": "参考文献列出资料性引用的文件，放在最后一个附录之后；索引如果有，就作为最后一个要素。",
+       "en": "The bibliography lists informatively cited documents after the last annex; an index, if any, is the final element."
+      },
+      {
+       "zh": "条文中的注和示例只提供帮助理解的信息，不能包含要求；要求只能写在条文本身里。",
+       "en": "Notes and examples in the text only aid understanding and may not contain requirements; requirements belong in the provisions themselves."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Summary",
+   "beats": [
+    {
+     "slide": {
+      "type": "summary",
+      "title": "本课小结",
+      "items": [
+       "核心：安全要求和营养质量要求",
+       "原则：守法、采标、协调、科学、复审",
+       "程序：立项、起草、征求意见、审查、发布",
+       "食品安全国标由卫健委会同市场监管总局发布",
+       "结构按 GB/T 1.1—2020 编写",
+       "安全指标不低于国标，微生物不复检"
+      ]
+     },
+     "say": [
+      {
+       "zh": "最后小结。食品产品标准的核心是食品安全要求和营养质量要求，还要规定原料、方法、标签、贮运和引用文件。",
+       "en": "To sum up: a food product standard centres on safety and nutritional quality, plus raw materials, methods, labelling, storage and references."
+      },
+      {
+       "zh": "制定要遵守法律法规，积极采用国际标准，保持协调统一，以科学试验为基础，并适时复审。",
+       "en": "Drafting follows the law, adopts international standards, stays consistent, rests on testing, and is reviewed in time."
+      },
+      {
+       "zh": "国家标准经立项、起草、公开征求意见不少于六十日、会议审查、批准发布；食品安全国家标准由国家卫生健康委会同国家市场监督管理总局制定公布。",
+       "en": "National standards go through approval, drafting, at least sixty days of comment, meeting review and publication; food safety ones are set by the NHC with SAMR."
+      },
+      {
+       "zh": "结构按 GB/T 1.1—2020 编写，要素分规范性和资料性、必备和可选，规范性引用文件和术语和定义两章必备。",
+       "en": "Structure follows GB/T 1.1-2020: elements are normative or informative, required or optional, with normative references and terms as required chapters."
+      },
+      {
+       "zh": "回到燕麦杯：范围、引用文件、术语、要求、试验方法、检验规则、标志包装贮运，一份企业标准的骨架就搭起来了。",
+       "en": "Back to the oat cup: scope, references, terms, requirements, test methods, inspection rules, marking, packaging and storage form the skeleton of the standard."
+      },
+      {
+       "zh": "课后请试着为一种你熟悉的食品写一份企业标准提纲，并标出每一章引用的现行国家标准。",
+       "en": "After class, try outlining an enterprise standard for a food you know, marking the current national standards cited in each chapter."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "第一节 食品标准制定的原则",
+   "scenes": [
+    "Hook",
+    "Title",
+    "StdContent",
+    "LawBasis",
+    "Principles",
+    "EntScope"
+   ],
+   "points": [
+    "食品产品标准的核心是**食品安全要求**和**营养质量要求**，还应规定原辅料、检测方法、标志标签、贮运条件和规范性引用文件。",
+    "制定原则：符合法律法规；积极采用国际标准、注意协调；坚持统一性；兼顾使用要求和生产实际；技术先进、经济合理；以科学试验和实践经验为基础；适时复审。",
+    "采用国际标准只分**等同采用 IDT** 和**修改采用 MOD**（《采用国际标准管理办法》，2025-06-01 施行）。",
+    "复审周期一般**不超过五年**（标准化法第二十九条）。",
+    "没有国标、行标、地标的产品应制定企业标准；鼓励制定严于上级标准的企业标准。",
+    "编写依据：**GB/T 1.1—2020**；产品标准参照 **GB/T 20001.10—2014**。"
+   ],
+   "laws": [
+    {
+     "old": "教材：食品添加剂卫生管理办法、保健食品管理办法、食品营养强化剂卫生管理办法、转基因食品卫生管理办法、禁止食品加药卫生管理办法、食品新资源卫生管理办法",
+     "now": "上述规章均已废止。现行相关规章如《食品添加剂新品种管理办法》（2017 修正）、《新食品原料安全性审查管理办法》（2017 修正）、《保健食品注册与备案管理办法》（2020 修正）、《有机产品认证管理办法》（2022 修正）",
+     "date": "",
+     "status": "废止",
+     "note": "食品安全法 2025 年第三次修正、农产品质量安全法 2022 年修订（2023-01-01 施行）、农药管理条例 2022 年修订、兽药管理条例 2020 年修订、产品质量法和计量法 2018 年修正。待核实：各被废止规章的具体废止文件未逐一查证；保健食品注册与备案管理办法 2020 年之后有无新版请以第九、十章核对结果为准。",
+     "src": "https://law.foodmate.net/show-188284.html",
+     "verified": false
+    },
+    {
+     "old": "教材：GB/T 20000.2—2009《标准化工作指南 第2部分：采用国际标准》",
+     "now": "GB/T 20000.2—2009 已废止；现行 GB/T 1.2—2020《标准化工作导则 第2部分：以ISO/IEC标准化文件为基础的标准化文件起草规则》，并有《采用国际标准管理办法》（市场监管总局令第 102 号）",
+     "date": "GB/T 1.2—2020 于 2021-06-01 实施；办法 2025-06-01 施行",
+     "status": "替代",
+     "note": "平台显示 GB/T 20000.2—2009 状态为废止。办法第五条规定采用程度只分等同采用 IDT 和修改采用 MOD；非等效 NEQ 不属于采用国际标准。GB/T 1.2—2020 代替 20000.2—2009 的对应关系据其前言，平台未显示，待对照原文。",
+     "src": "https://law.foodmate.net/show-232671.html",
+     "verified": true
+    },
+    {
+     "old": "教材：GB/T 1.1—2009《标准化工作导则 第1部分：标准的结构和编写》",
+     "now": "GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》",
+     "date": "2020-03-31 发布，2020-10-01 实施",
+     "status": "替代",
+     "note": "本章第三节至第五节的要素分类、层次、引导语都以 2009 版为准，需按 2020 版整体改写；2020 版通篇用“文件”代替“标准”。",
+     "src": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C4BFD981E993C417EF475F2A19B681F1",
+     "verified": true
+    },
+    {
+     "old": "教材：GB/T 20001《标准编写规则》（共计11部分）",
+     "now": "GB/T 20001 现行 10 个部分，2023 年起新修订部分更名为“标准起草规则”，如 GB/T 20001.1—2024 术语、GB/T 20001.8—2023 评价标准",
+     "date": "GB/T 20001.5—2017 规范标准仍现行；20001.10—2014 产品标准仍现行",
+     "status": "修订",
+     "note": "食品产品标准起草主要参照 GB/T 20001.10—2014《标准编写规则 第10部分：产品标准》，教材未提，建议第四版补充。",
+     "src": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=786B918A762C0682C728D37DCCE6A5A4",
+     "verified": true
+    },
+    {
+     "old": "教材：依据《标准化法实施条例》和《企业标准化管理办法》，国家、行业、地方标准复审周期一般不超过五年，企业标准不超过三年",
+     "now": "标准化法第二十九条：标准复审周期一般不超过五年；国家、行业、地方标准管理办法作同样规定",
+     "date": "2018-01-01 起施行",
+     "status": "修订",
+     "note": "《标准化法实施条例》已于 2026-01-30 第二次修订，现行第二十条仍为复审周期一般不超过五年。",
+     "src": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf876430a91",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "协调性",
+     "def": "标准之间相互衔接、配套，不重复、不抵触，术语、单位、符号、方法与基础标准一致。"
+    },
+    {
+     "term": "统一性",
+     "def": "一项标准或系列标准内部，结构、文体和术语保持一致。"
+    },
+    {
+     "term": "等同采用（IDT）",
+     "def": "采标国家标准的技术内容和文本结构与国际标准相同，仅作编辑性改动。"
+    }
+   ],
+   "check": {
+    "q": "按《采用国际标准管理办法》，下列哪一种不属于采用国际标准？",
+    "options": [
+     "等同采用 IDT",
+     "修改采用 MOD",
+     "非等效 NEQ",
+     "以上都属于"
+    ],
+    "answer": 2,
+    "why": "办法第五条规定采用程度分为等同采用和修改采用；非等效不属于采用国际标准。"
+   }
+  },
+  {
+   "title": "第二节 食品标准制定的程序",
+   "scenes": [
+    "Procedure",
+    "DraftComment",
+    "ReviewApprove",
+    "FoodProcedure",
+    "Recheck"
+   ],
+   "points": [
+    "国家标准制定包括项目提出、立项、组织起草、征求意见、技术审查、对外通报、编号、批准发布（《国家标准管理办法》，2023-03-01 施行）。",
+    "拟立项项目公开征求意见一般不少于**三十日**；征求意见稿公开征求意见一般不少于**六十日**；强制性国家标准按 WTO 要求对外通报。",
+    "技术委员会以**会议形式**审查；审查专家组表决须**四分之三以上**同意，起草人员不得参加审查。",
+    "国家标准由国务院标准化行政主管部门（国家市场监督管理总局）批准发布；强制性国家标准由国务院批准发布或授权批准发布。",
+    "食品安全国家标准由**国家卫生健康委会同国家市场监督管理总局**制定、公布，经审评委员会审查，标准化部门提供编号；程序见《食品安全标准管理办法》（2023）。",
+    "复审周期一般不超过五年，结论为继续有效、修订或废止。"
+   ],
+   "flow": {
+    "title": "国家标准制定程序",
+    "steps": [
+     {
+      "label": "项目提出",
+      "detail": "任何单位或个人可提出建议"
+     },
+     {
+      "label": "立项",
+      "detail": "公开征求意见不少于 30 日后下达计划"
+     },
+     {
+      "label": "组织起草",
+      "detail": "调研、试验，编写征求意见稿和编制说明"
+     },
+     {
+      "label": "征求意见",
+      "detail": "公开不少于 60 日，处理意见形成送审稿"
+     },
+     {
+      "label": "技术审查",
+      "detail": "技术委员会会议审查，形成报批稿"
+     },
+     {
+      "label": "批准发布",
+      "detail": "编号、批准发布，强制性标准对外通报"
+     },
+     {
+      "label": "复审",
+      "detail": "一般不超过五年，继续有效、修订或废止"
+     }
+    ]
+   },
+   "laws": [
+    {
+     "old": "教材：《国家标准管理办法》（1990）；征求意见期限一般不超过三个月；审查表决 3/4 通过；报国家质量技术监督局批准",
+     "now": "《国家标准管理办法》（市场监管总局令第 59 号）：公开征求意见一般不少于六十日；审查专家组表决四分之三以上同意为通过；由国务院标准化行政主管部门批准发布",
+     "date": "2022-09-09 公布，2023-03-01 施行",
+     "status": "替代",
+     "note": "原国家技术监督局第 10 号令同时废止。强制性国家标准另按《强制性国家标准管理办法》（市场监管总局令第 25 号，2020-06-01 施行），公开征求意见不少于六十日，由国务院批准发布或授权批准发布。",
+     "src": "https://law.foodmate.net/show-219437.html",
+     "verified": true
+    },
+    {
+     "old": "教材：依据《关于加强强制性标准管理的若干规定》，强制性标准必须会议审查",
+     "now": "《国家标准管理办法》第二十九条：技术委员会应当采用会议形式对国家标准送审稿开展技术审查",
+     "date": "2023-03-01 施行",
+     "status": "替代",
+     "note": "现行办法对国家标准一律要求会议审查，不再区分会审和函审。《关于加强强制性标准管理的若干规定》的现行状态待核实。",
+     "src": "https://law.foodmate.net/show-219437.html",
+     "verified": true
+    },
+    {
+     "old": "教材：报国家质量技术监督局；封面由国家质量监督检验检疫总局和国家标准化管理委员会联合发布",
+     "now": "国家市场监督管理总局、中国国家标准化管理委员会",
+     "date": "2018 年机构改革",
+     "status": "更名",
+     "note": "现行国家标准封面发布单位为“国家市场监督管理总局 中国国家标准化管理委员会”；食品安全国家标准由国家卫生健康委、国家市场监督管理总局联合公告发布。",
+     "src": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=A4CDFE74D18CBE2DB888C5A2274C1A4F",
+     "verified": true
+    },
+    {
+     "old": "教材：食品安全国家标准经审评委员会审查通过后，由标准化行政主管部门统一编号、批准、发布",
+     "now": "食品安全法第二十七条、第二十八条：由国务院卫生行政部门会同国务院食品安全监督管理部门制定、公布，经食品安全国家标准审评委员会审查，国务院标准化行政部门提供编号",
+     "date": "现行食品安全法 2025-12-01 施行",
+     "status": "修订",
+     "note": "程序细节见《食品安全标准管理办法》（国家卫生健康委令第 10 号，2023-12-01 施行），原卫生部令第 77 号《食品安全国家标准管理办法》同时废止。",
+     "src": "https://flk.npc.gov.cn/detail?id=7b5a76d0461745a08d3f964916b87ef3",
+     "verified": true
+    },
+    {
+     "old": "教材：依据《国家标准管理办法》立项食品安全国家标准",
+     "now": "《食品安全标准管理办法》（国家卫生健康委令第 10 号）",
+     "date": "2023-11-30 公布，2023-12-01 施行",
+     "status": "替代",
+     "note": "办法七章四十五条，覆盖食品安全国家标准立项、起草、审查、公布、跟踪评价及地方标准备案；增加标准实施过渡期、修改单等规定。",
+     "src": "https://law.foodmate.net/show-225684.html",
+     "verified": true
+    },
+    {
+     "old": "教材：企业标准经省级卫生行政部门审查通过并备案；企业产品标准报当地标准化行政主管部门备案，复审后重新备案",
+     "now": "一般企业标准实行自我声明公开（标准化法第二十七条、《企业标准化促进办法》）；严于食品安全国家或地方标准的食品安全企业标准报省级卫生行政部门备案（食品安全法第三十条）",
+     "date": "促进办法 2024-01-01 施行",
+     "status": "修订",
+     "note": "食品安全法第三十条是“备案”，不是“审查通过”；1990 年《企业标准化管理办法》已废止，其“复审周期一般不超过三年”的规定随之失效，促进办法未规定统一复审周期，要求执行标准变化时及时更新声明。",
+     "src": "https://law.foodmate.net/show-224644.html",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "编制说明",
+     "def": "随标准草案提交的说明文件，交代任务来源、制定过程、主要技术指标的依据、与国际标准和法规的关系等。"
+    },
+    {
+     "term": "食品安全国家标准审评委员会",
+     "def": "由国务院卫生行政部门组织，医学、农业、食品、营养等专家和有关部门、行业协会、消协代表组成，审查食品安全国家标准草案的科学性和实用性。"
+    }
+   ],
+   "demos": [
+    "sort-procedure"
+   ],
+   "check": {
+    "q": "按现行《国家标准管理办法》，国家标准征求意见稿公开征求意见的期限一般为：",
+    "options": [
+     "不超过三个月",
+     "不少于三十日",
+     "不少于六十日",
+     "不超过十五日"
+    ],
+    "answer": 2,
+    "why": "办法第二十八条：国家标准公开征求意见期限一般不少于六十日。教材“一般不超过三个月”是旧办法的规定。"
+   }
+  },
+  {
+   "title": "第三节 食品标准的结构",
+   "scenes": [
+    "ElementsOld",
+    "ElementsNew",
+    "Layers"
+   ],
+   "points": [
+    "要素按作用分**规范性要素**和**资料性要素**，按存在状态分**必备要素**和**可选要素**（GB/T 1.1—2020）。",
+    "教材的“规范性一般要素、规范性技术要素、资料性概述要素、资料性补充要素”是 2009 版的分法，现行版不再使用。",
+    "现行版中，“规范性引用文件”“术语和定义”两章为必备，无内容时写明“本文件没有……”。",
+    "层次：部分、章、条、段、列项、附录；条最多五层；避免悬置段。",
+    "附录按提及顺序编号，标明“规范性”或“资料性”；规范性附录与正文同样具有约束力。"
+   ],
+   "laws": [
+    {
+     "old": "教材：规范性一般要素、规范性技术要素、资料性概述要素、资料性补充要素四分法；附录标“（规范性附录）”“（资料性附录）”",
+     "now": "GB/T 1.1—2020 按要素作用分规范性要素与资料性要素，按存在状态分必备要素与可选要素；附录标注改为“（规范性）”“（资料性）”；“规范性引用文件”“术语和定义”两章为必备，无内容时写“本文件没有……”",
+     "date": "2020-10-01 起",
+     "status": "修订",
+     "note": "待核实：依据对 GB/T 1.1—2020 的了解整理，标准全文在全国标准信息公共服务平台仅能图像预览，未能逐条对照原文。第四版改写前请对照原文第 6 章表 1 及第 8 章。",
+     "src": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C4BFD981E993C417EF475F2A19B681F1",
+     "verified": false
+    },
+    {
+     "old": "教材：GB 4789.1—2010、GB 4789.2—2010、GB 4789.3—2010（正文中改为 2016、2022、2016）",
+     "now": "GB 4789.1—2016、GB 4789.2—2022 现行；GB 4789.3—2025 替代 2016 版",
+     "date": "GB 4789.3—2025 于 2025-09-16 实施",
+     "status": "替代",
+     "note": "教材该处年份有修订痕迹残留，如“20102016”，需清理。",
+     "src": "https://down.foodmate.net/standard/sort/3/162786.html",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "规范性要素",
+     "def": "声明符合标准而需要遵守的条款所在的要素。"
+    },
+    {
+     "term": "资料性要素",
+     "def": "标识标准、介绍标准内容或背景、提供附加信息的要素。"
+    },
+    {
+     "term": "悬置段",
+     "def": "章或条的标题之下、下一层次条之前的无编号段，因无法被准确引用而应避免。"
+    }
+   ],
+   "check": {
+    "q": "按 GB/T 1.1—2020，标准中没有需要界定的术语时，应当如何处理“术语和定义”一章？",
+    "options": [
+     "直接删去这一章",
+     "保留章标题，写明本文件没有需要界定的术语和定义",
+     "并入前言",
+     "移到附录"
+    ],
+    "answer": 1,
+    "why": "现行版中“术语和定义”为必备要素，没有术语时也保留该章并作说明，章编号保持不变。"
+   }
+  },
+  {
+   "title": "第四节 核心技术要素的编写",
+   "scenes": [
+    "Terms",
+    "Requirements",
+    "SamplingTest",
+    "Inspection",
+    "LabelPack",
+    "FiguresTables"
+   ],
+   "points": [
+    "术语只定义易引起误解的；不给商品名、俗称下定义；引导语为“下列术语和定义适用于本文件”。",
+    "选择要求遵循**目的性、性能特性、可证实性、量化**四原则。",
+    "食品要求分原料、感官、理化、微生物；安全指标**不得低于**食品安全国家标准。",
+    "抽样排在试验方法前；已有国家标准方法的优先引用；仪器不写厂商。",
+    "检验分**出厂检验**和**型式检验**；不合格可加倍抽样复检，**微生物指标不得复检**。",
+    "标签引用 GB 7718、GB 28050 等（2025 版 2027-03-16 实施）；图题在下、表题在上，注不含要求。"
+   ],
+   "laws": [
+    {
+     "old": "教材：GB 7718—2011、GB 28050—2011、GB 13432—2013",
+     "now": "GB 7718—2025、GB 28050—2025；GB 13432—2013 仍现行",
+     "date": "2025-03-16 发布，2027-03-16 实施",
+     "status": "替代",
+     "note": "教材写的“预包装特殊膳食用食品标签通则”是 2004 版名称，现行 GB 13432—2013 名称为“预包装特殊膳食用食品标签”。",
+     "src": "https://down.foodmate.net/standard/sort/3/162772.html",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "出厂检验",
+     "def": "产品出厂交货前必须进行的检验，项目由标准列明，合格方可出厂。"
+    },
+    {
+     "term": "型式检验",
+     "def": "对标准规定的全部技术要求进行的全面检验，在新品投产、工艺变化、停产恢复等情形下进行。"
+    }
+   ],
+   "demos": [
+    "sort-chapter",
+    "case-oat-std"
+   ],
+   "check": {
+    "q": "关于食品产品标准的判定规则，下列说法正确的是：",
+    "options": [
+     "任何项目不合格都可加倍复检",
+     "微生物指标不合格可以复检",
+     "微生物指标不得复检",
+     "复检合格后仍判不合格"
+    ],
+    "answer": 2,
+    "why": "食品标准一般规定不合格项目可从原批次加倍抽样复检，但微生物指标不得复检。"
+   }
+  },
+  {
+   "title": "第五节 其他要素的编写",
+   "scenes": [
+    "NameScope",
+    "NormRefs",
+    "FrontMatter",
+    "Supplementary"
+   ],
+   "points": [
+    "名称由**引导要素 + 主体要素 + 补充要素**组成，主体要素必备。",
+    "范围为第 1 章，表述为“本文件规定了……”“本文件适用于……”。",
+    "规范性引用分**注日期**（仅所注版本适用）和**不注日期**（最新版本含修改单适用）；不引用法律法规、草案和已废止文件。",
+    "编号＝代号＋顺序号＋年份号：GB、GB/T、行业代号、DB、T/、Q/。国家标准发布单位为国家市场监督管理总局、中国国家标准化管理委员会。",
+    "前言必备，写代替关系、技术变化、起草信息，不写意义、过程、要求和图表；引言可选。",
+    "资料性附录、参考文献、索引可选；注和示例不得包含要求。"
+   ],
+   "terms": [
+    {
+     "term": "注日期引用",
+     "def": "引用时注明文件年份，只有所注日期的版本适用于本文件。"
+    },
+    {
+     "term": "不注日期引用",
+     "def": "引用时不注年份，被引文件的最新版本（包括所有修改单）适用于本文件。"
+    }
+   ],
+   "check": {
+    "q": "企业标准中写“标签应符合 GB 7718 的规定”（不注年份），GB 7718—2025 实施后：",
+    "options": [
+     "仍按 2011 版执行",
+     "自动适用最新版本",
+     "该条款失效",
+     "必须先修订企业标准"
+    ],
+    "answer": 1,
+    "why": "不注日期引用意味着被引文件的最新版本（包括所有修改单）适用。"
+   }
+  },
+  {
+   "title": "小结",
+   "scenes": [
+    "Summary"
+   ],
+   "points": [
+    "制定原则、程序、结构、要素编写四条主线。",
+    "结构与要素以 GB/T 1.1—2020 为准。",
+    "食品安全指标不得低于食品安全国家标准。"
+   ]
+  }
+ ],
+ "demos": {
+  "sort-procedure": {
+   "type": "sort",
+   "title": "制定程序分拣台",
+   "hint": "把每项工作放进它所属的制定阶段。",
+   "neutral": true,
+   "bins": [
+    "立项",
+    "起草",
+    "征求意见",
+    "审查",
+    "批准发布",
+    "复审"
+   ],
+   "items": [
+    {
+     "text": "拟立项项目在全国标准信息公共服务平台公开征求意见三十日",
+     "bin": 0,
+     "why": "国家标准管理办法第二十二条：对拟立项的项目公开征求意见，一般不少于三十日。"
+    },
+    {
+     "text": "起草工作组反复试验，确定水分指标",
+     "bin": 1,
+     "why": "技术指标以试验数据为依据，属于起草阶段的调查研究。"
+    },
+    {
+     "text": "填写意见汇总处理表，形成送审稿",
+     "bin": 2,
+     "why": "征求意见阶段对返回意见逐条处理后形成送审稿。"
+    },
+    {
+     "text": "技术委员会召开会议，专家协商一致",
+     "bin": 3,
+     "why": "技术审查采用会议形式，需要表决时四分之三以上同意为通过。"
+    },
+    {
+     "text": "国务院标准化行政主管部门编号并公告",
+     "bin": 4,
+     "why": "国家标准由国务院标准化行政主管部门编号、批准发布。"
+    },
+    {
+     "text": "实施四年后评估，结论为修订",
+     "bin": 5,
+     "why": "复审周期一般不超过五年，结论为继续有效、修订或废止。"
+    },
+    {
+     "text": "强制性国家标准征求意见稿向 WTO 通报",
+     "bin": 2,
+     "why": "强制性国家标准在征求意见时按 WTO 要求对外通报。"
+    }
+   ]
+  },
+  "sort-chapter": {
+   "type": "sort",
+   "title": "这句话该放在哪一章",
+   "hint": "为一份即食燕麦杯企业标准，把每条内容放进合适的章。",
+   "neutral": true,
+   "bins": [
+    "范围",
+    "规范性引用文件",
+    "要求",
+    "试验方法",
+    "检验规则",
+    "标志、包装、运输、贮存"
+   ],
+   "items": [
+    {
+     "text": "本文件适用于以燕麦片为主要原料、冲调即食的杯装产品",
+     "bin": 0,
+     "why": "说明适用对象，属于范围。"
+    },
+    {
+     "text": "GB 2762 食品安全国家标准 食品中污染物限量",
+     "bin": 1,
+     "why": "在条文中被规范性引用的文件，列入规范性引用文件一章。"
+    },
+    {
+     "text": "水分 ≤ 8.0 g/100 g",
+     "bin": 2,
+     "why": "量化的理化指标，属于要求。"
+    },
+    {
+     "text": "水分按 GB 5009.3 规定的方法测定",
+     "bin": 3,
+     "why": "规定检测方法，属于试验方法。"
+    },
+    {
+     "text": "同一班次、同一生产线的同一规格产品为一批",
+     "bin": 4,
+     "why": "组批规则属于检验规则。"
+    },
+    {
+     "text": "微生物指标不合格时不得复检",
+     "bin": 4,
+     "why": "判定与复验规则属于检验规则。"
+    },
+    {
+     "text": "产品应贮存在阴凉干燥处，不得与有毒有害物品同存",
+     "bin": 5,
+     "why": "贮存条件。"
+    }
+   ]
+  },
+  "case-oat-std": {
+   "type": "case",
+   "title": "你负责起草燕麦杯的企业标准",
+   "intro": "公司的即食燕麦杯没有对应的产品国家标准，你要起草企业标准并让产品上市。（练习情景作了简化）",
+   "nodes": {
+    "start": {
+     "text": "第一步，标准的结构怎么定？",
+     "choices": [
+      {
+       "label": "照搬一份 2015 年的老企业标准模板",
+       "to": "bad1"
+      },
+      {
+       "label": "按 GB/T 1.1—2020 搭框架，参照 GB/T 20001.10 产品标准的写法",
+       "to": "n2"
+      }
+     ]
+    },
+    "bad1": {
+     "text": "老模板按 GB/T 1.1—2009 编写，引导语、要素划分、附录标注都已过时，引用的标准也可能已被替代。",
+     "end": "bad",
+     "retry": "start"
+    },
+    "n2": {
+     "text": "公司没有自己的术语要定义，也暂时没有要引用的文件以外的内容。“术语和定义”一章怎么办？",
+     "choices": [
+      {
+       "label": "删掉这一章，章号顺延",
+       "to": "bad2"
+      },
+      {
+       "label": "保留这一章，写明本文件没有需要界定的术语和定义",
+       "to": "n3"
+      }
+     ]
+    },
+    "bad2": {
+     "text": "GB/T 1.1—2020 中“术语和定义”是必备要素，没有内容时也应保留并作说明。",
+     "end": "bad",
+     "retry": "n2"
+    },
+    "n3": {
+     "text": "市场部希望铅限量写得宽松些，以便使用便宜原料。你怎么写？",
+     "choices": [
+      {
+       "label": "比 GB 2762 宽松一档，反正是企业标准",
+       "to": "bad3"
+      },
+      {
+       "label": "不注日期引用 GB 2762，或规定更严的限量",
+       "to": "n4"
+      }
+     ]
+    },
+    "bad3": {
+     "text": "任何标准的技术要求都不得低于强制性国家标准，食品安全指标必须符合食品安全国家标准。",
+     "end": "bad",
+     "retry": "n3"
+    },
+    "n4": {
+     "text": "标准写好了，内部审查通过、法人批准发布。上市前还要做什么？",
+     "choices": [
+      {
+       "label": "送当地标准化行政主管部门审查备案后才能生效",
+       "to": "bad4"
+      },
+      {
+       "label": "在企业标准信息公共服务平台自我声明公开；安全指标严于国标的，报省级卫生健康部门备案",
+       "to": "good"
+      }
+     ]
+    },
+    "bad4": {
+     "text": "企业标准备案制已改为自我声明公开，旧的《企业标准化管理办法》已废止。食品安全企业标准按食品安全法第三十条报省级卫生行政部门备案，而不是标准化部门审查。",
+     "end": "bad",
+     "retry": "n4"
+    },
+    "good": {
+     "text": "做得对：按现行编写规则搭结构，安全指标不低于国标，标准自我声明公开，严于国标的食品安全企业标准依法备案，执行标准变化时及时更新声明。",
+     "end": "good"
+    }
+   }
+  }
+ },
+ "quiz": [
+  {
+   "q": "现行 GB/T 1.1 的版本是：",
+   "options": [
+    "GB/T 1.1—2000",
+    "GB/T 1.1—2009",
+    "GB/T 1.1—2020",
+    "GB/T 1.1—2024"
+   ],
+   "answer": 2,
+   "why": "GB/T 1.1—2020 于 2020-10-01 实施，代替 2009 版。"
+  },
+  {
+   "q": "食品产品质量标准的核心内容是：",
+   "options": [
+    "包装与运输要求",
+    "食品安全要求和营养质量要求",
+    "前言和引言",
+    "抽样方法"
+   ],
+   "answer": 1,
+   "why": "教材第一节：核心内容为食品安全要求和营养质量要求。"
+  },
+  {
+   "q": "按现行规定，国家标准、行业标准、地方标准的复审周期一般为：",
+   "options": [
+    "不超过三年",
+    "不超过五年",
+    "不超过八年",
+    "不超过十年"
+   ],
+   "answer": 1,
+   "why": "标准化法第二十九条及各级标准管理办法。"
+  },
+  {
+   "q": "需要表决时，国家标准审查专家组通过的条件是：",
+   "options": [
+    "过半数同意",
+    "三分之二以上同意",
+    "四分之三以上同意",
+    "全体一致"
+   ],
+   "answer": 2,
+   "why": "《国家标准管理办法》第二十九条：如需表决，四分之三以上同意为通过，起草人员不得承担技术审查。"
+  },
+  {
+   "q": "食品安全国家标准的编号由谁提供？",
+   "options": [
+    "国家卫生健康委",
+    "国务院标准化行政部门",
+    "食品安全国家标准审评委员会",
+    "国家疾控中心"
+   ],
+   "answer": 1,
+   "why": "食品安全法第二十七条：国务院标准化行政部门提供国家标准编号。"
+  },
+  {
+   "q": "选择产品标准的要求时，“没有在较短时间内可检验的方法就不应规定该要求”，体现的是：",
+   "options": [
+    "目的性原则",
+    "性能特性原则",
+    "可证实性原则",
+    "量化原则"
+   ],
+   "answer": 2,
+   "why": "可证实性原则：只应列入能被证实或可检验的技术要求。"
+  },
+  {
+   "q": "下列关于型式检验的说法，错误的是：",
+   "options": [
+    "对标准全部技术要求进行检验",
+    "新产品投产时进行",
+    "每批产品出厂前都必须进行",
+    "停产后恢复生产时进行"
+   ],
+   "answer": 2,
+   "why": "每批出厂前必须进行的是出厂检验；型式检验在特定情形下进行。"
+  },
+  {
+   "q": "表的编号和表题应位于：",
+   "options": [
+    "表的下方居中",
+    "表的上方居中",
+    "表的左侧",
+    "表注之后"
+   ],
+   "answer": 1,
+   "why": "表的编号和表题位于表的上方居中；图的编号和图题位于图的下方。"
+  },
+  {
+   "q": "下列文件中，标准不应作为规范性引用文件的是：",
+   "options": [
+    "现行国家标准",
+    "ISO 标准",
+    "《中华人民共和国食品安全法》",
+    "现行行业标准"
+   ],
+   "answer": 2,
+   "why": "标准中不应引用法律法规、规章和其他政策性文件。"
+  },
+  {
+   "q": "关于标准前言，下列说法正确的是：",
+   "options": [
+    "应阐述标准的重要意义",
+    "可以给出要求",
+    "应写明代替关系和主要技术变化",
+    "可以放入表格"
+   ],
+   "answer": 2,
+   "why": "前言写代替关系、技术变化及起草信息，不阐述意义、不给要求、不含图表。"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "制定标准时应遵循哪些原则？",
+   "kind": "简答",
+   "answer": [
+    "贯彻国家有关政策和法律法规，不得与之相抵触（引用现行版本，如食品安全法 2025 年修正版、农产品质量安全法 2022 年修订版）。",
+    "积极采用国际标准，结合国情；采用程度分等同采用 IDT 和修改采用 MOD（《采用国际标准管理办法》，2025-06-01 施行）；注意与现行标准协调配套。",
+    "坚持统一性：标准内部结构、文体、术语统一。",
+    "充分考虑使用要求和生产实际，兼顾安全性、营养性、嗜好性、方便性及可实现性。",
+    "技术上先进、经济上合理。",
+    "以科学试验和实践经验为基础。",
+    "适时复审：复审周期一般不超过五年，结论为继续有效、修订或废止（标准化法第二十九条）。"
+   ]
+  },
+  {
+   "q": "制定或修订一项标准时要完成哪些程序？",
+   "kind": "简答",
+   "answer": [
+    "预备（项目提出）：提出项目建议，写明名称范围、依据意义、国内外情况、进度经费等。",
+    "立项：标准化行政主管部门审查、公开征求意见（国家标准一般不少于 30 日）后下达计划；推荐性国家标准一般 18 个月、强制性 24 个月内报批。",
+    "起草：组建起草工作组，调查研究、试验验证，编写征求意见稿和编制说明。",
+    "征求意见：公开征求意见，国家标准一般不少于 60 日；强制性国家标准按 WTO 要求对外通报；处理意见形成送审稿。",
+    "审查：技术委员会会议审查，协商一致，表决须四分之三以上同意；形成报批稿。",
+    "批准发布：国家标准由国务院标准化行政主管部门（国家市场监督管理总局）编号、批准发布；强制性国家标准由国务院批准或授权批准；食品安全国家标准由国家卫生健康委会同国家市场监督管理总局制定公布，经审评委员会审查，标准化部门提供编号。",
+    "备案或公开：行业、地方标准发布后 60 日内备案；团体、企业标准自我声明公开；食品安全企业标准报省级卫生健康部门备案。",
+    "复审：一般不超过五年，结论为继续有效、修订或废止。"
+   ]
+  },
+  {
+   "q": "制定一项食品产品质量标准时，其中规范性技术要素是标准的核心，简述其主要内容与要求。",
+   "kind": "论述",
+   "answer": [
+    "说明：GB/T 1.1—2020 不再使用“规范性技术要素”一词，产品标准中对应的是术语和定义、符号和缩略语以及核心技术要素等内容。",
+    "术语和定义：只定义易误解的术语，不给商品名、俗称下定义；现行版中为必备章，没有时写明“本文件没有需要界定的术语和定义”。",
+    "要求：遵循目的性、性能特性、可证实性、量化原则；食品分原料、感官、理化、微生物要求；安全指标不得低于食品安全国家标准；顺序与试验方法对应。",
+    "抽样：规定条件、方法、数量和样品保存，一般在试验方法之前。",
+    "试验方法：原理、试剂、仪器、试样、步骤、计算、允许误差；优先引用国家标准方法；仪器不写厂商。",
+    "检验规则：出厂检验与型式检验、组批规则、判定与复验规则，微生物指标不得复检。",
+    "标志、标签、包装、运输、贮存：引用 GB 7718、GB 28050 等（2025 版自 2027-03-16 实施），宜不注日期引用。",
+    "规范性附录：与正文具有同等效力；图表按规定编号编排，注不得包含要求。"
+   ]
+  }
+ ],
+ "authored": true
+}

@@ -1,0 +1,2109 @@
+{
+ "id": "L04",
+ "chapter": "第四章",
+ "title": "标准化与食品标准",
+ "track": "standard",
+ "summary": "标准化与标准的概念、五级标准体系、我国食品标准的分类与管理及国际食品标准化组织。",
+ "tags": [
+  "标准化",
+  "标准",
+  "标准化法",
+  "强制性标准",
+  "食品安全国家标准",
+  "自我声明公开",
+  "CAC",
+  "ISO"
+ ],
+ "objectives": [
+  "说出标准化与标准的定义，以及标准的科学性、时效性、强制性",
+  "区分国家、行业、地方、团体、企业五级标准，判断哪些是强制性标准",
+  "说明食品安全标准由谁制定、包括哪些内容，并能查到现行版本",
+  "概述 ISO、CAC 等国际组织在食品标准化中的作用"
+ ],
+ "scenes": [
+  {
+   "name": "Hook",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "一瓶饮料上的代号",
+      "num": "?",
+      "head": "执行标准写的是什么",
+      "lines": [
+       "GB 2760？GB/T ××××？",
+       "Q/ABC 0001S？T/CBJ 0001？",
+       "哪一个**必须**遵守？"
+      ]
+     },
+     "say": [
+      {
+       "zh": "拿起一瓶超市里的乳饮料，翻到背面，你会看到一行小字，执行标准，后面跟着一串字母和数字。",
+       "en": "Pick up a dairy drink at the supermarket and turn it over. You will see a line in small print: the standard it complies with, followed by letters and numbers."
+      },
+      {
+       "zh": "有的写 GB，有的写 GB/T，有的写 Q 开头，还有的写 T 开头。",
+       "en": "Some say GB, some GB/T, some start with Q, and some start with T."
+      },
+      {
+       "zh": "这些代号分别是谁定的？哪些是企业必须遵守的，哪些是自愿采用的？",
+       "en": "Who sets each of these codes? Which ones must a company follow, and which are adopted voluntarily?",
+       "ask": true
+      },
+      {
+       "zh": "这一课就来回答这个问题。先弄清什么是标准化、什么是标准，再看我国食品标准怎样分类，最后看国际上谁在制定食品标准。",
+       "en": "This lesson answers that question. First we clarify standardization and standards, then how China classifies food standards, and finally who sets food standards internationally."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "beats": [
+    {
+     "slide": {
+      "type": "cover",
+      "title": "第四章 标准化与食品标准",
+      "sub": "标准化 · 标准 · 我国食品标准 · 国际食品标准化"
+     },
+     "say": [
+      {
+       "zh": "这一课是第四章，标准化与食品标准。",
+       "en": "This is Chapter 4: Standardization and Food Standards."
+      },
+      {
+       "zh": "它属于课程的第二个模块，标准化与标准，后面第五章、第六章都建立在这一章的概念上。",
+       "en": "It opens the second module of the course, standardization and standards; Chapters 5 and 6 build on the concepts here."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "本课四节",
+      "items": [
+       "一、标准化：概念与基本特征",
+       "二、标准：定义、特性、构成要素与分类",
+       "三、我国食品标准：沿革、级别、性质与内容",
+       "四、国际食品标准化组织：ISO、CAC 等"
+      ]
+     },
+     "say": [
+      {
+       "zh": "全课分四节：标准化，标准，我国的食品标准，以及国际食品标准化组织。",
+       "en": "The lesson has four sections: standardization, standards, Chinese food standards, and international food standardization bodies."
+      },
+      {
+       "zh": "学完以后，你要能说出标准的定义和特性，分清五级标准和强制性、推荐性标准，并能看懂食品包装上的执行标准。",
+       "en": "Afterwards you should be able to state the definition and characteristics of a standard, distinguish the five levels and mandatory versus voluntary standards, and read the standard code on a food package."
+      },
+      {
+       "zh": "另外，教材第三版里有不少标准和法规已经更新，讲到时会专门标出来。",
+       "en": "Also, many standards and laws cited in the third edition have since been updated; we will flag each one as we go."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdzConcept",
+   "beats": [
+    {
+     "slide": {
+      "type": "quote",
+      "title": "标准化的定义",
+      "text": "为了在既定范围内获得最佳秩序，促进共同效益，对现实问题或潜在问题确定共同使用和重复使用的条款以及编制、发布和应用文件的活动。",
+      "src": "GB/T 20000.1—2014 第 3.1 条",
+      "foot": "教材 第一节"
+     },
+     "say": [
+      {
+       "zh": "先看标准化。标准化的概念经历过多次修订，从盖拉德、桑德斯，到国际标准化组织的指南，再到我国的国家标准。",
+       "en": "Start with standardization. Its definition has been revised many times, from Gaillard and Sanders to ISO guides and then Chinese national standards."
+      },
+      {
+       "zh": "桑德斯在 1972 年就强调，标准化要为了所有有关方面的利益，在所有有关方面的协作下进行。",
+       "en": "As early as 1972 Sanders stressed that standardization serves all parties concerned and needs their cooperation."
+      },
+      {
+       "zh": "国际标准化组织的第二号指南几经修订，表述越来越精炼，核心始终是最佳秩序和重复使用。",
+       "en": "ISO Guide 2 was revised several times, each time more concise, but always centred on optimum order and repeated use."
+      },
+      {
+       "zh": "我们现在采用的是 GB/T 20000.1—2014 的定义，这项标准我核对过，至今仍然现行。",
+       "en": "We use the definition in GB/T 20000.1-2014, which I have checked and which is still in force."
+      },
+      {
+       "zh": "请注意定义里的三个关键词：既定范围、最佳秩序、共同使用和重复使用。",
+       "en": "Note three key phrases in the definition: a given scope, optimum order, and common and repeated use."
+      },
+      {
+       "zh": "只用一次的问题不需要标准化，正因为问题反复出现，才值得定下统一的规则。",
+       "en": "A one-off problem does not need standardization; it is because a problem recurs that a common rule is worth setting."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "标准化的五层含义",
+      "items": [
+       "是一项**活动和过程**：制定、发布、实施、再修订",
+       "效果要靠**实施**才能体现",
+       "有目的：在一定范围内获得**最佳秩序**",
+       "涉及自然科学和社会科学各个领域",
+       "本质是**统一**"
+      ]
+     },
+     "say": [
+      {
+       "zh": "从这个定义可以读出五层意思。第一，标准化是一个活动、一个过程，制定、发布、实施，再到修订，循环上升。",
+       "en": "Five points follow. First, standardization is an activity and a process: drafting, publishing, implementing and revising, rising in a spiral."
+      },
+      {
+       "zh": "第二，标准化的效果只有在实施中才能体现，标准写得再好，束之高阁就没有意义。",
+       "en": "Second, its effect only shows through implementation; a well-written standard left on the shelf achieves nothing."
+      },
+      {
+       "zh": "第三，它有明确的目的，就是在一定范围内获得最佳秩序；第四，它覆盖的领域很广。",
+       "en": "Third, it has a clear purpose, optimum order within a scope; fourth, it covers a very wide range of fields."
+      },
+      {
+       "zh": "第五，也是最根本的一点，标准化的本质是统一。",
+       "en": "Fifth, and most fundamental, the essence of standardization is unification."
+      },
+      {
+       "zh": "如果没有统一的计量单位和检验方法，同一批牛奶在两个实验室测出两个结果，你觉得会发生什么？",
+       "en": "If there were no common units and test methods, and one batch of milk gave two different results in two labs, what do you think would happen?",
+       "ask": true
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "术语标准仍现行",
+      "old": "GB/T 20000.1—2014 通用术语",
+      "now": "GB/T 20000.1—2014 仍现行",
+      "date": "2015-06-01 实施",
+      "stamp": "已核对",
+      "note": "系列新修订部分已更名为“标准化活动规则”"
+     },
+     "say": [
+      {
+       "zh": "顺便说一下，教材在一处把这项标准写成了通用词汇、第一部分，那是 2002 年旧版的名称，现行名称是通用术语。",
+       "en": "By the way, in one place the textbook calls it the general vocabulary, which is the 2002 title; the current title says general terms."
+      },
+      {
+       "zh": "另外，GB/T 20000 这个系列近两年新修订的几部分，名称已经改成了标准化活动规则，以后查标准时不要被名称变化弄糊涂。",
+       "en": "Also, parts of the GB/T 20000 series revised in the last two years are now titled rules for standardization activities, so do not be confused when you look them up."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdzFeatures",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "标准化的基本特征",
+      "cards": [
+       {
+        "head": "经济性",
+        "text": "追求全面的经济效果和社会效益，不是局部或片面的效益"
+       },
+       {
+        "head": "科学性",
+        "text": "以实践经验和科学研究成果为基础，依赖科学研究"
+       },
+       {
+        "head": "民主性",
+        "text": "所有有关方面协商协作，协调各方利益"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "标准化有三个基本特征。第一是经济性，追求的是全面的经济效果和社会效益。",
+       "en": "Standardization has three basic features. The first is economy: it seeks overall economic and social benefits."
+      },
+      {
+       "zh": "全面的意思是，不能只顾某个企业或某个部门的利益，但可以分主次。",
+       "en": "Overall means it cannot serve only one company or department, though priorities may differ."
+      },
+      {
+       "zh": "第二是科学性，标准化建立在生产经验总结和科研成果之上，科学研究越深入，标准化水平越高。",
+       "en": "The second is scientific basis: it rests on production experience and research results, and deeper research raises its level."
+      },
+      {
+       "zh": "第三是民主性。各方利益不同、认识有分歧，只有通过协商协作，才能形成大家都能接受的规定。",
+       "en": "The third is democracy. Interests differ and views diverge, so only consultation and cooperation produce rules everyone can accept."
+      },
+      {
+       "zh": "这三个特征，在后面讲标准的制定程序时还会反复出现，比如公开征求意见、技术委员会协商一致，都是民主性的体现。",
+       "en": "These features recur when we discuss drafting procedures; public comment and consensus in technical committees both reflect democracy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdDefinition",
+   "beats": [
+    {
+     "slide": {
+      "type": "quote",
+      "title": "标准的定义",
+      "text": "通过标准化活动，按照规定的程序经协商一致制定，为各种活动或其结果提供规则、指南或特性，供共同使用和重复使用的文件。",
+      "src": "GB/T 20000.1—2014 第 5.3 条"
+     },
+     "say": [
+      {
+       "zh": "标准化的直接成果就是标准。GB/T 20000.1 第五点三条给出了标准的定义。",
+       "en": "The direct product of standardization is a standard. Clause 5.3 of GB/T 20000.1 defines it."
+      },
+      {
+       "zh": "这个定义有三个要点：按规定程序、经协商一致制定；内容是规则、指南或特性；用途是共同使用和重复使用。",
+       "en": "Three points: it is drafted by consensus under a set procedure; its content is rules, guidelines or characteristics; and it is for common and repeated use."
+      },
+      {
+       "zh": "同一标准的附录 A 还有一个与国际指南一致的表述，强调要由公认机构批准。",
+       "en": "Annex A of the same standard gives a wording aligned with the international guide, stressing approval by a recognized body."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "标准与一般规定",
+      "num": "02",
+      "head": "标准也是一种规定",
+      "lines": [
+       "按**特定程序**制定",
+       "经**协商一致**、公认机构批准",
+       "有**统一格式**"
+      ]
+     },
+     "say": [
+      {
+       "zh": "标准最基本的含义是规定，但不是所有规定都是标准。",
+       "en": "At heart a standard is a rule, but not every rule is a standard."
+      },
+      {
+       "zh": "单位的考勤制度、家里的作息表，也是规定，却不叫标准。",
+       "en": "A workplace attendance policy or a family timetable is a rule, but not a standard."
+      },
+      {
+       "zh": "标准的不同之处在于：按特定程序制定，经各方协商一致，由公认机构批准发布，而且有统一的格式。",
+       "en": "A standard differs because it follows a set procedure, reaches consensus, is approved by a recognized body, and has a uniform format."
+      },
+      {
+       "zh": "制定标准的目的，教材概括为四句话：促进生产、加强管理、发展贸易、扩大交流。",
+       "en": "The textbook sums up the purpose in four phrases: promote production, strengthen management, develop trade and expand exchange."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdTraits",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "标准的三个特性",
+      "cards": [
+       {
+        "head": "科学性",
+        "text": "以科学、技术和实践经验的综合成果为基础，经试验验证"
+       },
+       {
+        "head": "时效性",
+        "text": "随科技进步和消费需求变化而落后，需要复审修订"
+       },
+       {
+        "head": "强制性",
+        "text": "推荐性标准一经选定采用，对当事各方就有约束力"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "标准有三个特性。科学性，是说标准不是拍脑袋定的，要以科学试验和实践经验为依据。",
+       "en": "Standards have three characteristics. Scientific basis means they are not arbitrary but grounded in testing and experience."
+      },
+      {
+       "zh": "时效性，是说标准不会永久有效，科技进步了，消费者要求提高了，原来的指标就会落后。",
+       "en": "Timeliness means no standard lasts forever; as technology advances and expectations rise, old limits fall behind."
+      },
+      {
+       "zh": "强制性要多说两句。推荐性标准并不强求采用，但企业一旦选定并声明执行，它就成了必须遵守的准则。",
+       "en": "Mandatory character needs more explanation. A voluntary standard need not be adopted, but once a company chooses and declares it, it becomes binding."
+      },
+      {
+       "zh": "比如企业在包装上标注执行某项推荐性国家标准，产品就必须符合它，否则就是不符合所标注的标准。",
+       "en": "For example, if a package declares a voluntary national standard, the product must meet it, or it fails the standard it claims."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "标准时效：复审周期",
+      "old": "产品标准有效期 3～5 年，基础标准 10～20 年",
+      "now": "复审周期一般不超过五年",
+      "date": "标准化法第二十九条，2018-01-01 施行",
+      "stamp": "已修订",
+      "note": "复审结论：继续有效、修订或废止"
+     },
+     "say": [
+      {
+       "zh": "教材第三版写的是，一般产品标准有效期三到五年，基础标准十到二十年。",
+       "en": "The third edition says product standards are valid for three to five years and basic standards for ten to twenty."
+      },
+      {
+       "zh": "现行标准化法第二十九条的说法是复审：标准的复审周期一般不超过五年，经过复审，不适应需要的要及时修订或废止。",
+       "en": "Article 29 of the current Standardization Law speaks of review instead: the review cycle is generally no more than five years, after which outdated standards are revised or repealed."
+      },
+      {
+       "zh": "所以标准没有固定的有效期，复审确认继续有效的，可以一直用下去。",
+       "en": "So a standard has no fixed lifespan; if review confirms it, it stays in force."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdElements",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "标准的四个构成要素",
+      "cards": [
+       {
+        "head": "内容",
+        "text": "规定了标准化对象的哪些特征，如术语、规格、试验方法"
+       },
+       {
+        "head": "领域",
+        "text": "所属专业范围，如工业中的食品、机械、化工"
+       },
+       {
+        "head": "级别",
+        "text": "适用的空间范围，与发布机关的层级一致"
+       },
+       {
+        "head": "时间",
+        "text": "从发布到修订或废止的周期，也叫标龄"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "任何一项标准都可以从四个方面描述：内容、领域、级别和时间。",
+       "en": "Any standard can be described in four respects: content, field, level and time."
+      },
+      {
+       "zh": "内容是它规定了什么；领域是它属于哪个专业；时间就是标龄，从发布到修订或废止。",
+       "en": "Content is what it specifies; field is the discipline it belongs to; time is its age, from publication to revision or repeal."
+      },
+      {
+       "zh": "级别是指标准适用的空间范围，这一点最重要，我们单独来看。",
+       "en": "Level means the geographic or organizational scope where it applies; this matters most, so we look at it separately."
+      },
+      {
+       "zh": "要提醒一句，级别高低和技术水平高低是两回事，企业标准的指标完全可以比国家标准更严。",
+       "en": "Note that level is not the same as technical stringency; an enterprise standard can be stricter than a national one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdLevels",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "我国标准的五个级别",
+      "head": [
+       "级别",
+       "制定主体",
+       "性质"
+      ],
+      "rows": [
+       [
+        "国家标准",
+        "国务院标准化行政主管部门等",
+        "强制性或推荐性"
+       ],
+       [
+        "行业标准",
+        "国务院有关行政主管部门",
+        "推荐性"
+       ],
+       [
+        "地方标准",
+        "省级或设区的市级标准化部门",
+        "推荐性"
+       ],
+       [
+        "团体标准",
+        "学会、协会等社会团体",
+        "自愿采用"
+       ],
+       [
+        "企业标准",
+        "企业自行或联合制定",
+        "企业自行执行"
+       ]
+      ],
+      "foot": "依据：标准化法第二条、第十至十九条"
+     },
+     "say": [
+      {
+       "zh": "现行标准化法规定，标准包括国家标准、行业标准、地方标准和团体标准、企业标准，一共五级。",
+       "en": "The current Standardization Law sets five levels: national, sector, local, association and enterprise standards."
+      },
+      {
+       "zh": "国家标准分强制性和推荐性两种，强制性国家标准由国务院批准发布或者授权批准发布。",
+       "en": "National standards are mandatory or voluntary; mandatory ones are approved by the State Council or under its authorization."
+      },
+      {
+       "zh": "行业标准针对没有推荐性国家标准、又需要在全国某个行业内统一的技术要求，由国务院有关部门制定，报国务院标准化行政主管部门备案。",
+       "en": "Sector standards cover requirements with no voluntary national standard that need unifying across an industry; ministries make them and file them with the national standardization authority."
+      },
+      {
+       "zh": "地方标准用于满足地方自然条件、风俗习惯等特殊技术要求，由省级标准化行政主管部门制定，设区的市经批准也可以制定。",
+       "en": "Local standards meet special local needs such as natural conditions or customs; provincial authorities make them, and prefecture-level cities may with approval."
+      },
+      {
+       "zh": "团体标准由学会、协会、商会、联合会、产业技术联盟等社会团体制定，由团体成员约定采用或供社会自愿采用。",
+       "en": "Association standards are made by societies, associations, chambers and alliances, adopted by members or voluntarily by others."
+      },
+      {
+       "zh": "企业标准由企业根据需要自行制定，或者与其他企业联合制定。",
+       "en": "Enterprise standards are made by a company alone or jointly with other companies as needed."
+      },
+      {
+       "zh": "国家鼓励社会团体和企业制定高于推荐性标准相关技术要求的团体标准、企业标准，这是鼓励创新的设计。",
+       "en": "The state encourages associations and companies to set requirements above voluntary standards, a design meant to reward innovation."
+      },
+      {
+       "zh": "五级标准合在一起，就是政府主导制定的标准和市场自主制定的标准协同发展的格局。",
+       "en": "Together the five levels combine government-led standards with market-driven ones."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "ask",
+      "title": "想一想",
+      "q": "行业标准、地方标准能不能是强制性的？"
+     },
+     "say": [
+      {
+       "zh": "问大家一个问题：按现行标准化法，行业标准、地方标准能不能是强制性的？",
+       "en": "A question: under the current Standardization Law, can sector or local standards be mandatory?",
+       "ask": true
+      },
+      {
+       "zh": "答案是不能。第二条写得很清楚：行业标准、地方标准是推荐性标准，强制性标准只有国家标准这一级。",
+       "en": "No. Article 2 states clearly that sector and local standards are voluntary; only national standards can be mandatory."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdLaw2017",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "标准化法已修订",
+      "old": "强制性标准可以是国家、行业、地方标准",
+      "now": "强制性标准只设国家一级",
+      "date": "2017-11-04 修订，2018-01-01 施行",
+      "stamp": "已修订",
+      "note": "行业标准、地方标准一律为推荐性"
+     },
+     "say": [
+      {
+       "zh": "教材正文有几处还是 1988 年旧标准化法的写法，这里集中更正。",
+       "en": "Several passages in the textbook still follow the 1988 law; let us correct them together."
+      },
+      {
+       "zh": "旧法下，国家标准和行业标准都分强制性和推荐性，省级地方标准中的工业产品安全卫生要求在本地区也是强制性的。",
+       "en": "Under the old law both national and sector standards could be mandatory, and provincial safety and hygiene requirements for industrial products were mandatory locally."
+      },
+      {
+       "zh": "2017 年修订后，强制性标准只保留国家一级，行业标准和地方标准都变成了推荐性标准。",
+       "en": "Since the 2017 revision only national standards can be mandatory; sector and local standards are all voluntary."
+      },
+      {
+       "zh": "第十条规定，保障人身健康和生命财产安全、国家安全、生态环境安全的技术要求，应当制定强制性国家标准。",
+       "en": "Article 10 requires mandatory national standards for technical requirements protecting health, life and property, national security and ecological safety."
+      },
+      {
+       "zh": "满足经济社会管理基本需要的技术要求，也应当制定强制性国家标准。",
+       "en": "Requirements meeting basic needs of economic and social management also call for mandatory national standards."
+      },
+      {
+       "zh": "推荐性标准、团体标准和企业标准的技术要求，都不得低于强制性国家标准的相关要求，这是第二十一条的规定。",
+       "en": "Under Article 21, voluntary, association and enterprise standards may not set requirements lower than the relevant mandatory national standards."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "企业标准：备案改公开",
+      "old": "企业产品标准报标准化部门备案",
+      "now": "团体标准、企业标准自我声明公开",
+      "date": "标准化法第二十七条；促进办法 2024-01-01 施行",
+      "stamp": "已替代",
+      "note": "1990 年《企业标准化管理办法》已废止"
+     },
+     "say": [
+      {
+       "zh": "第二个变化是企业标准。教材说企业产品标准要报当地标准化行政主管部门备案，这是旧制度。",
+       "en": "The second change concerns enterprise standards. The textbook says they must be filed with local authorities; that is the old system."
+      },
+      {
+       "zh": "现行标准化法第二十七条实行自我声明公开：企业要公开所执行标准的编号和名称，执行自己制定的企业标准的，还要公开功能指标和性能指标。",
+       "en": "Article 27 now requires self-declaration: companies disclose the number and title of the standards they follow, and for their own standards, the functional and performance indicators."
+      },
+      {
+       "zh": "配套的是市场监管总局 2023 年公布的《企业标准化促进办法》，2024 年 1 月 1 日起施行，旧的《企业标准化管理办法》同时废止。",
+       "en": "The supporting rule is the Measures for Promoting Enterprise Standardization issued by SAMR in 2023, effective 1 January 2024, which repealed the old 1990 measures."
+      },
+      {
+       "zh": "食品企业有一个特殊之处：按照食品安全法第三十条，食品安全企业标准还要报省级卫生健康部门备案，这一点后面再讲。",
+       "en": "Food companies have one special rule: under Article 30 of the Food Safety Law, food safety enterprise standards must also be filed with the provincial health authority, as we will see."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IntlLevel",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "国际标准",
+      "cards": [
+       {
+        "head": "全球性",
+        "text": "ISO、IEC 制定的标准，以及 CAC 等经 ISO 认可的专业组织标准"
+       },
+       {
+        "head": "区域性",
+        "text": "区域集团标准化组织制定，如欧洲 CEN、泛美 COPANT"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "在国内五级之外，还有国际标准。全球性国际标准主要是 ISO 和 IEC 制定的标准。",
+       "en": "Beyond China's five levels there are international standards. Global ones are mainly those of ISO and IEC."
+      },
+      {
+       "zh": "食品法典委员会等专业国际组织制定、经 ISO 认可的标准，也可以视为国际标准。",
+       "en": "Standards of specialized bodies such as the Codex Alimentarius Commission, recognized by ISO, may also be treated as international standards."
+      },
+      {
+       "zh": "区域性标准则由区域集团的标准化组织制定，比如欧洲标准化委员会，在成员国之间通用。",
+       "en": "Regional standards come from regional bodies such as the European Committee for Standardization and apply among member states."
+      },
+      {
+       "zh": "区域标准化对国际协调是一把双刃剑，用得好能促进统一，用不好也可能形成新的壁垒。",
+       "en": "Regional standardization cuts both ways: it can promote harmony, or it can create new barriers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdClass",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "标准的分类角度",
+      "cards": [
+       {
+        "head": "按外在形态",
+        "text": "文字图表标准；实物标准，如颜色标样、标准物质"
+       },
+       {
+        "head": "按实施约束力",
+        "text": "强制性标准；推荐性标准"
+       },
+       {
+        "head": "按内容特征",
+        "text": "基础、产品、方法、安全、卫生、环保、管理七类"
+       },
+       {
+        "head": "按性质",
+        "text": "技术标准、管理标准、工作标准"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "标准可以从不同角度分类。按外在形态，分文字图表标准和实物标准，颜色深浅这种难以用文字描述的特性，就做成实物标样。",
+       "en": "Standards can be classified several ways. By form: written standards and physical ones, such as colour samples for traits hard to describe in words."
+      },
+      {
+       "zh": "按实施的约束力，分强制性标准和推荐性标准；违反强制性标准，要承担法律责任。",
+       "en": "By binding force: mandatory and voluntary; violating a mandatory standard carries legal liability."
+      },
+      {
+       "zh": "按内容特征，分基础、产品、方法、安全、卫生、环境保护和管理标准七类。",
+       "en": "By content: basic, product, method, safety, hygiene, environmental and management standards, seven types."
+      },
+      {
+       "zh": "基础标准使用面最广，比如术语、符号、计量单位、标准编写规则，常常是制定其他标准的基础。",
+       "en": "Basic standards are the most widely used, such as terms, symbols, units and drafting rules, and often underlie other standards."
+      },
+      {
+       "zh": "产品标准规定产品必须达到的要求，方法标准统一试验、抽样、分析的方法，保证结果准确一致。",
+       "en": "Product standards set what a product must achieve; method standards unify testing, sampling and analysis so results agree."
+      },
+      {
+       "zh": "按性质，分技术标准、管理标准和工作标准：技术标准管事物，管理标准管事项，工作标准的对象主要是人。",
+       "en": "By nature: technical, management and work standards; technical ones govern things, management ones govern matters, work standards mainly govern people."
+      },
+      {
+       "zh": "教材说，同一产品若同时有强制性和推荐性标准，推荐性标准的技术水平肯定更高。准确的说法是：推荐性标准的要求不得低于强制性国家标准。",
+       "en": "The textbook says a voluntary standard for the same product is surely higher; more precisely, voluntary standards may not be lower than the mandatory national standard."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StdSystem",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "标准体系",
+      "num": "03",
+      "head": "按内在联系组成的有机整体",
+      "lines": [
+       "整体性 · 结构性",
+       "动态性 · 目的性",
+       "用**标准体系表**直观呈现"
+      ]
+     },
+     "say": [
+      {
+       "zh": "一定范围内的标准，按内在联系形成的科学有机整体，就叫标准体系。",
+       "en": "The standards within a scope, linked by internal relationships into a coherent whole, form a standard system."
+      },
+      {
+       "zh": "一家乳品企业，从原料验收、加工工艺、设备、检验、包装到运输贮存，每个环节都有标准，它们互相衔接、互相制约，就组成了企业的标准体系。",
+       "en": "In a dairy plant, raw milk intake, processing, equipment, testing, packaging, transport and storage each have standards; together, interlinked, they form the company's standard system."
+      },
+      {
+       "zh": "标准体系有四个特性：整体性、结构性、动态性和目的性。",
+       "en": "A standard system has four properties: wholeness, structure, dynamism and purpose."
+      },
+      {
+       "zh": "整体性是说每个标准都起着别的标准替代不了的作用；结构性是说标准按层次和序列组合起来。",
+       "en": "Wholeness means each standard plays a role no other can; structure means they are arranged in levels and sequences."
+      },
+      {
+       "zh": "动态性是说体系随时间更新；目的性是说体系围绕特定的标准化目的形成。",
+       "en": "Dynamism means the system changes over time; purpose means it is built around a specific aim."
+      },
+      {
+       "zh": "把体系内的标准按一定形式排成图表，就是标准体系表，它可以指导标准的制修订计划，避免重复和缺漏。",
+       "en": "Arranging the system's standards in a chart gives a standard system table, which guides revision plans and avoids overlap and gaps."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FoodStdHistory",
+   "beats": [
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "我国标准化与食品标准沿革",
+      "items": [
+       {
+        "year": "1962",
+        "text": "第一个标准化管理法规"
+       },
+       {
+        "year": "1988",
+        "text": "通过《标准化法》，次年施行"
+       },
+       {
+        "year": "2009",
+        "text": "《食品安全法》施行，开始清理整合"
+       },
+       {
+        "year": "2015",
+        "text": "《食品安全法》修订"
+       },
+       {
+        "year": "2017",
+        "text": "《标准化法》修订，2018 年施行"
+       },
+       {
+        "year": "2025",
+        "text": "《食品安全法》第三次修正"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "再看我国标准化的发展。1962 年，国务院发布《工农业产品和工程建设技术标准管理办法》，这是我国第一个标准化管理法规。",
+       "en": "Now China's history. In 1962 the State Council issued the first standardization regulation, on technical standards for industrial and agricultural products and construction."
+      },
+      {
+       "zh": "1988 年全国人大常委会通过《标准化法》，1989 年施行；2017 年修订，2018 年 1 月 1 日起施行。",
+       "en": "The Standardization Law was adopted in 1988 and took effect in 1989; it was revised in 2017, effective 1 January 2018."
+      },
+      {
+       "zh": "食品标准方面，2009 年食品安全法施行后，有关部门对食品标准做了全面清理，把分散的卫生标准、质量标准整合成食品安全国家标准。",
+       "en": "For food, after the Food Safety Law took effect in 2009, scattered hygiene and quality standards were consolidated into national food safety standards."
+      },
+      {
+       "zh": "2015 年食品安全法修订后又开展了新一轮清理。到 2022 年 8 月，已发布食品安全国家标准 1455 项。",
+       "en": "After the 2015 revision another round followed; by August 2022 there were 1455 national food safety standards."
+      },
+      {
+       "zh": "此后几乎每年都有新的一批发布，总数还在增加，最新的一批是 2026 年 12 月 1 日发布的。",
+       "en": "New batches have appeared almost every year since; the latest was published on 1 December 2026."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "食品安全法再次修正",
+      "old": "食品安全法 2015 修订、2018 和 2021 修正",
+      "now": "2025 年第三次修正版",
+      "date": "2025-09-12 通过，2025-12-01 施行",
+      "stamp": "已修订",
+      "note": "标准相关条款第二十五至三十二条未变"
+     },
+     "say": [
+      {
+       "zh": "还要更新一部法律。教材第三版用的是食品安全法 2015 年修订、2018 年和 2021 年修正的版本。",
+       "en": "One more law to update. The third edition cites the Food Safety Law as revised in 2015 and amended in 2018 and 2021."
+      },
+      {
+       "zh": "2025 年 9 月 12 日，全国人大常委会第三次修正食品安全法，12 月 1 日起施行，新增了重点液态食品道路散装运输许可等规定。",
+       "en": "On 12 September 2025 the NPC Standing Committee amended it a third time, effective 1 December, adding a permit system for bulk road transport of key liquid foods."
+      },
+      {
+       "zh": "本章引用的标准相关条款，第二十五条到第三十二条，内容没有变化。",
+       "en": "The standards provisions cited in this chapter, Articles 25 to 32, are unchanged."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FoodStdLevel",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "食品安全标准由谁制定",
+      "head": [
+       "标准",
+       "制定或负责部门",
+       "备注"
+      ],
+      "rows": [
+       [
+        "食品安全国家标准",
+        "卫健委会同市场监管总局",
+        "标准化部门提供编号"
+       ],
+       [
+        "农药兽药残留限量",
+        "卫健委、农业农村部等",
+        "会同市场监管总局"
+       ],
+       [
+        "屠宰畜禽检验规程",
+        "农业农村部会同卫健委",
+        ""
+       ],
+       [
+        "食品安全地方标准",
+        "省级卫生健康部门",
+        "限地方特色食品"
+       ],
+       [
+        "食品安全企业标准",
+        "企业",
+        "报省级卫健部门备案"
+       ]
+      ],
+      "foot": "依据：食品安全法第二十七条至第三十条"
+     },
+     "say": [
+      {
+       "zh": "食品标准的级别，同样按标准化法分五级，但食品安全标准有食品安全法的专门规定。",
+       "en": "Food standards also have five levels under the Standardization Law, but food safety standards follow special rules in the Food Safety Law."
+      },
+      {
+       "zh": "第二十七条规定，食品安全国家标准由国务院卫生行政部门会同国务院食品安全监督管理部门制定、公布，国务院标准化行政部门提供国家标准编号。",
+       "en": "Article 27: national food safety standards are made and published by the health authority together with the food safety regulator, and the standardization authority assigns the number."
+      },
+      {
+       "zh": "也就是国家卫生健康委员会会同国家市场监督管理总局，最近几批标准公告都是这两个部门联合署名的。",
+       "en": "That is, the National Health Commission with SAMR; recent batches of standards were all announced jointly by these two."
+      },
+      {
+       "zh": "具体程序见国家卫健委 2023 年公布的《食品安全标准管理办法》，它替代了 2010 年的旧办法。",
+       "en": "The procedure is set out in the NHC's 2023 Measures on Food Safety Standards, which replaced the 2010 measures."
+      },
+      {
+       "zh": "农药残留、兽药残留的限量及检验方法，由卫健委、农业农村部会同市场监管总局制定；屠宰畜禽的检验规程，由农业农村部会同卫健委制定。",
+       "en": "Pesticide and veterinary drug residue limits and methods are set by the NHC and the agriculture ministry with SAMR; slaughter inspection rules by the agriculture ministry with the NHC."
+      },
+      {
+       "zh": "对地方特色食品，没有食品安全国家标准的，省级卫生行政部门可以制定食品安全地方标准，国家标准制定后，地方标准即行废止。",
+       "en": "For local specialty foods without a national standard, provincial health authorities may set local food safety standards, which lapse once a national standard exists."
+      },
+      {
+       "zh": "国家鼓励企业制定严于国家标准或地方标准的企业标准，在本企业适用，并报省级卫生行政部门备案。",
+       "en": "Companies are encouraged to set enterprise standards stricter than national or local ones, applicable within the company and filed with the provincial health authority."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FoodSafetyStd",
+   "beats": [
+    {
+     "slide": {
+      "type": "quote",
+      "title": "食品安全标准的性质",
+      "text": "食品安全标准是强制执行的标准。除食品安全标准外，不得制定其他食品强制性标准。",
+      "src": "《食品安全法》第二十五条"
+     },
+     "say": [
+      {
+       "zh": "按性质，食品标准也分强制性和推荐性。食品安全法第二十五条说，食品安全标准是强制执行的标准。",
+       "en": "By nature, food standards are also mandatory or voluntary. Article 25 says food safety standards are mandatory."
+      },
+      {
+       "zh": "而且除了食品安全标准以外，不得制定其他食品强制性标准。所以食品领域的强制性标准，就是 GB 开头的食品安全国家标准。",
+       "en": "And no other mandatory food standards may be made, so in the food field the mandatory standards are the GB national food safety standards."
+      },
+      {
+       "zh": "强制性国家标准的代号是 GB，推荐性国家标准是 GB/T，T 表示推荐。",
+       "en": "The code for mandatory national standards is GB; voluntary ones are GB/T, where T means recommended."
+      },
+      {
+       "zh": "教材说地方标准在本地区是强制性的，这句话需要修正：普通地方标准是推荐性的，只有食品安全地方标准，因为属于食品安全标准，才强制执行。",
+       "en": "The textbook says local standards are mandatory locally; correct that: ordinary local standards are voluntary, and only local food safety standards are mandatory because they are food safety standards."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "食品安全标准包括哪些内容",
+      "items": [
+       "致病菌、农兽残、生物毒素、重金属等**限量**",
+       "食品添加剂的品种、使用范围、用量",
+       "婴幼儿等特定人群主辅食品的营养成分",
+       "与安全、营养有关的标签、标志、说明书",
+       "生产经营过程的卫生要求；有关的质量要求",
+       "检验方法与规程；其他"
+      ]
+     },
+     "say": [
+      {
+       "zh": "食品安全法第二十六条列了食品安全标准的八类内容，归纳起来是这六行。",
+       "en": "Article 26 lists eight categories of content, summarized in these six lines."
+      },
+      {
+       "zh": "从限量、添加剂、特殊人群营养，到标签、生产过程卫生和检验方法，覆盖了从农田到餐桌的主要健康危害。",
+       "en": "From limits, additives and nutrition for special groups to labelling, process hygiene and test methods, they cover the main health hazards from farm to table."
+      },
+      {
+       "zh": "那么，一家企业想在产品包装上执行一项 GB/T 开头的推荐性国家标准，同时还要满足哪些 GB 标准？",
+       "en": "So if a company declares a voluntary GB/T standard on its package, which GB standards must it still meet?",
+       "ask": true
+      },
+      {
+       "zh": "答案是相关的食品安全国家标准一项都不能少，比如污染物限量、添加剂使用和标签标准，推荐性标准只是在这之上再加质量要求。",
+       "en": "All the relevant national food safety standards, such as contaminant limits, additive use and labelling; the voluntary standard only adds quality requirements on top."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FoodStdContent",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "食品标准按内容分类",
+      "cards": [
+       {
+        "head": "基础及相关",
+        "text": "术语、通则、规范，如 GB 7718、GB 28050、GB 14881"
+       },
+       {
+        "head": "安全限量",
+        "text": "污染物、真菌毒素、致病菌，如 GB 2762、GB 29921"
+       },
+       {
+        "head": "检验方法",
+        "text": "理化、微生物、毒理，如 GB 5009、GB 4789 系列"
+       },
+       {
+        "head": "产品、包装、添加剂",
+        "text": "产品标准、接触材料、添加剂，如 GB 2760、GB 4806"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "按内容，教材把食品标准分为基础及相关标准、卫生和安全限量标准、检验方法标准、产品标准、包装材料和容器标准、食品添加剂标准。",
+       "en": "By content, the textbook divides food standards into basic and related, hygiene and safety limit, test method, product, packaging and container, and additive standards."
+      },
+      {
+       "zh": "基础标准是通用规则，比如预包装食品标签通则和营养标签通则；生产卫生规范也属于这一类，它规定的是企业的生产行为。",
+       "en": "Basic standards are general rules such as the labelling and nutrition labelling standards; production hygiene codes also belong here and govern how companies operate."
+      },
+      {
+       "zh": "限量标准规定污染物、真菌毒素、致病菌等的最大允许量，是监督抽检判定合格与否的主要依据。",
+       "en": "Limit standards set maximum levels for contaminants, mycotoxins and pathogens and are the main basis for compliance testing."
+      },
+      {
+       "zh": "检验方法标准按 GB 5009 理化、GB 4789 微生物等系列编排，产品标准则针对干酪、蜂蜜、婴儿配方食品等具体产品。",
+       "en": "Method standards are organized in series such as GB 5009 for chemistry and GB 4789 for microbiology; product standards cover specific foods like cheese, honey and infant formula."
+      },
+      {
+       "zh": "包装材料和容器标准规定与食品接触的材料和制品的安全要求，比如 GB 4806 系列食品接触材料标准。",
+       "en": "Packaging and container standards set safety requirements for food contact materials, such as the GB 4806 series."
+      },
+      {
+       "zh": "食品添加剂标准既有使用标准 GB 2760，也有每种添加剂的质量规格标准，比如 GB 1886 系列。",
+       "en": "Additive standards include the use standard GB 2760 and specification standards for each additive, such as the GB 1886 series."
+      },
+      {
+       "zh": "按形式，又可以分为文字标准和实物标准，比如面粉等级的实物标样。",
+       "en": "By form, they are written or physical, such as physical samples for flour grades."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FoodStdUpdates",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "标签两大通则换版",
+      "old": "GB 7718—2011、GB 28050—2011",
+      "now": "GB 7718—2025、GB 28050—2025",
+      "date": "2025-03-16 发布，2027-03-16 实施",
+      "stamp": "已替代",
+      "note": "过渡期内旧版仍可执行"
+     },
+     "say": [
+      {
+       "zh": "教材举的例子里，很多标准已经换版，我们挑最重要的几项说。",
+       "en": "Many of the textbook's examples have new editions; here are the most important."
+      },
+      {
+       "zh": "预包装食品标签通则和营养标签通则，教材写的是 2011 年版。",
+       "en": "The general labelling and nutrition labelling standards are cited as 2011 editions."
+      },
+      {
+       "zh": "2025 年 3 月 16 日发布了 2025 年版，2027 年 3 月 16 日起实施，在这之前旧版仍可执行。",
+       "en": "The 2025 editions were published on 16 March 2025 and take effect on 16 March 2027; until then the old ones still apply."
+      },
+      {
+       "zh": "预包装特殊膳食用食品标签 GB 13432—2013，我核对过，目前仍然现行。",
+       "en": "GB 13432-2013 on labelling of foods for special dietary uses is, as I checked, still current."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "污染物限量连续换版",
+      "old": "GB 2762—2017（正文）/2022（二维码）",
+      "now": "现行 GB 2762—2025；2026 版已发布",
+      "date": "2025 版 2026-09-02 实施；2026 版 2027-12-01 实施",
+      "stamp": "已替代",
+      "note": "GB 2761 仍为 2017 版，2026 年发布第 1 号修改单"
+     },
+     "say": [
+      {
+       "zh": "污染物限量标准 GB 2762 变化最快。教材正文写 2017 版，二维码写 2022 版，正文里还把真菌毒素标准的年份写颠倒了。",
+       "en": "GB 2762 on contaminants changes fastest. The text cites 2017, the QR code 2022, and the years for the mycotoxin standard are swapped."
+      },
+      {
+       "zh": "现在的情况是：GB 2762—2025 已经在 2026 年 9 月 2 日实施，这是目前执行的版本。",
+       "en": "Currently GB 2762-2025 has been in force since 2 September 2026; that is the edition in use."
+      },
+      {
+       "zh": "2026 年 12 月 1 日又发布了 GB 2762—2026，要到 2027 年 12 月 1 日才实施。",
+       "en": "GB 2762-2026 was published on 1 December 2026 and takes effect only on 1 December 2027."
+      },
+      {
+       "zh": "真菌毒素限量 GB 2761 仍是 2017 版，2026 年 12 月 1 日发布了第一号修改单。",
+       "en": "The mycotoxin standard GB 2761 is still the 2017 edition, with Amendment No. 1 published on 1 December 2026."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "教材其他示例的现行版本",
+      "head": [
+       "教材写法",
+       "现行版本",
+       "实施日期"
+      ],
+      "rows": [
+       [
+        "GB 14881—2013",
+        "GB 14881—2025",
+        "2026-09-02"
+       ],
+       [
+        "GB 12693—2010",
+        "GB 12693—2023",
+        "2024-09-06"
+       ],
+       [
+        "GB 29923—2013",
+        "GB 29923—2023",
+        "2024-09-06"
+       ],
+       [
+        "GB 2760—2014",
+        "GB 2760—2024",
+        "2025-02-08"
+       ],
+       [
+        "GB 10770—2010",
+        "GB 10770—2025",
+        "2026-03-16"
+       ],
+       [
+        "GB 29989—2013",
+        "GB 5009.300—2025",
+        "2025-09-16"
+       ]
+      ],
+      "foot": "来源：食品安全国家标准数据检索平台、食品伙伴网"
+     },
+     "say": [
+      {
+       "zh": "其他例子也列在这张表里。食品生产通用卫生规范、乳制品良好生产规范、特医食品良好生产规范，都已经换了新版。",
+       "en": "Other examples are in this table. The general hygiene code, the dairy GMP and the special medical food GMP all have new editions."
+      },
+      {
+       "zh": "添加剂使用标准 GB 2760 现行是 2024 版，2025 年 2 月 8 日实施。",
+       "en": "The additive standard GB 2760 is now the 2024 edition, in force since 8 February 2025."
+      },
+      {
+       "zh": "婴幼儿食品左旋肉碱的测定 GB 29989 已经废止，由 GB 5009.300—2025 食品中左旋肉碱的测定替代。",
+       "en": "GB 29989 on L-carnitine in infant foods is repealed and replaced by GB 5009.300-2025 on L-carnitine in foods."
+      },
+      {
+       "zh": "消毒剂 GB 14930.2 和二噁英测定 GB 5009.205 也已经换了新版。",
+       "en": "The disinfectant standard GB 14930.2 and the dioxin method GB 5009.205 also have new editions."
+      },
+      {
+       "zh": "还有一处笔误：教材所列 GB 1886.334—2021 实际是磷酸氢二钾，不是磷酸氢二铵。",
+       "en": "One slip as well: GB 1886.334-2021 is actually dipotassium phosphate, not diammonium phosphate."
+      },
+      {
+       "zh": "查标准，建议大家用国家食品安全风险评估中心的食品安全国家标准数据检索平台，或者食品伙伴网的标准库，看清是否现行、何时实施。",
+       "en": "To look up standards, use the CFSA national food safety standard database or the Foodmate standards library, and check status and effective dates."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ISO",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "国际标准化组织 ISO",
+      "num": "04",
+      "head": "最大的国际标准化机构",
+      "lines": [
+       "1946 年成立，总部日内瓦",
+       "一国一个成员，我国为 **SAC**",
+       "食品标准主要出自 **TC34**"
+      ]
+     },
+     "say": [
+      {
+       "zh": "国际食品标准化，首先是国际标准化组织 ISO。它成立于 1946 年，总部在瑞士日内瓦，是世界上最大的非政府标准化机构。",
+       "en": "First, ISO. Founded in 1946 and based in Geneva, it is the world's largest non-governmental standardization body."
+      },
+      {
+       "zh": "每个国家只能有一个最有代表性的标准化机构作为成员。我国 1978 年加入 ISO。",
+       "en": "Each country has a single, most representative member body. China joined ISO in 1978."
+      },
+      {
+       "zh": "现在我国以中国国家标准化管理委员会的名义参加，英文缩写是 SAC，教材写成 SAO 是笔误。",
+       "en": "China now participates through the Standardization Administration of China, SAC; the textbook's SAO is a typo."
+      },
+      {
+       "zh": "ISO 的最高权力机构是全体大会，理事会负责日常管理，技术管理局负责技术工作的组织协调。",
+       "en": "ISO's supreme body is the General Assembly; the Council handles governance, and the Technical Management Board coordinates technical work."
+      },
+      {
+       "zh": "ISO 标准由技术委员会、分委员会和工作组起草，草案要经参加表决的成员团体至少四分之三同意才能通过。",
+       "en": "ISO standards are drafted by technical committees, subcommittees and working groups, and need approval from at least three quarters of voting members."
+      },
+      {
+       "zh": "与食品有关的国际标准，绝大部分出自 TC34 食品技术委员会，它下设油料、果蔬、谷物、乳品、肉类、微生物、感官分析等分委员会。",
+       "en": "Most food-related ISO standards come from TC34, whose subcommittees cover oilseeds, fruit and vegetables, cereals, dairy, meat, microbiology, sensory analysis and more."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CAC",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "食品法典委员会 CAC",
+      "num": "05",
+      "head": "FAO 与 WHO 联合设立",
+      "lines": [
+       "保护消费者健康",
+       "促进公平食品贸易",
+       "标准经**八步程序**通过"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第二个是国际食品法典委员会，简称 CAC，由联合国粮农组织和世界卫生组织共同设立，任务是保护消费者健康、促进公平的食品贸易。",
+       "en": "Second, the Codex Alimentarius Commission, set up jointly by FAO and WHO to protect consumer health and ensure fair food trade."
+      },
+      {
+       "zh": "食品法典汇集了食品产品标准、卫生规范、添加剂和农药残留限量、标签、采样与分析方法等通用标准和准则。",
+       "en": "The Codex gathers commodity standards, hygiene codes, additive and pesticide residue limits, labelling, and sampling and analysis methods."
+      },
+      {
+       "zh": "所有法典标准都要经过八步程序，委员会审议两次、各国政府和相关方审议两次，才能通过。",
+       "en": "Every Codex standard goes through an eight-step procedure, with two reviews by the Commission and two by governments and stakeholders."
+      },
+      {
+       "zh": "我国 1986 年正式加入 CAC，食品添加剂法典委员会和农药残留法典委员会都由我国主持，秘书处设在国内。",
+       "en": "China joined Codex in 1986 and hosts the Codex committees on food additives and on pesticide residues, with secretariats in China."
+      },
+      {
+       "zh": "教材把这两个委员会的主持国写成荷兰，那是两个委员会分设之前的情况，现在荷兰主持的是污染物委员会。",
+       "en": "The textbook lists the Netherlands as host; that predates the split of those committees, and the Netherlands now hosts the contaminants committee."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "法典标准与 WTO",
+      "cards": [
+       {
+        "head": "SPS 协定",
+        "text": "卫生与植物卫生措施，应以国际标准为基础，不得构成变相贸易限制"
+       },
+       {
+        "head": "TBT 协定",
+        "text": "技术性贸易壁垒，如标签规定，同样鼓励采用法典标准"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "法典标准为什么重要？因为世界贸易组织的 SPS 协定和 TBT 协定，都把食品法典标准当作衡量各国措施的准绳。",
+       "en": "Why does Codex matter? Because the WTO SPS and TBT agreements both treat Codex standards as the benchmark for national measures."
+      },
+      {
+       "zh": "一个国家的食品安全规定如果比法典标准更严，又拿不出科学依据，在贸易争端中就可能被认为是不必要的贸易限制。",
+       "en": "If a country's rule is stricter than Codex without scientific justification, it may be judged an unnecessary trade restriction in a dispute."
+      },
+      {
+       "zh": "所以出口企业常问的一句话是：法典里是怎么规定的？",
+       "en": "So exporters often ask: what does the Codex say?"
+      },
+      {
+       "zh": "如果你是一家出口企业的技术负责人，进口国的限量比法典标准严得多，你会从哪里入手应对？",
+       "en": "If you ran technical affairs at an exporter and the importing country's limit were far stricter than Codex, where would you start?",
+       "ask": true
+      },
+      {
+       "zh": "一个思路是先查法典标准和进口国的风险评估依据，必要时通过本国的 WTO 通报咨询渠道提出评议意见。",
+       "en": "One approach is to check the Codex standard and the importer's risk assessment, and if needed comment through your country's WTO enquiry point."
+      },
+      {
+       "zh": "我国制定食品安全国家标准时，也要参照相关国际标准和国际风险评估结果，这是食品安全法第二十八条的要求。",
+       "en": "Article 28 of the Food Safety Law also requires China to refer to international standards and risk assessments when setting national food safety standards."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OtherOrgs",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "其他相关国际组织",
+      "cards": [
+       {
+        "head": "IDF",
+        "text": "国际乳品联合会，1903 年成立，乳品标准是 ISO、CAC 的重要依据"
+       },
+       {
+        "head": "OIV",
+        "text": "国际葡萄与葡萄酒组织，政府间组织，统一葡萄酒分析方法"
+       },
+       {
+        "head": "WHO 与 FAO",
+        "text": "联合国专门机构，CAC 的共同主办方"
+       },
+       {
+        "head": "IFOAM",
+        "text": "国际有机农业运动联合会，其基本标准为各国有机标准参照"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "还有几个组织也和食品标准密切相关。国际乳品联合会 IDF 成立于 1903 年，我国 1995 年正式加入。",
+       "en": "Several other bodies matter. The International Dairy Federation was founded in 1903; China joined in 1995."
+      },
+      {
+       "zh": "IDF 的标准，是 ISO 和 CAC 制定乳品标准的重要依据。",
+       "en": "IDF standards are a key basis for ISO and Codex dairy standards."
+      },
+      {
+       "zh": "国际葡萄与葡萄酒组织 OIV 是政府间组织，出版葡萄酒分析方法汇编和酿酒法规，教材用的旧名是国际葡萄与葡萄酒局。",
+       "en": "The International Organisation of Vine and Wine, OIV, is intergovernmental and publishes wine analysis methods and oenological practices; the textbook uses its old name, office."
+      },
+      {
+       "zh": "IDF 的学术委员会下设六个专业委员会，其中法规与成分标准、实验室分析标准两个委员会直接参与国际乳品标准的制定。",
+       "en": "IDF's scientific council has six commissions; those on legislation and composition standards and on laboratory analysis take part directly in international dairy standards."
+      },
+      {
+       "zh": "世界卫生组织和联合国粮农组织是联合国的专门机构，也是食品法典委员会的共同主办方。",
+       "en": "WHO and FAO are UN specialized agencies and joint parents of the Codex Commission."
+      },
+      {
+       "zh": "国际有机农业运动联合会 IFOAM 的基本标准，是许多国家制定有机标准的参照。",
+       "en": "The basic standards of IFOAM, the organic agriculture federation, are a reference for many national organic standards."
+      },
+      {
+       "zh": "这些组织的成员数量变化很快，教材里的具体数字，用之前请到各组织官网核对。",
+       "en": "Membership numbers change quickly; check each body's website before using the textbook's figures."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Summary",
+   "beats": [
+    {
+     "slide": {
+      "type": "summary",
+      "title": "本课小结",
+      "items": [
+       "标准化是活动，本质是统一，目标是最佳秩序",
+       "标准：协商一致、公认机构批准、共同重复使用",
+       "五级标准；强制性标准只有国家一级",
+       "团体、企业标准自我声明公开",
+       "食品安全标准强制执行，由卫健委会同市场监管总局制定",
+       "引用标准前先查现行版本"
+      ]
+     },
+     "say": [
+      {
+       "zh": "最后小结一下。标准化是一项活动，本质是统一，目标是在一定范围内获得最佳秩序。",
+       "en": "To sum up: standardization is an activity whose essence is unification and whose aim is optimum order within a scope."
+      },
+      {
+       "zh": "标准是经协商一致制定、由公认机构批准、供共同和重复使用的文件，具有科学性、时效性和强制性。",
+       "en": "A standard is a document made by consensus, approved by a recognized body, for common and repeated use, with scientific basis, timeliness and binding force."
+      },
+      {
+       "zh": "我国标准分五级，强制性标准只有国家一级，团体标准和企业标准实行自我声明公开。",
+       "en": "China has five levels; only national standards can be mandatory, and association and enterprise standards are self-declared."
+      },
+      {
+       "zh": "食品安全标准是强制执行的标准，由国家卫生健康委会同国家市场监督管理总局制定、公布。",
+       "en": "Food safety standards are mandatory and are set and published by the NHC together with SAMR."
+      },
+      {
+       "zh": "回到开头那瓶饮料：GB 是必须遵守的，GB/T、T 和 Q 是企业选择后声明执行的，一旦声明，就必须做到。",
+       "en": "Back to the drink: GB must be followed; GB/T, T and Q are chosen and declared by the company, and once declared they must be met."
+      },
+      {
+       "zh": "下一课我们将走进具体的食品安全国家标准，看看这些限量和规范到底规定了什么。",
+       "en": "Next we look inside specific national food safety standards to see what these limits and codes actually require."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "第一节 标准化",
+   "scenes": [
+    "Hook",
+    "Title",
+    "StdzConcept",
+    "StdzFeatures"
+   ],
+   "points": [
+    "标准化是为在既定范围内获得**最佳秩序**、促进共同效益，对现实或潜在问题确定**共同使用和重复使用**的条款，以及编制、发布和应用文件的**活动**（GB/T 20000.1—2014）。",
+    "标准化是一个制定—发布—实施—修订循环上升的过程，效果要靠**实施**体现。",
+    "标准化的本质是**统一**。",
+    "基本特征：**经济性**、**科学性**、**民主性**。"
+   ],
+   "terms": [
+    {
+     "term": "标准化",
+     "def": "为了在既定范围内获得最佳秩序，促进共同效益，对现实问题或潜在问题确定共同使用和重复使用的条款以及编制、发布和应用文件的活动。"
+    },
+    {
+     "term": "最佳秩序",
+     "def": "标准化追求的目标，指在一定范围内通过统一规则使相关活动和结果达到最有利的有序状态。"
+    }
+   ],
+   "laws": [
+    {
+     "old": "教材：GB/T 20000.1—2014《标准化工作指南 第1部分：标准化和相关活动的通用术语》",
+     "now": "GB/T 20000.1—2014 仍现行；GB/T 20000 系列新修订部分已更名为“标准化活动规则”",
+     "date": "2015-06-01 实施，仍现行",
+     "status": "修订",
+     "note": "核对确认 20000.1 未被替代，标准化和标准的定义可继续引用。系列中 GB/T 20000.6—2024、20000.3—2025、20000.10—2026 已改称“标准化活动规则”。教材另一处写成“通用词汇”“第一部分”，应统一为 2014 版名称。",
+     "src": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BA6DE806E0BDF1BE7A35EE0B236F8E15",
+     "verified": true
+    },
+    {
+     "old": "教材：ISO/IEC 指南 2—1991 的标准化与标准定义",
+     "now": "ISO/IEC Guide 2 现行版为 2004 年第 8 版，GB/T 20000.1—2014 与之对应",
+     "date": "2004 年发布",
+     "status": "修订",
+     "note": "待核实：ISO 官网对本机返回 403，未能直接查到版本页。",
+     "src": "",
+     "verified": false
+    }
+   ],
+   "check": {
+    "q": "下列哪一项最能概括标准化的本质？",
+    "options": [
+     "制定尽可能多的标准",
+     "统一",
+     "强制执行",
+     "提高产品等级"
+    ],
+    "answer": 1,
+    "why": "教材指出标准化的本质就是统一，用确定的标准把对象统一起来；标准多少、是否强制都不是本质。"
+   }
+  },
+  {
+   "title": "第二节 标准的定义与特性",
+   "scenes": [
+    "StdDefinition",
+    "StdTraits"
+   ],
+   "points": [
+    "标准：通过标准化活动，按规定程序**经协商一致**制定，为活动或其结果提供规则、指南或特性，供共同使用和重复使用的**文件**（GB/T 20000.1—2014 第 5.3 条）。",
+    "标准与一般规定的区别：特定程序、协商一致、公认机构批准、统一格式。",
+    "标准的特性：**科学性**、**时效性**、**强制性**（推荐性标准一经选定即具约束力）。",
+    "现行标准化法以**复审**管理时效：复审周期一般不超过五年，结论为继续有效、修订或废止。"
+   ],
+   "terms": [
+    {
+     "term": "标准",
+     "def": "通过标准化活动，按照规定的程序经协商一致制定，为各种活动或其结果提供规则、指南或特性，供共同使用和重复使用的文件。"
+    },
+    {
+     "term": "复审",
+     "def": "标准实施后由制定部门对其适用性进行评估，作出继续有效、修订或废止结论的活动。"
+    }
+   ],
+   "laws": [
+    {
+     "old": "教材：一般产品标准有效期 3～5 年，基础标准 10～20 年",
+     "now": "标准化法第二十九条：标准的复审周期一般不超过五年",
+     "date": "2018-01-01 起施行",
+     "status": "修订",
+     "note": "“有效期”说法改为“复审周期”：复审后结论为继续有效、修订或废止。国家、行业、地方标准管理办法均规定复审周期一般不超过五年。",
+     "src": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf876430a91",
+     "verified": true
+    }
+   ],
+   "check": {
+    "q": "按现行《标准化法》，标准的复审周期一般为多长？",
+    "options": [
+     "不超过三年",
+     "三到五年",
+     "不超过五年",
+     "十到二十年"
+    ],
+    "answer": 2,
+    "why": "标准化法第二十九条：标准的复审周期一般不超过五年。教材中“3～5年”“10～20年”的有效期说法已不再使用。"
+   }
+  },
+  {
+   "title": "第三节 标准的构成要素、级别与分类",
+   "scenes": [
+    "StdElements",
+    "StdLevels",
+    "StdLaw2017",
+    "IntlLevel",
+    "StdClass",
+    "StdSystem"
+   ],
+   "points": [
+    "标准的四个构成要素：**内容、领域、级别、时间**；级别高低不代表指标高低。",
+    "现行标准化法规定五级：**国家标准、行业标准、地方标准、团体标准、企业标准**。",
+    "**强制性标准只有国家一级**；行业标准、地方标准是推荐性标准；其他标准的技术要求不得低于强制性国家标准。",
+    "团体标准、企业标准实行**自我声明公开和监督制度**，原企业标准备案制度已改变。",
+    "分类：按形态（文字、实物）、按约束力（强制、推荐）、按内容（七类）、按性质（技术、管理、工作）。",
+    "标准体系具有整体性、结构性、动态性、目的性，用标准体系表呈现。"
+   ],
+   "laws": [
+    {
+     "old": "教材：标准化法 1988 年通过，2017 年修订，2018-01-01 施行",
+     "now": "《中华人民共和国标准化法》2017 年修订版，现行有效，此后未再修改",
+     "date": "2017-11-04 修订通过，2018-01-01 施行",
+     "status": "修订",
+     "note": "教材年份正确，但正文多处仍是 1988 年旧法表述：现行法规定行业标准、地方标准都是推荐性标准，强制性标准只有强制性国家标准；新增团体标准；企业标准由备案改为自我声明公开（第二条、第十条、第十三条、第十八条、第二十七条）。",
+     "src": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf876430a91",
+     "verified": true
+    },
+    {
+     "old": "教材：凡涉及安全、卫生、健康，技术衔接互换，国家控制的重要产品的标准都是强制性标准",
+     "now": "标准化法第十条：保障人身健康和生命财产安全、国家安全、生态环境安全以及满足经济社会管理基本需要的技术要求，应当制定强制性国家标准",
+     "date": "2018-01-01 起施行",
+     "status": "修订",
+     "note": "强制性标准只设国家一级，由国务院批准发布或授权批准发布；《强制性国家标准管理办法》（市场监管总局令第 25 号）2020-06-01 施行。",
+     "src": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf876430a91",
+     "verified": true
+    },
+    {
+     "old": "教材：地方标准针对工业产品安全卫生要求，在本地区内是强制性的",
+     "now": "标准化法第十三条：为满足地方自然条件、风俗习惯等特殊技术要求可以制定地方标准；第二条：地方标准是推荐性标准",
+     "date": "2018-01-01 起施行",
+     "status": "修订",
+     "note": "“三个条件”和“地方标准在本地区强制”出自 1988 年旧法及 1990 年实施条例；按现行标准化法地方标准一律为推荐性。例外是食品安全法第二十九条规定的食品安全地方标准，它属于食品安全标准，强制执行。",
+     "src": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf876430a91",
+     "verified": true
+    },
+    {
+     "old": "教材：企业产品标准须报当地标准化行政主管部门备案",
+     "now": "标准化法第二十七条：团体标准、企业标准实行自我声明公开和监督制度；《企业标准化促进办法》（市场监管总局令第 83 号）",
+     "date": "办法 2023-08-31 公布，2024-01-01 施行",
+     "status": "替代",
+     "note": "1990 年《企业标准化管理办法》（国家技术监督局令第 13 号）同时废止。食品企业标准另按食品安全法第三十条报省级卫生健康行政部门备案。",
+     "src": "https://law.foodmate.net/show-224644.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《中华人民共和国标准化法实施条例》（1990 年）",
+     "now": "《中华人民共和国标准化法实施条例》经 2024-03-10、2026-01-30 两次修订，现行版 2026-03-20 施行",
+     "date": "2026-01-30 修订，2026-03-20 施行",
+     "status": "修订",
+     "note": "条例仍保留部分 1988 年法框架下的表述，如地方标准强制性条款；与 2017 年标准化法不一致处以上位法为准。",
+     "src": "https://flk.npc.gov.cn/detail?id=ff8081819ff54ab801a0ae6c81b32b4a",
+     "verified": true
+    },
+    {
+     "old": "教材：国家技术监督局、国家质量监督检验检疫总局、国家标准总局等",
+     "now": "国务院标准化行政主管部门现为国家市场监督管理总局，对外保留中国国家标准化管理委员会牌子",
+     "date": "2018 年机构改革",
+     "status": "更名",
+     "note": "国家标准封面发布单位现为“国家市场监督管理总局 中国国家标准化管理委员会”，可在全国标准信息公共服务平台任一新标准页面核对。",
+     "src": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C4BFD981E993C417EF475F2A19B681F1",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "团体标准",
+     "def": "学会、协会、商会、联合会、产业技术联盟等社会团体协调相关市场主体共同制定，由本团体成员约定采用或者按本团体规定供社会自愿采用的标准。"
+    },
+    {
+     "term": "自我声明公开",
+     "def": "企业公开其执行的标准编号和名称；执行自行制定的企业标准的，还应公开产品、服务的功能指标和产品的性能指标。"
+    },
+    {
+     "term": "标准体系",
+     "def": "一定范围内的标准按其内在联系形成的科学的有机整体。"
+    }
+   ],
+   "demos": [
+    "sort-std-level"
+   ],
+   "check": {
+    "q": "按现行《标准化法》，下列关于地方标准的说法正确的是：",
+    "options": [
+     "地方标准在本行政区域内强制执行",
+     "地方标准是推荐性标准",
+     "地方标准只能由设区的市制定",
+     "地方标准无须备案"
+    ],
+    "answer": 1,
+    "why": "标准化法第二条：行业标准、地方标准是推荐性标准。地方标准由省级标准化行政主管部门制定，设区的市经批准也可制定，并须报国务院标准化行政主管部门备案。"
+   }
+  },
+  {
+   "title": "第四节 我国食品标准",
+   "scenes": [
+    "FoodStdHistory",
+    "FoodStdLevel",
+    "FoodSafetyStd",
+    "FoodStdContent",
+    "FoodStdUpdates"
+   ],
+   "points": [
+    "食品安全国家标准由**国家卫生健康委会同国家市场监督管理总局**制定、公布，国务院标准化行政部门提供编号（食品安全法第二十七条）。",
+    "食品安全地方标准限于**地方特色食品**，国家标准制定后即行废止；食品安全企业标准应严于国家或地方标准，报省级卫生健康部门**备案**。",
+    "**食品安全标准是强制执行的标准**，除此之外不得制定其他食品强制性标准；代号 GB 为强制性、GB/T 为推荐性。",
+    "按内容分：基础及相关、安全限量、检验方法、产品、包装材料、食品添加剂等；按形式分：文字标准、实物标准。",
+    "教材所举多项标准已换版：GB 7718—2025、GB 28050—2025、GB 2762—2025、GB 14881—2025、GB 2760—2024 等，引用时先查现行状态。"
+   ],
+   "timeline": [
+    {
+     "year": "1962",
+     "text": "《工农业产品和工程建设技术标准管理办法》"
+    },
+    {
+     "year": "1988",
+     "text": "《标准化法》通过，1989 年施行"
+    },
+    {
+     "year": "2009",
+     "text": "《食品安全法》施行"
+    },
+    {
+     "year": "2015",
+     "text": "《食品安全法》修订"
+    },
+    {
+     "year": "2017",
+     "text": "《标准化法》修订，2018 年施行"
+    },
+    {
+     "year": "2025",
+     "text": "《食品安全法》第三次修正，12 月 1 日施行"
+    }
+   ],
+   "laws": [
+    {
+     "old": "教材：食品安全法 2015 年修订（引文按 2018、2021 年修正版）",
+     "now": "《中华人民共和国食品安全法》2025 年第三次修正版",
+     "date": "2025-09-12 通过，2025-12-01 施行",
+     "status": "修订",
+     "note": "本次修正新增重点液态食品道路散装运输许可等内容，涉及标准的第二十五条至第三十二条条文未变，本章引用的“食品安全标准强制执行”“国家标准由卫健委会同市场监管总局制定”仍然有效。",
+     "src": "https://flk.npc.gov.cn/detail?id=7b5a76d0461745a08d3f964916b87ef3",
+     "verified": true
+    },
+    {
+     "old": "教材：截至 2022 年 8 月共发布食品安全国家标准 1455 项",
+     "now": "此后国家卫健委、市场监管总局又发布 2023 年第 6 号、2024 年第 1 号、2025 年第 2 号和第 6 号、2026 年第 6 号和第 8 号等多批标准公告，总数已明显增加",
+     "date": "最新一批 2026-12-01 发布",
+     "status": "修订",
+     "note": "待核实：未查到官方公布的最新总数，第四版修订时请以国家卫健委最新口径替换 1455 项。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": false
+    },
+    {
+     "old": "教材：GB 7718—2011、GB 28050—2011",
+     "now": "GB 7718—2025《预包装食品标签通则》、GB 28050—2025《预包装食品营养标签通则》",
+     "date": "2025-03-16 发布，2027-03-16 实施",
+     "status": "替代",
+     "note": "2027 年 3 月 16 日前旧版仍可执行；新版本发布在 2025 年第 2 号公告。GB 13432—2013 经核对仍现行。",
+     "src": "https://down.foodmate.net/standard/sort/3/162772.html",
+     "verified": true
+    },
+    {
+     "old": "教材：GB 2762—2017（正文）/GB 2762—2022（二维码）食品中污染物限量",
+     "now": "现行 GB 2762—2025；GB 2762—2026 已于 2026-12-01 发布",
+     "date": "2025 版 2026-09-02 实施；2026 版 2027-12-01 实施",
+     "status": "替代",
+     "note": "教材正文与二维码标题年份互相颠倒：GB 2761 现行仍为 2017 版，2026-12-01 发布其第 1 号修改单；GB 2762 已两次换版。",
+     "src": "https://sppt.cfsa.net.cn:8086/db",
+     "verified": true
+    },
+    {
+     "old": "教材：GB 14881—2013、GB 12693—2010、GB 29923—2013",
+     "now": "GB 14881—2025、GB 12693—2023、GB 29923—2023",
+     "date": "14881 于 2026-09-02 实施；12693、29923 于 2024-09-06 实施",
+     "status": "替代",
+     "note": "三项生产规范类标准均已换版。",
+     "src": "https://down.foodmate.net/standard/sort/3/166972.html",
+     "verified": true
+    },
+    {
+     "old": "教材：GB 14930.2—2012、GB 10770—2010、GB 5009.205—2013、GB 29989—2013",
+     "now": "GB 14930.2—2025、GB 10770—2025、GB 5009.205—2024；GB 29989—2013 已废止，由 GB 5009.300—2025《食品中左旋肉碱的测定》替代",
+     "date": "分别于 2025-09-16、2026-03-16、2024-08-08、2025-09-16 实施",
+     "status": "替代",
+     "note": "教材所举 GB 1886.334—2021 实为“磷酸氢二钾”，不是“磷酸氢二铵”，属教材笔误。GB 2760—2024 于 2025-02-08 实施。",
+     "src": "https://down.foodmate.net/standard/sort/3/162813.html",
+     "verified": true
+    }
+   ],
+   "demos": [
+    "sort-food-std",
+    "case-label-std"
+   ],
+   "check": {
+    "q": "食品安全国家标准由哪个部门制定、公布？",
+    "options": [
+     "国家市场监督管理总局单独制定",
+     "国务院标准化行政部门制定",
+     "国务院卫生行政部门会同国务院食品安全监督管理部门",
+     "农业农村部会同卫生行政部门"
+    ],
+    "answer": 2,
+    "why": "食品安全法第二十七条：食品安全国家标准由国务院卫生行政部门会同国务院食品安全监督管理部门制定、公布，国务院标准化行政部门提供国家标准编号。"
+   }
+  },
+  {
+   "title": "第五节 国际食品标准化",
+   "scenes": [
+    "ISO",
+    "CAC",
+    "OtherOrgs"
+   ],
+   "points": [
+    "**ISO**：1946 年成立，总部日内瓦，一国一个成员；我国以 **SAC** 名义参加；食品标准主要由 **TC34** 制定；国际标准需参加表决成员 3/4 以上同意。",
+    "**CAC**：FAO/WHO 联合设立，保护消费者健康、促进公平贸易；法典标准经**八步程序**；我国 1986 年加入，主持食品添加剂、农药残留两个法典委员会。",
+    "WTO 的 **SPS、TBT 协定**以法典标准为准绳；我国制定食品安全国家标准要参照国际标准和国际风险评估结果。",
+    "IDF、OIV、WHO、FAO、IFOAM 等组织也参与或影响食品标准的制定。"
+   ],
+   "laws": [
+    {
+     "old": "教材：我国以中国国家标准化管理委员会（SAO）名义参加 ISO",
+     "now": "缩写应为 SAC（Standardization Administration of China）",
+     "date": "",
+     "status": "更名",
+     "note": "教材缩写笔误。待核实：ISO 官网对本机返回 403。ISO 政策委员会中的 INFCO 已撤销，现为 CASCO、COPOLCO、DEVCO 三个，也待核实。",
+     "src": "",
+     "verified": false
+    },
+    {
+     "old": "教材：食品添加剂和污染物委员会由荷兰主持，农药残留委员会由荷兰主持",
+     "now": "食品添加剂法典委员会 CCFA、农药残留法典委员会 CCPR 由中国主持，污染物法典委员会 CCCF 由荷兰主持",
+     "date": "CCFA、CCPR 约自 2006—2007 年起由中国主持",
+     "status": "修订",
+     "note": "待核实：Codex 官网为动态页面，未能抓取委员会主持国列表。教材同节已写明两个秘书处设在我国，与“荷兰主持”自相矛盾。",
+     "src": "",
+     "verified": false
+    },
+    {
+     "old": "教材：CAC 大会每两年召开一次；五个地区性法典委员会",
+     "now": "CAC 大会现为每年召开；地区协调委员会为六个，含近东",
+     "date": "",
+     "status": "修订",
+     "note": "待核实：依据 Codex 公开资料记忆，官网未能抓取。CODEX STAN 编号现写作 CXS，如 CXS 192-1995 每年都有修订，“近年来相关标准变化较少”的说法宜删除。",
+     "src": "",
+     "verified": false
+    },
+    {
+     "old": "教材：OIV 称国际葡萄与葡萄酒局，46 个成员国，总部巴黎；IFOAM 108 国 750 团体；WHO 193 个成员国",
+     "now": "OIV 现名国际葡萄与葡萄酒组织；各组织成员数均已变化",
+     "date": "",
+     "status": "修订",
+     "note": "待核实：OIV 2001 年协定改名，近年总部迁至第戎；IFOAM 现称 IFOAM–Organics International。成员数变化快，建议第四版删去具体数字或注明统计时点。",
+     "src": "",
+     "verified": false
+    }
+   ],
+   "terms": [
+    {
+     "term": "CAC",
+     "def": "国际食品法典委员会（Codex Alimentarius Commission），由 FAO 和 WHO 共同设立的政府间机构，负责制定食品法典标准。"
+    },
+    {
+     "term": "SPS 协定",
+     "def": "WTO《实施卫生与植物卫生措施协定》，要求成员的卫生措施以科学为依据并尽量以国际标准为基础。"
+    }
+   ],
+   "check": {
+    "q": "在 WTO 的 SPS 协定中，食品安全措施通常参照哪个组织的标准？",
+    "options": [
+     "ISO",
+     "CAC",
+     "IDF",
+     "IFOAM"
+    ],
+    "answer": 1,
+    "why": "SPS 协定明确把食品法典委员会（CAC）的标准、导则和建议作为食品安全方面的国际标准。"
+   }
+  },
+  {
+   "title": "小结",
+   "scenes": [
+    "Summary"
+   ],
+   "points": [
+    "标准化的本质是统一；标准具有科学性、时效性、强制性。",
+    "五级标准；强制性标准只有国家一级；团体、企业标准自我声明公开。",
+    "食品安全标准强制执行；国际上 CAC 标准是 SPS/TBT 的准绳。"
+   ]
+  }
+ ],
+ "demos": {
+  "sort-std-level": {
+   "type": "sort",
+   "title": "标准级别分拣台",
+   "hint": "看标准编号或制定主体，判断它属于哪一级标准。",
+   "neutral": true,
+   "bins": [
+    "国家标准",
+    "行业标准",
+    "地方标准",
+    "团体标准",
+    "企业标准"
+   ],
+   "items": [
+    {
+     "text": "GB 2760—2024 食品添加剂使用标准",
+     "bin": 0,
+     "why": "GB 开头，强制性国家标准，具体为食品安全国家标准。"
+    },
+    {
+     "text": "GB/T 20000.1—2014 标准化工作指南",
+     "bin": 0,
+     "why": "GB/T 开头，推荐性国家标准。"
+    },
+    {
+     "text": "SN/T 开头的出入境检验检疫行业标准",
+     "bin": 1,
+     "why": "SN 是出入境检验检疫行业标准代号，行业标准一律为推荐性。"
+    },
+    {
+     "text": "DB 开头、某省发布的地方特色食品标准",
+     "bin": 2,
+     "why": "DB 是地方标准代号；若为食品安全地方标准，则属于强制执行的食品安全标准。"
+    },
+    {
+     "text": "T/ 开头、某食品行业协会发布的标准",
+     "bin": 3,
+     "why": "T 是团体标准代号，由社会团体制定，成员约定采用或社会自愿采用。"
+    },
+    {
+     "text": "Q/ 开头、某乳企自行制定的标准",
+     "bin": 4,
+     "why": "Q 是企业标准代号；企业应自我声明公开，食品安全企业标准还要报省级卫健部门备案。"
+    },
+    {
+     "text": "农业农村部发布的 NY/T 标准",
+     "bin": 1,
+     "why": "NY 是农业行业标准代号，由国务院有关行政主管部门制定并备案。"
+    }
+   ]
+  },
+  "sort-food-std": {
+   "type": "sort",
+   "title": "食品标准内容分类台",
+   "hint": "把每项标准放进它所属的内容类别。",
+   "neutral": true,
+   "bins": [
+    "基础及通用规范",
+    "安全限量",
+    "检验方法",
+    "产品标准",
+    "添加剂与接触材料"
+   ],
+   "items": [
+    {
+     "text": "GB 7718—2025 预包装食品标签通则",
+     "bin": 0,
+     "why": "标签通则是适用于所有预包装食品的基础通用标准。"
+    },
+    {
+     "text": "GB 14881—2025 食品生产通用卫生规范",
+     "bin": 0,
+     "why": "生产卫生规范规定企业的生产行为，属于基础及相关标准。"
+    },
+    {
+     "text": "GB 2762—2025 食品中污染物限量",
+     "bin": 1,
+     "why": "规定铅、镉、汞等污染物的最大限量。"
+    },
+    {
+     "text": "GB 29921—2021 预包装食品中致病菌限量",
+     "bin": 1,
+     "why": "规定沙门氏菌等致病菌的限量要求。"
+    },
+    {
+     "text": "GB 4789.2—2022 菌落总数测定",
+     "bin": 2,
+     "why": "GB 4789 是食品微生物学检验方法系列。"
+    },
+    {
+     "text": "GB 5420—2021 干酪",
+     "bin": 3,
+     "why": "针对具体产品的食品安全国家标准。"
+    },
+    {
+     "text": "GB 2760—2024 食品添加剂使用标准",
+     "bin": 4,
+     "why": "规定添加剂的品种、使用范围和最大使用量。"
+    }
+   ]
+  },
+  "case-label-std": {
+   "type": "case",
+   "title": "你是一家饮料企业的质量负责人",
+   "intro": "公司开发了一款新口味的植物蛋白饮料，市场部希望在包装上标注“执行标准”。目前有一项相关的推荐性国家标准，但其中一项指标公司达不到。（练习情景作了简化）",
+   "nodes": {
+    "start": {
+     "text": "包装上的执行标准，你打算怎么处理？",
+     "choices": [
+      {
+       "label": "照样标注那项推荐性国家标准，反正是推荐性的",
+       "to": "bad1"
+      },
+      {
+       "label": "不标执行标准，只要符合食品安全国家标准就行",
+       "to": "bad2"
+      },
+      {
+       "label": "制定企业标准，并通过企业标准信息公共服务平台自我声明公开",
+       "to": "step2"
+      }
+     ]
+    },
+    "bad1": {
+     "text": "推荐性标准一经企业选定标注，就对企业具有约束力。指标达不到却标注执行，属于产品不符合所标注的标准。",
+     "end": "bad",
+     "retry": "start"
+    },
+    "bad2": {
+     "text": "标准化法第二十七条要求企业公开其执行的标准编号和名称，不能不声明。",
+     "end": "bad",
+     "retry": "start"
+    },
+    "step2": {
+     "text": "企业标准的技术要求怎么定？",
+     "choices": [
+      {
+       "label": "低于那项推荐性国家标准的指标也可以，自己定就行",
+       "to": "bad3"
+      },
+      {
+       "label": "满足全部食品安全国家标准，公开功能和性能指标；低于推荐性标准的项目在声明时明示",
+       "to": "step3"
+      }
+     ]
+    },
+    "bad3": {
+     "text": "企业标准可以自行制定，但不得低于强制性国家标准；功能、性能指标少于或低于推荐性标准的，按《企业标准化促进办法》第十四条要在自我声明时明示。",
+     "end": "bad",
+     "retry": "step2"
+    },
+    "step3": {
+     "text": "这项企业标准涉及食品安全指标，还需要做什么？",
+     "choices": [
+      {
+       "label": "什么都不用做了",
+       "to": "bad4"
+      },
+      {
+       "label": "若作为严于国家标准的食品安全企业标准，报省级卫生健康行政部门备案",
+       "to": "good"
+      }
+     ]
+    },
+    "bad4": {
+     "text": "食品安全法第三十条：企业制定严于食品安全国家标准或地方标准的企业标准，应报省级卫生行政部门备案。",
+     "end": "bad",
+     "retry": "step3"
+    },
+    "good": {
+     "text": "处理得当：食品安全国家标准必须全部满足；企业标准自我声明公开并明示差异；涉及食品安全指标的企业标准按规定备案。包装上标注企业标准编号。",
+     "end": "good"
+    }
+   }
+  }
+ },
+ "quiz": [
+  {
+   "q": "GB/T 20000.1—2014 中，标准化的目的被概括为：",
+   "options": [
+    "在既定范围内获得最佳秩序，促进共同效益",
+    "制定强制性标准",
+    "统一企业管理",
+    "提高出口竞争力"
+   ],
+   "answer": 0,
+   "why": "定义开宗明义：为了在既定范围内获得最佳秩序，促进共同效益。"
+  },
+  {
+   "q": "下列不属于标准化基本特征的是：",
+   "options": [
+    "经济性",
+    "科学性",
+    "民主性",
+    "地域性"
+   ],
+   "answer": 3,
+   "why": "教材列出的标准化基本特征为经济性、科学性、民主性。"
+  },
+  {
+   "q": "现行《标准化法》规定的标准级别不包括：",
+   "options": [
+    "团体标准",
+    "企业标准",
+    "专业标准",
+    "地方标准"
+   ],
+   "answer": 2,
+   "why": "五级为国家、行业、地方、团体、企业标准；“专业标准”是早年的说法。"
+  },
+  {
+   "q": "按现行《标准化法》，下列可以是强制性标准的是：",
+   "options": [
+    "行业标准",
+    "地方标准",
+    "国家标准",
+    "团体标准"
+   ],
+   "answer": 2,
+   "why": "第二条：国家标准分为强制性标准、推荐性标准，行业标准、地方标准是推荐性标准。"
+  },
+  {
+   "q": "企业执行自行制定的企业标准，按《标准化法》第二十七条还应公开：",
+   "options": [
+    "企业财务报表",
+    "产品、服务的功能指标和产品的性能指标",
+    "原料供应商名单",
+    "生产工艺参数"
+   ],
+   "answer": 1,
+   "why": "执行自行制定的企业标准的，还应当公开产品、服务的功能指标和产品的性能指标。"
+  },
+  {
+   "q": "关于食品安全标准，下列说法正确的是：",
+   "options": [
+    "可以是推荐性标准",
+    "除食品安全标准外，不得制定其他食品强制性标准",
+    "由国家市场监督管理总局单独发布",
+    "地方标准不得涉及食品安全"
+   ],
+   "answer": 1,
+   "why": "食品安全法第二十五条。"
+  },
+  {
+   "q": "食品安全地方标准在什么情况下即行废止？",
+   "options": [
+    "实施满五年",
+    "相应的食品安全国家标准制定后",
+    "企业提出异议后",
+    "省政府换届后"
+   ],
+   "answer": 1,
+   "why": "食品安全法第二十九条：食品安全国家标准制定后，该地方标准即行废止。"
+  },
+  {
+   "q": "教材所举的 GB 7718—2011，现行替代版本及实施日期是：",
+   "options": [
+    "GB 7718—2025，2027-03-16 实施",
+    "GB 7718—2024，2025-02-08 实施",
+    "GB 7718—2023，2024-09-06 实施",
+    "仍为 2011 版"
+   ],
+   "answer": 0,
+   "why": "GB 7718—2025 于 2025-03-16 发布，2027-03-16 实施。"
+  },
+  {
+   "q": "我国主持的食品法典委员会包括：",
+   "options": [
+    "食品卫生委员会",
+    "食品标签委员会",
+    "食品添加剂委员会和农药残留委员会",
+    "分析方法和采样委员会"
+   ],
+   "answer": 2,
+   "why": "食品添加剂法典委员会和农药残留法典委员会由我国主持，秘书处设在国内。"
+  },
+  {
+   "q": "食品法典标准一般要经过几步程序才能通过？",
+   "options": [
+    "三步",
+    "五步",
+    "八步",
+    "十步"
+   ],
+   "answer": 2,
+   "why": "所有法典标准都需经过八步程序。"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "请简述标准的定义与标准的特性。",
+   "kind": "简答",
+   "answer": [
+    "定义：通过标准化活动，按照规定的程序经协商一致制定，为各种活动或其结果提供规则、指南或特性，供共同使用和重复使用的文件（GB/T 20000.1—2014 第 5.3 条）；附录 A 的表述强调“为了在一定范围内获得最佳秩序”“由公认机构批准”。",
+    "科学性：以科学、技术和实践经验的综合成果为基础，经试验验证，反映一定时期的科技水平。",
+    "时效性：标准不是永久有效的，现行《标准化法》规定复审周期一般不超过五年，复审结论为继续有效、修订或废止。",
+    "强制性：强制性标准必须执行；推荐性标准一经企业选定并声明执行，即对当事各方具有约束力。"
+   ]
+  },
+  {
+   "q": "我国的食品标准分为哪几个级别，它们之间的关系如何？",
+   "kind": "简答",
+   "answer": [
+    "按《标准化法》分为国家标准、行业标准、地方标准、团体标准和企业标准五级。",
+    "国家标准分强制性和推荐性；行业标准、地方标准为推荐性；团体标准自愿采用；企业标准企业自行制定执行。",
+    "食品安全标准是强制执行的标准，包括食品安全国家标准和食品安全地方标准；食品安全地方标准仅限地方特色食品，国家标准制定后即行废止。",
+    "各级标准的技术要求不得低于强制性国家标准；国家鼓励团体、企业制定高于推荐性标准的标准，食品安全企业标准应严于国家或地方标准并报省级卫生健康部门备案。",
+    "行业标准针对没有推荐性国家标准、需要在行业内统一的技术要求；地方标准针对地方自然条件、风俗习惯等特殊技术要求。"
+   ]
+  },
+  {
+   "q": "我国食品标准的管理有何特点？",
+   "kind": "论述",
+   "answer": [
+    "统一管理与分工负责：国务院标准化行政主管部门（国家市场监督管理总局，对外称国家标准化管理委员会）统一管理标准化工作，有关部门分工管理本行业标准。",
+    "食品安全标准单独管理：食品安全国家标准由国家卫生健康委会同国家市场监督管理总局制定、公布，标准化行政部门提供编号；农兽残限量由卫健委、农业农村部会同市场监管总局制定；依据《食品安全标准管理办法》（国家卫生健康委令第 10 号，2023-12-01 施行）。",
+    "强制与推荐结合：食品安全标准强制执行，其他食品标准为推荐性；企业可选择执行，一经声明即须符合。",
+    "以风险评估为科学依据，参照国际标准和国际风险评估结果，草案向社会公开征求意见，经食品安全国家标准审评委员会审查。",
+    "标准动态更新：建立跟踪评价和复审机制，近年 GB 2760、GB 7718、GB 28050、GB 2762、GB 14881 等核心标准相继换版。",
+    "信息公开：省级以上卫生行政部门公布食品安全标准供免费查阅下载；企业实行执行标准自我声明公开。"
+   ]
+  }
+ ],
+ "authored": true
+}

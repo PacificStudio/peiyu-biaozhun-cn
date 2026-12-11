@@ -1,0 +1,2055 @@
+{
+ "id": "L12",
+ "chapter": "第十二章",
+ "title": "餐饮业食品卫生监督及卫生管理",
+ "track": "supervision",
+ "summary": "餐饮业和集体食堂的风险在哪，现行许可、规范、标准和 HACCP 怎么管。",
+ "tags": [
+  "餐饮服务",
+  "集体食堂",
+  "学校食堂",
+  "食品经营许可",
+  "操作规范",
+  "GB 31654",
+  "HACCP"
+ ],
+ "objectives": [
+  "说出我国餐饮业的特点和主要食品安全隐患，解释细菌性食物中毒为什么最常见",
+  "说清餐饮服务的现行监管体系：食品经营许可、操作规范、通用卫生规范和监督检查",
+  "掌握餐饮加工中温度、时间、留样、餐用具消毒等关键数值的现行要求",
+  "说明学校和其他集中用餐单位的管理制度，包括校长负责制、陪餐、食品安全总监",
+  "用 HACCP 的思路分析一家餐饮单位的关键控制环节"
+ ],
+ "scenes": [
+  {
+   "name": "Hook",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "一锅卤肉的十二小时",
+      "steps": [
+       {
+        "label": "上午 10 点",
+        "text": "卤好一大锅肉，室温放凉"
+       },
+       {
+        "label": "下午 3 点",
+        "text": "仍在灶台边，未冷藏"
+       },
+       {
+        "label": "晚上 7 点",
+        "text": "切片装盘，直接上桌"
+       },
+       {
+        "label": "次日凌晨",
+        "text": "多名食客腹痛腹泻"
+       }
+      ],
+      "foot": "练习情景"
+     },
+     "say": [
+      {
+       "zh": "先看一个练习情景。一家小饭馆为晚上的寿宴准备菜，上午十点卤好一大锅肉，放在灶台边自然放凉。",
+       "en": "Let's start with a practice scenario. A small restaurant preparing a birthday banquet stews a big pot of meat at 10 a.m. and leaves it by the stove to cool."
+      },
+      {
+       "zh": "到了下午三点，肉还在灶台边，没有进冰箱。晚上七点，厨师把它切片装盘，直接端上了桌。",
+       "en": "By 3 p.m. the meat is still by the stove, not refrigerated. At 7 p.m. the cook slices it and serves it directly."
+      },
+      {
+       "zh": "第二天凌晨，十几位客人陆续出现腹痛、腹泻，有人还发烧。",
+       "en": "Early next morning, more than a dozen guests develop stomach pain and diarrhoea, some with fever."
+      },
+      {
+       "zh": "肉是新鲜的，也煮熟了，问题到底出在哪个环节？如果你是监管人员，会先查什么？",
+       "en": "The meat was fresh and fully cooked. Where did things go wrong? As an inspector, what would you check first?",
+       "ask": true
+      },
+      {
+       "zh": "答案就在时间和温度里。这一课，我们就来看餐饮业的风险在哪里，国家又用哪些制度来管它。",
+       "en": "The answer lies in time and temperature. In this lesson we look at where catering risks lie and which rules the state uses to manage them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "beats": [
+    {
+     "slide": {
+      "type": "cover",
+      "title": "餐饮业食品卫生监督及卫生管理",
+      "sub": "第十二章 · 卫生状况 · 监督管理 · 集体食堂 · HACCP"
+     },
+     "say": [
+      {
+       "zh": "这一课是第十二章，餐饮业食品卫生监督及卫生管理。",
+       "en": "This is Chapter 12: Hygiene Supervision and Management of the Catering Industry."
+      },
+      {
+       "zh": "全课分四节：餐饮业和食堂的卫生状况，餐饮业的监督与管理，学校和集体食堂的管理，以及餐饮业的 HACCP 管理体系。",
+       "en": "It has four sections: hygiene status of catering and canteens, supervision of catering, school and collective canteens, and HACCP in catering."
+      },
+      {
+       "zh": "这一章涉及的规章和规范，最近几年变化很大，有好几部是 2023 年以后才出台的，我们会按现行规定来讲。",
+       "en": "The rules in this chapter have changed a lot recently; several were issued after 2023. We will teach the current rules."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "这一章要用到的现行规定",
+      "items": [
+       "《食品安全法》（2025 年修正）",
+       "《食品经营许可和备案管理办法》（2023）",
+       "《餐饮服务食品安全操作规范》（2018）",
+       "GB 31654—2021 餐饮服务通用卫生规范",
+       "《集中用餐单位落实食品安全主体责任监督管理规定》（2025）"
+      ]
+     },
+     "say": [
+      {
+       "zh": "先列一下这一课的主要依据。上位法是食品安全法，最近一次修正是 2025 年，12 月 1 日起施行。",
+       "en": "Here are the main legal bases. The parent law is the Food Safety Law, last amended in 2025 and effective 1 December."
+      },
+      {
+       "zh": "开餐馆要先取得许可，依据是 2023 年 12 月施行的《食品经营许可和备案管理办法》。",
+       "en": "Opening a restaurant requires a licence under the Measures on Food Business Licensing and Filing, effective December 2023."
+      },
+      {
+       "zh": "怎么操作，看 2018 年的《餐饮服务食品安全操作规范》和 2022 年实施的国家标准 GB 31654—2021。",
+       "en": "How to operate follows the 2018 Code of Practice for Catering Food Safety and the national standard GB 31654-2021, in force since 2022."
+      },
+      {
+       "zh": "食堂和集体用餐，还有 2025 年施行的集中用餐单位主体责任规定。",
+       "en": "For canteens and group dining there is also the 2025 regulation on the responsibilities of collective dining units."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Industry",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "什么是餐饮业",
+      "num": "01",
+      "head": "即时加工、现场消费",
+      "lines": [
+       "即时加工制作并销售",
+       "提供消费场所和设施",
+       "集服务、社交、文化于一体"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第一节讲餐饮业和食堂的卫生状况。先看定义。",
+       "en": "Section 1 covers hygiene in catering and canteens, starting with the definition."
+      },
+      {
+       "zh": "餐饮业，是通过即时加工制作、商业销售和服务性劳动，向消费者提供食品和饮料、消费场所和设施的行业。",
+       "en": "Catering provides food and drink, premises and facilities to consumers through on-the-spot preparation, sales and services."
+      },
+      {
+       "zh": "它和食品工厂最大的不同，是即做即吃。从原料到餐桌往往只有几个小时，中间几乎没有检验环节。",
+       "en": "Its key difference from a factory is that food is made and eaten on the spot. Raw material reaches the table in hours, with almost no testing in between."
+      },
+      {
+       "zh": "按现行的食品经营许可制度，提供餐食的主体分为餐饮服务经营者和单位食堂，中央厨房、集体用餐配送单位也在其中。",
+       "en": "Under the current licensing system, meal providers are catering operators and institutional canteens, including central kitchens and group meal distributors."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "餐饮业的五个特点",
+      "cards": [
+       {
+        "head": "网点多",
+        "text": "遍布城镇街道、社区、交通枢纽和景区"
+       },
+       {
+        "head": "差别大",
+        "text": "从星级酒店到路边小档口，条件悬殊"
+       },
+       {
+        "head": "流动客多",
+        "text": "交通、旅游点周边以流动人口为主"
+       },
+       {
+        "head": "人员差距大",
+        "text": "规模企业培训到位，小摊档常识欠缺"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "教材总结了餐饮业的几个特点。第一是网点多，几乎每条街、每个社区都有，交通枢纽和景区周边更密。",
+       "en": "The textbook lists several features. First, outlets are everywhere: on every street and in every community, denser near transport hubs and tourist sites."
+      },
+      {
+       "zh": "第二是服务环境差别大，上至星级酒店，下至路边小档口和工地食堂，设备条件、资金投入差别超乎想象。",
+       "en": "Second, conditions vary enormously, from star hotels to roadside stalls and site canteens, in equipment and investment."
+      },
+      {
+       "zh": "第三是服务对象流动性大，第四是从业人员水平差距大。",
+       "en": "Third, many customers are transient; fourth, staff skills vary widely."
+      },
+      {
+       "zh": "第五是管理难度大，难点集中在小城镇、交通和旅游点周边的小店、小摊。",
+       "en": "Fifth, management is hard, especially for small shops and stalls in small towns and near transport and tourist spots."
+      },
+      {
+       "zh": "教材说从业人员超过两千万，这是一个估计数，用的时候要注明年份和出处。",
+       "en": "The textbook estimates over twenty million workers; cite the year and source when using this figure."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hazards",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "四类安全隐患",
+      "cards": [
+       {
+        "head": "采购把关漏洞",
+        "text": "农兽药残留、化学污染、霉变原料"
+       },
+       {
+        "head": "设备简陋",
+        "text": "缺冷藏冷冻和消毒设备，食物变质"
+       },
+       {
+        "head": "设施不齐",
+        "text": "环境差，虫鼠害严重"
+       },
+       {
+        "head": "管理不善",
+        "text": "缺少制度，出事无据可查，最常见"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "餐饮店和集体食堂引发的食物中毒时有发生，教材把隐患归成四类。",
+       "en": "Food poisoning from restaurants and canteens still occurs. The textbook groups the hazards into four types."
+      },
+      {
+       "zh": "第一是原材料采购把关不严，可能带进农药残留、兽药残留、化学污染物，或者霉变原料。",
+       "en": "First, weak purchasing control may bring in pesticide or veterinary residues, chemical contaminants or mouldy materials."
+      },
+      {
+       "zh": "第二是设备简陋，缺少冷藏、冷冻和消毒设备；第三是设施不齐，环境卫生差，虫鼠害严重。",
+       "en": "Second, poor equipment, lacking refrigeration and disinfection; third, incomplete facilities, poor sanitation and pests."
+      },
+      {
+       "zh": "第四是管理不善，缺乏规章制度，出了事无据可查。教材认为这一类最常见。",
+       "en": "Fourth, poor management: no rules, and no records when something goes wrong. The textbook considers this the most common."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "不只是细菌",
+      "cards": [
+       {
+        "head": "天然毒素",
+        "text": "四季豆皂苷、鲜黄花菜秋水仙碱、毒蘑菇、发芽土豆"
+       },
+       {
+        "head": "化学性",
+        "text": "亚硝酸盐误用、农药残留、清洁剂污染"
+       },
+       {
+        "head": "病毒",
+        "text": "诺如病毒，经手、水和生食传播"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "细菌之外，餐饮业还有几类常见风险。第一类是食物本身含有的天然毒素，比如没炒熟的四季豆、鲜黄花菜、毒蘑菇和发芽土豆。",
+       "en": "Besides bacteria, catering has other common risks. First, natural toxins in food, such as undercooked green beans, fresh daylilies, poisonous mushrooms and sprouted potatoes."
+      },
+      {
+       "zh": "第二类是化学性的，最典型的是把亚硝酸盐误当食盐，还有农药残留和清洁剂污染。",
+       "en": "Second, chemical hazards, most typically mistaking nitrite for salt, plus pesticide residues and cleaning agent contamination."
+      },
+      {
+       "zh": "第三类是病毒，比如诺如病毒，常通过从业人员的手、污染的水和生食传播，学校、幼儿园容易暴发。",
+       "en": "Third, viruses such as norovirus, spread by staff hands, contaminated water and raw food, with outbreaks common in schools."
+      },
+      {
+       "zh": "这几类风险，在后面讲学校食堂的禁止性规定时，还会再碰到。",
+       "en": "We will meet these risks again with the prohibitions for school canteens."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "flow",
+      "title": "细菌性食物中毒三要素",
+      "steps": [
+       {
+        "label": "污染",
+        "text": "原料或交叉污染带入致病菌"
+       },
+       {
+        "label": "增殖",
+        "text": "在适宜温度下放置过久"
+       },
+       {
+        "label": "存活",
+        "text": "加热不彻底或未再加热"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "餐饮业的食物中毒，大多数是细菌性的。它往往要同时满足三个条件。",
+       "en": "Most catering food poisoning is bacterial, and it usually needs three conditions together."
+      },
+      {
+       "zh": "一是食物被致病菌污染，可能来自生原料，也可能来自生熟交叉。二是在适宜细菌繁殖的温度下放得太久。",
+       "en": "First, contamination by pathogens, from raw materials or raw-to-cooked cross-contamination. Second, too long at temperatures where bacteria grow."
+      },
+      {
+       "zh": "三是食用前没有彻底加热，细菌或者毒素保留了下来。",
+       "en": "Third, no thorough reheating before eating, so bacteria or toxins survive."
+      },
+      {
+       "zh": "回到开头的卤肉。煮熟以后在灶台边放了九个小时，正好卡在第二个条件上。你能说出现行规范要求它怎样处理吗？",
+       "en": "Back to the stewed meat: it sat by the stove for nine hours after cooking, hitting the second condition. Can you say how current rules require it to be handled?",
+       "ask": true
+      },
+      {
+       "zh": "我们在后面讲操作规范时，会给出具体的温度和时间界限。",
+       "en": "We will give the specific temperature and time limits when we cover the code of practice."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Regulators",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "餐饮监管部门已整合",
+      "old": "原卫生部、国家食品药品监督管理部门实施监督管理",
+      "now": "国家市场监督管理总局及地方各级市场监管部门",
+      "date": "2018 年国务院机构改革",
+      "stamp": "已更名",
+      "note": "卫生健康部门负责风险监测、营养指导和食源性疾病防治"
+     },
+     "say": [
+      {
+       "zh": "第二节讲餐饮业的监督管理。先说谁来管。",
+       "en": "Section 2 is on supervision. First, who is in charge."
+      },
+      {
+       "zh": "教材写的是由国家食品药品监督管理部门实施监督管理，更早则是卫生部门。2018 年机构改革以后，餐饮服务由市场监督管理部门统一监管。",
+       "en": "The textbook names the food and drug agency, and earlier the health authority. Since the 2018 reform, catering is supervised by market regulation authorities."
+      },
+      {
+       "zh": "卫生健康部门仍然负责食品安全风险监测、营养指导，以及食源性疾病的防治和流行病学调查。",
+       "en": "Health authorities still handle risk monitoring, nutrition guidance, and foodborne disease control and investigation."
+      },
+      {
+       "zh": "教材提到的 2003 年《食品安全行动计划》，要求学生集中供餐、快餐、餐饮业等推行 HACCP，这是一份阶段性文件，可以作为历史背景了解。",
+       "en": "The 2003 Food Safety Action Plan in the textbook, which promoted HACCP in school meals, fast food and catering, was a time-limited document and serves as background."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "开餐馆先要许可",
+      "old": "教材未涉及餐饮许可；原《食品经营许可管理办法》（2015）",
+      "now": "《食品经营许可和备案管理办法》（市场监管总局令第 78 号）",
+      "date": "2023-06-15 公布，2023-12-01 施行",
+      "stamp": "新发布",
+      "note": "餐饮服务须取得食品经营许可；仅销售预包装食品的实行备案"
+     },
+     "say": [
+      {
+       "zh": "开餐馆的第一道关是许可。食品安全法规定，从事食品销售和餐饮服务，应当依法取得许可。",
+       "en": "The first gate is licensing. The Food Safety Law requires a licence for food sales and catering."
+      },
+      {
+       "zh": "教材这一章没有讲许可制度。现行依据是市场监管总局 2023 年公布的《食品经营许可和备案管理办法》，2023 年 12 月 1 日施行。",
+       "en": "The textbook does not cover licensing. The current basis is SAMR's Measures on Food Business Licensing and Filing, effective 1 December 2023."
+      },
+      {
+       "zh": "按照这部办法，餐饮服务经营者要取得食品经营许可证，许可项目里写明经营哪类食品，比如热食类、冷食类、生食类、半成品等。",
+       "en": "Under it, catering operators need a food business licence that specifies categories such as hot food, cold food, raw food or semi-finished products."
+      },
+      {
+       "zh": "仅销售预包装食品的，改为备案管理。许可证上的经营项目，决定了一家店能做什么、不能做什么。",
+       "en": "Those selling only prepackaged food just file a record. The items on the licence determine what a shop may and may not do."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "从业人员的法定要求",
+      "items": [
+       "每年健康检查，取得健康证明后上岗",
+       "有碍食品安全疾病的人员不得接触直接入口食品",
+       "接受食品安全知识培训",
+       "个人卫生：洗手、清洁工作衣帽"
+      ],
+      "foot": "食品安全法第四十四、四十五条"
+     },
+     "say": [
+      {
+       "zh": "餐饮业靠人手操作，从业人员是最关键的一环。食品安全法第四十五条规定，从事接触直接入口食品工作的人员，应当每年进行健康检查，取得健康证明后方可上岗。",
+       "en": "Catering depends on manual work, so staff are the crucial link. Article 45 of the Food Safety Law requires annual health checks and a certificate for anyone handling ready-to-eat food."
+      },
+      {
+       "zh": "患有国务院卫生行政部门规定的有碍食品安全疾病的人员，不得从事接触直接入口食品的工作。",
+       "en": "People with diseases that the health authority deems hazardous to food safety may not handle ready-to-eat food."
+      },
+      {
+       "zh": "餐饮单位还要建立从业人员健康管理制度，组织食品安全知识培训，这在 2018 年操作规范里有具体要求。",
+       "en": "Caterers must also keep staff health records and run food safety training, as the 2018 code specifies."
+      },
+      {
+       "zh": "每天上岗前的晨检也很重要：发现发热、腹泻、手部化脓性伤口的，应当暂停接触直接入口食品的工作。",
+       "en": "Daily pre-shift checks also matter: staff with fever, diarrhoea or infected hand wounds should stop handling ready-to-eat food."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Standards",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "餐饮业相关标准",
+      "head": [
+       "标准",
+       "名称",
+       "性质"
+      ],
+      "rows": [
+       [
+        "GB 31654—2021",
+        "餐饮服务通用卫生规范",
+        "食品安全国家标准"
+       ],
+       [
+        "GB 14934—2016",
+        "消毒餐（饮）具",
+        "食品安全国家标准"
+       ],
+       [
+        "GB/T 33497—2023",
+        "餐饮企业质量管理规范",
+        "推荐性国家标准"
+       ],
+       [
+        "GB/T 40040—2021",
+        "餐饮业供应链管理指南",
+        "推荐性国家标准"
+       ],
+       [
+        "GB/T 27306—2008",
+        "食品安全管理体系 餐饮业要求",
+        "推荐性国家标准"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "再看标准。餐饮业最核心的是 GB 31654—2021《餐饮服务通用卫生规范》，2021 年 2 月发布，2022 年 2 月 22 日实施。",
+       "en": "Now standards. The core one is GB 31654-2021, the General Hygiene Code for Catering Services, issued February 2021 and effective 22 February 2022."
+      },
+      {
+       "zh": "它是食品安全国家标准，强制执行，对场所布局、设施设备、原料管理、加工过程、供餐配送、清洗消毒都作了规定。",
+       "en": "As a mandatory food safety standard, it covers layout, equipment, raw materials, processing, serving and delivery, and cleaning and disinfection."
+      },
+      {
+       "zh": "另外还有几项推荐性国家标准：GB/T 33497—2023《餐饮企业质量管理规范》，GB/T 40040—2021《餐饮业供应链管理指南》，GB/T 27306—2008《食品安全管理体系 餐饮业要求》。",
+       "en": "There are also recommended standards: GB/T 33497-2023 on quality management, GB/T 40040-2021 on supply chains, and GB/T 27306-2008 on food safety management systems for catering."
+      },
+      {
+       "zh": "要注意区分：带斜杠 T 的是推荐性的，企业自愿采用；GB 31654 是强制性的，必须做到。",
+       "en": "Distinguish them: those with '/T' are voluntary; GB 31654 is mandatory."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "flow",
+      "title": "GB 31654 覆盖的环节",
+      "steps": [
+       {
+        "label": "场所布局",
+        "text": "选址、分区、生熟分开"
+       },
+       {
+        "label": "原料管理",
+        "text": "采购、查验、贮存"
+       },
+       {
+        "label": "加工制作",
+        "text": "温度时间、专间操作"
+       },
+       {
+        "label": "供餐配送",
+        "text": "保温冷藏、外卖封签"
+       },
+       {
+        "label": "清洗消毒",
+        "text": "餐用具和环境卫生"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "GB 31654 的结构，大致就是一份餐饮服务的全流程卫生要求。",
+       "en": "GB 31654 is essentially a hygiene requirement for the whole catering process."
+      },
+      {
+       "zh": "它从场所选址和布局开始，要求加工区按清洁程度分区，生熟分开，人流物流不交叉。",
+       "en": "It starts with siting and layout, requiring zones by cleanliness, separation of raw and cooked, and no crossing of people and goods."
+      },
+      {
+       "zh": "然后是原料的采购查验和贮存，加工制作中的温度和时间控制，以及专间操作。",
+       "en": "Then come purchasing, checking and storage, time and temperature control in preparation, and work in dedicated rooms."
+      },
+      {
+       "zh": "最后是供餐和配送，包括外卖的包装和封签，以及餐用具和环境的清洗消毒。",
+       "en": "Finally serving and delivery, including packaging and tamper seals for takeaway, and cleaning and disinfection of tableware and premises."
+      },
+      {
+       "zh": "操作规范更细，偏重怎么做；GB 31654 是强制标准，偏重必须达到什么要求，两者配合使用。",
+       "en": "The code of practice is more detailed on how; GB 31654 is the mandatory standard on what must be achieved. They are used together."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "消毒餐具标准已出新版",
+      "old": "GB 14934—2016《消毒餐（饮）具》",
+      "now": "GB 14934—2026《食品安全国家标准 消毒餐用具》",
+      "date": "2026-12-01 发布，2027-06-01 实施",
+      "stamp": "已替代",
+      "note": "大肠菌群改为定量限量 100 CFU/50 cm²；理化指标不适用于不经清洗直接使用的餐用具"
+     },
+     "say": [
+      {
+       "zh": "教材多处提到的 GB 14934—2016《消毒餐（饮）具》，刚刚有了新版。",
+       "en": "GB 14934-2016 on disinfected tableware, cited several times in the textbook, has just been revised."
+      },
+      {
+       "zh": "2026 年 12 月 1 日发布了 GB 14934—2026《消毒餐用具》，2027 年 6 月 1 日实施，在此之前仍执行 2016 版。",
+       "en": "GB 14934-2026 on disinfected tableware and utensils was issued on 1 December 2026 and takes effect on 1 June 2027; the 2016 version applies until then."
+      },
+      {
+       "zh": "新版把接触直接入口食品的容器、工具、设备和餐饮具统称为餐用具。",
+       "en": "The new version calls tableware and containers, tools and equipment touching ready-to-eat food 'tableware and utensils'."
+      },
+      {
+       "zh": "大肠菌群从定性检出改为定量限量，每 50 平方厘米不超过 100 个菌落形成单位，阴离子合成洗涤剂仍要求不得检出。",
+       "en": "Coliforms change from a detect-or-not test to a quantitative limit of 100 CFU per 50 square centimetres; anionic detergent must still be undetectable."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OperationCode",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "操作规范是日常手册",
+      "num": "02",
+      "head": "2018 年版现行有效",
+      "lines": [
+       "市场监管总局公告 2018 年第 12 号",
+       "2018 年 10 月 1 日起施行",
+       "从采购到清洗消毒全链条"
+      ]
+     },
+     "say": [
+      {
+       "zh": "餐饮单位每天怎么做，最直接的手册是《餐饮服务食品安全操作规范》。",
+       "en": "The most direct daily manual for catering is the Code of Practice for Catering Food Safety."
+      },
+      {
+       "zh": "现行版本是市场监管总局 2018 年第 12 号公告发布的，2018 年 10 月 1 日起施行，取代了 2011 年的旧规范。",
+       "en": "The current version, SAMR Announcement No. 12 of 2018, took effect on 1 October 2018, replacing the 2011 code."
+      },
+      {
+       "zh": "它覆盖从原料采购、贮存、加工制作、供餐配送，到清洗消毒、废弃物处理、有害生物防制的全过程。",
+       "en": "It covers the whole chain from purchasing, storage and preparation to serving, delivery, cleaning, waste and pest control."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "冷藏温度界限收紧了",
+      "old": "超过 2 小时存放，应在 60℃以上或 10℃以下",
+      "now": "冷藏温度 0～8℃；在 8～60℃存放超过 2 小时须再加热方可供餐",
+      "date": "《餐饮服务食品安全操作规范》2018-10-01 施行",
+      "stamp": "已修订",
+      "note": "熟食冷却：2 小时内从 60℃降至 21℃，再 2 小时内降至 8℃"
+     },
+     "say": [
+      {
+       "zh": "这里有一个数字要特别更正。教材写的是，烹饪后超过两小时存放的食品，应当在 60 度以上或 10 度以下的条件下存放。",
+       "en": "One figure needs correcting. The textbook says cooked food kept over two hours must be above 60 or below 10 degrees Celsius."
+      },
+      {
+       "zh": "10 度是 2011 年旧规范的冷藏上限。2018 年的现行规范把冷藏温度改为 0 到 8 度。",
+       "en": "Ten degrees was the old 2011 refrigeration limit. The current 2018 code sets refrigeration at 0 to 8 degrees."
+      },
+      {
+       "zh": "规范还规定，食品在 8 度到 60 度之间存放超过两小时、感官没有变化的，要按规范再加热后才能供餐。",
+       "en": "It also says food held between 8 and 60 degrees for over two hours, without sensory change, must be reheated before serving."
+      },
+      {
+       "zh": "需要冷藏的熟食要快速冷却：两小时内从 60 度降到 21 度，再用两小时或更短时间降到 8 度。",
+       "en": "Cooked food to be chilled must cool quickly: from 60 to 21 degrees within two hours, then to 8 degrees within two more hours."
+      },
+      {
+       "zh": "现在再看开头那锅卤肉。它在室温下放了九个小时，既没有热保存，也没有快速冷却，正是规范要防止的情况。",
+       "en": "Now the stewed meat: nine hours at room temperature, neither kept hot nor cooled quickly, exactly what the code prevents."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "几个关键数值",
+      "cards": [
+       {
+        "head": "烹饪",
+        "text": "中心温度应达到 70℃以上"
+       },
+       {
+        "head": "专间",
+        "text": "温度不高于 25℃，专人专用"
+       },
+       {
+        "head": "留样",
+        "text": "每个品种不少于 125 克，冷藏 48 小时以上"
+       },
+       {
+        "head": "冷冻",
+        "text": "冷冻温度低于 -12℃"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "再记几个关键数值。烹饪时食品中心温度要达到 70 度以上。",
+       "en": "A few more key figures. Food core temperature during cooking must reach at least 70 degrees."
+      },
+      {
+       "zh": "冷食、生食、裱花蛋糕这些高风险食品要在专间里做，专间温度不高于 25 度，专人操作。",
+       "en": "High-risk items such as cold dishes, raw food and decorated cakes must be made in dedicated rooms at no more than 25 degrees, by designated staff."
+      },
+      {
+       "zh": "学校、托幼机构、养老机构、医疗机构食堂，中央厨房、集体用餐配送单位，以及供餐人数超过 100 人的建筑工地食堂，都要留样。",
+       "en": "School, nursery, elderly care and hospital canteens, central kitchens, group meal distributors, and site canteens serving over 100 people must keep food samples."
+      },
+      {
+       "zh": "每个品种留样不少于 125 克，冷藏保存 48 小时以上，出了问题才能查得清。",
+       "en": "Each item needs at least 125 grams kept refrigerated for at least 48 hours, so that problems can be traced."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Inspection",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "监督检查的依据",
+      "items": [
+       "《食品生产经营监督检查管理办法》（市场监管总局令第 49 号）",
+       "《餐饮服务食品安全监督检查操作指南》及参考要点表",
+       "检查要点分中大型社会餐饮、学校食堂、中央厨房等",
+       "检查结果公开，纳入信用管理"
+      ]
+     },
+     "say": [
+      {
+       "zh": "监管部门怎么检查餐饮单位？上位规章是市场监管总局令第 49 号《食品生产经营监督检查管理办法》，2022 年 3 月 15 日起施行。",
+       "en": "How do regulators inspect caterers? The parent rule is SAMR Order No. 49, the Measures on Supervision and Inspection of Food Production and Business, effective 15 March 2022."
+      },
+      {
+       "zh": "具体到餐饮，市场监管总局印发了《餐饮服务食品安全监督检查操作指南》，配有总表和几张参考要点表。",
+       "en": "For catering, SAMR issued Guidelines for Food Safety Inspection of Catering Services, with a master table and reference checklists."
+      },
+      {
+       "zh": "要点表分中大型社会餐饮、学校食堂、中央厨房和集体用餐配送单位，检查的重点各有侧重。",
+       "en": "The checklists cover large and medium restaurants, school canteens, and central kitchens and group meal distributors, each with its own focus."
+      },
+      {
+       "zh": "检查结果要依法公开，并和信用管理挂钩，消费者也能据此了解一家店的卫生状况。",
+       "en": "Results are published as required and linked to credit records, so consumers can learn about a shop's hygiene."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "网络餐饮规章已替代",
+      "old": "《网络餐饮服务食品安全监督管理办法》（2017 年公布，2020 年修订）",
+      "now": "《网络餐饮服务经营者落实食品安全主体责任监督管理规定》（市场监管总局令第 123 号）",
+      "date": "2026-01-27 公布，2026-06-01 施行",
+      "stamp": "已替代",
+      "note": "施行之日原办法废止；明确平台和入网餐饮的主体责任"
+     },
+     "say": [
+      {
+       "zh": "外卖是这些年变化最大的领域。教材讲的是原食药监总局 2017 年发布、2020 年修订的《网络餐饮服务食品安全监督管理办法》。",
+       "en": "Food delivery has changed most in recent years. The textbook covers the 2017 Measures on Online Catering Food Safety, revised in 2020."
+      },
+      {
+       "zh": "2026 年 1 月，市场监管总局公布了《网络餐饮服务经营者落实食品安全主体责任监督管理规定》，2026 年 6 月 1 日施行，原办法同时废止。",
+       "en": "In January 2026 SAMR issued a new regulation on online catering operators' food safety responsibilities, effective 1 June 2026, repealing the old measures."
+      },
+      {
+       "zh": "新规定把网络餐饮服务经营者分成两类：外卖平台，以及通过平台或自建网站提供餐饮服务的入网商家。",
+       "en": "It covers two kinds of operators: delivery platforms, and caterers selling through platforms or their own websites."
+      },
+      {
+       "zh": "平台要配备食品安全管理人员，审查入网商家的许可，开展培训考核；在外地设实际运营机构的，要向当地省级市场监管部门报告。",
+       "en": "Platforms must have food safety managers, check vendors' licences and run training; operating units set up elsewhere must be reported to the provincial regulator there."
+      },
+      {
+       "zh": "你点外卖时，平台页面上能看到商家的许可信息吗？如果商家没有许可还在接单，责任该由谁承担？",
+       "en": "When ordering delivery, can you see the vendor's licence on the platform? If an unlicensed vendor takes orders, who is responsible?",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StreetFood",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "街头食品和小餐饮",
+      "cards": [
+       {
+        "head": "旧规章",
+        "text": "《街头食品卫生管理暂行办法》1993 年发布，2009 年清理时废止"
+       },
+       {
+        "head": "现行思路",
+        "text": "小作坊、小餐饮、食品摊贩由省级地方性法规管理"
+       },
+       {
+        "head": "基本要求",
+        "text": "符合与其规模、条件相适应的食品安全要求"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "教材还提到了街头食品。1993 年卫生部和工商局发布过《街头食品卫生管理暂行办法》，教材说它在 2009 年食品安全法施行时的规章清理中被废止。",
+       "en": "The textbook also mentions street food. A 1993 interim measure on street food hygiene was, it says, repealed in the 2009 clean-up when the Food Safety Law took effect."
+      },
+      {
+       "zh": "现在的思路是分层管理。食品安全法第三十六条规定，食品生产加工小作坊和食品摊贩，由省、自治区、直辖市制定具体管理办法。",
+       "en": "The current approach is tiered. Article 36 of the Food Safety Law leaves the specific rules for small workshops and food vendors to the provinces."
+      },
+      {
+       "zh": "所以各省都有自己的食品小作坊、小餐饮、食品摊贩管理条例，要求它们符合与其生产经营规模、条件相适应的食品安全要求。",
+       "en": "So each province has its own regulations on small workshops, small eateries and vendors, requiring safety measures suited to their scale and conditions."
+      },
+      {
+       "zh": "不少地方对小餐饮实行登记或备案管理，并推行明厨亮灶，让消费者能看到后厨的操作。",
+       "en": "Many localities register small eateries and promote open kitchens so consumers can see how food is prepared."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SchoolRules",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "学校食堂规章已替代",
+      "old": "《学校食堂与学生集体用餐卫生管理规定》（2002 年，2010 年修订）",
+      "now": "《学校食品安全与营养健康管理规定》（教育部、市场监管总局、国家卫生健康委令第 45 号）",
+      "date": "2019-02-20 公布，2019-04-01 施行",
+      "stamp": "已替代",
+      "note": "原规定同时废止；增加营养健康管理、陪餐制度、校长负责制"
+     },
+     "say": [
+      {
+       "zh": "第三节讲学校和集体食堂。学校食堂就餐人群集中，一旦出事往往是群体性的，所以历来管得最严。",
+       "en": "Section 3 covers school and collective canteens. Diners are concentrated, so incidents are often mass events, and control has always been strictest."
+      },
+      {
+       "zh": "教材正文主要讲的是 2002 年的《学校食堂与学生集体用餐卫生管理规定》。它已经被 2019 年的《学校食品安全与营养健康管理规定》取代。",
+       "en": "The textbook mainly covers the 2002 rules on school canteens and student group meals, which were replaced by the 2019 Provisions on School Food Safety and Nutrition."
+      },
+      {
+       "zh": "新规定由教育部、市场监管总局、国家卫生健康委联合发布，2019 年 4 月 1 日起施行，旧规定同时废止。",
+       "en": "The new provisions, issued jointly by the Ministry of Education, SAMR and NHC, took effect on 1 April 2019, repealing the old rules."
+      },
+      {
+       "zh": "所以教材后面讲的卫生许可证、隔餐剩余食品这些表述，都要换成新规定的说法来理解。",
+       "en": "So terms in the textbook such as hygiene permits and leftover meals should be read through the new provisions."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "各部门分工",
+      "head": [
+       "主体",
+       "主要职责"
+      ],
+      "rows": [
+       [
+        "县级以上地方政府",
+        "统一领导、组织、协调"
+       ],
+       [
+        "教育部门",
+        "指导学校建制度、考核评价"
+       ],
+       [
+        "市场监管部门",
+        "监督检查、查处违法、建信用档案"
+       ],
+       [
+        "卫生健康部门",
+        "风险和营养监测、营养指导、救治"
+       ],
+       [
+        "学校",
+        "校长负责制，落实主体责任"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "新规定先理顺了管理体制。县级以上地方人民政府统一领导、组织、协调学校食品安全监督管理和事故应对。",
+       "en": "The new provisions first clarify governance. County-level and higher governments lead and coordinate school food safety and incident response."
+      },
+      {
+       "zh": "教育部门指导和督促学校建立管理制度，并把它纳入考核；市场监管部门负责监督检查、查处违法行为，建立学校食堂的食品安全信用档案。",
+       "en": "Education departments guide schools in building systems and assess them; market regulators inspect, punish violations and keep canteen credit records."
+      },
+      {
+       "zh": "卫生健康部门负责校园食品安全风险和营养健康监测，提供营养指导，组织救治。",
+       "en": "Health departments monitor risks and nutrition on campus, give nutrition guidance and organise treatment."
+      },
+      {
+       "zh": "学校本身是第一责任主体，实行校长、园长负责制。",
+       "en": "The school itself bears primary responsibility, under the principal responsibility system."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "flow",
+      "title": "学校发生疑似食物中毒",
+      "steps": [
+       {
+        "label": "停止供餐",
+        "text": "封存食品、留样和工具"
+       },
+       {
+        "label": "救治",
+        "text": "及时送医"
+       },
+       {
+        "label": "报告",
+        "text": "报教育、市场监管、卫生部门"
+       },
+       {
+        "label": "配合调查",
+        "text": "提供留样和记录"
+       },
+       {
+        "label": "整改",
+        "text": "查明原因，消除隐患"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "学校还要建立食品安全事故的应急处置机制。教材说，发生食物中毒，要立即报告当地教育行政部门和卫生行政部门。",
+       "en": "Schools must also have emergency procedures. The textbook says food poisoning must be reported at once to local education and health authorities."
+      },
+      {
+       "zh": "按现行规定，发生或者疑似发生食品安全事故，学校要立即停止供餐，封存可能导致事故的食品、原料、工具和留样，并及时组织救治。",
+       "en": "Under current rules, when an incident occurs or is suspected, the school must stop serving, seal suspect food, ingredients, tools and samples, and arrange treatment."
+      },
+      {
+       "zh": "同时向所在地教育部门、食品安全监督管理部门和卫生健康部门报告，配合调查处理。",
+       "en": "It must also report to the local education, food safety and health authorities and cooperate with the investigation."
+      },
+      {
+       "zh": "这时候，留样和进货查验记录就成了查明原因最关键的证据。",
+       "en": "At this point, samples and purchase records become the key evidence for finding the cause."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CanteenRules",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "学校食堂的硬杠杠",
+      "items": [
+       "每餐有学校负责人陪餐，并做记录",
+       "不得采购、贮存、使用亚硝酸盐",
+       "中小学、幼儿园不得制售冷荤、生食、裱花蛋糕",
+       "不得加工四季豆、鲜黄花菜、野生蘑菇、发芽土豆",
+       "每种成品留样不少于 125 克，冷藏 48 小时以上",
+       "从业人员每年体检，健康证明统一公示"
+      ],
+      "foot": "《学校食品安全与营养健康管理规定》"
+     },
+     "say": [
+      {
+       "zh": "新规定里有几条硬杠杠。中小学、幼儿园要建立集中用餐陪餐制度，每餐都要有学校相关负责人和学生一起吃，并做好记录。",
+       "en": "The provisions set firm rules. Primary and secondary schools and kindergartens must have a school leader eat with students at every meal and keep records."
+      },
+      {
+       "zh": "学校食堂不得采购、贮存、使用亚硝酸盐，这是为了杜绝误把亚硝酸盐当食盐的中毒。",
+       "en": "Canteens may not buy, store or use nitrite, to prevent poisoning from mistaking it for salt."
+      },
+      {
+       "zh": "中小学、幼儿园食堂不得制售冷荤类食品、生食类食品和裱花蛋糕，也不得加工四季豆、鲜黄花菜、野生蘑菇、发芽土豆这些高风险食品。",
+       "en": "These canteens may not make cold cooked meats, raw food or decorated cakes, nor prepare green beans, fresh daylilies, wild mushrooms or sprouted potatoes."
+      },
+      {
+       "zh": "每餐次每种成品都要留样，不少于 125 克，专柜冷藏 48 小时以上。",
+       "en": "Every item at every meal must be sampled, at least 125 grams, refrigerated in a dedicated cabinet for at least 48 hours."
+      },
+      {
+       "zh": "从业人员每年体检，取得健康证明后才能上岗，健康证明要在食堂显著位置统一公示。",
+       "en": "Staff need annual health checks and certificates before working, displayed prominently in the canteen."
+      },
+      {
+       "zh": "为什么偏偏是四季豆和鲜黄花菜？它们的危害来自什么，和细菌性中毒有什么不同？",
+       "en": "Why green beans and fresh daylilies? Where does their hazard come from, and how does it differ from bacterial poisoning?",
+       "ask": true
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "教材旧要求怎么对应",
+      "cards": [
+       {
+        "head": "卫生许可证",
+        "text": "现为食品经营许可证"
+       },
+       {
+        "head": "隔餐剩余",
+        "text": "现行要求按操作规范控制存放温度和时间"
+       },
+       {
+        "head": "中心温度 70℃",
+        "text": "仍为现行要求"
+       },
+       {
+        "head": "当年体检健康证",
+        "text": "改为每年体检，取得健康证明"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "教材里的一些旧说法，可以这样对应。“卫生许可证”早已不用了，现在是食品经营许可证。",
+       "en": "Some old terms in the textbook map as follows. 'Hygiene permit' is obsolete; it is now the food business licence."
+      },
+      {
+       "zh": "大块食品中心温度不低于 70 度，这一条仍然有效。",
+       "en": "The rule that large pieces must reach a core temperature of at least 70 degrees still applies."
+      },
+      {
+       "zh": "存放温度那一条，要按现行操作规范，把 10 度改成 8 度来理解。",
+       "en": "For holding temperatures, read 8 degrees in place of 10, per the current code."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CollectiveDining",
+   "beats": [
+    {
+     "slide": {
+      "type": "quote",
+      "title": "集中用餐单位的法定义务",
+      "text": "学校、托幼机构、养老机构、建筑工地等集中用餐单位的食堂应当严格遵守法律、法规和食品安全标准；从供餐单位订餐的，应当从取得食品生产经营许可的企业订购，并按照要求对订购的食品进行查验。",
+      "src": "《中华人民共和国食品安全法》第五十七条"
+     },
+     "say": [
+      {
+       "zh": "学校之外，还有托幼机构、养老机构、建筑工地、企事业单位的食堂，统称集中用餐单位。",
+       "en": "Beyond schools, canteens in nurseries, elderly care homes, construction sites and workplaces are collectively called collective dining units."
+      },
+      {
+       "zh": "食品安全法第五十七条规定，它们的食堂要严格遵守法律、法规和食品安全标准；从外面订餐的，要从取得许可的企业订购，并对订购的食品进行查验。",
+       "en": "Article 57 of the Food Safety Law requires their canteens to follow laws and standards, and to order meals only from licensed suppliers and check what they receive."
+      },
+      {
+       "zh": "供餐单位要当餐加工，确保食品安全；主管部门要加强教育和日常管理，及时消除隐患。",
+       "en": "Suppliers must cook for each meal; supervising departments must strengthen education and daily management and remove hazards promptly."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "集中用餐有了专门规章",
+      "old": "教材：各省市自行制订管理措施",
+      "now": "《集中用餐单位落实食品安全主体责任监督管理规定》（市场监管总局令第 98 号）",
+      "date": "2025-02 公布，2025-04-15 施行",
+      "stamp": "新发布",
+      "note": "自营、承包、订餐三种方式分别明确责任；规模以上配备食品安全总监"
+     },
+     "say": [
+      {
+       "zh": "教材说，各省市对集体食堂制订了多项管理措施。2025 年，国家层面出台了专门规章：《集中用餐单位落实食品安全主体责任监督管理规定》，4 月 15 日起施行。",
+       "en": "The textbook says provinces set their own measures. In 2025 a national regulation on collective dining units' food safety responsibilities took effect on 15 April."
+      },
+      {
+       "zh": "它把供餐方式分成三类：单位食堂自营、委托承包经营、从供餐单位订餐，分别明确了集中用餐单位、承包企业和供餐单位的责任。",
+       "en": "It defines three supply modes, self-run, contracted and ordered meals, and sets the duties of the unit, the contractor and the supplier in each."
+      },
+      {
+       "zh": "委托承包的，集中用餐单位主要负责人承担全面管理责任，承包企业主要负责人对承包食堂的食品安全全面负责，双方要建立会商机制。",
+       "en": "When contracted, the unit's head bears overall management responsibility, the contractor's head is fully responsible for the canteen, and both must consult regularly."
+      },
+      {
+       "zh": "所有单位都要配食品安全员；达到规模的还要配食品安全总监，比如每餐次平均用餐 500 人以上的学校食堂、300 人以上的幼儿园和养老机构食堂。",
+       "en": "All must have food safety officers; larger ones also need a food safety director, for example school canteens averaging over 500 diners a meal, or nurseries and care homes over 300."
+      },
+      {
+       "zh": "食品安全总监、食品安全员发现事故风险，可以提出停止餐饮服务的否决建议，单位要立即研判处置，必要时停止供餐并报告。",
+       "en": "Directors and officers may recommend halting service when they see an incident risk; the unit must assess and act at once, stopping service and reporting if needed."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "学校食堂九项工作",
+      "items": [
+       "规范食堂建设，加强食堂管理",
+       "保障食材安全，确保营养健康",
+       "制止餐饮浪费，强化健康教育",
+       "落实卫生要求，防控疾病传播",
+       "严格校外供餐管理"
+      ],
+      "foot": "教体艺厅函〔2021〕38号"
+     },
+     "say": [
+      {
+       "zh": "教材最后提到的《关于加强学校食堂卫生安全与营养健康管理工作的通知》，是教育部办公厅、市场监管总局办公厅和国家卫生健康委办公厅 2021 年 8 月联合印发的。",
+       "en": "The notice on school canteen hygiene and nutrition at the end of the textbook was issued jointly in August 2021 by the offices of the Ministry of Education, SAMR and NHC."
+      },
+      {
+       "zh": "它要求学校做好九项工作：规范食堂建设、加强食堂管理、保障食材安全、确保营养健康、制止餐饮浪费、强化健康教育、落实卫生要求、防控疾病传播、严格校外供餐管理。",
+       "en": "It sets nine tasks: canteen construction, management, safe ingredients, nutrition, preventing waste, health education, hygiene, disease control and off-campus meal supply."
+      },
+      {
+       "zh": "其中制止餐饮浪费，呼应的是 2021 年施行的反食品浪费法。",
+       "en": "Preventing waste echoes the Anti-Food Waste Law of 2021."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HaccpBasis",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "HACCP 用在餐饮业",
+      "num": "03",
+      "head": "前提方案加关键控制",
+      "lines": [
+       "前提方案打基础",
+       "关键过程重点控制",
+       "检测和记录作验证"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第四节讲餐饮业的 HACCP 管理体系。HACCP 是危害分析与关键控制点，是控制食源性疾病最有效的办法之一。",
+       "en": "Section 4 covers HACCP in catering. Hazard Analysis and Critical Control Points is one of the most effective ways to control foodborne disease."
+      },
+      {
+       "zh": "教材介绍的是认证机构研究编写的《食品安全管理体系 餐饮业要求》，编号 HACCP-EC-10，用于餐饮业建立、实施和评价以 HACCP 为基础的管理体系。",
+       "en": "The textbook describes 'Food Safety Management System: Requirements for Catering', HACCP-EC-10, prepared by certification bodies for building and assessing HACCP-based systems in catering."
+      },
+      {
+       "zh": "目前国家层面对应的是推荐性国家标准 GB/T 27306—2008《食品安全管理体系 餐饮业要求》，它仍是现行版本。",
+       "en": "The national counterpart today is the recommended standard GB/T 27306-2008 on food safety management systems for catering, still current."
+      },
+      {
+       "zh": "它的技术要求分三块：前提方案、关键过程控制和产品检测。",
+       "en": "Its technical requirements have three parts: prerequisite programmes, control of key processes, and product testing."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "HACCP 七个原理",
+      "items": [
+       "进行危害分析",
+       "确定关键控制点",
+       "建立关键限值",
+       "建立监控程序",
+       "建立纠偏措施",
+       "建立验证程序",
+       "建立记录保持程序"
+      ]
+     },
+     "say": [
+      {
+       "zh": "先简单回顾 HACCP 的七个原理，它们是所有 HACCP 体系的共同骨架。",
+       "en": "First, a quick review of the seven HACCP principles, the common skeleton of every HACCP system."
+      },
+      {
+       "zh": "第一是危害分析，第二是确定关键控制点，第三是给每个关键控制点建立关键限值。",
+       "en": "First hazard analysis, second identify critical control points, third set critical limits for each."
+      },
+      {
+       "zh": "第四是建立监控程序，第五是限值被突破时的纠偏措施。",
+       "en": "Fourth, monitoring procedures; fifth, corrective actions when limits are breached."
+      },
+      {
+       "zh": "第六是验证体系是否有效，第七是建立记录保持程序。",
+       "en": "Sixth, verify the system works; seventh, keep records."
+      },
+      {
+       "zh": "前提方案管好一般性的卫生条件，七个原理再把力气集中在少数关键环节上。",
+       "en": "Prerequisite programmes handle general hygiene; the seven principles focus effort on a few critical steps."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "前提方案四要素",
+      "cards": [
+       {
+        "head": "人力资源",
+        "text": "健康检查、培训法规与卫生知识"
+       },
+       {
+        "head": "基础设施",
+        "text": "厨房、专间、库房、更衣室等设计与维护"
+       },
+       {
+        "head": "卫生操作程序",
+        "text": "水、冰、工器具、消毒、虫害、化学品"
+       },
+       {
+        "head": "追溯与召回",
+        "text": "台账全程可追溯，必要时撤回"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "前提方案是 HACCP 的地基，包括四个方面。",
+       "en": "Prerequisite programmes are the foundation of HACCP, with four elements."
+      },
+      {
+       "zh": "人力资源方面，从业人员要每年健康检查，接受法规、卫生知识和操作技能培训。教材这里写的是食品卫生法，应当按食品安全法来理解。",
+       "en": "On staff: annual health checks and training in law, hygiene and skills. The textbook cites the Food Hygiene Law here; read it as the Food Safety Law."
+      },
+      {
+       "zh": "基础设施方面，对厨房、专间、库房、就餐场所、厕所、更衣室和设备工具，都提出设计和维护要求。",
+       "en": "On infrastructure: design and maintenance requirements for kitchens, dedicated rooms, stores, dining areas, toilets, changing rooms and equipment."
+      },
+      {
+       "zh": "卫生标准操作程序，管用水用冰、工器具、消毒、虫鼠害和有毒化学品；追溯和召回方案，要求建立台账，出问题能查到源头、能撤回。",
+       "en": "Sanitation procedures cover water and ice, tools, disinfection, pests and toxic chemicals; traceability and recall require records so problems can be traced and withdrawn."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "生产领域的新动向",
+      "num": "04",
+      "head": "GB 14881—2025 纳入 HACCP 指南",
+      "lines": [
+       "2026 年 9 月 2 日实施",
+       "附录给出 HACCP 原理及应用",
+       "思路同样适用于中央厨房"
+      ]
+     },
+     "say": [
+      {
+       "zh": "值得一提的是，食品生产领域的 GB 14881—2025《食品生产通用卫生规范》，2026 年 9 月 2 日实施，专门增加了 HACCP 原理及其应用指南作为附录。",
+       "en": "Notably, GB 14881-2025, the general hygiene code for food production effective 2 September 2026, added an annex on HACCP principles and application."
+      },
+      {
+       "zh": "中央厨房和集体用餐配送单位规模大、批量做，和工厂很接近，这套思路对它们同样适用。",
+       "en": "Central kitchens and group meal distributors operate at scale, close to factories, so the same approach applies to them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CriticalControl",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "餐饮关键过程",
+      "steps": [
+       {
+        "label": "原辅料",
+        "text": "采购查验、贮存、初加工"
+       },
+       {
+        "label": "烹制加工",
+        "text": "热菜烧熟煮透，凉菜进专间"
+       },
+       {
+        "label": "配送",
+        "text": "专用配餐间和保温容器"
+       },
+       {
+        "label": "前台服务",
+        "text": "公筷公勺，避免交叉污染"
+       },
+       {
+        "label": "清洗消毒",
+        "text": "餐用具热力或化学消毒"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "第二块是关键过程控制。确定关键过程，是实施 HACCP 最重要的一步。",
+       "en": "The second part is control of key processes. Identifying them is the most important step in HACCP."
+      },
+      {
+       "zh": "原辅料环节，要采购查验、合理贮存，动物性食品清洗解冻、禽蛋使用前挑选消毒都有规定。",
+       "en": "For raw materials: purchase checks, proper storage, and rules for washing and thawing animal products and selecting and cleaning eggs."
+      },
+      {
+       "zh": "烹制环节，热菜要烧熟煮透，中心温度 70 度以上；凉菜、冷加工糕点要在专间里由专人用专用工具制作。",
+       "en": "For cooking: hot dishes must reach 70 degrees at the core; cold dishes and cold pastries must be made in dedicated rooms by designated staff with dedicated tools."
+      },
+      {
+       "zh": "配送环节要有专用配餐间和符合要求的容器；前台服务要配公筷公勺，就餐时不清扫地面，防止交叉污染。",
+       "en": "For delivery: dedicated packing rooms and proper containers; for front-of-house: serving chopsticks and spoons, and no floor sweeping during meals."
+      },
+      {
+       "zh": "清洗消毒环节，餐用具要经过热力消毒或者化学消毒，并能自检消毒效果，符合 GB 14934 的要求。",
+       "en": "For cleaning: tableware must be heat- or chemically disinfected, with self-checks to meet GB 14934."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "ask",
+      "title": "把开头的情景当 HACCP 题",
+      "q": "卤肉的哪一步应设为关键控制点？关键限值和纠偏措施各是什么？"
+     },
+     "say": [
+      {
+       "zh": "现在用 HACCP 的眼光，再看一次开头的卤肉。",
+       "en": "Now look again at the stewed meat through HACCP eyes."
+      },
+      {
+       "zh": "你认为哪一步应该设成关键控制点？它的关键限值是什么？一旦超出，纠偏措施怎么做？",
+       "en": "Which step should be a critical control point? What is its critical limit? If exceeded, what is the corrective action?",
+       "ask": true
+      },
+      {
+       "zh": "一个合理的答案是：把烹饪后的冷却或热保存设为关键控制点，限值就是规范里的温度和时间。",
+       "en": "A reasonable answer: make post-cooking cooling or hot holding the critical control point, with the code's temperatures and times as limits."
+      },
+      {
+       "zh": "超出限值，比如在 8 到 60 度之间放超过两小时，就要再加热；放置更久、感官已有变化的，就应当废弃，并记录原因。",
+       "en": "If exceeded, for example over two hours between 8 and 60 degrees, reheat; if held longer or showing sensory change, discard it and record why."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Testing",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "产品检测与验证",
+      "items": [
+       "建立产品卫生检验管理制度",
+       "配备与规模相适应的检测设备",
+       "餐用具消毒效果自检",
+       "检验记录完整保存",
+       "定期回顾，修订 HACCP 计划"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第三块是产品检测。企业要有产品卫生检验管理制度，配备与规模和产品相适应的检测设备，具备相应的检验能力。",
+       "en": "The third part is testing. Businesses need a testing system and equipment matched to their scale and products."
+      },
+      {
+       "zh": "对餐饮单位来说，最常做的是餐用具消毒效果的自检，以及原料和半成品的快检。",
+       "en": "For caterers, the most common are self-checks of tableware disinfection and rapid tests of ingredients and semi-finished products."
+      },
+      {
+       "zh": "检验记录要完整保存。HACCP 不是一次性的文件，要根据检验和事故的情况定期回顾、修订。",
+       "en": "Records must be kept in full. HACCP is not a one-off document; it must be reviewed and revised in light of tests and incidents."
+      },
+      {
+       "zh": "想一想：一家只有五六个员工的小饭馆，没有实验室，它可以怎样做最简单的验证？",
+       "en": "Think: a small restaurant with five or six staff and no lab, how could it do the simplest verification?",
+       "ask": true
+      },
+      {
+       "zh": "比如用温度计每天抽测冷藏柜和熟食中心温度并登记，用消毒效果试纸检查餐具，这些都是成本很低的验证手段。",
+       "en": "For example, checking fridge and cooked-food core temperatures daily with a thermometer and logging them, and using test strips on tableware, are low-cost verification."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Summary",
+   "beats": [
+    {
+     "slide": {
+      "type": "summary",
+      "title": "本课小结",
+      "items": [
+       "餐饮业即做即吃，细菌性中毒最常见",
+       "开店须取得食品经营许可（2023 年办法）",
+       "冷藏 0～8℃，8～60℃超 2 小时须再加热",
+       "学校食堂按 2019 年规定，校长负责、陪餐留样",
+       "集中用餐 2025 年起配食品安全总监、安全员",
+       "HACCP：前提方案、关键过程、检测验证"
+      ]
+     },
+     "say": [
+      {
+       "zh": "最后小结一下。餐饮业即做即吃，网点多、差别大，细菌性食物中毒最常见，关键在时间和温度。",
+       "en": "To sum up: catering is made-to-eat, widespread and diverse; bacterial poisoning is most common, and the key is time and temperature."
+      },
+      {
+       "zh": "开餐馆要先取得食品经营许可，依据是 2023 年施行的《食品经营许可和备案管理办法》；外卖则按 2026 年施行的网络餐饮主体责任规定。",
+       "en": "Caterers need a food business licence under the 2023 measures; delivery follows the online catering regulation effective 2026."
+      },
+      {
+       "zh": "日常操作看 2018 年操作规范和 GB 31654—2021。记住：冷藏 0 到 8 度，8 到 60 度之间超过两小时要再加热，中心温度 70 度以上，留样 125 克、48 小时。",
+       "en": "Daily practice follows the 2018 code and GB 31654-2021: refrigerate at 0 to 8 degrees, reheat after two hours between 8 and 60, cook to 70 at the core, and keep 125-gram samples for 48 hours."
+      },
+      {
+       "zh": "学校食堂按 2019 年的学校食品安全与营养健康管理规定管理，其他集中用餐单位按 2025 年的主体责任规定，规模以上要配食品安全总监。",
+       "en": "School canteens follow the 2019 provisions; other collective dining units follow the 2025 regulation, with food safety directors above a certain size."
+      },
+      {
+       "zh": "最后，用 HACCP 的思路找出自己单位的关键控制点，比事后检验更能防住风险。",
+       "en": "Finally, using HACCP to find your own critical control points prevents risk better than testing after the fact."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "第一节 餐饮、食堂的卫生状况",
+   "scenes": [
+    "Hook",
+    "Title",
+    "Industry",
+    "Hazards"
+   ],
+   "points": [
+    "餐饮业：通过即时加工制作、商业销售和服务性劳动，向消费者提供食品、消费场所和设施的行业，特点是**即做即吃**",
+    "五个特点：网点多、服务环境差别大、流动服务对象多、从业人员水平差距大、管理难度大",
+    "四类隐患：原料采购把关漏洞、设备简陋、设施不齐、**管理不善**（最常见）",
+    "餐饮食物中毒以**细菌性**为主，通常同时具备污染、在适宜温度下增殖、未彻底加热三个条件"
+   ],
+   "terms": [
+    {
+     "term": "餐饮服务",
+     "def": "通过即时加工制作、商业销售和服务性劳动等，向消费者提供食品和消费场所及设施的服务活动。"
+    },
+    {
+     "term": "集中用餐单位",
+     "def": "学校、托幼机构、养老机构、建筑工地、企事业单位等为特定人群集中提供餐食的单位。"
+    }
+   ],
+   "check": {
+    "q": "下列哪个因素在细菌性食物中毒的发生中，餐饮单位最容易通过管理加以控制？",
+    "options": [
+     "顾客的体质差异",
+     "熟食在常温下长时间放置",
+     "季节气温高低",
+     "原料产地的气候"
+    ],
+    "answer": 1,
+    "why": "熟食在 8～60℃之间长时间放置会让细菌大量增殖，这是餐饮单位可以通过冷藏、热保存和再加热直接控制的环节。"
+   }
+  },
+  {
+   "title": "第二节 餐饮业的食品卫生监督与管理",
+   "scenes": [
+    "Regulators",
+    "Standards",
+    "OperationCode",
+    "Inspection",
+    "StreetFood"
+   ],
+   "points": [
+    "餐饮服务由**市场监督管理部门**监管，卫生健康部门负责风险监测、营养指导和食源性疾病防治",
+    "从事餐饮服务须取得食品经营许可，依据《**食品经营许可和备案管理办法**》（市场监管总局令第 78 号，2023-12-01 施行）",
+    "**GB 31654—2021**《餐饮服务通用卫生规范》2022-02-22 实施，是强制性食品安全国家标准；消毒餐用具标准 **GB 14934—2026** 将于 2027-06-01 实施",
+    "《餐饮服务食品安全操作规范》（2018 年第 12 号公告）：冷藏 **0～8℃**，8～60℃存放超过 2 小时须再加热，中心温度 70℃以上，专间不高于 25℃，留样 125 克、48 小时",
+    "监督检查依据市场监管总局令第 49 号及餐饮服务监督检查操作指南；网络餐饮自 2026-06-01 起执行市场监管总局令第 123 号",
+    "小作坊、小餐饮、食品摊贩由各省级地方性法规具体管理"
+   ],
+   "laws": [
+    {
+     "old": "教材：餐饮服务活动由国家食品药品监督管理部门（原卫生部）实施监督管理",
+     "now": "国家市场监督管理总局及地方各级市场监督管理部门",
+     "date": "2018 年国务院机构改革",
+     "status": "更名",
+     "note": "卫生健康部门负责风险监测、营养指导、流行病学调查；讲稿一律用现行名称。",
+     "src": "https://law.foodmate.net/show-223766.html",
+     "verified": true
+    },
+    {
+     "old": "教材：未涉及餐饮服务许可（原为《食品经营许可管理办法》2015）",
+     "now": "《食品经营许可和备案管理办法》（国家市场监督管理总局令第 78 号）",
+     "date": "2023-06-15 公布，2023-12-01 施行",
+     "status": "新发布",
+     "note": "餐饮服务须取得食品经营许可；仅销售预包装食品实行备案。",
+     "src": "https://law.foodmate.net/show-223766.html",
+     "verified": true
+    },
+    {
+     "old": "教材：GB 14934-2016《食品安全国家标准 消毒餐（饮）具》",
+     "now": "GB 14934—2026《食品安全国家标准 消毒餐用具》",
+     "date": "2026-12-01 发布，2027-06-01 实施",
+     "status": "替代",
+     "note": "适用范围扩至接触直接入口食品的容器、工具、设备；大肠菌群改为 100 CFU/50 cm² 平板计数；理化指标不适用于不经清洗直接使用的餐用具。",
+     "src": "https://down.foodmate.net/info/sort/2/46977.html",
+     "verified": true
+    },
+    {
+     "old": "教材：超过 2 小时存放的食品应在高于 60℃或低于 10℃条件下存放",
+     "now": "《餐饮服务食品安全操作规范》（2018）：冷藏 0～8℃；8～60℃存放超过 2 小时须再加热；熟食 2 小时内由 60℃降至 21℃，再 2 小时内降至 8℃",
+     "date": "2018-06-22 发布，2018-10-01 施行",
+     "status": "修订",
+     "note": "10℃为 2011 年旧规范的冷藏上限；冷冻温度由 -20～-1℃改为低于 -12℃。",
+     "src": "https://law.foodmate.net/show-194092.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《网络餐饮服务食品安全监督管理办法》（2017 年 11 月 6 日发布，2020 年 10 月修订）",
+     "now": "《网络餐饮服务经营者落实食品安全主体责任监督管理规定》（国家市场监督管理总局令第 123 号）",
+     "date": "2026-01-27 公布，2026-06-01 施行",
+     "status": "替代",
+     "note": "第四十八条：施行之日原国家食品药品监督管理总局令第 36 号同时废止。",
+     "src": "https://law.foodmate.net/show-236336.html",
+     "verified": true
+    },
+    {
+     "old": "教材：GB/T 33497-2017 餐饮企业质量管理规范",
+     "now": "GB/T 33497—2023《餐饮企业质量管理规范》",
+     "date": "2023-06-09 发布",
+     "status": "替代",
+     "note": "推荐性国家标准；实施日期以国家标准全文公开系统为准。",
+     "src": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p2=33497",
+     "verified": true
+    },
+    {
+     "old": "教材：未涉及监督检查规章",
+     "now": "《食品生产经营监督检查管理办法》（国家市场监督管理总局令第 49 号）",
+     "date": "2022-03-15 施行",
+     "status": "新发布",
+     "note": "教材所述 2019 年 11 月 22 日发布的《餐饮服务食品安全监督检查操作指南》，食品伙伴网记为市场监管总局办公厅 2020-01-03 印发，日期待核实。",
+     "src": "https://law.foodmate.net/show-214745.html",
+     "verified": true
+    }
+   ],
+   "flow": {
+    "title": "熟食冷却与存放",
+    "steps": [
+     {
+      "label": "烹饪",
+      "detail": "中心温度达到 70℃以上"
+     },
+     {
+      "label": "热保存",
+      "detail": "需较长时间存放的，保持在 60℃以上"
+     },
+     {
+      "label": "快速冷却",
+      "detail": "2 小时内 60℃降至 21℃，再 2 小时内降至 8℃"
+     },
+     {
+      "label": "冷藏",
+      "detail": "0～8℃保存"
+     },
+     {
+      "label": "再加热",
+      "detail": "8～60℃存放超过 2 小时且感官无变化的，再加热后方可供餐"
+     }
+    ]
+   },
+   "demos": [
+    "case-restaurant",
+    "sort-catering"
+   ],
+   "check": {
+    "q": "按现行《餐饮服务食品安全操作规范》，冷藏温度的范围是：",
+    "options": [
+     "0～4℃",
+     "0～8℃",
+     "0～10℃",
+     "-1～10℃"
+    ],
+    "answer": 1,
+    "why": "2018 年版规范把冷藏温度由旧规范的 0～10℃调整为 0～8℃。"
+   }
+  },
+  {
+   "title": "第三节 学校及集体食堂的食品卫生监督与管理",
+   "scenes": [
+    "SchoolRules",
+    "CanteenRules",
+    "CollectiveDining"
+   ],
+   "points": [
+    "《**学校食品安全与营养健康管理规定**》（教育部、市场监管总局、国家卫生健康委令第 45 号）2019-04-01 施行，替代 2002 年《学校食堂与学生集体用餐卫生管理规定》",
+    "学校食品安全实行**校长（园长）负责制**；中小学、幼儿园建立**陪餐制度**",
+    "学校食堂不得使用亚硝酸盐；中小学、幼儿园不得制售冷荤、生食、裱花蛋糕，不得加工四季豆、鲜黄花菜、野生蘑菇、发芽土豆；留样不少于 125 克、冷藏 48 小时以上",
+    "食品安全法第五十七条：集中用餐单位从供餐单位订餐，应从取得许可的企业订购并查验",
+    "《**集中用餐单位落实食品安全主体责任监督管理规定**》（市场监管总局令第 98 号）2025-04-15 施行：自营、承包、订餐三种方式分别定责，规模以上配**食品安全总监**"
+   ],
+   "laws": [
+    {
+     "old": "教材：《学校食堂与学生集体用餐卫生管理规定》（2002 年教育部、卫生部令第 14 号，2010 年修订）",
+     "now": "《学校食品安全与营养健康管理规定》（教育部、国家市场监督管理总局、国家卫生健康委员会令第 45 号）",
+     "date": "2019-02-20 公布，2019-04-01 施行",
+     "status": "替代",
+     "note": "教材正文后半部分（六章内容、卫生许可证、隔餐剩余食品等）仍按旧规定讲述，第四版需按新规定重写；原规定令号凭记忆，待核实。",
+     "src": "https://law.foodmate.net/show-195489.html",
+     "verified": true
+    },
+    {
+     "old": "教材：各省市对集体食堂自行制订管理措施",
+     "now": "《集中用餐单位落实食品安全主体责任监督管理规定》（国家市场监督管理总局令第 98 号）",
+     "date": "2025-02 公布，2025-04-15 施行",
+     "status": "新发布",
+     "note": "食品安全总监配备门槛：学校食堂每餐次 500 人以上，幼儿园、养老机构 300 人以上，其他单位食堂及供餐单位 1000 人以上。食品伙伴网记公布日期 2025-02-23，未与官方文本核对。",
+     "src": "https://law.foodmate.net/show-232247.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《学生集体用餐卫生监督办法》（卫生部，1996 年 8 月 27 日）已于 2011 年 4 月废止",
+     "now": "已废止",
+     "date": "教材称 2011 年 4 月",
+     "status": "废止",
+     "note": "食品伙伴网未标注废止日期，废止依据未查到原文，待核实。",
+     "src": "https://law.foodmate.net/show-163654.html",
+     "verified": false
+    },
+    {
+     "old": "教材：《关于加强学校食堂卫生安全与营养健康管理工作的通知》",
+     "now": "教育部办公厅、市场监管总局办公厅、国家卫生健康委办公厅通知（教体艺厅函〔2021〕38号）",
+     "date": "2021-08-13 印发",
+     "status": "新发布",
+     "note": "教材未写文号和日期，补全。",
+     "src": "https://law.foodmate.net/show-221744.html",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "陪餐制度",
+     "def": "中小学、幼儿园每餐均应有学校相关负责人与学生共同用餐并做好记录；有条件的建立家长陪餐制度。"
+    },
+    {
+     "term": "食品安全总监",
+     "def": "由单位管理层人员担任、直接对主要负责人负责的食品安全管理人员，达到规定用餐规模的单位食堂、承包企业、供餐单位必须配备。"
+    },
+    {
+     "term": "留样",
+     "def": "对每餐次加工制作的每种食品成品按规定数量保存一定时间，以备事故调查检验，学校食堂每个品种不少于 125 克、冷藏 48 小时以上。"
+    }
+   ],
+   "timeline": [
+    {
+     "year": "1996",
+     "text": "《学生集体用餐卫生监督办法》发布"
+    },
+    {
+     "year": "2002",
+     "text": "《学校食堂与学生集体用餐卫生管理规定》发布"
+    },
+    {
+     "year": "2019",
+     "text": "《学校食品安全与营养健康管理规定》施行，旧规定废止"
+    },
+    {
+     "year": "2021",
+     "text": "三部门加强学校食堂卫生安全与营养健康管理通知"
+    },
+    {
+     "year": "2025",
+     "text": "集中用餐单位主体责任规定 4 月 15 日施行"
+    }
+   ],
+   "check": {
+    "q": "按《学校食品安全与营养健康管理规定》，中小学、幼儿园食堂可以制售下列哪种食品？",
+    "options": [
+     "冷荤类食品",
+     "裱花蛋糕",
+     "生食类食品",
+     "彻底加热的炒青菜"
+    ],
+    "answer": 3,
+    "why": "规定禁止中小学、幼儿园食堂制售冷荤类、生食类食品和裱花蛋糕，彻底加热的热菜不在禁止之列。"
+   }
+  },
+  {
+   "title": "第四节 餐饮业的 HACCP 管理体系",
+   "scenes": [
+    "HaccpBasis",
+    "CriticalControl",
+    "Testing",
+    "Summary"
+   ],
+   "points": [
+    "餐饮业 HACCP 体系的技术要求分三块：**前提方案**、**关键过程控制**、**产品检测**",
+    "前提方案：人力资源（健康检查、培训）、基础设施和维护、卫生标准操作程序、追溯及召回方案",
+    "关键过程：原辅料、烹制加工（中心温度 70℃以上，凉菜专间制作）、配送、前台服务、餐用具清洗消毒",
+    "国家层面现行对应标准为 GB/T 27306—2008《食品安全管理体系 餐饮业要求》；GB 14881—2025 新增 HACCP 原理及其应用指南附录",
+    "HACCP 要定期回顾修订，检测记录完整保存"
+   ],
+   "laws": [
+    {
+     "old": "教材：HACCP 体系专项评价准则“食品安全管理体系 餐饮业要求 HACCP-EC-10”",
+     "now": "GB/T 27306—2008《食品安全管理体系 餐饮业要求》（现行）",
+     "date": "2008-10-22 发布，2009-05-01 实施",
+     "status": "替代",
+     "note": "HACCP-EC-10 的现行状态未查到出处，待核实；国家标准层面以 GB/T 27306 为准。",
+     "src": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p2=27306",
+     "verified": false
+    },
+    {
+     "old": "教材：人力资源依据《食品卫生法》",
+     "now": "《中华人民共和国食品安全法》（2025 年修正）",
+     "date": "《食品卫生法》2009-06-01 废止；食品安全法 2025 年修正 2025-12-01 施行",
+     "status": "替代",
+     "note": "从业人员每年健康检查、取得健康证明后上岗（食品安全法第四十五条）。",
+     "src": "https://www.news.cn/politics/20250913/86071bc4b643476f98fac74fb3705f08/c.html",
+     "verified": true
+    }
+   ],
+   "demos": [
+    "case-haccp"
+   ],
+   "check": {
+    "q": "在餐饮业 HACCP 体系中，“追溯及产品召回方案”属于哪一部分？",
+    "options": [
+     "前提方案",
+     "关键过程控制",
+     "产品检测",
+     "前台服务"
+    ],
+    "answer": 0,
+    "why": "前提方案包括人力资源、基础设施和维护、卫生标准操作程序以及追溯及召回方案。"
+   }
+  }
+ ],
+ "demos": {
+  "case-restaurant": {
+   "type": "case",
+   "title": "你是区市场监管所的检查员",
+   "intro": "练习情景：周五下午三点，你到一家中型饭馆做日常检查。后厨灶台边放着一大锅卤肉，老板说是上午十点卤好的，晚上寿宴要用。（练习情景作了简化）",
+   "nodes": {
+    "start": {
+     "text": "你首先要了解什么？",
+     "choices": [
+      {
+       "label": "测一下卤肉现在的温度，问清楚放置时间",
+       "to": "temp"
+      },
+      {
+       "label": "先查营业执照和装修情况",
+       "to": "license"
+      }
+     ]
+    },
+    "license": {
+     "text": "许可当然要查，但眼前这锅卤肉是最直接的风险，时间和温度决定它能不能上桌，应先处理。",
+     "end": "bad",
+     "retry": "start"
+    },
+    "temp": {
+     "text": "测得卤肉中心温度 32℃，已在室温放置约 5 小时，外观、气味暂无异常。你的判断是？",
+     "choices": [
+      {
+       "label": "感官没问题，提醒老板晚上加热后用",
+       "to": "reheat"
+      },
+      {
+       "label": "已超出规范允许的条件，要求不得用于供餐",
+       "to": "stop"
+      }
+     ]
+    },
+    "reheat": {
+     "text": "规范允许的是在 8～60℃存放超过 2 小时、感官无变化的食品再加热后供餐，但这锅肉在适宜细菌繁殖的温度下已放了 5 小时，且未按要求快速冷却，风险很高，耐热毒素加热也未必能破坏。更稳妥的做法是不得供餐。",
+     "end": "bad",
+     "retry": "temp"
+    },
+    "stop": {
+     "text": "老板说宴席马上开始，问以后该怎么做才合规。你怎么指导？",
+     "choices": [
+      {
+       "label": "卤好后要么保持 60℃以上，要么 2 小时内降到 21℃、再 2 小时内降到 8℃冷藏",
+       "to": "good"
+      },
+      {
+       "label": "卤好后盖上锅盖就行",
+       "to": "lid"
+      }
+     ]
+    },
+    "lid": {
+     "text": "盖锅盖只能防异物，挡不住细菌在常温下繁殖，关键是控制温度和时间。",
+     "end": "bad",
+     "retry": "stop"
+    },
+    "good": {
+     "text": "指导到位。你还应记录检查情况，督促饭馆把熟食冷却和热保存写进操作制度，并检查留样和冷藏设备。检查结果依法公开。",
+     "end": "good"
+    }
+   }
+  },
+  "sort-catering": {
+   "type": "sort",
+   "title": "餐饮规范数值分拣台",
+   "hint": "判断每条做法是否符合现行规范。",
+   "neutral": false,
+   "bins": [
+    "符合现行规范",
+    "不符合现行规范"
+   ],
+   "items": [
+    {
+     "text": "冰箱冷藏室温度设为 6℃",
+     "bin": 0,
+     "why": "冷藏温度 0～8℃，6℃符合。"
+    },
+    {
+     "text": "冷藏室温度设为 10℃",
+     "bin": 1,
+     "why": "10℃是 2011 年旧规范的上限，现行为 0～8℃。"
+    },
+    {
+     "text": "红烧肉烹饪后中心温度 75℃",
+     "bin": 0,
+     "why": "中心温度应达到 70℃以上。"
+    },
+    {
+     "text": "凉菜在后厨大间里与热菜一起制作",
+     "bin": 1,
+     "why": "冷食类等高风险食品应在专间内制作。"
+    },
+    {
+     "text": "学校食堂每种成品留样 150 克，冷藏 48 小时",
+     "bin": 0,
+     "why": "不少于 125 克、48 小时以上，符合。"
+    },
+    {
+     "text": "幼儿园食堂制作凉拌鲜黄花菜",
+     "bin": 1,
+     "why": "中小学、幼儿园不得加工鲜黄花菜，也不得制售冷荤类食品。"
+    },
+    {
+     "text": "学校食堂备有亚硝酸盐用于腌肉",
+     "bin": 1,
+     "why": "学校食堂不得采购、贮存、使用亚硝酸盐。"
+    },
+    {
+     "text": "热菜在 65℃保温台上存放 3 小时供餐",
+     "bin": 0,
+     "why": "60℃以上热保存符合要求。"
+    }
+   ]
+  },
+  "case-haccp": {
+   "type": "case",
+   "title": "你是中央厨房的食品安全总监",
+   "intro": "练习情景：你所在的中央厨房每天为三所中学配送午餐，平均每餐 1500 人。公司要求你牵头建立 HACCP 计划。（练习情景作了简化）",
+   "nodes": {
+    "start": {
+     "text": "第一步你会怎么开始？",
+     "choices": [
+      {
+       "label": "先把前提方案做扎实：人员健康培训、设施维护、清洗消毒和虫害控制程序",
+       "to": "prereq"
+      },
+      {
+       "label": "直接把每道工序都列为关键控制点",
+       "to": "allccp"
+      }
+     ]
+    },
+    "allccp": {
+     "text": "关键控制点太多，等于没有重点。HACCP 先靠前提方案控制一般危害，再从中找出少数必须严格控制的关键环节。",
+     "end": "bad",
+     "retry": "start"
+    },
+    "prereq": {
+     "text": "前提方案已建立。做危害分析时，你认为下面哪一步最应设为关键控制点？",
+     "choices": [
+      {
+       "label": "烹饪后到装箱配送之间的温度控制",
+       "to": "ccp"
+      },
+      {
+       "label": "办公室的文件归档",
+       "to": "doc"
+      }
+     ]
+    },
+    "doc": {
+     "text": "文件管理是体系运行的支撑，但不直接控制食品危害，不是关键控制点。",
+     "end": "bad",
+     "retry": "prereq"
+    },
+    "ccp": {
+     "text": "限值定为：配送全程保持 60℃以上，从烹饪完成到学生食用不超过 2 小时。某天车辆故障，到校时饭菜只有 45℃，已过了 2.5 小时。怎么办？",
+     "choices": [
+      {
+       "label": "照常分发，饭菜看起来正常",
+       "to": "serve"
+      },
+      {
+       "label": "启动纠偏：停止供应这批饭菜，启用应急供餐，记录并分析原因",
+       "to": "good"
+      }
+     ]
+    },
+    "serve": {
+     "text": "超出关键限值的产品不能放行，学校是集中用餐的高风险场所，一旦出事就是群体性事件。",
+     "end": "bad",
+     "retry": "ccp"
+    },
+    "good": {
+     "text": "处置正确。按集中用餐单位主体责任规定，你作为食品安全总监可以提出停止供餐的否决建议，还要及时告知学校，并在 HACCP 计划中补充车辆故障的应急预案。",
+     "end": "good"
+    }
+   }
+  }
+ },
+ "quiz": [
+  {
+   "q": "我国餐饮服务的食品安全监督管理现由哪个部门负责？",
+   "options": [
+    "国家卫生健康委员会",
+    "国家市场监督管理总局及地方市场监管部门",
+    "商务部",
+    "国家食品药品监督管理总局"
+   ],
+   "answer": 1,
+   "why": "2018 年机构改革后，餐饮服务由市场监督管理部门监管；国家食品药品监督管理总局已不再保留。"
+  },
+  {
+   "q": "《食品经营许可和备案管理办法》的施行日期是：",
+   "options": [
+    "2015-10-01",
+    "2018-10-01",
+    "2023-12-01",
+    "2025-04-15"
+   ],
+   "answer": 2,
+   "why": "市场监管总局令第 78 号，2023-06-15 公布，2023-12-01 施行。"
+  },
+  {
+   "q": "GB 31654—2021 的性质是：",
+   "options": [
+    "推荐性国家标准",
+    "食品安全国家标准（强制执行）",
+    "行业标准",
+    "团体标准"
+   ],
+   "answer": 1,
+   "why": "GB 31654—2021《餐饮服务通用卫生规范》是食品安全国家标准，强制执行。"
+  },
+  {
+   "q": "按现行操作规范，需冷藏的熟食冷却要求是：",
+   "options": [
+    "自然放凉后冷藏",
+    "2 小时内由 60℃降至 21℃，再 2 小时内降至 8℃",
+    "4 小时内降至 10℃",
+    "6 小时内降至 4℃"
+   ],
+   "answer": 1,
+   "why": "2018 年版操作规范规定熟食中心温度 2 小时内从 60℃降至 21℃，再经 2 小时或更短时间降至 8℃。"
+  },
+  {
+   "q": "2026 年 6 月 1 日起，外卖平台的食品安全主体责任主要依据：",
+   "options": [
+    "《网络餐饮服务食品安全监督管理办法》",
+    "《网络餐饮服务经营者落实食品安全主体责任监督管理规定》",
+    "《电子商务法》单独规定",
+    "《餐饮服务食品安全操作规范》"
+   ],
+   "answer": 1,
+   "why": "市场监管总局令第 123 号 2026-06-01 施行，原《网络餐饮服务食品安全监督管理办法》同时废止。"
+  },
+  {
+   "q": "现行学校食品安全管理的核心规章是：",
+   "options": [
+    "《学校食堂与学生集体用餐卫生管理规定》",
+    "《学生集体用餐卫生监督办法》",
+    "《学校食品安全与营养健康管理规定》",
+    "《街头食品卫生管理暂行办法》"
+   ],
+   "answer": 2,
+   "why": "教育部、市场监管总局、国家卫生健康委令第 45 号，2019-04-01 施行，旧规定同时废止。"
+  },
+  {
+   "q": "按集中用餐单位主体责任规定，下列哪种学校食堂必须配备食品安全总监？",
+   "options": [
+    "每餐次平均 200 人",
+    "每餐次平均 350 人",
+    "每餐次平均 600 人",
+    "所有学校食堂"
+   ],
+   "answer": 2,
+   "why": "学校食堂及承包企业每餐次平均用餐人数 500 人以上的，须配备食品安全总监。"
+  },
+  {
+   "q": "学校食堂留样的要求是：",
+   "options": [
+    "每个品种不少于 100 克，冷藏 24 小时",
+    "每个品种不少于 125 克，冷藏 48 小时以上",
+    "每个品种不少于 250 克，冷冻 72 小时",
+    "仅大型活动留样"
+   ],
+   "answer": 1,
+   "why": "中小学、幼儿园食堂对每餐次每种成品留样，不少于 125 克，专柜冷藏 48 小时以上。"
+  },
+  {
+   "q": "餐饮业 HACCP 体系中，“中心温度不低于 70℃”属于：",
+   "options": [
+    "前提方案中的人力资源",
+    "关键过程控制中的烹制加工要求",
+    "产品检测要求",
+    "追溯与召回方案"
+   ],
+   "answer": 1,
+   "why": "烹制加工是关键过程，中心温度是其控制要求。"
+  },
+  {
+   "q": "GB 14934—2026《消毒餐用具》的实施日期是：",
+   "options": [
+    "2026-12-01",
+    "2027-03-16",
+    "2027-06-01",
+    "2027-12-01"
+   ],
+   "answer": 2,
+   "why": "2026-12-01 发布，2027-06-01 实施，替代 GB 14934—2016。"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "简述我国餐饮业的特点，你认为我国餐饮业中存在的安全隐患主要有哪些？",
+   "kind": "简答",
+   "answer": [
+    "特点：网点多、分布广；服务环境差别大；服务对象流动人员多；从业人员水平差距大；管理难度大，难点在小城镇、交通和旅游点周边的小店小摊。",
+    "隐患：原材料采购把关漏洞（农兽药残留、化学污染、霉变原料）；设备简陋（缺冷藏冷冻和消毒设备）；设施不齐（环境差、虫鼠害）；管理不善（缺制度、无记录）。",
+    "餐饮食物中毒以细菌性为主，关键在熟食存放的时间和温度控制，现行规范要求冷藏 0～8℃、8～60℃存放超过 2 小时须再加热、中心温度 70℃以上。",
+    "新兴风险包括网络餐饮（外卖）配送环节和集中用餐承包、订餐环节的责任落实。"
+   ]
+  },
+  {
+   "q": "餐饮服务食品安全操作规范的要点是什么？",
+   "kind": "简答",
+   "answer": [
+    "现行版本为市场监管总局 2018 年第 12 号公告发布的《餐饮服务食品安全操作规范》，2018-10-01 施行，与强制性国家标准 GB 31654—2021《餐饮服务通用卫生规范》配合使用。",
+    "管理要求：配备食品安全管理人员，建立制度；从业人员健康管理和培训；原料采购查验和索证索票。",
+    "场所与设施：合理布局，生熟分开；冷食、生食、裱花蛋糕等在专间制作，专间温度不高于 25℃。",
+    "加工过程：烹饪中心温度 70℃以上；冷藏 0～8℃、冷冻低于 -12℃；熟食 2 小时内从 60℃降至 21℃、再 2 小时内降至 8℃；8～60℃存放超过 2 小时须再加热。",
+    "供餐与留样：特定单位每种成品留样不少于 125 克、冷藏 48 小时以上；餐用具清洗消毒符合 GB 14934（2027-06-01 起执行 GB 14934—2026）；做好废弃物处理和有害生物防制。"
+   ]
+  },
+  {
+   "q": "餐饮服务食品安全监督检查的要点是什么？",
+   "kind": "简答",
+   "answer": [
+    "依据：《食品生产经营监督检查管理办法》（市场监管总局令第 49 号，2022-03-15 施行）和《餐饮服务食品安全监督检查操作指南》及其总表、参考要点表。",
+    "要点表分中大型社会餐饮服务提供者、学校食堂、中央厨房和集体用餐配送单位，检查内容包括许可与公示、制度与人员、原料控制、加工过程、温度与时间控制、留样、清洗消毒、虫害控制等。",
+    "学校食堂还要检查校长负责制、陪餐记录、禁止制售的高风险食品；集中用餐单位要检查食品安全总监、食品安全员的配备和履职情况。",
+    "网络餐饮自 2026-06-01 起按市场监管总局令第 123 号检查平台和入网商家的主体责任。",
+    "检查结果依法公开，与信用管理挂钩。"
+   ]
+  },
+  {
+   "q": "【补充】现行的餐饮业管理法规和标准中，有哪些是教材第三版之后新出台或已替代的？",
+   "kind": "论述",
+   "answer": [
+    "许可：《食品经营许可和备案管理办法》（2023-12-01 施行）。",
+    "网络餐饮：《网络餐饮服务经营者落实食品安全主体责任监督管理规定》（2026-06-01 施行），替代 2017 年办法。",
+    "集中用餐：《集中用餐单位落实食品安全主体责任监督管理规定》（2025-04-15 施行）。",
+    "标准：GB 14934—2026《消毒餐用具》（2027-06-01 实施）替代 GB 14934—2016；GB/T 33497—2023 替代 2017 版；铁路餐饮另有 GB 31663—2025《铁路旅客列车餐饮服务卫生规范》（2026-09-02 实施）。",
+    "上位法：《食品安全法》2025 年修正，2025-12-01 施行。"
+   ]
+  }
+ ],
+ "authored": true
+}

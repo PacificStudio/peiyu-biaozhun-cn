@@ -1,0 +1,2131 @@
+{
+ "id": "L08",
+ "chapter": "第八章",
+ "title": "保健食品的安全和监管",
+ "track": "supervision",
+ "summary": "保健食品是什么、要满足哪些安全要求，国家怎样注册备案和监管。",
+ "tags": [
+  "保健食品",
+  "GB 16740",
+  "保健功能目录",
+  "原料目录",
+  "注册与备案",
+  "警示用语",
+  "保健食品广告"
+ ],
+ "objectives": [
+  "区分保健食品、普通食品与药品，说出 GB 16740—2014 的定义要点",
+  "说出保健食品安全性、标签、警示用语和广告的现行要求",
+  "说明 2023 年版保健功能目录的结构和主要变化",
+  "判断一个产品应当注册还是备案，并说明注册审批的主要程序和时限"
+ ],
+ "scenes": [
+  {
+   "name": "Hook",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "张阿姨的“降糖神品”",
+      "num": "练习情景",
+      "head": "讲座上买的“保健品”",
+      "lines": [
+       "号称能降血糖、能停药",
+       "包装上有个蓝色小帽子",
+       "一盒卖到上千元"
+      ]
+     },
+     "say": [
+      {
+       "zh": "先看一个练习情景。张阿姨有糖尿病，在一场健康讲座上，花一千多元买了几盒号称能降血糖、吃了可以停药的“保健品”。",
+       "en": "A practice scenario: Auntie Zhang, who has diabetes, spent over a thousand yuan at a health talk on 'health products' claimed to lower blood sugar so she could stop medication."
+      },
+      {
+       "zh": "她指着包装说：你看，有个蓝色小帽子标志，是国家批准的，肯定没问题。",
+       "en": "She points at the package: 'Look, it has the little blue hat logo, so it's government-approved and must be fine.'"
+      },
+      {
+       "zh": "这里面至少有三个问题：保健食品能不能治病？蓝帽子标志意味着什么？这样的宣传合不合法？",
+       "en": "There are at least three questions: can health food treat disease, what does the blue hat logo mean, and is this kind of promotion legal?",
+       "ask": true
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "这一课要回答的问题",
+      "cards": [
+       {
+        "head": "是什么",
+        "text": "保健食品与普通食品、药品的区别"
+       },
+       {
+        "head": "安全吗",
+        "text": "安全性、配方、试验、卫生、标签与广告要求"
+       },
+       {
+        "head": "能说什么",
+        "text": "允许声称的保健功能目录"
+       },
+       {
+        "head": "谁来管",
+        "text": "注册与备案双轨制，市场监管部门监管"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "这几个问题，正好对应教材第八章的两节内容。",
+       "en": "These questions map onto the two sections of Chapter 8."
+      },
+      {
+       "zh": "这一课就围绕这几个问题展开：保健食品是什么，它的安全性有哪些要求，它能声称什么功能，以及国家怎样通过注册和备案来管它。",
+       "en": "This lesson answers those questions: what health food is, what safety requirements apply, which functions it may claim, and how registration and filing regulate it."
+      },
+      {
+       "zh": "先分清一个说法。生活里讲的“保健品”范围很宽，按摩器、理疗仪都有人这么叫；法律上管的是“保健食品”，它是食品的一个特殊类别。",
+       "en": "First a distinction. In daily life 'health products' covers everything from massagers to gadgets; the law regulates 'health food', a special category of food."
+      },
+      {
+       "zh": "保健食品和婴幼儿配方食品、特殊医学用途配方食品一起，被食品安全法列为特殊食品，实行严格监督管理。",
+       "en": "Together with infant formula and foods for special medical purposes, health food is a 'special food' under strict supervision by the Food Safety Law."
+      },
+      {
+       "zh": "学完以后，你应该能帮张阿姨看懂那个盒子上的每一行字。",
+       "en": "By the end, you should be able to help Auntie Zhang read every line on that box."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "beats": [
+    {
+     "slide": {
+      "type": "cover",
+      "title": "保健食品的安全和监管",
+      "sub": "第八章 · 两节"
+     },
+     "say": [
+      {
+       "zh": "这一课是第八章，保健食品的安全和监管。",
+       "en": "This is Chapter 8: safety and regulation of health food."
+      },
+      {
+       "zh": "全课分两节。第一节讲保健食品的安全性要求，包括概念、分类、应具备的特征和要求、保健功能。",
+       "en": "There are two sections. Section one covers safety requirements: concept, categories, required characteristics, and health functions."
+      },
+      {
+       "zh": "第二节讲保健食品的监督管理，重点是相关法规和注册、备案的程序。",
+       "en": "Section two covers regulation, focusing on the legal framework and the registration and filing procedures."
+      },
+      {
+       "zh": "教材要求掌握保健食品的安全性要求，了解监督管理的主要办法。近几年功能目录、标签和广告规定变化不少，我们会一一标出来。",
+       "en": "You should master safety requirements and understand the main regulatory measures. Function catalogues, labelling and advertising rules have changed recently, and we will flag them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Definition",
+   "beats": [
+    {
+     "slide": {
+      "type": "quote",
+      "title": "保健食品的定义",
+      "text": "声称具有保健功能或者以补充维生素、矿物质为目的的食品。即适宜于特定人群食用，具有调节机体功能，不以治疗疾病为目的，并且对人体不产生任何急性、亚急性或者慢性危害的食品。",
+      "src": "GB 16740—2014《食品安全国家标准 保健食品》"
+     },
+     "say": [
+      {
+       "zh": "先看定义。现行的食品安全国家标准 GB 16740—2014 规定，保健食品是声称具有保健功能，或者以补充维生素、矿物质为目的的食品。",
+       "en": "First the definition. GB 16740-2014 defines health food as food that claims health functions or aims to supplement vitamins and minerals."
+      },
+      {
+       "zh": "这个定义里有四个关键词：适宜特定人群，调节机体功能，不以治疗疾病为目的，对人体不产生任何急性、亚急性或者慢性危害。",
+       "en": "Four key phrases: suitable for specific groups, regulates body functions, not intended to treat disease, and causes no acute, subacute or chronic harm."
+      },
+      {
+       "zh": "“不以治疗疾病为目的”这一条，是保健食品和药品之间最清楚的一道线。",
+       "en": "'Not intended to treat disease' is the clearest line between health food and medicine."
+      },
+      {
+       "zh": "各国叫法不一样，欧美常叫健康食品或膳食补充剂，日本有特定保健用食品，但实质相近：介于普通食品和药品之间。",
+       "en": "Names differ: health food or dietary supplements in the West, foods for specified health uses in Japan, but all sit between ordinary food and medicine."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "三者怎么区分",
+      "head": [
+       "",
+       "普通食品",
+       "保健食品",
+       "药品"
+      ],
+      "rows": [
+       [
+        "目的",
+        "营养和感官",
+        "调节机体功能",
+        "预防、治疗、诊断疾病"
+       ],
+       [
+        "能否声称功能",
+        "不得声称保健功能",
+        "限目录内或经注册",
+        "按说明书适应症"
+       ],
+       [
+        "剂型",
+        "常规食品形态",
+        "可用片剂、胶囊",
+        "各种剂型"
+       ],
+       [
+        "安全性",
+        "无毒无害",
+        "不得有任何急慢性危害",
+        "可有不良反应"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "和普通食品比，保健食品可以用片剂、胶囊这样的剂型，标签说明书可以标示保健功能；普通食品不得标示保健功能。",
+       "en": "Compared with ordinary food, health food may take tablet or capsule form and may label health functions; ordinary food may not."
+      },
+      {
+       "zh": "和药品比，最大的区别在于目的和安全性：药品用于治疗疾病，允许有一定不良反应；保健食品不以治疗为目的，必须对人体不产生任何急性、亚急性或慢性危害。",
+       "en": "Compared with drugs, the key differences are purpose and safety: drugs treat disease and may have side effects; health food may not treat disease and must cause no harm."
+      },
+      {
+       "zh": "回到张阿姨，“吃了可以停药”这句话，错在哪里？",
+       "en": "Back to Auntie Zhang: what is wrong with the claim 'you can stop your medication'?",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Categories",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "保健食品的六种类型",
+      "items": [
+       "**营养素补充剂**：维生素、矿物质等",
+       "**中药型**：以中医药理论组方",
+       "**微生态型**：含益生菌",
+       "**活性成分型**：动物来源活性成分，如鱼油",
+       "**添加剂型**：日用食品中添加活性成分",
+       "**混合型**：两三类成分组合"
+      ]
+     },
+     "say": [
+      {
+       "zh": "教材按成分把保健食品分为六类。第一类是营养素补充剂，补充人体容易缺乏的维生素、矿物质，不以补充能量为目的。",
+       "en": "The textbook divides health food into six types. First, nutrient supplements, which add vitamins and minerals, not energy."
+      },
+      {
+       "zh": "第二类是中药型，以中医药理论指导组方；第三类是微生态型，含有益生菌，对活菌的数量、纯度和储存条件要求严格。",
+       "en": "Second, traditional Chinese medicine types; third, probiotic types, with strict requirements on live counts, purity and storage."
+      },
+      {
+       "zh": "第四类是活性成分型，比如从鱼类中提取的鱼油；第五类是添加剂型；第六类是混合型，成分复杂，审批难度较大。",
+       "en": "Fourth, active-ingredient types such as fish oil; fifth, additive types; sixth, mixed types, which are complex and harder to approve."
+      },
+      {
+       "zh": "这种分法是从成分来源看的，便于理解产品特点。",
+       "en": "This grouping is by ingredient source and helps explain product characteristics."
+      },
+      {
+       "zh": "从监管角度看，现在最重要的分法是两大类：营养素补充剂和非营养素补充剂，因为它们的功能目录和原料目录是分开制定的。",
+       "en": "From a regulatory view, the key split today is nutrient supplements versus non-nutrient products, because their catalogues are set separately."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "保健食品的三代",
+      "items": [
+       {
+        "year": "第一代",
+        "text": "强化和滋补食品，未经功能验证"
+       },
+       {
+        "year": "第二代",
+        "text": "经动物或人体试验证实功能"
+       },
+       {
+        "year": "第三代",
+        "text": "明确功效成分结构、含量和机理"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "教材还从发展阶段介绍了三代保健食品。第一代是各类强化食品和滋补食品，配方多凭经验，没有经过功能验证。",
+       "en": "The textbook also describes three generations. The first are fortified and tonic foods based on experience, without functional testing."
+      },
+      {
+       "zh": "第二代经过动物或人体试验，证明有某种生理调节功能；第三代还要明确功效成分的化学结构、含量和作用机理。",
+       "en": "The second are proven by animal or human trials; the third also identify the structure, content and mechanism of the active component."
+      },
+      {
+       "zh": "今天我国注册的保健食品，都要提交安全性和保健功能评价材料，也就是至少达到第二代的要求。",
+       "en": "Today all registered products must submit safety and function evaluation data, meeting at least second-generation requirements."
+      },
+      {
+       "zh": "教材的判断是，我国多数产品还停留在第一代、第二代，第三代功能食品是今后研究开发的方向。",
+       "en": "The textbook judges that most Chinese products are still first or second generation, and third-generation products are the future direction."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SafetyReq",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "要求一：安全",
+      "num": "01",
+      "head": "不得有任何急慢性危害",
+      "lines": [
+       "食品安全法：对保健食品严格监管",
+       "标签说明书不得涉及疾病预防、治疗",
+       "主要靠毒理学试验来判定"
+      ]
+     },
+     "say": [
+      {
+       "zh": "保健食品应具备的特征和要求，教材归纳了六条。第一条是安全。食品安全法规定，国家对保健食品等特殊食品实行严格监督管理。",
+       "en": "The textbook lists six requirements. First, safety: the Food Safety Law places health food and other special foods under strict supervision."
+      },
+      {
+       "zh": "保健食品声称保健功能，应当具有科学依据，不得对人体产生急性、亚急性或者慢性危害。",
+       "en": "Claims must be scientifically supported, and products must cause no acute, subacute or chronic harm."
+      },
+      {
+       "zh": "安全不安全，主要靠毒理学试验来判定。目录外原料和产品，都要提交安全性评价材料。",
+       "en": "Safety is judged mainly by toxicology tests; non-catalogue ingredients and products must submit safety evaluations."
+      },
+      {
+       "zh": "教材强调，审批时要做急性、亚急性和慢性危害的动物毒性试验，得出确保无危害的数据和结论，才能作为批准依据。",
+       "en": "The textbook stresses animal toxicity tests for acute, subacute and chronic harm, with data proving no harm, before approval."
+      },
+      {
+       "zh": "这正是保健食品和药品在安全性上的最大区别：药品可以权衡疗效和副作用，保健食品没有这个余地。",
+       "en": "This is the biggest safety difference from medicine: drugs weigh benefit against side effects, health food has no such margin."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "两个目录的管理办法",
+      "old": "《保健食品原料目录与保健功能目录管理办法》（局令第 13 号，归于原食药监总局）",
+      "now": "《保健食品原料目录与保健功能目录管理办法》国家市场监督管理总局令第 13 号",
+      "date": "2019-08-02 公布，2019-10-01 施行",
+      "stamp": "已更正",
+      "note": "由市场监管总局会同国家卫生健康委、国家中医药局制定调整目录"
+     },
+     "say": [
+      {
+       "zh": "第二条，配方和生产工艺要有科学依据。这里的核心是两个目录：保健食品原料目录和允许保健食品声称的保健功能目录。",
+       "en": "Second, formulas and processes must be science-based. The core is two catalogues: the raw material catalogue and the permitted function catalogue."
+      },
+      {
+       "zh": "管这两个目录的规章，是市场监管总局令第 13 号，2019 年 8 月公布、10 月 1 日起施行。教材把它列在原食药监总局名下，需要更正。",
+       "en": "The governing rule is market regulator Order No. 13, issued August 2019 and effective October 1. The textbook wrongly lists it under the former food and drug administration."
+      },
+      {
+       "zh": "原料目录要写明原料名称、用量和对应功效。列入目录的原料只能用于保健食品，不得用于其他食品。",
+       "en": "The catalogue lists each ingredient's name, dosage and function. Listed ingredients may only be used in health food."
+      },
+      {
+       "zh": "目录由市场监管总局会同国家卫生健康委、国家中医药局制定、调整和公布。",
+       "en": "Catalogues are set by the market regulator together with the health commission and the TCM administration."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "要求三与要求四",
+      "cards": [
+       {
+        "head": "科学实验",
+        "text": "功效或标志性成分定性定量；动物或人群功能试验"
+       },
+       {
+        "head": "卫生要求",
+        "text": "重金属、微生物、添加剂、农兽残、毒素等不超标"
+       },
+       {
+        "head": "功效成分",
+        "text": "有最低有效含量，必要时控制最高限量"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "第三条，要通过科学实验：对功效成分或标志性成分做定性定量分析，再通过动物或人群功能试验，证实有明显、稳定的调节作用。",
+       "en": "Third, scientific testing: qualitative and quantitative analysis of active or marker components, plus animal or human trials proving stable effects."
+      },
+      {
+       "zh": "第四条，要符合标准规定的卫生要求：有害金属、微生物、食品添加剂、农药兽药残留、生物毒素等，都不得超过产品标准和 GB 16740 的规定。",
+       "en": "Fourth, hygiene: heavy metals, microbes, additives, residues and toxins must not exceed the product standard and GB 16740."
+      },
+      {
+       "zh": "功效成分要与声称的功能相对应，有最低有效含量，必要时还要控制最高限量。",
+       "en": "Active components must match the claimed function, meet a minimum effective level, and sometimes a maximum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Labeling",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "标签说明书要写什么",
+      "items": [
+       "名称、原料、辅料",
+       "功效成分或标志性成分及含量",
+       "适宜人群、**不适宜人群**",
+       "保健功能、食用量及食用方法",
+       "规格、贮藏方法、保质期、注意事项",
+       "注册号或备案号、保健食品标志"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第五条，标签和说明书。申请注册或备案的时候，就要一并提交标签和说明书的样稿。",
+       "en": "Fifth, labels and instructions. Drafts must be submitted together with the registration or filing application."
+      },
+      {
+       "zh": "样稿内容包括名称、原料辅料、功效成分及含量、适宜人群和不适宜人群、保健功能、食用量、贮藏方法、保质期和注意事项。",
+       "en": "They cover name, ingredients, active content, suitable and unsuitable groups, functions, dosage, storage, shelf life and cautions."
+      },
+      {
+       "zh": "其中“不适宜人群”特别重要。比如褪黑素类产品，少年儿童、孕妇、乳母就不宜食用，必须写清楚。",
+       "en": "Unsuitable groups matter a lot. Melatonin products, for example, are not for children, pregnant or nursing women, and must say so."
+      },
+      {
+       "zh": "标示的保健功能必须与批准的功能一致，不得随意增减文字。",
+       "en": "The labelled function must match the approved wording exactly."
+      },
+      {
+       "zh": "保健食品名称不得使用药品名称或类似药品的名称；食品添加剂要写具体名称，比如写苯甲酸钠，不能只写防腐剂。",
+       "en": "Names may not resemble drug names, and additives must be named specifically, such as sodium benzoate rather than 'preservative'."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "许可证号的旧写法",
+      "num": "02",
+      "head": "按现行机构和编号标注",
+      "lines": [
+       "旧：卫生厅发证、GMP 文号",
+       "新：省级市场监管部门发生产许可",
+       "标签标注 SC 编号与注册备案号"
+      ]
+     },
+     "say": [
+      {
+       "zh": "教材所列标注项目里，“生产许可证号、GMP 文号由省级卫生厅发证”的写法已经过时。",
+       "en": "The textbook's item saying provincial health bureaus issue licence and GMP numbers is outdated."
+      },
+      {
+       "zh": "现在保健食品生产许可由省级市场监管部门发证，许可证副本载明产品的注册号或备案号。",
+       "en": "Provincial market regulators now license production, and the licence lists each product's registration or filing number."
+      },
+      {
+       "zh": "所以一盒合规的保健食品上，你能同时找到 SC 开头的生产许可证编号和国食健注或食健备开头的批准编号。",
+       "en": "So a compliant box carries both an SC production licence number and a registration or filing number."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "警示用语区",
+      "old": "2019 年发布《保健食品标注警示用语指南》（未写实施日期与格式要求）",
+      "now": "《保健食品标注警示用语指南》：主要展示版面设警示用语区，面积不小于所在面 20%",
+      "date": "2019 年发布，2020-01-01 起实施",
+      "stamp": "已实施",
+      "note": "警示语：保健食品不是药物，不能代替药物治疗疾病"
+     },
+     "say": [
+      {
+       "zh": "教材提到了 2019 年市场监管总局发布的《保健食品标注警示用语指南》，这份指南从 2020 年 1 月 1 日起实施。",
+       "en": "The textbook mentions the 2019 guideline on warning statements, which took effect on January 1, 2020."
+      },
+      {
+       "zh": "它要求在最小销售包装的主要展示版面设置警示用语区，面积不小于所在面的百分之二十，用黑体字标注：保健食品不是药物，不能代替药物治疗疾病。",
+       "en": "It requires a warning area on the main display panel of the smallest package, at least 20 percent of that face, stating in bold type that health food is not medicine and cannot replace drugs."
+      },
+      {
+       "zh": "标签上还要标注投诉服务电话和服务时段；在经营场所和网络平台的显要位置，也要标注同样的消费提示。",
+       "en": "Labels must also list a complaint hotline and hours, and stores and online platforms must display the same consumer notice."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "蓝帽子标志有了规范",
+      "old": "保健食品外包装有统一标志（依据原卫生部 1996 年《保健食品标识规定》）",
+      "now": "《保健食品标志规范标注指南》：明确图形比例、颜色，标注在主要展示版面左上方",
+      "date": "2023-12 发布并实施",
+      "stamp": "新发布",
+      "note": "仅依法注册或备案的保健食品可以使用"
+     },
+     "say": [
+      {
+       "zh": "再说张阿姨看到的蓝帽子。这是保健食品的专有标志，天蓝色、帽子形状，只有依法注册或备案的保健食品才能使用。",
+       "en": "Now the blue hat Auntie Zhang saw. It is the exclusive health food logo, sky blue and hat-shaped, usable only by registered or filed products."
+      },
+      {
+       "zh": "2023 年 12 月，市场监管总局发布《保健食品标志规范标注指南》，统一了图形比例和颜色，要求标注在主要展示版面的左上方。",
+       "en": "In December 2023 the regulator issued a guideline standardizing the logo's proportions and colour, requiring it at the top left of the main panel."
+      },
+      {
+       "zh": "所以，蓝帽子只说明它是合法注册或备案的保健食品，不说明它能治病。",
+       "en": "So the blue hat only shows the product is a legally registered or filed health food, not that it cures anything."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "预包装食品标签通则",
+      "old": "GB 7718—2011《食品安全国家标准 预包装食品标签通则》",
+      "now": "GB 7718—2025《食品安全国家标准 预包装食品标签通则》",
+      "date": "2025 年 3 月发布，2027-03-16 实施",
+      "stamp": "已替代",
+      "note": "过渡期内仍可执行 2011 版；GB 28050—2025 同步发布"
+     },
+     "say": [
+      {
+       "zh": "保健食品的标签还要符合预包装食品标签通则。教材引用的是 GB 7718—2011。",
+       "en": "Labels must also meet the general prepackaged food labelling standard. The textbook cites GB 7718-2011."
+      },
+      {
+       "zh": "2025 年已发布新版 GB 7718—2025，2027 年 3 月 16 日起实施。",
+       "en": "Labels must also follow the prepackaged food labelling standard. The textbook cites GB 7718-2011; GB 7718-2025 was issued in 2025 and takes effect March 16, 2027."
+      },
+      {
+       "zh": "在过渡期内，企业还可以按 2011 版标注，但要提前准备切换。营养标签通则 GB 28050 也同步发布了 2025 版。",
+       "en": "During the transition, the 2011 version may still be used, but firms should prepare. The nutrition labelling standard GB 28050 also has a 2025 edition."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Advertising",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "保健食品广告审查",
+      "old": "经省级食品药品监管部门审查批准；声明“本品不能代替药物”",
+      "now": "省级市场监管部门审查；显著标明“保健食品不是药物，不能代替药物治疗疾病”、保健食品标志、适宜和不适宜人群",
+      "date": "市场监管总局令第 21 号，2020-03-01 施行",
+      "stamp": "已修订"
+     },
+     "say": [
+      {
+       "zh": "第六条，广告。保健食品广告内容必须真实合法，不得含有虚假内容，不得涉及疾病预防、治疗功能。",
+       "en": "Sixth, advertising. Ads must be truthful and lawful, without false content or any claim to prevent or treat disease."
+      },
+      {
+       "zh": "现行依据是市场监管总局令第 21 号，就是药品、医疗器械、保健食品、特殊医学用途配方食品广告审查管理暂行办法，2020 年 3 月 1 日施行。",
+       "en": "The current rule is Order No. 21, the interim measures on advertising review for drugs, devices, health food and medical foods, effective March 1, 2020."
+      },
+      {
+       "zh": "广告由省级市场监管部门审查，要显著标明广告批准文号，以及“保健食品不是药物，不能代替药物治疗疾病”、保健食品标志、适宜人群和不适宜人群。",
+       "en": "Provincial market regulators review ads, which must show the approval number, the statement that health food is not medicine, the logo, and suitable and unsuitable groups."
+      },
+      {
+       "zh": "不得利用专家、医师、患者等名义作推荐证明，不得说“安全无毒副作用”，也不得暗示不吃就会得病。",
+       "en": "Ads may not use experts, doctors or patients as endorsers, claim 'no side effects', or imply illness without the product."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "ask",
+      "title": "判断一下",
+      "q": "讲座上“老专家”说吃了能停药，还请“患者”现身说法。这违反了哪些规定？"
+     },
+     "say": [
+      {
+       "zh": "回到张阿姨听的那场讲座。台上有“老专家”说吃了能停药，还请“患者”上台现身说法。你能找出它违反了哪几条规定吗？",
+       "en": "Back to the talk: an 'expert' says you can stop medication and 'patients' testify on stage. Which rules does this break?",
+       "ask": true
+      },
+      {
+       "zh": "至少有三处：涉及疾病治疗功能，利用专家和患者名义作证明，诱导放弃药物治疗。",
+       "en": "At least three: claiming disease treatment, using experts and patients as endorsers, and encouraging people to abandon medication."
+      },
+      {
+       "zh": "如果这场讲座的宣传材料没有经过审查、没有广告批准文号，那就又多了一条未经审查发布广告的问题。",
+       "en": "If the promotional materials lacked review and an approval number, that is a further violation: publishing an unreviewed ad."
+      },
+      {
+       "zh": "另外，这份广告审查办法正在修订，2026 年 5 月市场监管总局发布了修订征求意见稿，后续以正式文本为准。",
+       "en": "The ad review measures are also being revised; a draft was released for comment in May 2026, and the final text will prevail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Functions",
+   "beats": [
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "保健功能的演变",
+      "items": [
+       {
+        "year": "1996-1997",
+        "text": "卫生部公布受理 24 项功能"
+       },
+       {
+        "year": "2003",
+        "text": "检验与评价技术规范，扩为 27 项"
+       },
+       {
+        "year": "2019",
+        "text": "原料目录与功能目录管理办法施行"
+       },
+       {
+        "year": "2020",
+        "text": "营养素补充剂功能目录发布"
+       },
+       {
+        "year": "2023",
+        "text": "非营养素补充剂功能目录 24 项"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "保健食品能声称哪些功能？这是变化最大的一块。1996 到 1997 年，原卫生部先后公布受理的保健功能为二十四项。",
+       "en": "Which functions may be claimed? This changed most. In 1996 and 1997 the health ministry accepted 24 functions."
+      },
+      {
+       "zh": "2003 年，《保健食品检验与评价技术规范》施行，受理的功能扩展为二十七项。",
+       "en": "In 2003 the testing and evaluation technical norms expanded the list to 27."
+      },
+      {
+       "zh": "2019 年目录管理办法施行后，保健功能改为目录管理，目录之外的功能不能声称。",
+       "en": "After the 2019 measures took effect, functions became catalogue-based, and unlisted functions may not be claimed."
+      },
+      {
+       "zh": "2020 年发布了营养素补充剂的保健功能目录，2023 年又更新了营养素补充剂的原料目录和功能目录。",
+       "en": "After the 2019 measures, functions became catalogue-based. A nutrient supplement function catalogue came in 2020, and both nutrient catalogues were updated in 2023."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "非营养素功能目录",
+      "old": "2022 年《允许保健食品声称的保健功能目录 非营养素补充剂》征求意见稿",
+      "now": "《允许保健食品声称的保健功能目录 非营养素补充剂（2023年版）》24 项",
+      "date": "2023-08 发布，自发布之日起实施",
+      "stamp": "已发布",
+      "note": "27 项调为 24 项；设 5 年过渡期；评价方法由强制改为推荐"
+     },
+     "say": [
+      {
+       "zh": "教材写到 2022 年的征求意见稿为止。正式文件已经在 2023 年 8 月发布，自发布之日起实施。",
+       "en": "The textbook stops at the 2022 draft. The final catalogue was jointly issued in August 2023 and took effect on release."
+      },
+      {
+       "zh": "它把原来的二十七种功能调整为二十四种，删除了改善生长发育、促进泌乳、改善皮肤油分三项共识度不高的功能。",
+       "en": "It cut the 27 functions to 24, deleting improving growth, promoting lactation and improving skin oil, which lacked consensus."
+      },
+      {
+       "zh": "功能评价方法也从强制方法调整为推荐方法，企业承担研发评价的主体责任；已注册备案的产品有五年过渡期来规范。",
+       "en": "Evaluation methods changed from mandatory to recommended, putting responsibility on companies, with a five-year transition for existing products."
+      },
+      {
+       "zh": "对历史上批准过、暂未纳入目录的功能，企业可以在过渡期内开展研究，申请纳入目录。目录因此是动态调整的。",
+       "en": "Functions approved historically but not yet listed may be proposed for inclusion during the transition, so the catalogue is dynamic."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "新的声称怎么说",
+      "cards": [
+       {
+        "head": "辅助降血压",
+        "text": "→ 有助于维持血压健康水平"
+       },
+       {
+        "head": "增加骨密度",
+        "text": "→ 有助于改善骨密度"
+       },
+       {
+        "head": "减肥",
+        "text": "→ 有助于控制体内脂肪"
+       },
+       {
+        "head": "增强免疫力",
+        "text": "→ 有助于增强免疫力"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "注意新目录在表述上的变化，大量用了“有助于”这样的限定。比如辅助降血压改成有助于维持血压健康水平，减肥改成有助于控制体内脂肪。",
+       "en": "Note the wording: many claims now begin with 'helps'. 'Assists in lowering blood pressure' became 'helps maintain healthy blood pressure', and 'weight loss' became 'helps control body fat'."
+      },
+      {
+       "zh": "这种措辞，就是为了把保健功能和治疗作用区分开。二十四项里还包括有助于改善睡眠、缓解体力疲劳、有助于调节肠道菌群等。",
+       "en": "This wording separates health functions from treatment. The 24 also include helping sleep, relieving physical fatigue and regulating gut flora."
+      },
+      {
+       "zh": "营养素补充剂那一边，声称的是补充钙、铁、锌、维生素 C 等营养物质，2023 年版原料目录还新增了 DHA 等原料。",
+       "en": "For nutrient supplements, claims are about supplementing calcium, iron, zinc, vitamin C and so on; the 2023 catalogue also added DHA."
+      },
+      {
+       "zh": "想一想：为什么新目录不再说“降”血压、“降”血糖，而说“有助于维持健康水平”？",
+       "en": "Think: why does the new catalogue avoid 'lowering' blood pressure or sugar, and say 'helps maintain healthy levels' instead?",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ActiveIngredients",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "常见功效成分",
+      "cards": [
+       {
+        "head": "多糖与甜味剂",
+        "text": "膳食纤维、香菇多糖、低聚糖、糖醇"
+       },
+       {
+        "head": "油脂与肽",
+        "text": "EPA、DHA、磷脂；大豆多肽、谷胱甘肽"
+       },
+       {
+        "head": "微量营养与益生菌",
+        "text": "维生素、钙铁锌硒；双歧杆菌、乳酸菌"
+       },
+       {
+        "head": "植物化学物",
+        "text": "黄酮、茶多酚、皂苷、番茄红素、姜黄素"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "保健食品起作用的部分是功效成分。教材列了十几类，可以归成四组来记。",
+       "en": "Effects come from active components. The textbook lists over a dozen kinds, which we can group into four."
+      },
+      {
+       "zh": "一组是活性多糖和功能性甜味剂，一组是功能性油脂、活性肽和氨基酸，一组是维生素、矿物质和益生菌，还有一组是黄酮、皂苷、色素等植物化学物。",
+       "en": "Effects come from active components. The textbook lists polysaccharides, sweeteners, oils, peptides, amino acids, minerals, vitamins, probiotics, algae, flavonoids, saponins, sterols and pigments."
+      },
+      {
+       "zh": "比如深海鱼油中的 EPA 和 DHA，和血脂健康有关；双歧杆菌是肠道里典型的有益菌。",
+       "en": "For example, EPA and DHA from fish oil relate to blood lipid health, and bifidobacteria are typical beneficial gut bacteria."
+      },
+      {
+       "zh": "要提醒一点：教材介绍这些成分时提到了一些研究中观察到的生理作用。到了产品上，能宣传的只有目录允许的功能，不能说预防癌症、治疗疾病。",
+       "en": "A reminder: the textbook mentions effects seen in research, but products may only claim catalogue functions, never cancer prevention or treatment."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "原料目录在扩容",
+      "num": "02",
+      "head": "目录内原料走备案",
+      "lines": [
+       "2020：辅酶Q10、褪黑素、鱼油等 5 种",
+       "2023：大豆分离蛋白、乳清蛋白",
+       "2026：4 项原料推荐性国标发布"
+      ]
+     },
+     "say": [
+      {
+       "zh": "非营养素补充剂的原料目录也在扩容。2020 年底，辅酶Q10、破壁灵芝孢子粉、鱼油、褪黑素、螺旋藻五种原料列入目录。",
+       "en": "The non-nutrient raw material catalogue is expanding. In late 2020, coenzyme Q10, broken ganoderma spore powder, fish oil, melatonin and spirulina were listed."
+      },
+      {
+       "zh": "目录对每种原料规定了用量、可声称的功能和适宜剂型，比如褪黑素对应的功能是改善睡眠。",
+       "en": "The non-nutrient raw material catalogue is expanding. In late 2020, coenzyme Q10, broken ganoderma spore powder, fish oil, melatonin and spirulina were listed, with filing from March 2021."
+      },
+      {
+       "zh": "2023 年又新增了大豆分离蛋白和乳清蛋白两种原料。",
+       "en": "Soy protein isolate and whey protein were added in 2023."
+      },
+      {
+       "zh": "2026 年 10 月，破壁灵芝孢子粉、褪黑素、辅酶Q10和螺旋藻四项原料的推荐性国家标准首次发布。",
+       "en": "Soy protein isolate and whey protein were added in 2023, and in October 2026 the first recommended national standards for four of these ingredients were published."
+      },
+      {
+       "zh": "原料进了目录，用它做的产品就可以走备案，不必注册，这就是下一节要讲的双轨制。",
+       "en": "Once an ingredient is listed, products using it can be filed instead of registered, the dual-track system of the next section."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LegalFramework",
+   "beats": [
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "法律地位的确立",
+      "items": [
+       {
+        "year": "1995",
+        "text": "食品卫生法首次确立保健食品法律地位"
+       },
+       {
+        "year": "2009",
+        "text": "食品安全法第五十一条严格监管"
+       },
+       {
+        "year": "2015",
+        "text": "修订后第七十四至八十三条，注册备案"
+       },
+       {
+        "year": "2025",
+        "text": "食品安全法修正，相关条文继续有效"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "第二节，监督管理。1995 年的食品卫生法首次确立了保健食品的法律地位；2009 年的食品安全法第五十一条，规定具体管理办法由国务院规定。",
+       "en": "Section two: regulation. The 1995 Food Hygiene Law first recognized health food; Article 51 of the 2009 Food Safety Law left detailed rules to the State Council."
+      },
+      {
+       "zh": "2015 年修订的食品安全法，用第七十四条到第八十三条专门规定特殊食品，确立了保健食品注册与备案相结合的制度。",
+       "en": "The 2015 revision devoted Articles 74 to 83 to special foods and established combined registration and filing for health food."
+      },
+      {
+       "zh": "此后食品安全法在 2018 年、2021 年和 2025 年都有修正，保健食品这几条的主体内容没有变。",
+       "en": "The law was amended in 2018, 2021 and 2025 without changing the core health food articles."
+      },
+      {
+       "zh": "2025 年这次修正主要针对液态食品散装运输，同时把婴幼儿配方液态乳纳入了注册管理。",
+       "en": "The law was amended in 2018, 2021 and 2025 without changing the core health food articles; the 2025 amendment brought infant liquid formula under registration."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "主要法规文件：现状",
+      "head": [
+       "文件",
+       "现状"
+      ],
+      "rows": [
+       [
+        "注册与备案管理办法",
+        "令 22 号，2020 年修订，现行"
+       ],
+       [
+        "目录管理办法",
+        "市场监管总局令第 13 号"
+       ],
+       [
+        "注册申请服务指南",
+        "2016 年版，未见新版"
+       ],
+       [
+        "食品添加剂新品种办法",
+        "卫生部令 73 号，2017 修订"
+       ],
+       [
+        "保健食品管理办法",
+        "卫生部 1996 年，已被取代"
+       ],
+       [
+        "功能目录",
+        "营养素 2023、非营养素 2023"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "我们按现行状态梳理一下教材列的文件。核心规章是《保健食品注册与备案管理办法》。",
+       "en": "Let's review the textbook's documents by current status. The core rule is the Registration and Filing Measures."
+      },
+      {
+       "zh": "它在 2016 年以原食药监总局令第 22 号公布，2020 年由市场监管总局修订，现行有效。",
+       "en": "Let's review the textbook's documents. The core rule is the Registration and Filing Measures, Order No. 22 of 2016, revised in 2020 and still in force."
+      },
+      {
+       "zh": "教材列在原卫生部名下的《食品添加剂新品种管理办法》，其实是卫生部令第 73 号，2017 年由原国家卫生计生委修订。",
+       "en": "The New Food Additive Varieties Measures listed under the health ministry are actually Order No. 73, revised in 2017."
+      },
+      {
+       "zh": "1996 年原卫生部的《保健食品管理办法》，已经被食品安全法和注册与备案管理办法这套新制度取代，不再作为监管依据。",
+       "en": "The 1996 Health Food Administration Measures have been superseded by the Food Safety Law and the registration and filing system."
+      },
+      {
+       "zh": "食品安全法第七十四条规定，国家对保健食品等特殊食品实行严格监督管理。现在，具体办法由谁来制定？",
+       "en": "Article 74 places special foods under strict supervision. Who now makes the detailed rules?",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RegisterOrFile",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "注册还是备案",
+      "cards": [
+       {
+        "head": "注册",
+        "text": "使用原料目录以外原料的保健食品"
+       },
+       {
+        "head": "注册",
+        "text": "首次进口的保健食品，营养素补充剂除外"
+       },
+       {
+        "head": "备案",
+        "text": "使用原料已列入原料目录的保健食品"
+       },
+       {
+        "head": "备案",
+        "text": "首次进口的营养素补充剂，原料须在目录内"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "现在回答刚才的问题：食品安全法授权国务院食品安全监督管理部门，也就是市场监管总局，会同有关部门制定具体规定。核心规章就是注册与备案管理办法。",
+       "en": "To answer: the law authorizes the State Council's food safety regulator, now the market regulator, to make detailed rules with other departments; the core rule is the registration and filing measures."
+      },
+      {
+       "zh": "这套制度叫注册和备案双轨制。两种情形要注册：使用原料目录以外原料的保健食品；首次进口的保健食品，但补充维生素、矿物质的除外。",
+       "en": "It is a dual-track system. Registration is needed for products using non-catalogue ingredients, and for first-time imports other than vitamin and mineral supplements."
+      },
+      {
+       "zh": "两种情形要备案：使用的原料已经列入原料目录的；首次进口的营养素补充剂，其营养物质也必须在原料目录内。",
+       "en": "Filing applies to products whose ingredients are all catalogued, and to first-time imported nutrient supplements using catalogued nutrients."
+      },
+      {
+       "zh": "教材课件对比过：旧的注册管理办法要求所有保健食品都注册，新办法把注册和备案结合起来，目录内的走备案，简化了大量重复审批。",
+       "en": "The old measures required registration for everything; the new ones combine both, letting catalogued products file and avoiding repetitive approvals."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "谁受理，谁发证",
+      "head": [
+       "事项",
+       "负责部门",
+       "编号格式"
+      ],
+      "rows": [
+       [
+        "国产、进口注册",
+        "国家市场监管总局",
+        "国食健注G/J+年号+序号"
+       ],
+       [
+        "国产备案",
+        "省级市场监管部门",
+        "食健备G+年号+省码+序号"
+       ],
+       [
+        "进口营养素备案",
+        "国家市场监管总局",
+        "食健备J+年号+00+序号"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "注册由国家市场监管总局负责；首次进口营养素补充剂的备案也由总局负责；国产保健食品的备案，由省级市场监管部门负责。",
+       "en": "Registration is handled by the national market regulator, as is filing for imported nutrient supplements; domestic filing is handled at provincial level."
+      },
+      {
+       "zh": "这样分工的道理是：新原料、新功能风险未知，由国家统一审评；目录内原料的安全性和用量已经论证过，交给省级部门备案管理就够了。",
+       "en": "The logic: new ingredients carry unknown risk and need national review, while catalogued ingredients are already proven, so provincial filing suffices."
+      },
+      {
+       "zh": "注册号是“国食健注”，国产加 G、进口加 J，后面四位年代号和四位顺序号。备案号是“食健备”，国产的中间还有两位省级代码。",
+       "en": "Registration numbers read 'Guo Shi Jian Zhu' with G for domestic or J for imported, then year and serial; filing numbers read 'Shi Jian Bei', with a provincial code for domestic products."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RegisterProcess",
+   "beats": [
+    {
+     "slide": {
+      "type": "image",
+      "title": "注册审批程序",
+      "img": "p19-0.jpg",
+      "caption": "图 8-2 保健食品注册申请与审批程序",
+      "head": "以受理为起点",
+      "lines": [
+       "受理后 3 个工作日内送审评",
+       "审评 60 个工作日，可延 20 日",
+       "任一环节不合格可终止审评"
+      ]
+     },
+     "say": [
+      {
+       "zh": "这张是教材的图 8-2，保健食品注册申请与审批程序。注册以受理为起点，由市场监管总局的受理机构承担。",
+       "en": "This is Figure 8-2 from the textbook, the registration procedure, which starts with acceptance by the national regulator's acceptance office."
+      },
+      {
+       "zh": "受理后三个工作日内，材料送到审评机构。审评机构组织专家审查，必要时组织现场核查和复核检验。",
+       "en": "Within three working days materials go to the review centre, which organizes expert review, and site checks and retesting when needed."
+      },
+      {
+       "zh": "审评要在六十个工作日内完成，特殊情况经审评机构负责人同意，可以延长二十个工作日。",
+       "en": "Within three working days materials go to the review centre, which reviews them, with site checks and retesting if needed, within sixty working days, extendable by twenty."
+      },
+      {
+       "zh": "任何一个环节发现材料不真实、无法复现、质量不可控，或者不具备声称的功能，都可以终止审评，提出不予注册的建议。",
+       "en": "If any step finds false data, irreproducible results, uncontrollable quality or unproven function, review stops with a recommendation to refuse."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "flow",
+      "title": "注册时限一览",
+      "steps": [
+       {
+        "label": "受理",
+        "text": "3 个工作日内送审评"
+       },
+       {
+        "label": "技术审评",
+        "text": "60 个工作日，可延 20 日"
+       },
+       {
+        "label": "现场核查",
+        "text": "30 个工作日内完成"
+       },
+       {
+        "label": "复核检验",
+        "text": "60 个工作日内完成"
+       },
+       {
+        "label": "注册决定",
+        "text": "总局 20 个工作日内作出"
+       },
+       {
+        "label": "发证",
+        "text": "决定后 10 个工作日内"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "现场核查要在接到通知后三十个工作日内完成，复核检验要在六十个工作日内完成；这两段时间不计入审评和决定的期限。",
+       "en": "Site checks take up to thirty working days and retesting up to sixty, neither counted in the review deadline."
+      },
+      {
+       "zh": "审评结束后，总局在受理之日起二十个工作日内，对程序和结论的合法性、规范性、完整性进行审查，作出是否注册的决定，十个工作日内发证。",
+       "en": "The regulator then decides within twenty working days of acceptance, checking legality and completeness, and issues the certificate within ten."
+      },
+      {
+       "zh": "申请人对拟不予注册有异议的，可以在二十个工作日内申请复审；对不予注册决定不服的，可以申请行政复议或者提起行政诉讼。",
+       "en": "Applicants may request re-review within twenty working days, and may seek administrative reconsideration or litigation against refusal."
+      },
+      {
+       "zh": "把这些时限加起来你会发现，注册是一个以“月”甚至“年”计的过程，这也是企业更愿意使用目录内原料走备案的原因。",
+       "en": "Adding these up, registration takes months or even years, which is why companies prefer catalogued ingredients and filing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FilingProcess",
+   "beats": [
+    {
+     "slide": {
+      "type": "image",
+      "title": "进口保健食品备案",
+      "img": "p20-0.jpg",
+      "caption": "图 8-3 进口保健食品备案审批程序",
+      "head": "材料符合即备案",
+      "lines": [
+       "申请人在系统填报提交",
+       "审评中心核对备案材料",
+       "不符合退回，符合发凭证"
+      ]
+     },
+     "say": [
+      {
+       "zh": "这是图 8-3，进口保健食品的备案程序，比注册简单得多。申请人在系统里填报提交备案材料。",
+       "en": "This is Figure 8-3, import filing, which is much simpler: the applicant submits materials online."
+      },
+      {
+       "zh": "市场监管总局食品审评中心核对材料，不符合要求的退回申请人，符合要求的当场备案，发放备案凭证。",
+       "en": "The review centre checks them, returns incomplete files, and issues a filing certificate when they comply."
+      },
+      {
+       "zh": "国产保健食品备案程序类似，只是交给省级市场监管部门。备案材料要按《保健食品备案工作指南》等规定准备。",
+       "en": "Domestic filing is similar but handled by provincial regulators, following the filing guidelines."
+      },
+      {
+       "zh": "备案材料包括产品配方、生产工艺、安全性和保健功能评价材料、标签说明书样稿等，备案人要保证产品符合原料目录规定的用量和功能。",
+       "en": "Filing materials include formula, process, safety and function evaluations and label drafts, and must match the catalogue's dosage and function."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "备案不等于免检",
+      "num": "03",
+      "head": "备案人对材料负责",
+      "lines": [
+       "备案信息向社会公开",
+       "备案后接受监督检查",
+       "材料虚假的取消备案"
+      ]
+     },
+     "say": [
+      {
+       "zh": "要注意，备案不是“交了就完事”。备案人要对材料的真实性负责，备案信息要向社会公开，产品上市后同样接受监督检查。",
+       "en": "Filing is not a formality. Filers are responsible for accuracy, filings are public, and products remain subject to inspection."
+      },
+      {
+       "zh": "备案材料虚假的，监管部门要取消备案，并依法处理。",
+       "en": "False filings are cancelled and penalized."
+      },
+      {
+       "zh": "备案制把监管的重心从事前审批移到事中事后，所以抽检、检查和信用监管反而更重要了。",
+       "en": "Filing shifts oversight from pre-approval to ongoing supervision, making sampling, inspection and credit management more important."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Materials",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "注册申报资料",
+      "items": [
+       "申请表与真实性法律责任承诺书",
+       "主体登记证明文件",
+       "研发报告：安全性、保健功能、质量可控性论证",
+       "配方、生产工艺及质量标准",
+       "安全性和保健功能评价材料、各类检测报告",
+       "标签说明书样稿、3 个最小销售包装样品"
+      ]
+     },
+     "say": [
+      {
+       "zh": "注册要准备哪些资料？包括注册申请表和真实性承诺书、主体登记证明、产品研发报告、配方和生产工艺材料。",
+       "en": "What does registration require? An application and truthfulness pledge, entity registration, a development report, and formula and process documents."
+      },
+      {
+       "zh": "还有安全性和保健功能评价材料，功效成分、卫生学、稳定性等检验报告，包装材料信息，标签说明书样稿，以及三个最小销售包装样品。",
+       "en": "Also safety and function evaluations, test reports on active content, hygiene and stability, packaging information, label drafts, and three smallest-unit samples."
+      },
+      {
+       "zh": "以补充维生素、矿物质为目的的，不需要提供动物功能试验和人体试食试验报告；声称的保健功能必须已经列入功能目录。",
+       "en": "Vitamin and mineral supplements need no animal or human function trials, and claimed functions must already be in the catalogue."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "首次进口还要什么",
+      "items": [
+       "境外生产厂商资质证明",
+       "代表机构登记证或经公证的委托书",
+       "在生产国上市销售一年以上的证明",
+       "生产国或国际组织的相关标准",
+       "境外上市使用的包装、标签、说明书实样"
+      ]
+     },
+     "say": [
+      {
+       "zh": "首次进口保健食品注册，申请人必须是上市保健食品的境外生产厂商，由驻华代表机构或委托的境内代理机构办理。",
+       "en": "For first-time imports, the applicant must be the overseas manufacturer, acting through a China office or an appointed agent."
+      },
+      {
+       "zh": "除了国产产品的资料，还要提供厂商资质证明、在生产国上市销售一年以上的证明、相关标准，以及境外上市的包装标签实样。",
+       "en": "Besides domestic materials, they need manufacturer credentials, proof of over a year on the home market, relevant standards and actual packaging."
+      },
+      {
+       "zh": "外文资料要译成中文，申报资料使用中文并附原文。",
+       "en": "Foreign documents must be translated into Chinese, with originals attached."
+      },
+      {
+       "zh": "教材还提到，同一申请人同一产品的不同剂型，如果一个剂型已经做完全部试验，其他剂型可以引用这些试验报告，但工艺有质的变化的除外。",
+       "en": "The textbook adds that if one dosage form of a product has completed all tests, other forms by the same applicant may cite them, unless the process differs substantially."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OtherMatters",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "注册证书的管理",
+      "head": [
+       "事项",
+       "要点"
+      ],
+      "rows": [
+       [
+        "有效期",
+        "5 年；变更后与原证一致"
+       ],
+       [
+        "延续",
+        "届满 6 个月前申请"
+       ],
+       [
+        "变更",
+        "注册人申请并说明理由依据"
+       ],
+       [
+        "技术转让",
+        "受让方重新申请，转让方注销"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "注册证书有效期五年。需要延续的，要在有效期届满六个月前申请，并提交生产销售情况、人群食用情况分析和质量管理体系自查报告等。",
+       "en": "Certificates last five years. Renewal must be sought six months before expiry, with sales data, consumption analysis and quality system self-checks."
+      },
+      {
+       "zh": "变更名称、地址、产品名称、规格、保质期、工艺、标签说明书等，要由注册人申请变更，并按情形提交证明材料。",
+       "en": "Changes to name, address, product name, specifications, shelf life, process or labels require an application with supporting evidence."
+      },
+      {
+       "zh": "技术转让时，受让方要在转让方指导下重新申请注册，技术要求与原申请一致；总局为受让方发新证，同时注销转让方的注册。",
+       "en": "For technology transfer, the transferee re-applies under the transferor's guidance; the new certificate is issued and the transferor's is cancelled."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "违法违规情形",
+      "items": [
+       "隐瞒真实情况或提供虚假材料申请注册",
+       "以欺骗、贿赂等不正当手段取得注册证书",
+       "擅自转让、伪造、涂改、出租、出借注册证书",
+       "监管人员对不符合条件的准予注册",
+       "审评中滥用职权、玩忽职守、徇私舞弊"
+      ]
+     },
+     "say": [
+      {
+       "zh": "违法违规的情形，既包括申请人隐瞒情况、提供虚假材料、以欺骗贿赂手段取得证书、伪造涂改出租出借证书，也包括监管人员违规准予注册、滥用职权。",
+       "en": "Violations include applicants hiding facts, falsifying data, obtaining certificates by fraud or bribery, or forging and lending them, as well as officials approving unqualified applications or abusing power."
+      },
+      {
+       "zh": "这些行为依照食品安全法和注册与备案管理办法追究责任。",
+       "en": "These are punished under the Food Safety Law and the registration and filing measures."
+      },
+      {
+       "zh": "比如以欺骗、贿赂手段取得注册证书的，证书要被撤销，申请人在一定年限内不得再次申请。",
+       "en": "For example, certificates obtained by fraud or bribery are revoked, and the applicant is barred from reapplying for a period."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "益生菌申报规定在修订",
+      "old": "以益生菌等为原料的产品按有关规定提供申报资料",
+      "now": "《使用益生菌原料保健食品注册备案申报规定（征求意见稿）》",
+      "date": "2026-07-24 至 08-24 征求意见",
+      "stamp": "修订中",
+      "note": "拟要求菌株明确到菌株号，并建立纳入原料目录的通道"
+     },
+     "say": [
+      {
+       "zh": "最后看一个正在发生的变化。教材说，以益生菌等为原料的产品要按有关规定另交资料。",
+       "en": "One last ongoing change. The textbook says probiotic products need extra materials under separate rules."
+      },
+      {
+       "zh": "2026 年 7 月，市场监管总局发布了使用益生菌原料保健食品注册备案申报规定的征求意见稿。",
+       "en": "In July 2026 the regulator released draft filing and registration rules for probiotic health food."
+      },
+      {
+       "zh": "征求意见稿拟要求菌株明确到菌株号，并建立益生菌纳入原料目录的通道。",
+       "en": "In July 2026 the regulator released draft rules for probiotic health food, requiring strain-level identification and creating a path into the raw material catalogue."
+      },
+      {
+       "zh": "这说明保健食品的监管还在持续细化，查规定时一定要看最新版本。",
+       "en": "Regulation keeps getting more detailed, so always check the latest version."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Supervision",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "上市以后谁来管",
+      "cards": [
+       {
+        "head": "生产许可",
+        "text": "省级市场监管部门审批，载明注册号或备案号"
+       },
+       {
+        "head": "经营备案",
+        "text": "只卖预包装保健食品的门店办理备案"
+       },
+       {
+        "head": "经营场所",
+        "text": "显要位置标注“不是药物”的消费提示"
+       },
+       {
+        "head": "日常监管",
+        "text": "监督检查、抽检、信用档案、查处违法"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "注册或备案只是产品上市的第一步。生产保健食品还要取得食品生产许可，这项许可由省级市场监管部门审批，上一课讲过。",
+       "en": "Registration or filing is only the first step. Producers also need a production licence from provincial regulators, as covered last lesson."
+      },
+      {
+       "zh": "许可证副本要载明产品的注册号或备案号；接受委托生产的，还要载明委托企业的名称和住所。",
+       "en": "The licence lists each product's registration or filing number, and for contract production, the commissioning company."
+      },
+      {
+       "zh": "申请生产许可和延续时，保健食品企业要提交生产质量管理体系文件和运行情况的自查报告。",
+       "en": "Health food makers must submit quality management system documents and self-inspection reports when applying or renewing."
+      },
+      {
+       "zh": "经营环节，只卖预包装保健食品的门店办理备案即可；但在经营场所和网络平台，都要显著标注“保健食品不是药物，不能代替药物治疗疾病”。",
+       "en": "Shops selling only prepackaged health food just file a record, but stores and platforms must display that health food is not medicine."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "会议营销为什么难管",
+      "num": "04",
+      "head": "风险在宣传，不在许可",
+      "lines": [
+       "讲座、旅游、免费体检引流",
+       "口头夸大功能，不留书面证据",
+       "目标多是老年人"
+      ]
+     },
+     "say": [
+      {
+       "zh": "回到张阿姨的经历。像健康讲座、免费体检、旅游团这样的会议营销，产品本身可能有合法批号，问题出在口头夸大宣传。",
+       "en": "Back to Auntie Zhang. In seminar-style marketing such as health talks and free check-ups, the product may be legal; the problem is exaggerated verbal claims."
+      },
+      {
+       "zh": "这类销售常常针对老年人，现场不留书面材料，事后取证难。这也是为什么法规要求经营场所醒目提示、广告先审后发。",
+       "en": "Such sales often target the elderly and leave no paper trail, which is why rules require prominent notices and pre-approved ads."
+      },
+      {
+       "zh": "如果你是市场监管执法人员，接到张阿姨子女的投诉，你会先收集哪些证据？",
+       "en": "If you were an enforcement officer receiving a complaint from her children, what evidence would you collect first?",
+       "ask": true
+      },
+      {
+       "zh": "可以想到的有：产品包装和注册备案号、购买凭证、讲座的宣传单或录音录像、其他购买者的证言。",
+       "en": "Possible items: the package and its number, receipts, flyers or recordings from the talk, and statements from other buyers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ConsumerGuide",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "帮张阿姨看懂一盒保健食品",
+      "steps": [
+       {
+        "label": "看标志",
+        "text": "左上方有规范的蓝帽子"
+       },
+       {
+        "label": "看批号",
+        "text": "国食健注或食健备编号"
+       },
+       {
+        "label": "看功能",
+        "text": "是否在目录内、与批准一致"
+       },
+       {
+        "label": "看人群",
+        "text": "适宜与不适宜人群"
+       },
+       {
+        "label": "看警示",
+        "text": "不是药物，不能代替药物"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "最后，我们把这一课的知识串起来，帮张阿姨看懂那盒产品。第一看标志：主要展示版面左上方有没有规范的保健食品标志。",
+       "en": "Let's tie it together and read Auntie Zhang's box. First, the logo: is the standard health food logo at the top left of the main panel?"
+      },
+      {
+       "zh": "第二看批号：是国食健注还是食健备开头，可以到市场监管部门公开的注册备案信息里核对。",
+       "en": "Second, the number: does it start with the registration or filing prefix, and does it match public records?"
+      },
+      {
+       "zh": "第三看功能：标的功能是否在目录内，是否和批准的一字不差；出现降血糖、治疗、停药这样的字眼，就可以判断违规。",
+       "en": "Third, the function: is it in the catalogue and identical to the approved wording? Words like 'lowers blood sugar', 'cures' or 'stop medication' are violations."
+      },
+      {
+       "zh": "第四看人群，第五看警示语。警示用语区应当醒目，写着保健食品不是药物，不能代替药物治疗疾病。",
+       "en": "Fourth, the target groups; fifth, the warning area, which must clearly say health food is not medicine."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Summary",
+   "beats": [
+    {
+     "slide": {
+      "type": "summary",
+      "title": "本课小结",
+      "items": [
+       "定义按 GB 16740—2014：不以治病为目的",
+       "不得有急性、亚急性或慢性危害",
+       "功能目录：非营养素 24 项，2023 年版",
+       "警示用语区不小于 20%，蓝帽子规范标注",
+       "目录外原料、首次进口要注册",
+       "目录内原料、进口营养素补充剂备案"
+      ]
+     },
+     "say": [
+      {
+       "zh": "我们小结一下。保健食品的定义按 GB 16740—2014：声称保健功能或补充维生素矿物质，不以治疗疾病为目的，不得有任何急慢性危害。",
+       "en": "To sum up: under GB 16740-2014, health food claims health functions or supplements nutrients, does not treat disease, and must cause no harm."
+      },
+      {
+       "zh": "能声称什么功能，看功能目录：非营养素补充剂是 2023 年版的二十四项，营养素补充剂也是 2023 年版。",
+       "en": "Claims follow the catalogues: 24 non-nutrient functions in the 2023 edition, and the 2023 nutrient supplement catalogue."
+      },
+      {
+       "zh": "标签要有警示用语区和规范的保健食品标志，广告要经省级市场监管部门审查，并声明保健食品不是药物。",
+       "en": "Labels need a warning area and the standardized logo; ads need provincial review and must state that health food is not medicine."
+      },
+      {
+       "zh": "监管上是注册和备案双轨制：目录外原料和首次进口的要注册，目录内原料和进口营养素补充剂备案。",
+       "en": "Regulation is dual-track: non-catalogue ingredients and first imports are registered; catalogued ingredients and imported nutrient supplements are filed."
+      },
+      {
+       "zh": "现在，你可以告诉张阿姨：蓝帽子只说明它是合法的保健食品，保健食品不是药物，不能代替降糖药。",
+       "en": "Now you can tell Auntie Zhang: the blue hat only means a legal health food, and health food is not medicine and cannot replace her diabetes drugs."
+      },
+      {
+       "zh": "下一课，我们进入第九章，继续看其他领域的食品安全监管。",
+       "en": "Next lesson, we move on to Chapter 9."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "第一节 保健食品的安全性要求",
+   "scenes": [
+    "Hook",
+    "Title",
+    "Definition",
+    "Categories",
+    "SafetyReq",
+    "Labeling",
+    "Advertising",
+    "Functions",
+    "ActiveIngredients"
+   ],
+   "points": [
+    "定义（GB 16740—2014）：声称具有保健功能或以补充维生素、矿物质为目的的食品，适宜特定人群，**不以治疗疾病为目的**，不产生任何急性、亚急性或慢性危害。",
+    "与普通食品的区别：可用片剂、胶囊等剂型，可标示保健功能；与药品的区别：不以治病为目的、不得有毒副作用。",
+    "应具备的要求：安全、配方和工艺有科学依据（原料目录与功能目录）、通过科学实验、符合卫生要求、标签说明书合规、广告合法。",
+    "标签：警示用语区位于主要展示版面、面积不小于 20%，标注“保健食品不是药物，不能代替药物治疗疾病”；保健食品标志规范标注在左上方。",
+    "广告：省级市场监管部门审查，显著标明批准文号、警示语、保健食品标志、适宜和不适宜人群；不得用专家、患者作证明。",
+    "功能目录：非营养素补充剂 2023 年版共 **24 项**（由 27 项调整），营养素补充剂功能目录和原料目录均为 2023 年版。"
+   ],
+   "laws": [
+    {
+     "old": "教材：GB 16740—2014《食品安全国家标准 保健食品》",
+     "now": "GB 16740—2014 仍现行（未见新版）",
+     "date": "2014-12-24 发布，2015-05-24 实施",
+     "status": "修订",
+     "note": "核对结论：现行有效，教材定义可继续使用。status 仅为格式需要，实际无变化。",
+     "src": "https://www.sanidad.gob.es/areas/sanidadExterior/exportacion/operadores/informacionEspecifica/docs/China_GB-16740-2014.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：《保健食品原料目录与保健功能目录管理办法》（局令第 13 号，列于原国家食品药品监督管理总局名下）",
+     "now": "《保健食品原料目录与保健功能目录管理办法》（国家市场监督管理总局令第 13 号）",
+     "date": "2019-08-02 公布，2019-10-01 施行",
+     "status": "更名",
+     "note": "发布机关应为国家市场监督管理总局；目录由市场监管总局会同国家卫生健康委、国家中医药局制定、调整、公布。",
+     "src": "https://faolex.fao.org/docs/pdf/chn160116.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：2022 年《允许保健食品声称的保健功能目录 非营养素补充剂（2022年版）》征求意见稿",
+     "now": "《允许保健食品声称的保健功能目录 非营养素补充剂（2023年版）》及配套文件",
+     "date": "2023-08 发布，自发布之日起实施",
+     "status": "新发布",
+     "note": "27 项调整为 24 项，删除改善生长发育、促进泌乳、改善皮肤油分；功能评价方法改为推荐性；已注册备案产品 5 年过渡期。教材思考题“几大类多少项”应按此回答。",
+     "src": "https://www.gov.cn/lianbo/bumen/202309/content_6901834.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：2020 年《允许保健食品声称的保健功能目录（一）》（营养素补充剂，22 种营养素）",
+     "now": "《保健食品原料目录 营养素补充剂（2023年版）》《允许保健食品声称的保健功能目录 营养素补充剂（2023年版）》",
+     "date": "2023-06 发布，2023-10-01 施行",
+     "status": "替代",
+     "note": "新增 DHA、酪蛋白磷酸肽+钙等；同期发布大豆分离蛋白、乳清蛋白原料目录。",
+     "src": "https://www.tid.gov.hk/english/aboutus/tradecircular/cic/asia/2023/files/ci2023440a.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：2019 年市场监管总局发布《保健食品标注警示用语指南》",
+     "now": "《保健食品标注警示用语指南》",
+     "date": "2019 年发布，2020-01-01 实施",
+     "status": "新发布",
+     "note": "补充实施日期与格式：警示用语区面积不小于所在面 20%，黑体字；标注投诉服务电话。",
+     "src": "https://www.jiemian.com/article/3424976.html",
+     "verified": true
+    },
+    {
+     "old": "教材：保健食品外包装有统一标志（《保健食品标志规定》卫法监发〔1996〕38 号）",
+     "now": "《保健食品标志规范标注指南》（市场监管总局 2023 年公告）",
+     "date": "2023-12 发布并实施",
+     "status": "新发布",
+     "note": "规范“蓝帽子”图形比例、颜色，标注在最小销售包装主要展示版面左上方。公告号与确切日期（12 月 12 日或 22 日）各来源不一，待核实。",
+     "src": "https://paper.people.com.cn/rmrb/html/2024-01/03/nw.D110000renmrb_20240103_4-19.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：GB 7718—2011《食品安全国家标准 预包装食品标签通则》",
+     "now": "GB 7718—2025《食品安全国家标准 预包装食品标签通则》",
+     "date": "2025-03 发布，2027-03-16 实施",
+     "status": "替代",
+     "note": "过渡期内 2011 版仍可执行；GB 28050—2025 营养标签通则同步发布、同日实施。确切发布日期待核实。",
+     "src": "https://www.fas.usda.gov/data/china-prepackaged-food-labeling-standards-finalized",
+     "verified": true
+    },
+    {
+     "old": "教材：保健食品广告经省级食品药品监督管理部门审查批准，声明“本品不能代替药物”",
+     "now": "《药品、医疗器械、保健食品、特殊医学用途配方食品广告审查管理暂行办法》（市场监管总局令第 21 号）",
+     "date": "2019-12-24 公布，2020-03-01 施行",
+     "status": "替代",
+     "note": "省级市场监管部门审查；须显著标明“保健食品不是药物，不能代替药物治疗疾病”、保健食品标志、适宜和不适宜人群及广告批准文号。2026 年 5 月已发布修订征求意见稿。",
+     "src": "https://www.gov.cn/gongbao/content/2020/content_5488918.htm",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "保健食品",
+     "def": "声称具有保健功能或以补充维生素、矿物质为目的的食品，不以治疗疾病为目的，不得产生任何急性、亚急性或慢性危害。"
+    },
+    {
+     "term": "营养素补充剂",
+     "def": "以补充维生素、矿物质等营养物质为目的的保健食品，有单独的原料目录和功能目录。"
+    },
+    {
+     "term": "功效成分／标志性成分",
+     "def": "保健食品中起调节作用或能代表产品特征的成分，须定性定量并标示含量。"
+    },
+    {
+     "term": "警示用语区",
+     "def": "最小销售包装主要展示版面上、面积不小于所在面 20% 的区域，标注“保健食品不是药物，不能代替药物治疗疾病”。"
+    }
+   ],
+   "timeline": [
+    {
+     "year": "1996—1997",
+     "text": "原卫生部公布受理保健功能 24 项"
+    },
+    {
+     "year": "2003",
+     "text": "《保健食品检验与评价技术规范》，扩为 27 项"
+    },
+    {
+     "year": "2019",
+     "text": "原料目录与保健功能目录管理办法施行"
+    },
+    {
+     "year": "2020",
+     "text": "营养素补充剂功能目录；辅酶Q10 等 5 种原料入目录"
+    },
+    {
+     "year": "2023",
+     "text": "非营养素补充剂功能目录 24 项；营养素补充剂两目录更新"
+    }
+   ],
+   "demos": [
+    "sort-claim"
+   ],
+   "check": {
+    "q": "按《允许保健食品声称的保健功能目录 非营养素补充剂（2023年版）》，下列哪一项是允许的规范声称？",
+    "options": [
+     "辅助降血压",
+     "减肥",
+     "有助于控制体内脂肪",
+     "促进泌乳"
+    ],
+    "answer": 2,
+    "why": "2023 年版将“减肥”调整为“有助于控制体内脂肪”，“辅助降血压”调整为“有助于维持血压健康水平”，“促进泌乳”已删除。"
+   }
+  },
+  {
+   "title": "第二节 保健食品的监督管理",
+   "scenes": [
+    "LegalFramework",
+    "RegisterOrFile",
+    "RegisterProcess",
+    "FilingProcess",
+    "Materials",
+    "OtherMatters",
+    "Supervision",
+    "ConsumerGuide",
+    "Summary"
+   ],
+   "points": [
+    "法律依据：食品安全法第七十四至八十三条（2015 年修订，2018、2021、2025 年修正）；具体规定由国务院食品安全监督管理部门（市场监管总局）会同有关部门制定。",
+    "核心规章：《保健食品注册与备案管理办法》（原食药监总局令第 22 号，2020 年市场监管总局令第 31 号修订）。",
+    "**注册**：使用原料目录以外原料的；首次进口的（营养素补充剂除外）。**备案**：原料已列入目录的；首次进口的营养素补充剂。",
+    "注册由市场监管总局负责：受理后 3 个工作日送审评，审评 60 个工作日（可延 20 日），总局 20 个工作日内决定，10 个工作日内发证。",
+    "国产备案由省级市场监管部门负责，进口营养素补充剂备案由总局负责；注册证书有效期 5 年，届满 6 个月前申请延续。",
+    "编号：国食健注 G/J + 4 位年号 + 4 位序号；食健备 G + 4 位年号 + 2 位省码 + 6 位序号，进口为食健备 J + 年号 + 00 + 序号。"
+   ],
+   "laws": [
+    {
+     "old": "教材：《保健食品注册与备案管理办法》（局令第 22 号）",
+     "now": "《保健食品注册与备案管理办法》（2016 年原食药监总局令第 22 号公布，2020 年市场监管总局令第 31 号修订）",
+     "date": "2016-07-01 施行；2020-10-23 修订",
+     "status": "修订",
+     "note": "2020 年修订主要是机构名称等调整；截至 2026-12 未见新的修订版正式公布。",
+     "src": "https://faolex.fao.org/docs/pdf/chn160116.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：《中华人民共和国食品安全法》2015 年 4 月 24 日公布",
+     "now": "《中华人民共和国食品安全法》2025 年修正",
+     "date": "2025-09-12 通过，2025-12-01 施行",
+     "status": "修订",
+     "note": "保健食品条文（第七十四至八十三条）主体不变；第八十一、八十二条增加婴幼儿配方液态乳；另增重点液态食品散装运输许可。",
+     "src": "https://www.news.cn/politics/20250913/86071bc4b643476f98fac74fb3705f08/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品添加剂新品种管理办法》（卫法监发〔2010〕第 73 号）",
+     "now": "《食品添加剂新品种管理办法》（卫生部令第 73 号，2017 年国家卫生计生委令第 18 号修订）",
+     "date": "2010-03-30 发布；2017-12-26 修订",
+     "status": "修订",
+     "note": "教材文号写法有误，应为卫生部令第 73 号。",
+     "src": "https://www.nhc.gov.cn/wjw/c100221/202201/fca8afddc0da478db2d471c4b63fb230/files/食品添加剂新品种管理办法.doc",
+     "verified": true
+    },
+    {
+     "old": "教材：《保健食品管理办法》（卫生部令第 46 号，1996）",
+     "now": "已被食品安全法及《保健食品注册与备案管理办法》等新制度取代",
+     "date": "待核实",
+     "status": "废止",
+     "note": "待核实：未查到明确废止该规章的文件，但其审批制度已由 2005 年注册管理办法、2016 年注册与备案管理办法取代，不宜再作为现行依据。",
+     "src": "https://www.gov.cn/gongbao/content/2016/content_5070761.htm",
+     "verified": false
+    },
+    {
+     "old": "教材：《保健食品注册申请服务指南（2016年版）》《保健食品备案工作指南（试行）》",
+     "now": "仍为现行配套文件（未检索到替代新版）",
+     "date": "待核实",
+     "status": "修订",
+     "note": "待核实：2023 年后功能检验与评价方法等配套文件已更新，服务指南与备案指南是否有新版请以市场监管总局特殊食品司公告为准。",
+     "src": "https://www.samr.gov.cn/",
+     "verified": false
+    },
+    {
+     "old": "教材：以真菌、益生菌等为原料的产品按有关规定提供申报资料",
+     "now": "《使用益生菌原料保健食品注册备案申报规定（征求意见稿）》",
+     "date": "2026-07-24 至 2026-08-24 征求意见",
+     "status": "修订",
+     "note": "修订《益生菌类保健食品申报与审评规定（试行）》；拟要求菌株明确到菌株号、保质期内活菌数不少于 10⁷ CFU/mL(g)。正式版待发布。",
+     "src": "https://www.news.cn/food/20260724/a760fc8535d54c3a9ffaad27b7e3ead7/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：国家食品药品监督管理总局负责保健食品注册",
+     "now": "国家市场监督管理总局负责注册；省级市场监管部门负责国产备案",
+     "date": "2018 年机构改革",
+     "status": "更名",
+     "note": "讲稿一律使用现行机构名称。",
+     "src": "https://faolex.fao.org/docs/pdf/chn160116.pdf",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "保健食品注册",
+     "def": "市场监管总局对目录外原料保健食品和首次进口保健食品的安全性、保健功能和质量可控性进行审查并决定是否准予上市的过程。"
+    },
+    {
+     "term": "保健食品备案",
+     "def": "对原料已列入目录的保健食品和首次进口营养素补充剂，将其安全性、功能和质量可控性材料提交存档、公开、备查。"
+    },
+    {
+     "term": "首次进口的保健食品",
+     "def": "非同一国家、同一企业、同一配方申请中国境内上市销售的保健食品。"
+    }
+   ],
+   "flow": {
+    "title": "保健食品注册程序",
+    "steps": [
+     {
+      "label": "受理",
+      "detail": "总局受理机构受理，3 个工作日内送审评机构"
+     },
+     {
+      "label": "技术审评",
+      "detail": "60 个工作日完成，可延长 20 个工作日"
+     },
+     {
+      "label": "现场核查与复核检验",
+      "detail": "分别 30、60 个工作日内完成，不计入审评时限"
+     },
+     {
+      "label": "注册决定",
+      "detail": "总局自受理之日起 20 个工作日内作出"
+     },
+     {
+      "label": "发证",
+      "detail": "决定后 10 个工作日内送达；证书有效期 5 年"
+     }
+    ]
+   },
+   "demos": [
+    "sort-register",
+    "case-label"
+   ],
+   "check": {
+    "q": "某境外企业首次向我国出口一款仅补充钙和维生素 D 的产品，原料均在营养素补充剂原料目录内。它应当：",
+    "options": [
+     "向国家市场监督管理总局申请注册",
+     "向国家市场监督管理总局备案",
+     "向省级市场监管部门备案",
+     "无需注册或备案"
+    ],
+    "answer": 1,
+    "why": "首次进口的营养素补充剂（营养物质在目录内）实行备案，由国家市场监督管理总局负责。"
+   }
+  }
+ ],
+ "demos": {
+  "sort-claim": {
+   "type": "sort",
+   "title": "这句话能不能印在包装上",
+   "hint": "按现行功能目录、警示用语和广告规定，判断每条表述是否合规。",
+   "neutral": false,
+   "bins": [
+    "可以使用",
+    "不得使用"
+   ],
+   "items": [
+    {
+     "text": "有助于维持血糖健康水平（产品经注册批准该功能）",
+     "bin": 0,
+     "why": "属于 2023 年版功能目录内的规范表述，且与批准功能一致。"
+    },
+    {
+     "text": "保健食品不是药物，不能代替药物治疗疾病",
+     "bin": 0,
+     "why": "这是必须标注的警示用语。"
+    },
+    {
+     "text": "补充钙（营养素补充剂备案产品）",
+     "bin": 0,
+     "why": "营养素补充剂可声称补充相应营养物质。"
+    },
+    {
+     "text": "降血糖，糖尿病人可减少用药",
+     "bin": 1,
+     "why": "涉及疾病治疗功能，并诱导减少药物治疗，严重违法。"
+    },
+    {
+     "text": "安全无毒副作用，纯天然",
+     "bin": 1,
+     "why": "广告审查办法明确禁止含有“安全无毒副作用”和暗示天然即安全的内容。"
+    },
+    {
+     "text": "预防癌症、抗肿瘤",
+     "bin": 1,
+     "why": "不得涉及疾病预防、治疗功能；“辅助抑制肿瘤”等功能也早已不再受理。"
+    },
+    {
+     "text": "促进泌乳",
+     "bin": 1,
+     "why": "2023 年版目录已删除该功能。"
+    },
+    {
+     "text": "某医院主任医师推荐",
+     "bin": 1,
+     "why": "不得利用医师、专家、患者等名义作推荐证明。"
+    }
+   ]
+  },
+  "sort-register": {
+   "type": "sort",
+   "title": "注册还是备案",
+   "hint": "按《保健食品注册与备案管理办法》，判断每个产品应走哪条路径、由谁负责。",
+   "neutral": true,
+   "bins": [
+    "向总局申请注册",
+    "向总局备案",
+    "向省级部门备案"
+   ],
+   "items": [
+    {
+     "text": "国产产品，使用一种尚未列入原料目录的植物提取物",
+     "bin": 0,
+     "why": "使用目录外原料，须注册。"
+    },
+    {
+     "text": "首次进口的鱼油软胶囊，声称有助于维持血脂健康水平",
+     "bin": 0,
+     "why": "首次进口且不属于营养素补充剂，须注册。"
+    },
+    {
+     "text": "首次进口的复合维生素片，原料均在营养素目录内",
+     "bin": 1,
+     "why": "首次进口的营养素补充剂实行备案，由总局负责。"
+    },
+    {
+     "text": "首次进口的钙片，原料在营养素目录内",
+     "bin": 1,
+     "why": "同上，属进口营养素补充剂备案。"
+    },
+    {
+     "text": "国产褪黑素片，按原料目录规定用量和功能",
+     "bin": 2,
+     "why": "褪黑素已列入原料目录，国产产品向省级部门备案。"
+    },
+    {
+     "text": "国产维生素 C 咀嚼片",
+     "bin": 2,
+     "why": "原料在营养素补充剂目录内，国产备案。"
+    }
+   ]
+  },
+  "case-label": {
+   "type": "case",
+   "title": "你是保健食品企业的质量负责人",
+   "intro": "练习情景（已简化）：公司一款已备案的辅酶Q10 胶囊准备上市，市场部送来包装设计稿和一份广告方案，请你把关。",
+   "nodes": {
+    "start": {
+     "text": "设计稿主要展示版面右下角放了一行小字警示语，面积约占 5%。你怎么处理？",
+     "choices": [
+      {
+       "label": "可以，有警示语就行",
+       "to": "smallwarn"
+      },
+      {
+       "label": "退回：警示用语区要在主要展示版面，面积不小于所在面 20%",
+       "to": "logo"
+      }
+     ]
+    },
+    "smallwarn": {
+     "text": "《保健食品标注警示用语指南》要求警示用语区位于主要展示版面，所占面积不小于所在面的 20%，用黑体字。5% 不符合要求。",
+     "end": "bad",
+     "retry": "start"
+    },
+    "logo": {
+     "text": "设计师为了美观，把蓝帽子标志改成了金色并放在背面。可以吗？",
+     "choices": [
+      {
+       "label": "不行，按规范的图形和颜色标在主要展示版面左上方",
+       "to": "claim"
+      },
+      {
+       "label": "可以，只要有标志就行",
+       "to": "badlogo"
+      }
+     ]
+    },
+    "badlogo": {
+     "text": "《保健食品标志规范标注指南》对图形比例和颜色有明确要求，标志应规范标注在主要展示版面的左上方。",
+     "end": "bad",
+     "retry": "logo"
+    },
+    "claim": {
+     "text": "市场部想把功能写成“增强免疫、抗衰老”。备案的功能是“有助于增强免疫力、有助于抗氧化”。怎么办？",
+     "choices": [
+      {
+       "label": "严格按备案的功能表述，一字不改",
+       "to": "ad"
+      },
+      {
+       "label": "写“抗衰老”更吸引人，意思差不多",
+       "to": "badclaim"
+      }
+     ]
+    },
+    "badclaim": {
+     "text": "标示的保健功能必须与注册或备案的功能一致，不得增减文字；“延缓衰老”早已不在受理范围，也不在 2023 年版功能目录内。",
+     "end": "bad",
+     "retry": "claim"
+    },
+    "ad": {
+     "text": "广告方案打算请一位医生出镜推荐，直接在网上投放。你的意见？",
+     "choices": [
+      {
+       "label": "同意，医生推荐更可信",
+       "to": "badad"
+      },
+      {
+       "label": "不能用医生推荐；广告须先经省级市场监管部门审查，取得批准文号",
+       "to": "good"
+      }
+     ]
+    },
+    "badad": {
+     "text": "广告审查办法禁止使用医师、专家、患者等名义或形象作推荐、证明，且保健食品广告未经审查不得发布。",
+     "end": "bad",
+     "retry": "ad"
+    },
+    "good": {
+     "text": "把关到位。记住几条底线：警示用语区不小于 20%，蓝帽子规范标注，功能表述与注册备案一致，广告先审后发、显著标明“保健食品不是药物，不能代替药物治疗疾病”。",
+     "end": "good"
+    }
+   }
+  }
+ },
+ "quiz": [
+  {
+   "q": "现行国家标准中保健食品定义所在的标准是：",
+   "options": [
+    "GB 7718—2011",
+    "GB 16740—2014",
+    "GB 14880—2012",
+    "GB 2760—2024"
+   ],
+   "answer": 1,
+   "why": "GB 16740—2014《食品安全国家标准 保健食品》规定了保健食品的定义，仍现行有效。"
+  },
+  {
+   "q": "保健食品与药品的根本区别在于：",
+   "options": [
+    "保健食品不能做成胶囊",
+    "保健食品不以治疗疾病为目的，且不得产生任何急慢性危害",
+    "保健食品价格更低",
+    "保健食品不需要任何审批"
+   ],
+   "answer": 1,
+   "why": "保健食品可以用片剂胶囊剂型，但不以治病为目的，必须对人体不产生任何急性、亚急性或慢性危害。"
+  },
+  {
+   "q": "《允许保健食品声称的保健功能目录 非营养素补充剂（2023年版）》收录的保健功能共有：",
+   "options": [
+    "22 项",
+    "24 项",
+    "27 项",
+    "28 项"
+   ],
+   "answer": 1,
+   "why": "由原 27 项调整为 24 项，删除了改善生长发育、促进泌乳、改善皮肤油分。"
+  },
+  {
+   "q": "保健食品警示用语区的面积要求是：",
+   "options": [
+    "不小于所在面的 5%",
+    "不小于所在面的 10%",
+    "不小于所在面的 20%",
+    "没有要求"
+   ],
+   "answer": 2,
+   "why": "《保健食品标注警示用语指南》要求不小于其所在面的 20%。"
+  },
+  {
+   "q": "保健食品广告由哪个部门审查？",
+   "options": [
+    "国家卫生健康委",
+    "省级市场监督管理部门",
+    "县级市场监督管理部门",
+    "广告发布平台自行审核"
+   ],
+   "answer": 1,
+   "why": "按市场监管总局令第 21 号，各省级市场监管部门、药品监管部门为广告审查机关。"
+  },
+  {
+   "q": "下列应当申请保健食品注册的是：",
+   "options": [
+    "使用目录内原料的国产产品",
+    "首次进口的营养素补充剂",
+    "使用原料目录以外原料的保健食品",
+    "国产维生素 C 片"
+   ],
+   "answer": 2,
+   "why": "使用目录外原料的，以及首次进口的非营养素补充剂，应当注册。"
+  },
+  {
+   "q": "国产保健食品备案由哪一级部门负责？",
+   "options": [
+    "国家市场监督管理总局",
+    "省级市场监督管理部门",
+    "设区的市级市场监督管理部门",
+    "县级市场监督管理部门"
+   ],
+   "answer": 1,
+   "why": "省级市场监管部门负责本行政区域内保健食品备案管理。"
+  },
+  {
+   "q": "保健食品注册证书的有效期和延续申请时间是：",
+   "options": [
+    "3 年，届满 3 个月前",
+    "5 年，届满 6 个月前",
+    "5 年，届满 30 个工作日前",
+    "长期有效"
+   ],
+   "answer": 1,
+   "why": "注册证书有效期 5 年，应在有效期届满 6 个月前申请延续。"
+  },
+  {
+   "q": "进口保健食品注册号的格式是：",
+   "options": [
+    "国食健注 G + 年号 + 序号",
+    "国食健注 J + 年号 + 序号",
+    "食健备J+年号+00+序号",
+    "SC + 14 位数字"
+   ],
+   "answer": 1,
+   "why": "国产为 G，进口为 J；“食健备”是备案号。"
+  },
+  {
+   "q": "《保健食品原料目录与保健功能目录管理办法》的发布机关是：",
+   "options": [
+    "原卫生部",
+    "原国家食品药品监督管理总局",
+    "国家市场监督管理总局",
+    "国家中医药管理局"
+   ],
+   "answer": 2,
+   "why": "该办法为国家市场监督管理总局令第 13 号，2019 年 10 月 1 日施行；教材列于原食药监总局名下有误。"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "《中华人民共和国食品安全法》对“保健食品”作了哪些具体规定？监管的具体办法由那一级部门规定？",
+   "kind": "简答",
+   "answer": [
+    "现行食品安全法（2015 年修订，2018、2021、2025 年修正）第七十四条至第八十三条对保健食品等特殊食品作出规定，国家对其实行严格监督管理。",
+    "保健食品声称保健功能应当具有科学依据，不得对人体产生急性、亚急性或者慢性危害。",
+    "原料目录和允许声称的保健功能目录由国务院食品安全监督管理部门会同国务院卫生行政部门、国家中医药管理部门制定、调整并公布；目录内原料只能用于保健食品生产。",
+    "使用目录外原料的保健食品和首次进口的保健食品应当注册，首次进口的营养素补充剂和目录内原料的保健食品应当备案。",
+    "标签、说明书不得涉及疾病预防、治疗功能，内容应当真实，载明适宜人群、不适宜人群、功效成分或标志性成分及含量，并声明“本品不能代替药物”；广告应经省级食品安全监督管理部门审查。",
+    "具体办法：2009 年食品安全法规定由国务院规定；现行法下，注册备案等具体规定由国务院食品安全监督管理部门即国家市场监督管理总局以部门规章制定，如《保健食品注册与备案管理办法》《保健食品原料目录与保健功能目录管理办法》。"
+   ]
+  },
+  {
+   "q": "我国卫生行政部门目前对声称有特定保健功能的食品采取哪些主要监管措施？",
+   "kind": "简答",
+   "answer": [
+    "说明：2013 年以后保健食品监管职责已由卫生行政部门转到食品药品监管部门，2018 年起由国家市场监督管理总局负责；国家卫生健康委参与目录制定和标准管理。",
+    "目录管理：原料目录和保健功能目录（非营养素补充剂 2023 年版 24 项，营养素补充剂 2023 年版）。",
+    "注册与备案双轨制：目录外原料和首次进口产品注册，目录内原料和进口营养素补充剂备案。",
+    "生产许可：保健食品生产许可由省级市场监管部门负责，须符合生产质量管理规范。",
+    "标签与标志：标签说明书内容法定，警示用语区不小于 20%，保健食品标志规范标注。",
+    "广告审查：省级市场监管部门审查，显著标明警示语，禁止疾病治疗宣传和专家患者证明。",
+    "日常监督：监督检查、抽检、信用监管，依法查处违法行为。"
+   ]
+  },
+  {
+   "q": "保健食品的保健功能有哪几大类？",
+   "kind": "简答",
+   "answer": [
+    "按监管分类，保健功能分为两大类：营养素补充剂类和非营养素补充剂类，分别有各自的功能目录。",
+    "营养素补充剂：声称补充维生素、矿物质等营养物质，如补充钙、铁、锌、维生素 C、维生素 D 等（2023 年版目录）。",
+    "非营养素补充剂：2023 年版目录共 24 项，如有助于增强免疫力、有助于抗氧化、辅助改善记忆、缓解视觉疲劳、清咽润喉、有助于改善睡眠、缓解体力疲劳、耐缺氧、有助于控制体内脂肪、有助于改善骨密度、改善缺铁性贫血、有助于调节肠道菌群、有助于润肠通便、辅助保护胃黏膜、有助于维持血脂、血糖、血压健康水平、对化学性肝损伤有辅助保护作用等。",
+    "沿革：1996—1997 年 24 项，2003 年扩为 27 项，2023 年调整为 24 项，删除改善生长发育、促进泌乳、改善皮肤油分。",
+    "教材所引 2022 年征求意见稿将 24 项大体分为三种类型，可作为理解参考；正式目录以 2023 年版为准。"
+   ]
+  },
+  {
+   "q": "简述我国生产保健食品和进口保健食品的注册申请与审批程序。",
+   "kind": "简答",
+   "answer": [
+    "依据：《保健食品注册与备案管理办法》（2016 年原食药监总局令第 22 号，2020 年修订）。",
+    "适用范围：使用原料目录以外原料的国产保健食品，以及首次进口的保健食品（营养素补充剂除外）须注册；其余按规定备案。",
+    "受理：国家市场监督管理总局受理机构受理，材料不全一次告知补正；受理后 3 个工作日内送审评机构。",
+    "技术审评：60 个工作日内完成，可延长 20 个工作日；必要时现场核查（30 个工作日）和复核检验（60 个工作日），任一环节不符合可终止审评。",
+    "决定与发证：总局自受理之日起 20 个工作日内作出决定，10 个工作日内发证；证书有效期 5 年，注册号为国食健注 G（国产）或 J（进口）+ 年号 + 序号。",
+    "进口产品特殊要求：申请人须为境外生产厂商，经驻华代表机构或境内代理机构办理；另交厂商资质、生产国上市一年以上证明、相关标准、境外包装标签实样等，资料使用中文并附原文。",
+    "备案程序：国产向省级部门、进口营养素补充剂向总局提交材料，符合要求当场备案，发放备案凭证。"
+   ]
+  }
+ ],
+ "authored": true
+}

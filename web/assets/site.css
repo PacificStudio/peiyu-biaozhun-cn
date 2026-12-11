@@ -1,4 +1,4 @@
-/* 动植物检疫学 · 互动讲义  —— 配色同视频（kit/style.py）：深青 + 琥珀，朱红只给禁止/退回销毁，绿给合格放行 */
+/* 食品标准与法规 · 互动讲义（样式沿用动植物检疫学课程站）：深青 + 琥珀，朱红只给禁止/不合格，绿给合格 */
 :root {
   --paper: #F5F6F2; --card: #FFFFFF; --soft: #E4EAE6; --ink: #1B2624; --muted: #5F6A66;
   --teal: #0F4C47; --sea: #2C7A70; --amber: #C27A1A; --mark: #F3E2C0;
@@ -189,7 +189,7 @@ footer p { margin: 4px 0; }
 .demo { border: 1.5px solid var(--sea); border-radius: 14px; padding: 16px; background: color-mix(in srgb, var(--sea) 5%, var(--card)); }
 .demo-head { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; }
 .demo-head h3 { font-size: 18px; }
-.demo-head h3::before { content: "检疫现场 · "; font: 600 12.5px var(--sans); color: var(--amber); letter-spacing: .08em; vertical-align: 2px; }
+.demo-head h3::before { content: "动手练 · "; font: 600 12.5px var(--sans); color: var(--amber); letter-spacing: .08em; vertical-align: 2px; }
 .demo .hint { font-size: 13.5px; color: var(--muted); margin: 4px 0 12px; }
 .demo .score { font-size: 13.5px; color: var(--muted); }
 
@@ -363,3 +363,8 @@ footer p { margin: 4px 0; }
 .bank-q { border-top: 1px solid var(--line); padding: 14px 0; }
 .bank-q .src { font-size: 13px; color: var(--muted); }
 @media (max-width: 700px) { .upd-table thead { display: none; } .upd-table td { display: block; border: 0; padding: 3px 10px; } .upd-table tr { display: block; border-top: 1px solid var(--line); padding: 8px 0; } }
+.law .now .date { font-size: 12.5px; color: var(--amber); margin-top: 2px; }
+.law .now .chip { margin-top: 4px; }
+.upd-strip .law { grid-template-columns: 1fr; gap: 4px; }
+.upd-strip .law .arrow { display: none; }
+.upd-strip .law .old { font-size: 13px; }

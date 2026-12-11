@@ -1,0 +1,1874 @@
+{
+ "id": "L03",
+ "chapter": "第三章",
+ "title": "食品安全法解读",
+ "track": "law",
+ "summary": "食品安全法为何修改、关键条文怎么读、有哪些制度创新。",
+ "tags": [
+  "食品安全法",
+  "2025 年修正",
+  "第一责任人",
+  "社会共治",
+  "惩罚性赔偿",
+  "特殊食品",
+  "责任约谈"
+ ],
+ "objectives": [
+  "说出食品安全法 2009 年制定以来的修订、修正历程，包括 2025 年第三次修正的内容",
+  "说明修订的四条思路和第三条确立的原则",
+  "用现行条文号解读第一责任人、监管体制、社会共治等关键条款",
+  "列举新法在法律责任、追溯召回、特殊食品等方面的主要创新"
+ ],
+ "scenes": [
+  {
+   "name": "Hook",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "2008 年的那场危机",
+      "head": "三鹿奶粉事件",
+      "lines": [
+       "生鲜乳中掺入三聚氰胺",
+       "教材记载患儿 29 万多人",
+       "多家乳企产品被查出问题"
+      ]
+     },
+     "say": [
+      {
+       "zh": "2008 年 9 月，三鹿婴幼儿奶粉事件爆发。不法分子在生鲜乳里掺入三聚氰胺，冒充蛋白质含量。",
+       "en": "In September 2008 the Sanlu infant formula scandal broke: melamine had been added to raw milk to fake protein content."
+      },
+      {
+       "zh": "教材记载，全国患儿达 29 万多人，国内多家知名乳企的产品也被查出三聚氰胺，消费者信心受到重创。",
+       "en": "The textbook records over 290,000 affected children; products of several well-known dairy firms also contained melamine, and consumer confidence collapsed."
+      },
+      {
+       "zh": "这一事件直接推动了食品安全法在 2009 年出台。",
+       "en": "The incident pushed the Food Safety Law through in 2009."
+      },
+      {
+       "zh": "可是法律出台以后，问题并没有一劳永逸地解决。2015 年它被全面修订，之后又修正了三次。",
+       "en": "But the law did not settle things for good. It was comprehensively revised in 2015 and amended three more times."
+      },
+      {
+       "zh": "一部法律为什么要反复修改？每一次修改，又是在回应什么问题？",
+       "en": "Why does a law need repeated revision? What problem was each revision answering?",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "beats": [
+    {
+     "slide": {
+      "type": "cover",
+      "title": "食品安全法解读",
+      "sub": "第三章 · 修改背景、条文解读、主要创新、修改意义"
+     },
+     "say": [
+      {
+       "zh": "这一课是第三章，食品安全法解读。",
+       "en": "This is Chapter 3: Interpreting the Food Safety Law."
+      },
+      {
+       "zh": "全课分四节：先看修改的背景，再逐条解读关键条文，然后梳理主要创新，最后谈修改的意义。",
+       "en": "Four sections: the background to revision, key provisions article by article, the main innovations, and the significance."
+      },
+      {
+       "zh": "教材讲的是 2015 年修订后的新法。我把每个条文号都和现行文本核对过，条文变了的地方，会专门指出来。",
+       "en": "The textbook covers the 2015 revision. I have checked every article number against the current text and will point out where provisions changed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LegisHistory",
+   "beats": [
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "从草案到法律",
+      "items": [
+       {
+        "year": "2004",
+        "text": "启动修改食品卫生法"
+       },
+       {
+        "year": "2007",
+        "text": "草案首次提请审议"
+       },
+       {
+        "year": "2008",
+        "text": "草案向社会全文公布"
+       },
+       {
+        "year": "2009",
+        "text": "四审通过食品安全法"
+       },
+       {
+        "year": "2015",
+        "text": "全面修订"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "先看历史。2004 年，国务院要求抓紧修改食品卫生法，法制办成立修改领导小组，到多地调研，并多次征求意见。",
+       "en": "History first. In 2004 the State Council ordered a revision of the Food Hygiene Law; its legislative office set up a group, ran field studies and consulted widely."
+      },
+      {
+       "zh": "在研究各方意见的基础上，草案名称改为食品安全法草案，2007 年 12 月首次提请全国人大常委会审议。",
+       "en": "The draft was renamed the Food Safety Law and first submitted to the NPC Standing Committee in December 2007."
+      },
+      {
+       "zh": "2008 年 4 月，草案向社会全文公布，开门立法，广泛征求意见。",
+       "en": "In April 2008 the full draft was published for public comment."
+      },
+      {
+       "zh": "2009 年 2 月 28 日，经过四次审议，食品安全法正式通过。",
+       "en": "On 28 February 2009, after four readings, the Food Safety Law was adopted."
+      },
+      {
+       "zh": "从 2004 年启动到 2009 年通过，前后用了将近五年，先后六次把征求意见稿送有关方面征求意见，还召开过中美专家研讨会。",
+       "en": "From 2004 to 2009 took nearly five years, with six rounds of consultation drafts and a Sino-US expert seminar."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "2015 年全面修订",
+      "head": "从送审稿到通过",
+      "lines": [
+       "2013 年 10 月报送送审稿",
+       "公开征求意见 5600 多条",
+       "2015 年 4 月 24 日修订通过"
+      ]
+     },
+     "say": [
+      {
+       "zh": "2013 年 10 月，原国家食品药品监督管理总局向国务院报送修订草案送审稿。",
+       "en": "In October 2013 the former CFDA submitted a revision draft to the State Council."
+      },
+      {
+       "zh": "国务院法制办向社会公开征求意见，收到 5600 多条有效意见，还到五个省市实地调研，多次召开座谈会和论证会。",
+       "en": "The legislative office received over 5,600 valid public comments, studied five provinces and held many hearings."
+      },
+      {
+       "zh": "2015 年 4 月 24 日，全国人大常委会通过修订，10 月 1 日起施行，条文从一百零四条增加到一百五十四条。",
+       "en": "On 24 April 2015 the NPC Standing Committee adopted the revision, effective 1 October 2015, growing the law from 104 to 154 articles."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Amendments",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "2015 年后的三次修正",
+      "head": [
+       "时间",
+       "决定",
+       "主要内容"
+      ],
+      "rows": [
+       [
+        "2018-12-29",
+        "产品质量法等五部法律",
+        "部门名称随机构改革调整"
+       ],
+       [
+        "2021-04-29",
+        "道路交通安全法等八部法律",
+        "仅售预包装食品改备案"
+       ],
+       [
+        "2025-09-12",
+        "专门修改食品安全法",
+        "液态食品运输、婴配液态乳"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "2015 年修订之后，食品安全法又经过了三次修正。",
+       "en": "After 2015 the law was amended three times."
+      },
+      {
+       "zh": "第一次是 2018 年 12 月 29 日，配合国务院机构改革，把食品药品监督管理部门的表述改为食品安全监督管理部门。",
+       "en": "The first, on 29 December 2018, followed the institutional reform, renaming the food and drug regulator as the food safety regulator."
+      },
+      {
+       "zh": "第四十一条、第一百二十四条、第一百二十六条、第一百五十二条中的质量监督，也改成了食品安全监督管理。",
+       "en": "References to quality supervision in Articles 41, 124, 126 and 152 became food safety supervision."
+      },
+      {
+       "zh": "第二次是 2021 年 4 月 29 日，修改第三十五条第一款：销售食用农产品和仅销售预包装食品的，不需要取得许可，仅销售预包装食品的要备案。",
+       "en": "The second, on 29 April 2021, amended Article 35: selling edible farm products or only prepackaged food needs no licence, though prepackaged-only sellers must file."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "第三次修正",
+      "old": "教材：食品安全法修正至 2021 年",
+      "now": "2025 年 9 月 12 日第三次修正",
+      "date": "2025-12-01 施行",
+      "stamp": "已修订",
+      "note": "改动第四十一、八十一、八十二、一百二十四、一百三十二条，条文号不变",
+      "foot": "来源：中国人大网"
+     },
+     "say": [
+      {
+       "zh": "教材第三版写到第二次修正为止。2025 年 9 月 12 日，十四届全国人大常委会第十七次会议通过关于修改食品安全法的决定，这是第三次修正。",
+       "en": "The textbook stops at the second amendment. On 12 September 2025 the NPC Standing Committee passed a decision amending the law, the third amendment."
+      },
+      {
+       "zh": "这次修正从 2025 年 12 月 1 日起施行，是一次小切口修法，只在原有条文里增加款项和字句。",
+       "en": "Effective 1 December 2025, it was a narrow amendment, adding paragraphs and words to existing articles."
+      },
+      {
+       "zh": "因为没有增删条文，教材引用的条文号仍然对得上，全文还是十章一百五十四条。",
+       "en": "No articles were added or removed, so the textbook's article numbers still match; the law still has ten chapters and 154 articles."
+      },
+      {
+       "zh": "不过要注意，第四十一条和第一百三十二条都多了几款，引用这两条时，最好写到具体是第几款。",
+       "en": "Note, though, that Articles 41 and 132 gained paragraphs, so cite the specific paragraph when referring to them."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "第三次修正的两个焦点",
+      "cards": [
+       {
+        "head": "液态食品运输",
+        "text": "第四十一条：重点液态食品道路散装运输实行许可，须取得准运证"
+       },
+       {
+        "head": "婴配液态乳",
+        "text": "第八十一、八十二、一百二十四条：与婴配乳粉同样注册管理"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "第一个焦点是重点液态食品的道路散装运输。2024 年，媒体曝光了罐车运输食用植物油的乱象，暴露出准入监管的空白。",
+       "en": "The first focus is bulk road transport of key liquid foods. In 2024 media exposed tanker trucks carrying edible oil, revealing a gap in entry control."
+      },
+      {
+       "zh": "修正后的第四十一条规定，国家对重点液态食品道路散装运输实行许可，运输经营者要取得县级以上食品安全监督管理部门核发的准运证。",
+       "en": "Amended Article 41 introduces a permit: carriers need a transport permit from a county-level or higher food safety regulator."
+      },
+      {
+       "zh": "发货方要查验准运证、核验容器；收货方要查验准运证和运输记录、核验铅封；运输容器要喷涂食品专用标识，严禁装运食品以外的物质。",
+       "en": "Shippers check the permit and containers; receivers check permit, records and seals; containers bear a food-only mark and may carry nothing else."
+      },
+      {
+       "zh": "第一百三十二条相应增加罚则：未取得准运证从事运输的，没收违法所得，并处五万元以上五十万元以下罚款。",
+       "en": "Article 132 adds penalties: transport without a permit means confiscation of gains and a fine of 50,000 to 500,000 yuan."
+      },
+      {
+       "zh": "第二个焦点是婴幼儿配方液态乳。修正后，它和婴幼儿配方乳粉一样，产品配方要注册，也不得以分装方式生产。",
+       "en": "The second focus is infant formula liquid milk, which now, like formula powder, needs recipe registration and may not be produced by repacking."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "第一百三十二条新增罚则",
+      "head": [
+       "违法行为",
+       "处罚"
+      ],
+      "rows": [
+       [
+        "运输经营者未按要求散装运输",
+        "情节严重的吊证并罚五万至五十万"
+       ],
+       [
+        "未取得准运证从事运输",
+        "停止经营、没收所得、罚五万至五十万"
+       ],
+       [
+        "伪造运输记录、清洗凭证",
+        "责令改正、警告，拒不改正罚一万至十万"
+       ],
+       [
+        "发货方、收货方未查验核验",
+        "同上"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "我们把第三次修正新增的罚则放在一起看。",
+       "en": "Let's put the new penalties from the third amendment side by side."
+      },
+      {
+       "zh": "道路运输经营者未按要求进行重点液态食品散装运输的，依照第一款处罚；情节严重的，除吊销许可证外，还要处五万元以上五十万元以下罚款。",
+       "en": "Carriers that break bulk transport rules are punished under paragraph 1; in serious cases they lose their licence and are fined 50,000 to 500,000 yuan."
+      },
+      {
+       "zh": "伪造、变造运输记录、容器清洗凭证，或者发货方、收货方没有履行查验、核验义务的，责令改正，给予警告，拒不改正的处一万元以上十万元以下罚款。",
+       "en": "Forging transport or cleaning records, or failing to check and verify as shipper or receiver, brings a warning and, if not corrected, a fine of 10,000 to 100,000 yuan."
+      },
+      {
+       "zh": "可以看到，这次修法不只管承运人，也把上下游的发货方和收货方一并纳入了责任链条。",
+       "en": "Note that the amendment covers not only carriers but also shippers and receivers along the chain."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Necessity",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "为什么要修改",
+      "items": [
+       "违法生产经营现象仍然存在，事件时有发生",
+       "监管体制、手段和制度不能完全适应",
+       "法律责任偏轻，重典治乱作用不足",
+       "标准、检验、信息公布不够统一规范",
+       "部门职责交叉，部分领域存在监管真空"
+      ]
+     },
+     "say": [
+      {
+       "zh": "2009 年的食品安全法发挥了重要作用，食品安全形势总体稳中向好。为什么还要大修？",
+       "en": "The 2009 law did a lot of good and the situation improved overall. So why a major revision?"
+      },
+      {
+       "zh": "教材的分析是：违法生产经营现象依然存在，食品安全事件时有发生，监管体制、手段和制度还不能完全适应需要。",
+       "en": "The textbook's answer: illegal practices persisted, incidents kept occurring, and the regulatory system, tools and rules still fell short."
+      },
+      {
+       "zh": "法律责任偏轻，重典治乱的威慑作用没有充分发挥；生产经营者作为第一责任人的责任，也不够明确、不够严格。",
+       "en": "Penalties were too light to deter, and the duty of businesses as the first responsible party was neither clear nor strict enough."
+      },
+      {
+       "zh": "教材还提到，有的标准指标不够科学，安全性评价的科学性有待提高，检验方法和规程不统一，重复检验时有发生。",
+       "en": "The textbook adds that some standard limits lacked scientific basis, safety evaluation needed work, and inconsistent test methods led to repeated testing."
+      },
+      {
+       "zh": "此外，标准不够统一，检验机构不够规范，信息公布不统一，有的领域部门职责交叉，有的又存在监管真空。",
+       "en": "Standards were inconsistent, testing bodies poorly regulated, information release uncoordinated, with overlapping duties in some areas and none in others."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "三鹿事件暴露了什么",
+      "head": "只管终产品不够",
+      "lines": [
+       "奶站环节监管缺位",
+       "分段监管，各管一段",
+       "需要从农田到餐桌全程监管"
+      ]
+     },
+     "say": [
+      {
+       "zh": "回到三鹿事件。教材指出，它暴露出生鲜乳收购站监管缺位的问题。",
+       "en": "Back to Sanlu. The textbook notes it exposed the lack of oversight at raw milk collection stations."
+      },
+      {
+       "zh": "当时实行分段监管，奶站处在养殖和加工之间，谁都可以管，结果谁都没有管到位。",
+       "en": "Under fragmented supervision, the stations sat between farming and processing; everyone could oversee them, so no one really did."
+      },
+      {
+       "zh": "实践证明，只对终产品做监督抽检，不可能给消费者足够的保护。",
+       "en": "Experience showed that testing only finished products cannot protect consumers adequately."
+      },
+      {
+       "zh": "所以修法的一条主线，就是在种植养殖、生产加工、流通销售的全过程采取预防措施，及早发现并消除风险。",
+       "en": "So a key thread of the revision is prevention across growing, processing and sales, catching risks early."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Approach",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "修订的四条思路",
+      "cards": [
+       {
+        "head": "预防为主",
+        "text": "完善风险监测评估与标准，增设自查、约谈、风险分级"
+       },
+       {
+        "head": "全过程监管",
+        "text": "生产、销售、餐饮及添加剂、相关产品全覆盖"
+       },
+       {
+        "head": "最严法律责任",
+        "text": "民事、行政、刑事手段并用，严罚严问责"
+       },
+       {
+        "head": "社会共治",
+        "text": "消费者、行业协会、媒体有序参与"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "围绕建立最严格的食品安全监管制度这个总要求，修订把握了四条思路。",
+       "en": "Under the overall goal of the strictest food safety regulation, the revision followed four lines."
+      },
+      {
+       "zh": "一是更加突出预防为主、风险防范，完善风险监测、风险评估和标准，增设生产经营者自查、责任约谈、风险分级管理。",
+       "en": "One, more emphasis on prevention: better monitoring, assessment and standards, plus self-inspection, accountability interviews and risk grading."
+      },
+      {
+       "zh": "二是建立最严格的全过程监管制度，生产、销售、餐饮服务，以及添加剂、食品相关产品，都有针对性地补强。",
+       "en": "Two, the strictest whole-process supervision, strengthening rules for production, sales, catering, additives and food-related products."
+      },
+      {
+       "zh": "三是建立最严格的各方法律责任制度，对违法者最严厉处罚，对失职渎职的政府和部门最严肃问责，对违法检验机构最严格追责。",
+       "en": "Three, the strictest liability: heaviest penalties for violators, sternest accountability for negligent officials, strictest liability for rogue testing bodies."
+      },
+      {
+       "zh": "四是实行社会共治，发挥消费者、行业协会、新闻媒体的监督作用。",
+       "en": "Four, social co-governance, drawing on consumers, trade associations and the media."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "quote",
+      "title": "写进总则的原则",
+      "text": "食品安全工作实行预防为主、风险管理、全程控制、社会共治，建立科学、严格的监督管理制度。",
+      "src": "《食品安全法》第三条"
+     },
+     "say": [
+      {
+       "zh": "这四条思路，最后凝练成第三条的十六个字：预防为主、风险管理、全程控制、社会共治。",
+       "en": "These lines were distilled into Article 3: prevention first, risk management, whole-process control and social co-governance."
+      },
+      {
+       "zh": "教材还把修法的理由概括为三个需要：一是以法律形式固定监管体制改革的成果。",
+       "en": "The textbook sums up the reasons as three needs. First, to fix the results of institutional reform in law."
+      },
+      {
+       "zh": "二是回应网络食品交易、特殊食品监管这些新问题；三是建立最严厉的惩处制度，发挥重典治乱的威慑作用。",
+       "en": "Second, to answer new issues such as online food trade and special foods; third, to deter through the harshest penalties."
+      },
+      {
+       "zh": "回到开头的问题：你认为这三个需要里，哪一个和三鹿事件暴露的问题关系最直接？",
+       "en": "Back to our opening question: which of these three needs relates most directly to what the Sanlu case exposed?",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GovDuty",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "强化政府保障与问责",
+      "items": [
+       "第八条：纳入发展规划，经费列入预算",
+       "第七条：上级对下级政府评议、考核",
+       "第六条：县级以上地方政府负总责",
+       "第三十六条：小作坊、摊贩由省级定办法",
+       "未依法处置事故等情形，设定处分"
+      ]
+     },
+     "say": [
+      {
+       "zh": "先看政府的责任。第八条要求县级以上人民政府把食品安全工作纳入国民经济和社会发展规划，经费列入本级财政预算。",
+       "en": "Start with government duty. Article 8 requires county-level and higher governments to put food safety in their development plans and budgets."
+      },
+      {
+       "zh": "第七条规定食品安全监督管理责任制，上级政府对下一级政府、县级以上政府对本级监管部门，开展评议和考核。",
+       "en": "Article 7 sets a responsibility system: higher governments assess lower ones, and governments assess their own regulators."
+      },
+      {
+       "zh": "第六条规定，县级以上地方人民政府对本行政区域的食品安全监督管理工作负责，统一领导、组织、协调，并建立全程监管和信息共享机制。",
+       "en": "Article 6 makes local governments at county level and above responsible for food safety in their area, leading and coordinating, with whole-process and information-sharing mechanisms."
+      },
+      {
+       "zh": "对食品生产加工小作坊和食品摊贩，第三十六条要求县级以上地方政府综合治理，具体管理办法由省、自治区、直辖市制定。",
+       "en": "For small workshops and food stalls, Article 36 calls for comprehensive management, with detailed rules made by each province."
+      },
+      {
+       "zh": "对不依法报告、处置食品安全事故，没有建立全程监管机制的，新法都设定了相应的处分。",
+       "en": "Failing to report or handle incidents, or to set up whole-process supervision, now carries sanctions."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "小作坊和摊贩",
+      "head": "地方立法来补位",
+      "lines": [
+       "量大面广，难以统一许可",
+       "第三十六条授权省级规定",
+       "教材：应在法律施行一年内出台"
+      ]
+     },
+     "say": [
+      {
+       "zh": "小作坊和食品摊贩量大面广，条件差异很大，很难用全国统一的许可标准来管。",
+       "en": "Small workshops and stalls are numerous and varied, hard to fit under one national licensing standard."
+      },
+      {
+       "zh": "所以第三十六条要求县级以上地方政府对它们综合治理，改善经营环境，鼓励进入集中交易市场或者固定场所经营。",
+       "en": "So Article 36 asks local governments to manage them comprehensively, improve conditions and move them into markets or fixed premises."
+      },
+      {
+       "zh": "具体管理办法由各省、自治区、直辖市制定。教材提到，按照立法法的要求，这类配套规定应当在法律施行后一年内出台。",
+       "en": "Detailed rules are made by each province; the textbook notes that under the Legislation Law such rules were due within a year of the law taking effect."
+      },
+      {
+       "zh": "这些地方性法规和规章，是我们查小作坊、摊贩监管要求时要看的直接依据。",
+       "en": "These local rules are the direct source to check for workshop and stall requirements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FirstResponsible",
+   "beats": [
+    {
+     "slide": {
+      "type": "quote",
+      "title": "第一责任人",
+      "text": "食品生产经营者对其生产经营食品的安全负责。食品生产经营者应当依照法律、法规和食品安全标准从事生产经营活动，保证食品安全，诚信自律，对社会和公众负责，接受社会监督，承担社会责任。",
+      "src": "《食品安全法》第四条"
+     },
+     "say": [
+      {
+       "zh": "解读的第一个重点，是食品生产经营者的第一责任，第四条写得很清楚。",
+       "en": "The first key point is the business operator's primary responsibility, set out in Article 4."
+      },
+      {
+       "zh": "从正面说，企业要依法、依标准生产经营，提供安全的食品，如实提供食品安全信息，接受社会监督。",
+       "en": "Positively, firms must follow laws and standards, supply safe food, give truthful information and accept public scrutiny."
+      },
+      {
+       "zh": "从反面说，违法生产经营、危害公众健康的，就要受到法律制裁，并对受害者承担赔偿责任。",
+       "en": "Negatively, those who break the law and endanger health face sanctions and must compensate victims."
+      },
+      {
+       "zh": "教材的观点是：政府的监管力量总是有限的，企业必须建立起自我规制体系，这才是食品安全的治本之策。",
+       "en": "The textbook argues that state capacity is always limited, so firms must regulate themselves; that is the real cure."
+      },
+      {
+       "zh": "教材称之为整体安全观：企业第一责任带来内生安全，全程监管形成枢纽安全，社会共治实现共建安全，严厉追责守住底线安全。",
+       "en": "The textbook calls this a holistic view: internal safety through business responsibility, hub safety through whole-process supervision, shared safety through co-governance, and baseline safety through strict liability."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "企业要建的制度",
+      "cards": [
+       {
+        "head": "进货查验",
+        "text": "原料、添加剂、相关产品查验并记录"
+       },
+       {
+        "head": "出厂检验与自查",
+        "text": "出厂检验记录，定期开展食品安全自查"
+       },
+       {
+        "head": "全程追溯",
+        "text": "第四十二条：建立追溯体系，鼓励信息化"
+       },
+       {
+        "head": "召回",
+        "text": "第六十三条：不安全食品立即停产召回"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "落到制度上，食品生产企业要建立进货查验记录、出厂检验记录和食品安全自查等制度。",
+       "en": "In practice, producers must keep purchase inspection records, release inspection records and run self-inspections."
+      },
+      {
+       "zh": "第四十二条规定国家建立食品安全全程追溯制度，生产经营者要建立追溯体系，保证食品可追溯，国家鼓励用信息化手段。",
+       "en": "Article 42 creates a whole-chain traceability system; businesses must make food traceable, ideally by digital means."
+      },
+      {
+       "zh": "第六十三条规定，食品不符合食品安全标准，或者有证据证明可能危害人体健康的，生产者要立即停止生产，召回已上市的食品。",
+       "en": "Under Article 63, if food fails standards or there is evidence it may harm health, the producer must stop production and recall it."
+      },
+      {
+       "zh": "与旧法相比，新法补充了有证据证明可能危害人体健康这种情形，召回的食品除因标签瑕疵可补救后销售外，都要无害化处理或者销毁。",
+       "en": "Compared with the old law, it adds the evidence-of-possible-harm trigger, and recalled food must be destroyed or rendered harmless unless the only fault is labelling."
+      },
+      {
+       "zh": "召回的具体程序，现在执行的是 2026 年 12 月 1 日起施行的新版食品召回管理办法，召回分为三级。",
+       "en": "Recall procedure now follows the revised Food Recall Measures in force since 1 December 2026, with three recall levels."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "flow",
+      "title": "第六十三条：召回怎么走",
+      "steps": [
+       {
+        "label": "发现问题",
+        "text": "不合标准或可能危害健康"
+       },
+       {
+        "label": "停止",
+        "text": "生产者停产，经营者停售"
+       },
+       {
+        "label": "召回通知",
+        "text": "召回上市食品，通知各方"
+       },
+       {
+        "label": "处置",
+        "text": "无害化处理或销毁"
+       },
+       {
+        "label": "报告",
+        "text": "向县级监管部门报告"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "把第六十三条的召回流程串起来看。第一步，发现食品不符合标准，或者有证据证明可能危害健康。",
+       "en": "Let's string Article 63 together. Step one: the food fails standards or may harm health."
+      },
+      {
+       "zh": "第二步，生产者立即停止生产，经营者立即停止经营；第三步，召回已经上市的食品，通知相关生产经营者和消费者，并做好记录。",
+       "en": "Step two: producers stop producing and sellers stop selling. Step three: recall what is on the market, notify businesses and consumers, and keep records."
+      },
+      {
+       "zh": "第四步，对召回的食品无害化处理或者销毁，只有标签类问题、能保证安全的，才可以补救后继续销售，并向消费者明示补救措施。",
+       "en": "Step four: destroy or neutralise recalled food; only label-only faults that are safe may be remedied and resold, with the remedy disclosed."
+      },
+      {
+       "zh": "第五步，把召回和处理情况报告县级监管部门；要销毁的，提前报告时间、地点。企业不召回的，监管部门可以责令召回。",
+       "en": "Step five: report to the county regulator, giving advance notice of destruction. If a firm refuses, the regulator can order a recall."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RiskBased",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "全程监管的工具",
+      "head": "按风险配置监管力量",
+      "lines": [
+       "第一百零九条：风险分级管理",
+       "第一百一十三条：信用档案",
+       "不良记录增加检查频次"
+      ]
+     },
+     "say": [
+      {
+       "zh": "全程监管不等于平均用力。第一百零九条要求监管部门根据风险监测、风险评估结果和食品安全状况，实施风险分级管理。",
+       "en": "Whole-process supervision does not mean equal effort everywhere. Article 109 requires risk-based grading using monitoring, assessment and compliance."
+      },
+      {
+       "zh": "风险高的，检查重点更多、频次更高；风险低的，可以适当减少检查，把有限的力量用在刀刃上。",
+       "en": "Higher-risk operators get more focus and more frequent checks; lower-risk ones fewer, so limited resources go where they matter."
+      },
+      {
+       "zh": "第一百一十三条要求建立食品生产经营者食品安全信用档案，记录许可、检查结果和违法查处情况，依法向社会公布。",
+       "en": "Article 113 creates food safety credit files recording licences, inspection results and violations, published by law."
+      },
+      {
+       "zh": "对有不良信用记录的，增加检查频次。信用档案和责任约谈结合起来，就形成了对企业持续的外部压力。",
+       "en": "Operators with poor records are inspected more often. Combined with accountability interviews, this keeps steady pressure on businesses."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Regulator",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "第五条：监管主体",
+      "old": "国务院食品药品监督管理部门",
+      "now": "国务院食品安全监督管理部门，即国家市场监督管理总局",
+      "date": "2018 年修正",
+      "stamp": "已更名",
+      "note": "第五条四款：食安委、监管部门、卫生行政部门、其他部门"
+     },
+     "say": [
+      {
+       "zh": "第二个重点是监管体制。第五条分四款规定了中央层面的分工。",
+       "en": "The second key point is the regulatory structure. Article 5 sets out the central division of labour in four paragraphs."
+      },
+      {
+       "zh": "国务院设立食品安全委员会；国务院食品安全监督管理部门对食品生产经营活动实施监督管理，这个部门现在就是国家市场监督管理总局。",
+       "en": "The State Council has a Food Safety Commission; the national food safety regulator, now SAMR, supervises production and trade."
+      },
+      {
+       "zh": "国务院卫生行政部门组织开展风险监测和风险评估，会同食品安全监督管理部门制定并公布食品安全国家标准；其他部门按职责承担有关工作。",
+       "en": "The health authority runs risk monitoring and assessment and, with the regulator, issues national food safety standards; other departments do their part."
+      },
+      {
+       "zh": "教材这一段写的还是食品药品监督管理部门，那是 2015 年的文本，2018 年修正后已改为食品安全监督管理部门。",
+       "en": "The textbook still says food and drug regulator, from the 2015 text; since 2018 it reads food safety regulator."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "从九龙治水到统一监管",
+      "items": [
+       {
+        "year": "2013 前",
+        "text": "质检、工商、食药监分段监管"
+       },
+       {
+        "year": "2013",
+        "text": "组建国家食品药品监管总局"
+       },
+       {
+        "year": "2018",
+        "text": "组建国家市场监督管理总局"
+       },
+       {
+        "year": "2019",
+        "text": "中央意见提出四个最严"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "回顾一下监管体制的变化。过去由质检、工商、食药监部门，按生产、流通、餐饮三段分别监管，被称为九龙治水。",
+       "en": "Look back at the changes. Quality, commerce and food-drug agencies once each supervised production, distribution or catering, the so-called nine dragons."
+      },
+      {
+       "zh": "2013 年机构改革，组建国家食品药品监督管理总局，统一监管生产、流通和餐饮服务。",
+       "en": "The 2013 reform created the CFDA to supervise all three stages."
+      },
+      {
+       "zh": "2018 年再次改革，整合工商、质检、食药监等职责，组建国家市场监督管理总局；原质检总局的出入境检验检疫职责划归海关总署。",
+       "en": "The 2018 reform merged commerce, quality and food-drug functions into SAMR, while entry-exit inspection went to Customs."
+      },
+      {
+       "zh": "2019 年，中共中央、国务院关于深化改革加强食品安全工作的意见提出四个最严，要求县级市场监管部门以食品安全为首要职责。",
+       "en": "In 2019 a central opinion on food safety reform set out the four strictests and made food safety the top duty of county market regulators."
+      },
+      {
+       "zh": "几经变迁，我国食品安全监管在纵横两个维度，完成了从垂直分段到属地整合的转变。",
+       "en": "After these changes, supervision moved from vertical, stage-based control to integrated local responsibility."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StandardsAgri",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "标准与食用农产品的职责",
+      "items": [
+       "第二十七条：卫生健康委会同市场监管总局定国标",
+       "农残兽残限量：卫健委、农业农村部会同市场监管",
+       "第二十条：卫生、农业部门互通监测评估信息",
+       "第六十四条：批发市场对食用农产品抽样检验",
+       "第六十五条：食用农产品销售者进货查验记录"
+      ]
+     },
+     "say": [
+      {
+       "zh": "标准方面，第二十七条规定，食品安全国家标准由国务院卫生行政部门会同食品安全监督管理部门制定、公布，标准化行政部门提供编号。",
+       "en": "On standards, Article 27 says the health authority and the food safety regulator set and publish national standards, with numbers from the standardisation authority."
+      },
+      {
+       "zh": "食品中农药残留、兽药残留的限量规定和检验方法，由卫生行政部门、农业行政部门会同食品安全监督管理部门制定。",
+       "en": "Pesticide and veterinary drug residue limits and test methods are set by the health and agriculture authorities with the food safety regulator."
+      },
+      {
+       "zh": "食用农产品方面，第二十条要求卫生、农业部门相互通报风险监测信息和风险评估结果。",
+       "en": "For farm produce, Article 20 requires health and agriculture authorities to share monitoring and assessment results."
+      },
+      {
+       "zh": "第六十四条要求食用农产品批发市场抽样检验，不合格的停止销售并报告；第六十五条要求销售者建立进货查验记录，保存不少于六个月。",
+       "en": "Article 64 makes wholesale markets sample-test and stop and report failures; Article 65 requires sellers to keep purchase records for at least six months."
+      },
+      {
+       "zh": "教材讲第六十四条时写的是向食品药品监督管理部门报告，现行文本是食品安全监督管理部门。",
+       "en": "The textbook's version of Article 64 says report to the food and drug regulator; the current text says food safety regulator."
+      },
+      {
+       "zh": "新法还删除了旧法要求卫生部门整合现行各类强制性标准、统一公布为食品安全国家标准的规定，因为这项清理工作已经完成。",
+       "en": "The law also dropped the old duty to consolidate existing mandatory standards into national food safety standards, as that clean-up had been done."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CoGovernance",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "社会共治的条款",
+      "items": [
+       "第九条：行业协会自律，消费者组织社会监督",
+       "第十条：媒体公益宣传、舆论监督，报道真实公正",
+       "第二十三条：风险交流，政府、企业、媒体沟通",
+       "第四十三条：鼓励参加食品安全责任保险",
+       "第一百一十五条：查证属实的举报给予奖励"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第三个重点是社会共治。教材认为，在一个开放社会里，食品安全只能是共建安全。",
+       "en": "The third key point is co-governance. The textbook argues that in an open society food safety can only be built together."
+      },
+      {
+       "zh": "第九条要求食品行业协会按照章程建立行业规范和奖惩机制，消费者协会对损害消费者权益的行为依法进行社会监督。",
+       "en": "Article 9 asks trade associations to set codes and sanctions, and consumer associations to monitor violations of consumer rights."
+      },
+      {
+       "zh": "第十条要求新闻媒体开展公益宣传，对违法行为进行舆论监督，有关食品安全的宣传报道应当真实、公正。",
+       "en": "Article 10 asks the media to educate the public and expose violations, with reporting that is truthful and fair."
+      },
+      {
+       "zh": "第二十三条要求监管部门组织企业、检验机构、行业协会、消费者协会和媒体，就风险评估信息和监管信息交流沟通。",
+       "en": "Article 23 has regulators organise risk communication with businesses, labs, associations, consumer groups and media."
+      },
+      {
+       "zh": "第一百一十五条规定对查证属实的举报给予奖励；第四十三条规定国家鼓励企业参加食品安全责任保险。",
+       "en": "Article 115 rewards verified tip-offs; Article 43 encourages businesses to buy food safety liability insurance."
+      },
+      {
+       "zh": "教材说新法还授权监管部门会同保监会制定责任保险的具体办法，这是审议稿的写法，正式文本第四十三条只保留了国家鼓励参加。",
+       "en": "The textbook says the law authorises detailed insurance rules with the insurance regulator; that was in a draft, and the final Article 43 only encourages coverage."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "信息发布的规矩",
+      "head": "不得编造散布虚假信息",
+      "lines": [
+       "第一百一十八条：统一公布",
+       "第一百二十条：不得编造、散布",
+       "发现误导信息，立即核实公布"
+      ]
+     },
+     "say": [
+      {
+       "zh": "信息发布也是共治的一部分。第一百一十八条建立统一的食品安全信息平台，重大信息由国务院食品安全监督管理部门统一公布。",
+       "en": "Information is part of co-governance. Article 118 sets up a unified platform, with major information released by the national regulator."
+      },
+      {
+       "zh": "第一百二十条规定，任何单位和个人不得编造、散布虚假食品安全信息；发现可能误导消费者的信息，监管部门要立即组织核实，并及时公布结果。",
+       "en": "Article 120 bans fabricating or spreading false food safety information, and requires regulators to verify misleading claims and publish the findings."
+      },
+      {
+       "zh": "教材这里标注的是第十一条、第一百一十八条、第一百二十一条。核对现行文本，对应的应当是第十条、第一百一十八条和第一百二十条。",
+       "en": "The textbook cites Articles 11, 118 and 121; against the current text, the right references are Articles 10, 118 and 120."
+      },
+      {
+       "zh": "如果网上流传某个品牌饮料致癌的说法，依照第一百二十条，监管部门应当怎么做？",
+       "en": "If a rumour spreads online that a drink brand causes cancer, what must regulators do under Article 120?",
+       "ask": true
+      },
+      {
+       "zh": "应当立即组织有关部门、专业机构和相关企业核实、分析，并及时公布结果，而不是放任传言扩散。",
+       "en": "They must promptly verify and analyse it with experts and the company, then publish the result rather than let the rumour spread."
+      },
+      {
+       "zh": "媒体监督的作用也很直接。教材举的上海福喜事件，就是 2014 年媒体暗访发现问题，监管部门随后依法查处的例子。",
+       "en": "Media scrutiny matters too. The textbook's Shanghai Husi case in 2014 began with an undercover media report, after which regulators acted."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Penalties",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "处罚力度的提升",
+      "head": [
+       "条文",
+       "违法行为",
+       "罚款"
+      ],
+      "rows": [
+       [
+        "第一百二十二条",
+        "无证生产经营",
+        "货值十到二十倍"
+       ],
+       [
+        "第一百二十三条",
+        "非法添加、婴配营养不达标",
+        "货值十五到三十倍"
+       ],
+       [
+        "第一百二十四条",
+        "超范围超限量用添加剂等",
+        "货值十到二十倍"
+       ],
+       [
+        "第一百三十四条",
+        "一年内三次受罚",
+        "停产停业直至吊证"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "主要创新里，最受关注的是加大惩罚力度，这也是新法被称为史上最严的原因。",
+       "en": "Among the innovations, the most noticed is tougher punishment, which earned the law the label strictest ever."
+      },
+      {
+       "zh": "第一百二十二条，无证生产经营的，货值不足一万元的并处五万到十万元罚款，一万元以上的并处货值十到二十倍罚款。",
+       "en": "Under Article 122, operating without a licence brings fines of 50,000 to 100,000 yuan, or ten to twenty times the goods' value above 10,000 yuan."
+      },
+      {
+       "zh": "第一百二十三条，用非食品原料生产食品、添加非食用物质、生产经营营养成分不达标的婴幼儿主辅食品等，最高可以罚到货值的三十倍。",
+       "en": "Article 123 covers non-food materials, illegal additives and nutritionally deficient infant foods, with fines of up to thirty times the value."
+      },
+      {
+       "zh": "情节严重的，还可以由公安机关对直接责任人员处五日以上十五日以下拘留。",
+       "en": "In serious cases, police may detain those responsible for five to fifteen days."
+      },
+      {
+       "zh": "第一百三十四条规定，一年内累计三次因违法受到责令停产停业、吊销许可证以外处罚的，责令停产停业，直至吊销许可证。",
+       "en": "Under Article 134, three lesser penalties within a year lead to suspension or even revocation of the licence."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "不只是罚款",
+      "cards": [
+       {
+        "head": "资格罚",
+        "text": "第一百三十五条：食品安全犯罪判有期徒刑以上的，终身禁业"
+       },
+       {
+        "head": "惩罚性赔偿",
+        "text": "第一百四十八条：价款十倍或损失三倍，最低一千元"
+       },
+       {
+        "head": "首负责任",
+        "text": "接到赔偿要求的生产经营者先行赔付，不得推诿"
+       },
+       {
+        "head": "连带责任",
+        "text": "平台、检验机构、认证机构、虚假广告发布者"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "除了罚款，新法还用了资格罚。第一百三十五条规定，因食品安全犯罪被判处有期徒刑以上刑罚的，终身不得从事食品生产经营管理工作。",
+       "en": "Beyond fines, Article 135 bars anyone sentenced to prison for food safety crimes from food business management for life."
+      },
+      {
+       "zh": "民事责任方面，第一百四十八条规定首负责任制，接到消费者赔偿要求的生产经营者应当先行赔付，不得推诿。",
+       "en": "On civil liability, Article 148 sets first-contact responsibility: whoever receives a claim pays first and cannot pass the buck."
+      },
+      {
+       "zh": "惩罚性赔偿在价款十倍的基础上，增加了损失三倍的选择；增加赔偿的金额不足一千元的，按一千元计算。",
+       "en": "Punitive damages add the option of three times the loss to ten times the price, with a minimum of 1,000 yuan."
+      },
+      {
+       "zh": "网络交易第三方平台、出具虚假报告的检验机构、出具虚假结论的认证机构、发布虚假广告的经营者，使消费者受损的，都要承担连带责任。",
+       "en": "Online platforms, labs issuing false reports, certifiers issuing false conclusions and those running false ads are jointly liable for consumer losses."
+      },
+      {
+       "zh": "检验机构出具虚假检验报告的，第一百三十八条规定撤销资质，相关人员受到开除处分的十年内不得从事食品检验，情节最严重的终身禁业。",
+       "en": "Under Article 138, labs issuing false reports lose accreditation, dismissed staff are barred from testing for ten years, and the worst cases for life."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "ask",
+      "title": "算一算",
+      "q": "一瓶 10 元、不符合食品安全标准的饮料，消费者未受人身损害，最多能主张多少惩罚性赔偿？"
+     },
+     "say": [
+      {
+       "zh": "来算一笔账。一瓶 10 元、不符合食品安全标准的饮料，消费者没有受到人身损害，能主张多少惩罚性赔偿？",
+       "en": "Let's do the sums. A 10-yuan drink fails safety standards and the consumer is unharmed. How much punitive compensation can be claimed?",
+       "ask": true
+      },
+      {
+       "zh": "价款十倍是一百元，不足一千元，所以按一千元计算。前提是生产者生产了这种食品，或者经营者明知不符合标准仍在销售。",
+       "en": "Ten times the price is 100 yuan, below the floor, so 1,000 yuan applies, provided the producer made it or the seller knowingly sold it."
+      },
+      {
+       "zh": "另外，标签、说明书存在不影响食品安全、也不会误导消费者的瑕疵的，不适用惩罚性赔偿。",
+       "en": "Minor label flaws that neither affect safety nor mislead consumers do not trigger punitive damages."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OtherInnovations",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "其他制度创新",
+      "items": [
+       "第二条：食用农产品市场销售纳入本法",
+       "第四十二条：全程追溯制度",
+       "第六十三条：经营者原因的，经营者召回",
+       "第十三条：表彰奖励制度",
+       "第六十二条：网络平台实名登记、审查、报告"
+      ]
+     },
+     "say": [
+      {
+       "zh": "再看其他创新。第一是统一监管范围：新法把食用农产品的市场销售纳入调整，衔接了从农田到餐桌的链条。",
+       "en": "Other innovations. First, scope: the market sale of farm produce now falls under the law, linking farm and table."
+      },
+      {
+       "zh": "第二是全程追溯。审议时有委员建议借鉴发达国家的批次管理，第四十二条最终确立了全程追溯制度。",
+       "en": "Second, traceability. A legislator proposed batch management as used abroad, and Article 42 set up whole-chain traceability."
+      },
+      {
+       "zh": "第三是完善召回。由于食品经营者的原因造成问题的，经营者也要召回；召回和处理情况要向县级监管部门报告。",
+       "en": "Third, recalls: where the fault lies with a seller, the seller must recall, and recalls must be reported to the county regulator."
+      },
+      {
+       "zh": "第四是奖励制度。第十三条规定，对在食品安全工作中做出突出贡献的单位和个人，按照国家有关规定给予表彰、奖励。",
+       "en": "Fourth, rewards: Article 13 provides commendation for outstanding contributions to food safety."
+      },
+      {
+       "zh": "第五是网络食品交易。第六十二条要求第三方平台对入网经营者实名登记、审查许可证，发现违法及时制止并报告，严重的停止服务。",
+       "en": "Fifth, online trade: Article 62 makes platforms register sellers, check licences, stop and report violations, and cut off serious offenders."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "特殊食品与约谈",
+      "cards": [
+       {
+        "head": "保健食品",
+        "text": "原料目录含功效；第七十八条：声明本品不能代替药物"
+       },
+       {
+        "head": "特医食品",
+        "text": "第八十条：经国务院食品安全监管部门注册"
+       },
+       {
+        "head": "婴配食品",
+        "text": "第八十一条：乳粉、液态乳配方注册，不得分装生产"
+       },
+       {
+        "head": "责任约谈",
+        "text": "第一百一十四、一百一十七条：企业和政府均可约谈"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "特殊食品是重点。保健食品的原料目录要写明原料名称、用量和对应功效；第七十八条要求标签、说明书声明本品不能代替药物。",
+       "en": "Special foods are a focus. Health food ingredient lists must state name, dose and function, and Article 78 requires labels to say the product cannot replace medicine."
+      },
+      {
+       "zh": "第八十条规定，特殊医学用途配方食品要经国务院食品安全监督管理部门注册，它的广告参照药品广告管理。",
+       "en": "Article 80 requires foods for special medical purposes to be registered, with ads regulated like drug ads."
+      },
+      {
+       "zh": "婴幼儿配方乳粉的产品配方要注册，不得以分装方式生产，同一企业不得用同一配方生产不同品牌；2025 年起，婴幼儿配方液态乳同样适用。",
+       "en": "Infant formula powder recipes must be registered, repacking is banned and one recipe cannot carry several brands; since 2025 the same applies to formula liquid milk."
+      },
+      {
+       "zh": "最后是责任约谈。第一百一十四条，企业有隐患未及时消除的，监管部门可以约谈其法定代表人或主要负责人。",
+       "en": "Finally, accountability interviews. Under Article 114, regulators may summon the legal representative of a firm that fails to remove hazards."
+      },
+      {
+       "zh": "第一百一十七条，监管部门和地方政府未及时消除区域性隐患的，也可以被本级或上级政府约谈，这是一种刚柔并济的监管方式。",
+       "en": "Under Article 117, regulators and local governments that fail to remove regional hazards can themselves be summoned, a soft but firm tool."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OnlineAndSpecial",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "网购食品出了问题找谁",
+      "steps": [
+       {
+        "label": "向商家索赔",
+        "text": "入网经营者或生产者"
+       },
+       {
+        "label": "平台兜底",
+        "text": "提供不出商家真实信息"
+       },
+       {
+        "label": "平台追偿",
+        "text": "赔偿后向责任方追偿"
+       },
+       {
+        "label": "连带责任",
+        "text": "平台未尽义务致损害"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "网购食品出了问题，消费者找谁？第一百三十一条给出了路径。",
+       "en": "If food bought online causes harm, whom does the consumer pursue? Article 131 sets the route."
+      },
+      {
+       "zh": "消费者可以向入网食品经营者或者食品生产者要求赔偿。",
+       "en": "The consumer can claim from the online seller or the producer."
+      },
+      {
+       "zh": "如果平台不能提供入网经营者的真实名称、地址和有效联系方式，就由平台先赔，赔完再向经营者或生产者追偿。",
+       "en": "If the platform cannot provide the seller's real name, address and contact details, the platform pays and then seeks recovery."
+      },
+      {
+       "zh": "平台没有尽到实名登记、审查许可证、报告和停止服务等义务的，要被处以五万元以上二十万元以下罚款，使消费者受损的，还要与经营者承担连带责任。",
+       "en": "A platform that fails its registration, licence-check, reporting or cut-off duties is fined 50,000 to 200,000 yuan and is jointly liable for consumer losses."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "保健食品：注册还是备案",
+      "cards": [
+       {
+        "head": "注册",
+        "text": "使用目录以外原料的；首次进口的保健食品"
+       },
+       {
+        "head": "备案",
+        "text": "其他保健食品；首次进口的补充维生素、矿物质类"
+       }
+      ],
+      "foot": "《食品安全法》第七十六条"
+     },
+     "say": [
+      {
+       "zh": "保健食品实行注册与备案相结合。依照第七十六条，使用保健食品原料目录以外原料的，以及首次进口的，要经国务院食品安全监督管理部门注册。",
+       "en": "Health foods follow a mix of registration and filing. Under Article 76, those using ingredients outside the catalogue, or imported for the first time, must be registered."
+      },
+      {
+       "zh": "首次进口的保健食品中，补充维生素、矿物质等营养物质的，报国务院食品安全监督管理部门备案；其他保健食品报省级部门备案。",
+       "en": "First-time imports that supply vitamins or minerals are filed nationally; other health foods are filed with provincial regulators."
+      },
+      {
+       "zh": "特殊医学用途配方食品，过去我国按药品对一部分肠内营养制剂实行注册；2013 年发布食品安全国家标准后，纳入食品范畴。",
+       "en": "Foods for special medical purposes were once partly registered as drugs; after a 2013 national standard they became foods."
+      },
+      {
+       "zh": "新法明确对它继续实行注册管理，避免出现监管缺失，这也是特殊食品严格监管的体现。",
+       "en": "The law keeps registration for them to avoid a regulatory gap, another sign of strict control of special foods."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Significance",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "修法的意义",
+      "items": [
+       "以法律固定监管体制改革成果",
+       "确立预防为主、风险管理、全程控制、社会共治",
+       "建立最严格的过程监管和法律责任",
+       "回应特殊食品、网络食品、农药等热点"
+      ]
+     },
+     "say": [
+      {
+       "zh": "最后谈谈意义。食品安全事关公众身体健康和生命安全，这次修订是在市场经济发展中进行的一次自我完善。",
+       "en": "Finally, significance. Food safety concerns public health and life, and the revision was a self-correction within a developing market economy."
+      },
+      {
+       "zh": "新法确立了预防为主、风险管理、全程控制、社会共治的理念，建立了最严格的过程监管和法律责任制度。",
+       "en": "It set the principles of prevention, risk management, whole-process control and co-governance, with the strictest supervision and liability."
+      },
+      {
+       "zh": "它还对农业投入品、保健食品、婴幼儿配方乳粉、特殊医学用途配方食品这些有争议的问题作了细化规定。",
+       "en": "It also gave detailed rules on contested issues such as farm inputs, health foods, infant formula and medical foods."
+      },
+      {
+       "zh": "准确把握保障公众身体健康和生命安全的立法宗旨，才能理解各项制度在监管链条中的位置。",
+       "en": "Only by grasping the purpose of protecting public health and life can we see where each system fits in the chain."
+      },
+      {
+       "zh": "也只有这样，才能在实践中明确监管部门的权力和职责，明晰企业的权利和义务。",
+       "en": "Only then can regulators' powers and duties, and businesses' rights and obligations, be made clear in practice."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "政府角色的转变",
+      "head": "从划桨到掌舵",
+      "lines": [
+       "执法力量下沉到基层",
+       "把治理权交给社会",
+       "以食品安全为首要职责"
+      ]
+     },
+     "say": [
+      {
+       "zh": "教材还谈到政府角色的转变：从划桨转为掌舵，从紧急救火员转为制度设计者，执法力量下沉，社会力量参与。",
+       "en": "The textbook also describes a shift in government role from rowing to steering, from firefighter to designer, with enforcement moved down and society involved."
+      },
+      {
+       "zh": "2019 年中央的意见也提出，县级市场监管部门及其派出机构要以食品安全为首要职责，执法力量向一线倾斜。",
+       "en": "The 2019 central opinion likewise made food safety the first duty of county market regulators and their field offices."
+      },
+      {
+       "zh": "教材的思考题问：实施新食品安全法的难点在哪里？你能从基层监管力量的角度想一想吗？",
+       "en": "One review question asks: what makes the new law hard to implement? Think about it from the angle of grassroots capacity.",
+       "ask": true
+      },
+      {
+       "zh": "教材提到，基层事多人少，地区发展不平衡，检测设备不足，这些都是短板，所以才更需要合作规制和社会共治。",
+       "en": "The textbook notes understaffing, uneven development and lack of equipment, which is exactly why cooperative regulation and co-governance matter."
+      },
+      {
+       "zh": "反过来，表彰奖励、责任约谈、有奖举报这些柔性工具，就是教材所说的实施新法的便利抓手。",
+       "en": "Conversely, commendations, accountability interviews and rewarded tip-offs are the convenient levers the textbook mentions for implementing the law."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Summary",
+   "beats": [
+    {
+     "slide": {
+      "type": "summary",
+      "title": "本课小结",
+      "items": [
+       "2009 年制定，2015 年修订，三次修正",
+       "2025 年修正：液态食品运输许可、婴配液态乳",
+       "企业第一责任：追溯、召回、自查",
+       "统一监管：市场监管总局，卫健委定标准",
+       "社会共治：协会、媒体、举报、信息",
+       "最严责任：三十倍罚款、终身禁业、惩罚性赔偿"
+      ]
+     },
+     "say": [
+      {
+       "zh": "小结一下。食品安全法 2009 年制定，2015 年全面修订，此后 2018 年、2021 年、2025 年三次修正，现行十章一百五十四条。",
+       "en": "To sum up: enacted 2009, revised 2015, amended 2018, 2021 and 2025, the law now has ten chapters and 154 articles."
+      },
+      {
+       "zh": "理解这部法，可以抓住四条主线：企业第一责任、统一监管体制、社会共治和最严法律责任。",
+       "en": "Four threads hold it together: business responsibility, unified supervision, co-governance and strict liability."
+      },
+      {
+       "zh": "查条文时要以现行文本为准。教材有几处条文号和表述与现行文本不一致，讲义里已经逐条标出。",
+       "en": "Always use the current text; where the textbook's article numbers or wording differ, the notes flag each one."
+      },
+      {
+       "zh": "特别是 2025 年的第三次修正，教材还没有收录，复习时要把重点液态食品运输许可和婴幼儿配方液态乳注册补进去。",
+       "en": "In particular, add the 2025 amendment, which the textbook lacks: transport permits for key liquid foods and registration of infant formula liquid milk."
+      },
+      {
+       "zh": "后面讲各个领域的监管时，我们还会不断回到这部法律。",
+       "en": "We will keep returning to this law as we cover each area of regulation."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "第一节 新食品安全法的修改背景",
+   "scenes": [
+    "Hook",
+    "Title",
+    "LegisHistory",
+    "Amendments",
+    "Necessity",
+    "Approach"
+   ],
+   "points": [
+    "2004 年启动修改食品卫生法，草案更名为食品安全法；2009 年 2 月 28 日四审通过。",
+    "2015 年 4 月 24 日全面修订，2015 年 10 月 1 日施行，条文由 104 条增至 154 条。",
+    "三次修正：**2018**（机构改革，部门名称）、**2021**（第三十五条，仅售预包装食品改备案）、**2025**（液态食品道路散装运输许可，婴幼儿配方液态乳注册；2025-12-01 施行）。",
+    "修订思路：预防为主、全过程监管、最严法律责任、社会共治；写入第三条“预防为主、风险管理、全程控制、社会共治”。",
+    "三个需要：固定监管体制改革成果；回应新问题；重典治乱。"
+   ],
+   "laws": [
+    {
+     "old": "教材：食品安全法第二次修正（2021）为最新版本",
+     "now": "《食品安全法》2025 年 9 月 12 日第三次修正",
+     "date": "2025-09-12 通过，2025-12-01 施行",
+     "status": "修订",
+     "note": "第四十一条增加第二至五款（重点液态食品道路散装运输许可、准运证）；第八十一、八十二、一百二十四条增加“婴幼儿配方液态乳”；第一百三十二条增加第二至四款罚则。未增删条文，条文号不变。",
+     "src": "https://www.npc.gov.cn/npc/c2/c30834/202509/t20250912_447764.html",
+     "verified": true
+    },
+    {
+     "old": "教材：2018 年修正将第四十一条、第一百二十四条第三款、第一百二十六条第三款、第一百五十二条第三款中“质量监督”改为“食品安全监督管理”",
+     "now": "与现行文本一致（已核对）",
+     "date": "2018-12-29",
+     "status": "修订",
+     "note": "第一百五十二条现行文本第三款为“食品相关产品生产活动的具体管理办法由国务院食品安全监督管理部门依照本法制定”。",
+     "src": "https://rzzx.nwafu.edu.cn/docs/2026-06/d1d7463907c4490cb63d19ead5ad9cce.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：2021 年修正第三十五条第一款",
+     "now": "与现行文本一致（已核对）",
+     "date": "2021-04-29",
+     "status": "修订",
+     "note": "销售食用农产品和仅销售预包装食品不需许可，仅销售预包装食品的备案。",
+     "src": "https://rzzx.nwafu.edu.cn/docs/2026-06/d1d7463907c4490cb63d19ead5ad9cce.pdf",
+     "verified": true
+    }
+   ],
+   "timeline": [
+    {
+     "year": "2009-02-28",
+     "text": "食品安全法通过（104 条）"
+    },
+    {
+     "year": "2015-04-24",
+     "text": "全面修订（154 条），10 月 1 日施行"
+    },
+    {
+     "year": "2018-12-29",
+     "text": "第一次修正"
+    },
+    {
+     "year": "2021-04-29",
+     "text": "第二次修正"
+    },
+    {
+     "year": "2025-09-12",
+     "text": "第三次修正，12 月 1 日施行"
+    }
+   ],
+   "terms": [
+    {
+     "term": "社会共治",
+     "def": "政府、企业、行业协会、消费者、媒体等多方共同参与食品安全治理的格局。"
+    },
+    {
+     "term": "重点液态食品",
+     "def": "2025 年修正引入的概念，其目录由国务院食品安全监督管理部门会同有关部门制定、调整，报国务院批准后公布。"
+    }
+   ],
+   "check": {
+    "q": "2021 年食品安全法第二次修正修改的是哪一条？",
+    "options": [
+     "第三十五条",
+     "第四十一条",
+     "第一百二十二条",
+     "第一百四十八条"
+    ],
+    "answer": 0,
+    "why": "第二次修正修改第三十五条第一款：销售食用农产品和仅销售预包装食品的不需要取得许可，仅销售预包装食品的应当备案。"
+   }
+  },
+  {
+   "title": "第二节 对食品安全法修改的解读",
+   "scenes": [
+    "GovDuty",
+    "FirstResponsible",
+    "RiskBased",
+    "Regulator",
+    "StandardsAgri",
+    "CoGovernance"
+   ],
+   "points": [
+    "政府责任：第六条地方政府负总责；第七条评议考核；第八条纳入规划和预算；第三十六条小作坊、摊贩由省级制定办法。",
+    "**第一责任人**（第四条）：依法依标准生产经营，诚信自律，接受监督，承担社会责任；配套进货查验、出厂检验、自查、追溯（第四十二条）、召回（第六十三条）。",
+    "监管体制（第五条四款）：国务院食品安全委员会；国务院食品安全监督管理部门（市场监管总局）统一监管；卫生行政部门负责风险监测评估，会同制定国家标准。",
+    "标准（第二十七条）由卫生健康委会同市场监管总局制定，农残兽残限量另有农业农村部参与；食用农产品批发市场抽检（第六十四条）和销售者进货查验（第六十五条）。",
+    "社会共治：行业协会（第九条）、媒体（第十条）、风险交流（第二十三条）、责任保险（第四十三条）、有奖举报（第一百一十五条）、信息统一公布（第一百一十八条）、不得编造散布虚假信息（第一百二十条）。"
+   ],
+   "laws": [
+    {
+     "old": "教材：“国务院食品药品监督管理部门”“食品药品监督管理部门”（第五条、第六十四条等）",
+     "now": "“国务院食品安全监督管理部门”“食品安全监督管理部门”；实际为国家市场监督管理总局及地方市场监管部门",
+     "date": "2018-12-29 修正",
+     "status": "更名",
+     "note": "讲稿按现行表述。",
+     "src": "https://rzzx.nwafu.edu.cn/docs/2026-06/d1d7463907c4490cb63d19ead5ad9cce.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：编造散布虚假信息等见“第十一条、第一百一十八条、第一百二十一条”",
+     "now": "应为第十条（媒体报道真实公正）、第一百一十八条（统一公布）、第一百二十条（不得编造散布、核实误导信息）",
+     "date": "现行文本",
+     "status": "修订",
+     "note": "条文号勘误：第十一条为科研与农药管理，第一百二十一条为涉嫌犯罪案件移送。",
+     "src": "https://rzzx.nwafu.edu.cn/docs/2026-06/d1d7463907c4490cb63d19ead5ad9cce.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：责任保险“授权食品药品监管总局会同保监会制定具体办法（第四十三条）”",
+     "now": "第四十三条第二款仅规定“国家鼓励食品生产经营企业参加食品安全责任保险”",
+     "date": "现行文本",
+     "status": "修订",
+     "note": "授权制定办法的表述来自修订草案，未进入正式文本；保监会亦已不存在（现国家金融监督管理总局）。",
+     "src": "https://rzzx.nwafu.edu.cn/docs/2026-06/d1d7463907c4490cb63d19ead5ad9cce.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：有奖举报“第一百一十四五条”（修订痕迹）",
+     "now": "第一百一十五条",
+     "date": "现行文本",
+     "status": "修订",
+     "note": "第一百一十四条为企业责任约谈。",
+     "src": "https://rzzx.nwafu.edu.cn/docs/2026-06/d1d7463907c4490cb63d19ead5ad9cce.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：第五条“分三四款”",
+     "now": "第五条共四款",
+     "date": "现行文本",
+     "status": "修订",
+     "note": "修订痕迹勘误。",
+     "src": "https://rzzx.nwafu.edu.cn/docs/2026-06/d1d7463907c4490cb63d19ead5ad9cce.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：食品召回依《食品召回管理办法》（2015，2020 年修订）",
+     "now": "《食品召回管理办法》2026 年修订版",
+     "date": "2026-12-01 施行",
+     "status": "修订",
+     "note": "召回分为三级，压实平台等配合义务；令号与公布日期待核实。",
+     "src": "https://m.gmw.cn/2026-12/02/content_1304591203.htm",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "食品安全追溯体系",
+     "def": "生产经营者依法建立的、保证食品来源可查、去向可追的记录与信息系统（第四十二条）。"
+    },
+    {
+     "term": "食品召回",
+     "def": "食品不符合食品安全标准或有证据证明可能危害人体健康时，停止生产经营、召回已上市食品并通知相关方的制度（第六十三条）。"
+    }
+   ],
+   "demos": [
+    "case-rumor"
+   ],
+   "check": {
+    "q": "依照现行食品安全法，负责会同国务院食品安全监督管理部门制定并公布食品安全国家标准的是：",
+    "options": [
+     "国务院标准化行政部门",
+     "国务院农业行政部门",
+     "国务院卫生行政部门",
+     "国务院食品安全委员会"
+    ],
+    "answer": 2,
+    "why": "第五条、第二十七条：食品安全国家标准由国务院卫生行政部门会同国务院食品安全监督管理部门制定、公布，国务院标准化行政部门提供国家标准编号。"
+   }
+  },
+  {
+   "title": "第三节 新食品安全法的主要创新点",
+   "scenes": [
+    "Penalties",
+    "OtherInnovations",
+    "OnlineAndSpecial"
+   ],
+   "points": [
+    "罚款：无证生产经营货值十至二十倍（第一百二十二条）；非法添加、婴幼儿主辅食品营养不达标等最高三十倍，并可拘留（第一百二十三条）；一年三次受罚责令停产停业直至吊证（第一百三十四条）。",
+    "资格罚：食品安全犯罪被判有期徒刑以上的**终身禁业**（第一百三十五条）。",
+    "民事：首负责任制；价款十倍或损失三倍，最低一千元（第一百四十八条）；平台、检验机构、认证机构、广告经营者承担连带责任。",
+    "其他：食用农产品销售纳入（第二条）、全程追溯（第四十二条）、经营者召回（第六十三条）、表彰奖励（第十三条）、网络平台义务（第六十二条）。",
+    "特殊食品：保健食品原料目录与“本品不能代替药物”（第七十五、七十八条）；特医食品注册（第八十条）；婴幼儿配方乳粉和液态乳配方注册、禁止分装（第八十一条）。",
+    "责任约谈：企业（第一百一十四条）、监管部门和地方政府（第一百一十七条）。"
+   ],
+   "laws": [
+    {
+     "old": "教材：婴幼儿配方乳粉的产品配方应当经注册，不得以分装方式生产婴幼儿配方乳粉",
+     "now": "第八十一条：婴幼儿配方乳粉、**婴幼儿配方液态乳**的产品配方注册，均不得分装生产",
+     "date": "2025-12-01 施行",
+     "status": "修订",
+     "note": "第八十二条注册备案目录、第一百二十四条罚则同步增加液态乳。",
+     "src": "https://www.npc.gov.cn/npc/c2/c30834/202509/t20250912_447764.html",
+     "verified": true
+    },
+    {
+     "old": "教材：“食品药品监管部门对在一年内累计三次……责令停产停业”（第一百三十四条）",
+     "now": "第一百三十四条：由食品安全监督管理部门责令停产停业，直至吊销许可证",
+     "date": "2018 年修正后表述",
+     "status": "更名",
+     "note": "条文号未变。",
+     "src": "https://rzzx.nwafu.edu.cn/docs/2026-06/d1d7463907c4490cb63d19ead5ad9cce.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：“国务院食品药品监管部门注册”（特医食品、婴配乳粉）",
+     "now": "第八十条、第八十一条：经国务院食品安全监督管理部门注册（市场监管总局）",
+     "date": "2018 年修正后表述",
+     "status": "更名",
+     "note": "",
+     "src": "https://rzzx.nwafu.edu.cn/docs/2026-06/d1d7463907c4490cb63d19ead5ad9cce.pdf",
+     "verified": true
+    }
+   ],
+   "terms": [
+    {
+     "term": "惩罚性赔偿",
+     "def": "在赔偿损失之外，消费者可要求生产者或经营者支付价款十倍或损失三倍的赔偿金，增加赔偿不足一千元的为一千元（第一百四十八条）。"
+    },
+    {
+     "term": "首负责任制",
+     "def": "接到消费者赔偿要求的生产经营者应当先行赔付，不得推诿，赔偿后再向责任方追偿。"
+    },
+    {
+     "term": "责任约谈",
+     "def": "监管部门或上级政府对存在隐患的企业负责人、下级部门或政府负责人进行约谈，督促整改（第一百一十四条、第一百一十七条）。"
+    }
+   ],
+   "demos": [
+    "sort-penalty"
+   ],
+   "check": {
+    "q": "某企业在食品中添加非食用化学物质，货值 2 万元，尚不构成犯罪，依照第一百二十三条罚款幅度是：",
+    "options": [
+     "五万元以上十万元以下",
+     "货值五倍以上十倍以下",
+     "货值十倍以上二十倍以下",
+     "货值十五倍以上三十倍以下"
+    ],
+    "answer": 3,
+    "why": "第一百二十三条：货值金额一万元以上的，并处货值金额十五倍以上三十倍以下罚款；情节严重的吊销许可证，并可由公安机关拘留。"
+   }
+  },
+  {
+   "title": "第四节 新食品安全法修改的意义",
+   "scenes": [
+    "Significance",
+    "Summary"
+   ],
+   "points": [
+    "修订是市场经济发展中的自我完善，以法律固定监管体制改革成果。",
+    "治理理念：预防为主、风险管理、全程控制、社会共治。",
+    "对农业投入品、保健食品、婴幼儿配方乳粉、特医食品等热点作出细化规定。",
+    "政府角色从“划桨”到“掌舵”；2019 年中央意见要求县级市场监管部门以食品安全为首要职责。",
+    "落实难点：基层事多人少、地区不平衡、检测能力不足，需要合作规制与社会共治。"
+   ],
+   "check": {
+    "q": "下列哪一项是食品安全法第三条确立的原则？",
+    "options": [
+     "分段监管、属地负责",
+     "预防为主、风险管理、全程控制、社会共治",
+     "先发展、后治理",
+     "以罚代管、重典治乱"
+    ],
+    "answer": 1,
+    "why": "第三条：食品安全工作实行预防为主、风险管理、全程控制、社会共治，建立科学、严格的监督管理制度。"
+   }
+  }
+ ],
+ "demos": {
+  "case-rumor": {
+   "type": "case",
+   "title": "你是县市场监管局的值班人员",
+   "intro": "周一早上，本地论坛热传一条帖子：某品牌桶装水检出致癌物，配图是一张模糊的检测报告。门店开始有人退货。（练习情景，作了简化）",
+   "nodes": {
+    "start": {
+     "text": "你首先怎么做？",
+     "choices": [
+      {
+       "label": "不予理会，网上的事不归我们管",
+       "to": "a"
+      },
+      {
+       "label": "立即报告，组织核实信息来源和产品情况",
+       "to": "b"
+      }
+     ]
+    },
+    "a": {
+     "text": "不对。第一百二十条要求县级以上食品安全监督管理部门发现可能误导消费者和社会舆论的食品安全信息，应当立即组织核实、分析，并及时公布结果。放任不管，谣言或真实风险都会扩散。",
+     "end": "bad",
+     "retry": "start"
+    },
+    "b": {
+     "text": "你们抽样送检，同时约见企业。结果显示产品合格，报告图片系伪造。接下来？",
+     "choices": [
+      {
+       "label": "内部存档即可，不必公开",
+       "to": "c"
+      },
+      {
+       "label": "及时公布核查结果并作解释说明；对编造者依法处理",
+       "to": "good"
+      }
+     ]
+    },
+    "c": {
+     "text": "不够。公布信息要准确、及时，并进行必要的解释说明，避免误导消费者。只核实不公布，公众疑虑仍然存在。",
+     "end": "bad",
+     "retry": "b"
+    },
+    "good": {
+     "text": "正确。核实、公布、解释，再依法追究编造、散布虚假信息者的责任。如果检测发现真有问题，就转入抽检不合格处置和召回程序。",
+     "end": "good"
+    }
+   }
+  },
+  "sort-penalty": {
+   "type": "sort",
+   "title": "罚则对号入座",
+   "hint": "把每种违法行为放到对应的法律责任条文下。",
+   "neutral": true,
+   "bins": [
+    "第一百二十二条",
+    "第一百二十三条",
+    "第一百三十一条",
+    "第一百四十八条"
+   ],
+   "items": [
+    {
+     "text": "未取得食品经营许可开设餐馆",
+     "bin": 0,
+     "why": "无证生产经营，货值十至二十倍。"
+    },
+    {
+     "text": "在卤味中添加罂粟壳",
+     "bin": 1,
+     "why": "添加食品添加剂以外的化学物质和其他可能危害人体健康的物质。"
+    },
+    {
+     "text": "经营病死猪肉制品",
+     "bin": 1,
+     "why": "第一百二十三条第一款第三项。"
+    },
+    {
+     "text": "外卖平台未对入网商家实名登记",
+     "bin": 2,
+     "why": "网络食品交易第三方平台义务及连带责任。"
+    },
+    {
+     "text": "消费者买到不合格食品要求价款十倍赔偿",
+     "bin": 3,
+     "why": "惩罚性赔偿与首负责任制。"
+    },
+    {
+     "text": "生产营养成分不达标的婴幼儿辅助食品",
+     "bin": 1,
+     "why": "专供婴幼儿和其他特定人群的主辅食品营养成分不符合标准。"
+    }
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "q": "现行食品安全法共有多少条？",
+   "options": [
+    "104 条",
+    "136 条",
+    "154 条",
+    "158 条"
+   ],
+   "answer": 2,
+   "why": "2015 年修订后为十章一百五十四条，此后三次修正均未增删条文。"
+  },
+  {
+   "q": "食品安全法第三次修正的施行日期是：",
+   "options": [
+    "2025 年 9 月 12 日",
+    "2025 年 10 月 1 日",
+    "2025 年 12 月 1 日",
+    "2026 年 1 月 1 日"
+   ],
+   "answer": 2,
+   "why": "2025 年 9 月 12 日通过，自 2025 年 12 月 1 日起施行。"
+  },
+  {
+   "q": "2018 年食品安全法第一次修正的主要原因是：",
+   "options": [
+    "三鹿奶粉事件",
+    "国务院机构改革",
+    "网络食品兴起",
+    "液态食品运输乱象"
+   ],
+   "answer": 1,
+   "why": "配合 2018 年国务院机构改革，调整部门名称。"
+  },
+  {
+   "q": "依照第一百三十五条，因食品安全犯罪被判处有期徒刑以上刑罚的人员：",
+   "options": [
+    "五年内不得从事食品生产经营管理",
+    "十年内不得从事",
+    "终身不得从事食品生产经营管理工作",
+    "缴纳罚金后可从事"
+   ],
+   "answer": 2,
+   "why": "终身不得从事食品生产经营管理工作，也不得担任食品安全管理人员。"
+  },
+  {
+   "q": "惩罚性赔偿增加的金额不足多少元时按该金额计算？",
+   "options": [
+    "五百元",
+    "一千元",
+    "两千元",
+    "一万元"
+   ],
+   "answer": 1,
+   "why": "第一百四十八条：增加赔偿的金额不足一千元的，为一千元。"
+  },
+  {
+   "q": "下列哪项条文规定了网络食品交易第三方平台的实名登记义务？",
+   "options": [
+    "第四十二条",
+    "第六十二条",
+    "第六十四条",
+    "第七十八条"
+   ],
+   "answer": 1,
+   "why": "第六十二条；违反该义务的法律责任见第一百三十一条。"
+  },
+  {
+   "q": "保健食品标签、说明书必须声明的内容是：",
+   "options": [
+    "本品可预防疾病",
+    "本品不能代替药物",
+    "本品适合所有人群",
+    "本品经国家认证"
+   ],
+   "answer": 1,
+   "why": "第七十八条：应当声明“本品不能代替药物”，且不得涉及疾病预防、治疗功能。"
+  },
+  {
+   "q": "现行文本中，规定“任何单位和个人不得编造、散布虚假食品安全信息”的是：",
+   "options": [
+    "第十一条",
+    "第一百一十八条",
+    "第一百二十条",
+    "第一百二十一条"
+   ],
+   "answer": 2,
+   "why": "第一百二十条；教材所注第一百二十一条实为涉嫌犯罪案件移送条款。"
+  },
+  {
+   "q": "对企业法定代表人进行责任约谈的条件是：",
+   "options": [
+    "企业被吊销许可证",
+    "生产经营过程中存在食品安全隐患未及时采取措施消除",
+    "企业首次被举报",
+    "企业申请许可"
+   ],
+   "answer": 1,
+   "why": "第一百一十四条。"
+  },
+  {
+   "q": "依照 2025 年修正后的第四十一条，从事重点液态食品道路散装运输须取得：",
+   "options": [
+    "食品生产许可证",
+    "道路运输危险品许可证",
+    "县级以上地方食品安全监督管理部门核发的准运证",
+    "海关备案"
+   ],
+   "answer": 2,
+   "why": "第四十一条第二款。"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "修订《食品安全法》的整体思路是什么？",
+   "kind": "简答",
+   "answer": [
+    "围绕十八届三中、四中全会关于建立最严格的食品安全监管制度的总要求。",
+    "一是更加突出预防为主、风险防范：完善风险监测、风险评估和标准，增设自查、责任约谈、风险分级管理。",
+    "二是建立最严格的全过程监管制度：覆盖生产、销售、餐饮服务及添加剂、食品相关产品。",
+    "三是建立最严格的各方法律责任制度：民事、行政、刑事手段并用。",
+    "四是实行社会共治：发挥消费者、行业协会、新闻媒体的监督作用。上述思路体现为第三条“预防为主、风险管理、全程控制、社会共治”。"
+   ]
+  },
+  {
+   "q": "新《食品安全法》有何重要的制度创新?",
+   "kind": "简答",
+   "answer": [
+    "统一监管体制，食用农产品市场销售纳入调整（第二条、第五条）。",
+    "全程追溯（第四十二条）；完善召回，经营者原因的由经营者召回（第六十三条）。",
+    "加大惩罚力度：货值最高三十倍罚款、拘留、终身禁业、一年三次受罚停产停业；首负责任制和价款十倍或损失三倍的惩罚性赔偿；平台、检验、认证、广告的连带责任。",
+    "表彰奖励（第十三条）、有奖举报（第一百一十五条）、责任保险（第四十三条）。",
+    "网络食品交易第三方平台义务（第六十二条）；保健食品、特医食品、婴幼儿配方食品严格监管（第七十四至八十三条）；责任约谈（第一百一十四、一百一十七条）。",
+    "补充：2025 年第三次修正新增重点液态食品道路散装运输许可和婴幼儿配方液态乳注册。"
+   ]
+  },
+  {
+   "q": "实施新《食品安全法》的难点在哪里？",
+   "kind": "论述",
+   "answer": [
+    "基层监管力量不足：事多人少，综合执法改革后食品安全专业力量被稀释。",
+    "地区发展不平衡，检验检测设备和专业人员缺乏。",
+    "中央与地方财权、事权、人员与责任不匹配。",
+    "产业链条长、小作坊和摊贩量大面广，企业自我规制能力参差。",
+    "因此需要落实地方政府负总责、执法力量下沉，并推动企业自律、行业自治与社会共治。"
+   ]
+  },
+  {
+   "q": "实施新《食品安全法》有何便利抓手重要意义？",
+   "kind": "论述",
+   "answer": [
+    "（原题如此。）意义：以法律固定监管体制改革成果，为最严格的监管提供制度保障。",
+    "确立预防为主、风险管理、全程控制、社会共治的理念，形成长效机制。",
+    "以最严法律责任提高违法成本，保障公众身体健康和生命安全。",
+    "便利抓手：表彰奖励制度、责任约谈等柔性监管手段，以及有奖举报、信息公布等社会共治工具。"
+   ]
+  }
+ ],
+ "authored": true
+}

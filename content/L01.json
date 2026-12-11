@@ -1,0 +1,1925 @@
+{
+ "id": "L01",
+ "chapter": "第一章",
+ "title": "概论",
+ "track": "law",
+ "summary": "食品法律、法规与标准的地位，食品安全保障措施，以及它们与市场经济的关系。",
+ "tags": [
+  "法律",
+  "行政法规",
+  "部门规章",
+  "技术法规",
+  "食品安全标准",
+  "保障措施",
+  "市场经济"
+ ],
+ "objectives": [
+  "说清法律、行政法规、部门规章的制定机关和效力层级",
+  "说出技术法规的定义和三个特点，判断食品安全标准的性质",
+  "用现行法规和现行机构名称说明我国食品安全的四项保障措施",
+  "比较法律法规与标准的异同，说明标准在市场经济中的作用"
+ ],
+ "scenes": [
+  {
+   "name": "Hook",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "一罐奶粉引出的法律",
+      "head": "2008 年三鹿奶粉事件",
+      "lines": [
+       "婴幼儿奶粉被掺入三聚氰胺",
+       "暴露出法律与监管的漏洞",
+       "2009 年《食品安全法》施行"
+      ]
+     },
+     "say": [
+      {
+       "zh": "2008 年，三鹿婴幼儿奶粉被查出掺入三聚氰胺，大量婴幼儿出现泌尿系统结石，这一事件震动了全国。",
+       "en": "In 2008, Sanlu infant formula was found to contain melamine, and large numbers of infants developed urinary stones. The incident shook the whole country."
+      },
+      {
+       "zh": "再往前四年，2004 年的阜阳劣质婴儿奶粉事件，也让许多家庭付出了沉痛代价。",
+       "en": "Four years earlier, the 2004 Fuyang substandard infant formula incident had also cost many families dearly."
+      },
+      {
+       "zh": "教材分析这两起事件时指出，一个重要原因，是当时食品法律法规在生产和流通领域还不完善，给不法分子留下了可乘之机。",
+       "en": "Analysing these two incidents, the textbook points out that one key reason was that food laws for production and distribution were still incomplete, which gave wrongdoers an opening."
+      },
+      {
+       "zh": "一罐奶粉出了问题，受害的是孩子和家庭，垮掉的是企业，受损的是整个乳品行业的信誉。",
+       "en": "When one can of formula goes wrong, children and families are harmed, a company collapses, and the whole dairy industry loses trust."
+      },
+      {
+       "zh": "2009 年 6 月 1 日，《食品安全法》正式施行，原来的《食品卫生法》同时废止。",
+       "en": "On June 1, 2009, the Food Safety Law took effect, and the old Food Hygiene Law was repealed at the same time."
+      },
+      {
+       "zh": "那么问题来了：法律、法规和标准，到底是什么关系？光有标准，为什么还不够？",
+       "en": "So here is the question: how do laws, regulations and standards relate to each other? Why are standards alone not enough?",
+       "ask": true
+      },
+      {
+       "zh": "这一课，我们就从这个问题出发，搭起整门课的框架。",
+       "en": "In this lesson we start from that question and build the framework for the whole course."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "beats": [
+    {
+     "slide": {
+      "type": "cover",
+      "title": "概论",
+      "sub": "食品法律、法规与标准的地位、保障措施与市场经济"
+     },
+     "say": [
+      {
+       "zh": "这一课是第一章，概论。它相当于整门课的一张地图。",
+       "en": "This is Chapter 1, the Introduction. Think of it as a map of the whole course."
+      },
+      {
+       "zh": "全课分三节：第一节讲食品法律、法规与标准的法律地位，第二节讲食品安全的保障措施。",
+       "en": "There are three sections. Section 1 covers the legal status of food laws, regulations and standards; Section 2 covers the measures that safeguard food safety."
+      },
+      {
+       "zh": "第三节讲食品法律、法规、标准和市场经济的关系。",
+       "en": "Section 3 covers how food laws, regulations and standards relate to the market economy."
+      },
+      {
+       "zh": "教材第三版出版以来，不少法律、规章和标准已经修订，我们会一边讲，一边把更新标出来。",
+       "en": "Since the third edition of the textbook came out, many laws, rules and standards have been revised. We will flag the updates as we go."
+      },
+      {
+       "zh": "学完以后，你要能说清法律和法规的区别，说出技术法规的特点，并用现行法规说明我国的食品安全保障体系。",
+       "en": "By the end you should be able to tell laws from regulations, name the features of technical regulations, and describe China's food safety safeguards using current rules."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LawLevel",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "什么是法律",
+      "num": "01",
+      "head": "由国家立法机关制定",
+      "lines": [
+       "全国人大及其常委会制定",
+       "国家强制力保证实施",
+       "有广义与狭义之分"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第一节，先看法律地位。按照《立法法》，全国人民代表大会和它的常务委员会制定的、具有法律效力的文件，叫作法律。",
+       "en": "Section 1 begins with legal status. Under the Legislation Law, documents with legal force made by the National People's Congress and its Standing Committee are called laws."
+      },
+      {
+       "zh": "法律由立法机关制定，由国家强制力保证实施，是规范社会上人与人之间关系的行为规则。",
+       "en": "Laws are made by the legislature and enforced by the coercive power of the state. They are rules governing relations between people in society."
+      },
+      {
+       "zh": "广义的法律指法的整体，包括法律、有法律效力的解释，以及行政机关为执行法律制定的规范性文件。",
+       "en": "In the broad sense, law means the whole body of law, including statutes, legally binding interpretations, and normative documents made by administrative bodies to implement them."
+      },
+      {
+       "zh": "狭义的法律，专指拥有立法权的国家机关依照立法程序制定的规范性文件。",
+       "en": "In the narrow sense, law refers only to normative documents made through legislative procedures by state organs with legislative power."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "法律的两类",
+      "cards": [
+       {
+        "head": "基本法律",
+        "text": "全国人大制定，如刑事、民事、国家机构等基本法律"
+       },
+       {
+        "head": "其他法律",
+        "text": "基本法律以外的法律，食品法律属于这一类"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "法律又分为基本法律和基本法律以外的法律。宪法第六十二条把刑事、民事、国家机构的和其他的基本法律，交由全国人民代表大会制定。",
+       "en": "Laws are divided into basic laws and other laws. Article 62 of the Constitution assigns criminal, civil, state-organ and other basic laws to the National People's Congress."
+      },
+      {
+       "zh": "食品法律，是指与食品相关的法律，比如《食品安全法》《农产品质量安全法》，它们属于基本法律以外的法律。",
+       "en": "Food laws are laws related to food, such as the Food Safety Law and the Agricultural Product Quality and Safety Law. They belong to the category of other laws."
+      },
+      {
+       "zh": "想一想：《食品安全法》和国务院发布的《食品安全法实施条例》，哪一个是法律，哪一个是法规？",
+       "en": "Think about it: of the Food Safety Law and the State Council's Implementing Regulations of the Food Safety Law, which is a law and which is a regulation?",
+       "ask": true
+      },
+      {
+       "zh": "答案是：《食品安全法》由全国人大常委会通过，是法律；实施条例由国务院发布，是行政法规。",
+       "en": "The answer: the Food Safety Law was passed by the NPC Standing Committee, so it is a law; the implementing regulations were issued by the State Council, so they are an administrative regulation."
+      },
+      {
+       "zh": "记住这条线索：看制定机关，就能判断文件的层级。",
+       "en": "Remember the clue: look at who made a document and you know its rank."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Regulations",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "法律法规的效力层级",
+      "head": [
+       "类别",
+       "制定机关",
+       "食品领域的例子"
+      ],
+      "rows": [
+       [
+        "法律",
+        "全国人大及其常委会",
+        "食品安全法"
+       ],
+       [
+        "行政法规",
+        "国务院",
+        "食品安全法实施条例"
+       ],
+       [
+        "部门规章",
+        "国务院部门、直属机构",
+        "食品生产许可管理办法"
+       ],
+       [
+        "强制性标准",
+        "强制力由法律授予",
+        "食品安全国家标准"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "食品法规，是指与食品相关的行政法规、技术法规和部门规章。",
+       "en": "Food regulations are administrative regulations, technical regulations and departmental rules related to food."
+      },
+      {
+       "zh": "国务院根据宪法和法律制定的文件，叫作行政法规，比如 2019 年修订的《食品安全法实施条例》。",
+       "en": "Documents made by the State Council under the Constitution and laws are administrative regulations, such as the Implementing Regulations of the Food Safety Law revised in 2019."
+      },
+      {
+       "zh": "国务院各组成部门和具有行政管理职能的直属机构，在本部门权限内制定的文件，叫作部门规章。",
+       "en": "Documents made by State Council ministries and directly affiliated agencies within their own powers are departmental rules."
+      },
+      {
+       "zh": "比如国家市场监督管理总局发布的《食品生产许可管理办法》，就是一部部门规章。",
+       "en": "For example, the Measures for the Administration of Food Production Licensing issued by the State Administration for Market Regulation is a departmental rule."
+      },
+      {
+       "zh": "层级越高，效力越高，下位法不能和上位法相抵触。这是我们判断法规效力的基本方法。",
+       "en": "The higher the level, the greater the legal force, and a lower-level rule may not conflict with a higher one. This is our basic way of judging legal force."
+      },
+      {
+       "zh": "部门规章一般以部门令的形式发布，带有文号，比如国家市场监督管理总局令第几号、海关总署令第几号。",
+       "en": "Departmental rules are usually issued as numbered orders, such as SAMR Order No. so-and-so or GACC Order No. so-and-so."
+      },
+      {
+       "zh": "查法律和行政法规的现行文本，可以用国家法律法规数据库；查规章，可以看发布部门的官方网站。",
+       "en": "For current texts of laws and administrative regulations, use the National Database of Laws and Regulations; for rules, check the issuing agency's official website."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TechRegulation",
+   "beats": [
+    {
+     "slide": {
+      "type": "quote",
+      "title": "技术法规的定义",
+      "text": "规定强制执行的产品特性或其相关工艺和生产方法、包括适用的管理规定在内的文件。该文件还可包括或专门关于适用于产品、工艺或生产方法的专门术语、符号、包装、标志或标签要求。",
+      "src": "WTO《技术性贸易壁垒协定》附件 1"
+     },
+     "say": [
+      {
+       "zh": "法规里有一类特别重要，叫技术法规。世界贸易组织的《技术性贸易壁垒协定》，也就是 TBT 协定，给了它明确的定义。",
+       "en": "One kind of regulation is especially important: technical regulations. The WTO Agreement on Technical Barriers to Trade, the TBT Agreement, defines them clearly."
+      },
+      {
+       "zh": "技术法规是规定强制执行的产品特性，或者相关工艺和生产方法的文件，也包括适用的管理规定。",
+       "en": "A technical regulation is a document laying down mandatory product characteristics or related processes and production methods, including applicable administrative provisions."
+      },
+      {
+       "zh": "它还可以专门规定术语、符号、包装、标志或者标签要求。食品包装上的标签规定，很多就属于这一类。",
+       "en": "It may also deal with terminology, symbols, packaging, marking or labelling requirements. Many rules on food package labels fall into this category."
+      },
+      {
+       "zh": "世贸组织成员制定技术法规时，原则上要先向其他成员通报，留出提意见的时间。这一点我们在最后一章还会讲到。",
+       "en": "When WTO members adopt technical regulations they must in principle notify other members first and allow time for comments. We return to this in the final chapter."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "grid",
+      "title": "技术法规的三个特点",
+      "cards": [
+       {
+        "head": "强制性",
+        "text": "政府或其授权部门制定，投放市场的产品必须遵守"
+       },
+       {
+        "head": "约束范围广",
+        "text": "从产品特性到标签、包装，还可约束生产工艺"
+       },
+       {
+        "head": "形式多样",
+        "text": "法律、规章、政府法令、强制性标准都可以是技术法规"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "技术法规有三个特点。第一是强制性，它由政府部门或者政府授权的部门制定，投放市场的产品都必须遵守。",
+       "en": "Technical regulations have three features. First, they are mandatory: made by government or authorised bodies, and every product placed on the market must comply."
+      },
+      {
+       "zh": "第二是约束范围广，从产品的大小、形状、性能，到出售前的标签、标志和包装方式，都可以规定，还能延伸到生产工艺。",
+       "en": "Second, their scope is wide: size, shape and performance, labels, marks and packaging before sale, and even production processes."
+      },
+      {
+       "zh": "第三是表现形式多样，可以是国家法律、部门规章、政府法令，也可以是强制性标准。",
+       "en": "Third, they take many forms: national laws, departmental rules, government decrees, or mandatory standards."
+      },
+      {
+       "zh": "拿食品来说，进口食品同样要符合我国食品安全国家标准，这就是强制性的体现。",
+       "en": "For food, imported products must also meet China's national food safety standards; that is what mandatory means."
+      },
+      {
+       "zh": "标签要标示哪些内容、添加剂能用多少、包装材料不得迁移出什么物质，都属于技术法规可以约束的范围。",
+       "en": "What a label must show, how much of an additive may be used, what substances packaging may not release: all lie within the scope of technical regulations."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "技术法规的作用",
+      "items": [
+       "提高生产效率，便利国际贸易",
+       "保证国家基本安全利益",
+       "保证出口产品质量",
+       "保护人类、动植物生命健康和环境",
+       "防止欺诈行为",
+       "推动技术进步"
+      ]
+     },
+     "say": [
+      {
+       "zh": "技术法规和标准、合格评定程序结合起来，可以提高生产效率、便利国际贸易，保证国家基本安全利益和出口产品质量。",
+       "en": "Combined with standards and conformity assessment, technical regulations raise efficiency, facilitate trade, and protect national security interests and export quality."
+      },
+      {
+       "zh": "它还能保护人类和动植物的生命健康、保护环境、防止欺诈行为，并推动技术进步。",
+       "en": "They also protect human, animal and plant life and health, protect the environment, prevent fraud and drive technical progress."
+      },
+      {
+       "zh": "那么，强制性的食品安全国家标准，算不算技术法规？我们接着往下看。",
+       "en": "So, does a mandatory national food safety standard count as a technical regulation? Let's keep going.",
+       "ask": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StandardNature",
+   "beats": [
+    {
+     "slide": {
+      "type": "law",
+      "title": "标准的定义已更新",
+      "old": "GB/T 20000.1—2002（教材误印为 2000.1）",
+      "now": "GB/T 20000.1—2014《标准化工作指南 第1部分：标准化和相关活动的通用术语》",
+      "date": "2015-06-01 起实施",
+      "stamp": "已替代",
+      "note": "标准的定义改为“为各种活动或其结果提供规则、指南或特性”的文件"
+     },
+     "say": [
+      {
+       "zh": "再看标准。教材第三版引用的是 2002 年版的标准化工作指南，编号印成了 GB/T 2000.1，正确的编号是 GB/T 20000.1。",
+       "en": "Now standards. The textbook cites the 2002 edition of the standardization guide; its number is misprinted as GB/T 2000.1, and the correct number is GB/T 20000.1."
+      },
+      {
+       "zh": "2002 年版的定义是：为了在一定范围内获得最佳秩序，经协商一致制定并由公认机构批准，共同使用和重复使用的规范性文件。",
+       "en": "The 2002 definition reads: a normative document, established by consensus and approved by a recognised body, for common and repeated use to achieve optimum order in a given context."
+      },
+      {
+       "zh": "这项标准已被 GB/T 20000.1—2014 替代。新定义是：通过标准化活动，按照规定的程序经协商一致制定，为各种活动或其结果提供规则、指南或特性，供共同使用和重复使用的文件。",
+       "en": "It has been replaced by GB/T 20000.1-2014. The new definition: a document established by consensus through standardization activities and set procedures, providing rules, guidelines or characteristics for activities or their results, for common and repeated use."
+      },
+      {
+       "zh": "两种表述的核心一致：标准是协商一致的产物，本质上属于技术规范，用来对重复性事物作出统一规定。",
+       "en": "The core is the same: a standard is a product of consensus, essentially a technical norm that sets uniform rules for repetitive matters."
+      },
+      {
+       "zh": "离开了标准，就没有衡量质量的尺度。任何产品都按一定的标准生产，任何技术都依据一定的标准操作。",
+       "en": "Without standards there is no yardstick for quality. Every product is made to some standard, and every technique is operated according to some standard."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "食品安全标准",
+      "num": "02",
+      "head": "唯一的食品强制性标准",
+      "lines": [
+       "国家卫健委会同市场监管总局制定",
+       "经食品安全国家标准审评委员会审查",
+       "截至 2026 年 5 月已发布 1750 项"
+      ],
+      "foot": "来源：新华社 2026-05-25"
+     },
+     "say": [
+      {
+       "zh": "食品标准分为强制性标准和推荐性标准。按照《食品安全法》，食品安全标准是强制执行的标准，除食品安全标准外，不得制定其他食品强制性标准。",
+       "en": "Food standards are either mandatory or recommended. Under the Food Safety Law, food safety standards are mandatory, and no other mandatory food standards may be set."
+      },
+      {
+       "zh": "食品安全国家标准，由国家卫生健康委员会会同国家市场监督管理总局制定并公布。",
+       "en": "National food safety standards are formulated and published by the National Health Commission together with the State Administration for Market Regulation."
+      },
+      {
+       "zh": "标准草案要经食品安全国家标准审评委员会审查通过。截至 2026 年 5 月，国家卫生健康委已累计发布 1750 项食品安全国家标准。",
+       "en": "Drafts must be approved by the National Food Safety Standards Review Committee. As of May 2026, the National Health Commission had issued 1,750 national food safety standards."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "强制力从哪里来",
+      "num": "03",
+      "head": "标准的强制力来自法律",
+      "lines": [
+       "标准不规定权利和义务",
+       "也不规定法律责任",
+       "强制性标准属于技术法规范畴"
+      ]
+     },
+     "say": [
+      {
+       "zh": "要特别注意：标准本身并不具有强制力。即使是强制性标准，它的强制性质也是法律授予的。",
+       "en": "Note carefully: a standard has no binding force of its own. Even a mandatory standard gets its mandatory character from the law."
+      },
+      {
+       "zh": "因为标准里不规定行为主体的权利和义务，也不规定不履行义务要承担的法律责任，这些都要由法律来规定。",
+       "en": "That is because a standard does not set out rights and duties, nor the legal liability for failing in those duties. The law does that."
+      },
+      {
+       "zh": "多数国家的标准由国家授权的民间机构制定，即使由政府颁发，也是由各方利益代表审议，而不是由立法机关审议。",
+       "en": "In most countries standards are drawn up by authorised non-governmental bodies; even when issued by government, they are reviewed by stakeholder representatives, not by the legislature."
+      },
+      {
+       "zh": "所以，强制性的食品安全标准属于技术法规的范畴，推荐性标准则是指导性的技术文件。",
+       "en": "So mandatory food safety standards fall within technical regulations, while recommended standards are guidance documents."
+      },
+      {
+       "zh": "回到刚才的问题：强制性的食品安全国家标准，正是我国食品领域最典型的技术法规。",
+       "en": "Back to our question: mandatory national food safety standards are the most typical technical regulations in China's food sector."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LevelReview",
+   "beats": [
+    {
+     "slide": {
+      "type": "ask",
+      "title": "随堂练一练",
+      "q": "《食品召回管理办法》和 GB 2762，各属于哪一层？"
+     },
+     "say": [
+      {
+       "zh": "第一节结束前，我们练一下。《食品召回管理办法》和 GB 2762《食品中污染物限量》，各属于哪一类？",
+       "en": "Before closing Section 1, a quick exercise. The Food Recall Measures and GB 2762 on contaminant limits: which category does each belong to?",
+       "ask": true
+      },
+      {
+       "zh": "《食品召回管理办法》是国家市场监督管理总局令第 122 号发布的，属于部门规章。",
+       "en": "The Food Recall Measures were issued as SAMR Order No. 122, so they are a departmental rule."
+      },
+      {
+       "zh": "GB 2762 是食品安全国家标准，强制执行，属于技术法规的范畴，但它的强制力来自《食品安全法》的授权。",
+       "en": "GB 2762 is a national food safety standard, mandatory and within technical regulations, but its force comes from the Food Safety Law."
+      },
+      {
+       "zh": "这两类文件经常配合使用：规章规定程序和责任，标准规定具体的技术指标。",
+       "en": "The two often work together: rules set procedures and responsibilities, standards set the technical limits."
+      },
+      {
+       "zh": "网站上有一个分拣台练习，你可以把常见的法律、法规、规章和标准分一分，检验自己是否掌握了。",
+       "en": "On the website there is a sorting exercise where you can classify common laws, regulations, rules and standards to check your understanding."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LawSystem",
+   "beats": [
+    {
+     "slide": {
+      "type": "timeline",
+      "title": "食品安全法沿革",
+      "items": [
+       {
+        "year": "1995",
+        "text": "《食品卫生法》施行"
+       },
+       {
+        "year": "2009",
+        "text": "《食品安全法》施行，卫生法废止"
+       },
+       {
+        "year": "2015",
+        "text": "全面修订"
+       },
+       {
+        "year": "2018/2021",
+        "text": "两次修正"
+       },
+       {
+        "year": "2025",
+        "text": "再次修正，12 月 1 日施行"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "第二节，食品安全的保障措施。第一项是法律法规体系，它的核心就是《食品安全法》。",
+       "en": "Section 2: safeguards for food safety. The first is the system of laws and regulations, with the Food Safety Law at its core."
+      },
+      {
+       "zh": "教材强调，食品法律是所有与食品相关活动的法律依据，包括食品生产、经营、检验和监督管理。",
+       "en": "The textbook stresses that food law is the legal basis for every food-related activity: production, trade, testing and supervision."
+      },
+      {
+       "zh": "制定食品法律的目的，是保证食品安全，保障公众身体健康和生命安全。",
+       "en": "Its purpose is to ensure food safety and protect public health and life."
+      },
+      {
+       "zh": "1995 年《食品卫生法》施行；2009 年 6 月 1 日《食品安全法》施行，《食品卫生法》同时废止。",
+       "en": "The Food Hygiene Law took effect in 1995; on June 1, 2009 the Food Safety Law took effect and the Food Hygiene Law was repealed."
+      },
+      {
+       "zh": "2015 年，《食品安全法》全面修订，2018 年和 2021 年又两次修正。",
+       "en": "In 2015 the Food Safety Law was comprehensively revised, and it was amended again in 2018 and 2021."
+      },
+      {
+       "zh": "教材第三版写到 2015 年修订为止。现在要补上一条：2025 年 9 月 12 日，全国人大常委会再次修改《食品安全法》。",
+       "en": "The third edition stops at the 2015 revision. One addition is needed: on September 12, 2025, the NPC Standing Committee amended the Food Safety Law again."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "食品安全法再次修正",
+      "old": "《食品安全法》（2015 年修订）",
+      "now": "《食品安全法》根据 2025 年 9 月 12 日修改决定重新公布",
+      "date": "2025-12-01 起施行",
+      "stamp": "已修订",
+      "note": "重点液态食品道路散装运输实行准运证许可；婴幼儿配方液态乳纳入配方注册"
+     },
+     "say": [
+      {
+       "zh": "这次修改有两个重点。第一，国家对重点液态食品的道路散装运输实行许可制度，承运人要取得准运证。",
+       "en": "This amendment has two key points. First, bulk road transport of key liquid foods now requires a permit, and carriers must hold a transport licence."
+      },
+      {
+       "zh": "据 2024 年媒体报道，有的罐车运完煤制油后不经清洗就装运食用油，这次修法正是针对这类风险。",
+       "en": "Media reports in 2024 said some tankers carried edible oil right after coal-derived oil without cleaning; this amendment targets that kind of risk."
+      },
+      {
+       "zh": "第二，婴幼儿配方液态乳和婴幼儿配方乳粉一样，产品配方要经注册。修改决定自 2025 年 12 月 1 日起施行。",
+       "en": "Second, infant formula liquid milk, like infant formula powder, now requires formula registration. The amendment took effect on December 1, 2025."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "相关法律的现行版本",
+      "head": [
+       "法律",
+       "教材写法",
+       "现行情况"
+      ],
+      "rows": [
+       [
+        "农产品质量安全法",
+        "2022 年修订",
+        "2023-01-01 施行"
+       ],
+       [
+        "国境卫生检疫法",
+        "2007/2018",
+        "2024 年修订，2025 年施行"
+       ],
+       [
+        "渔业法",
+        "2013 年修正",
+        "2025 年修订，2026 年施行"
+       ],
+       [
+        "农业法",
+        "2012 年修正",
+        "2026 年修订，2027 年施行"
+       ],
+       [
+        "标准化法",
+        "1988/2018",
+        "2017 年修订，2018 年施行"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "和食品相关的法律还有很多：《产品质量法》《动物防疫法》《进出境动植物检疫法》《进出口商品检验法》《标准化法》等。",
+       "en": "Many other laws relate to food: the Product Quality Law, the Animal Epidemic Prevention Law, the Entry and Exit Animal and Plant Quarantine Law, the Import and Export Commodity Inspection Law, the Standardization Law and more."
+      },
+      {
+       "zh": "变化最大的几部要记住。《国境卫生检疫法》在 2024 年 6 月全面修订，2025 年 1 月 1 日起施行。",
+       "en": "Remember the ones that changed most. The Frontier Health and Quarantine Law was fully revised in June 2024 and took effect on January 1, 2025."
+      },
+      {
+       "zh": "《渔业法》在 2025 年 12 月修订，2026 年 5 月 1 日起施行；《农业法》在 2026 年 8 月修订，要到 2027 年 1 月 1 日才施行。",
+       "en": "The Fisheries Law was revised in December 2025 and took effect on May 1, 2026; the Agriculture Law was revised in August 2026 and takes effect only on January 1, 2027."
+      },
+      {
+       "zh": "《农产品质量安全法》2022 年修订，和《食品安全法》一起，分别管住食用农产品和食品这两段。",
+       "en": "The Agricultural Product Quality and Safety Law, revised in 2022, works alongside the Food Safety Law, covering edible farm produce and food respectively."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rules",
+   "beats": [
+    {
+     "slide": {
+      "type": "table",
+      "title": "规章的新旧对照",
+      "head": [
+       "规章",
+       "现行文号",
+       "施行日期"
+      ],
+      "rows": [
+       [
+        "食品经营许可和备案管理办法",
+        "市场监管总局令第78号",
+        "2023-12-01"
+       ],
+       [
+        "进口食品境外生产企业注册",
+        "海关总署令第280号",
+        "2026-06-01"
+       ],
+       [
+        "食品召回管理办法",
+        "市场监管总局令第122号",
+        "2026-12-01"
+       ],
+       [
+        "食品标识监督管理办法",
+        "市场监管总局令第100号",
+        "2027-03-16"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "法律之下，是一大批行政法规和部门规章。教材列出的这一部分，变化最多。",
+       "en": "Below the laws sit many administrative regulations and departmental rules. This is the part of the textbook list that has changed most."
+      },
+      {
+       "zh": "2008 年的《乳品质量安全监督管理条例》仍然有效；《生猪屠宰管理条例》2021 年修订，《农药管理条例》2022 年修订。",
+       "en": "The 2008 Regulations on Dairy Quality and Safety remain in force; the Hog Slaughter Regulations were revised in 2021 and the Pesticide Regulations in 2022."
+      },
+      {
+       "zh": "1990 年的《盐业管理条例》已在 2017 年废止，《食盐专营办法》同年修订。",
+       "en": "The 1990 Salt Industry Regulations were repealed in 2017, and the Salt Monopoly Measures were revised that same year."
+      },
+      {
+       "zh": "2010 年的两部餐饮服务规章已被后来的食品经营许可制度取代。现在适用的是 2023 年 12 月 1 日起施行的《食品经营许可和备案管理办法》。",
+       "en": "The two 2010 catering rules have been superseded by the later food business licensing system. Today the Measures on Food Business Licensing and Filing, effective December 1, 2023, apply."
+      },
+      {
+       "zh": "生产环节适用 2020 年施行的《食品生产许可管理办法》，监督检查适用 2022 年施行的《食品生产经营监督检查管理办法》。",
+       "en": "Production is governed by the Food Production Licensing Measures in force since 2020, and inspections by the Measures on Supervision and Inspection of Food Production and Business in force since 2022."
+      },
+      {
+       "zh": "2019 年发布的《食品安全抽样检验管理办法》此后又作过修正，使用时要查最新文本。",
+       "en": "The Measures on Food Safety Sampling and Testing issued in 2019 have since been amended, so always check the latest text."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "食品召回有了新办法",
+      "old": "《食品召回管理规定》（2015）",
+      "now": "《食品召回管理办法》国家市场监督管理总局令第 122 号",
+      "date": "2026-12-01 起施行",
+      "stamp": "已替代",
+      "note": "一级、二级、三级召回分别在 24、36、48 小时内启动"
+     },
+     "say": [
+      {
+       "zh": "再看两条最新的。教材写的是 2015 年的食品召回规定，现在市场监管总局重新制定了《食品召回管理办法》，2026 年 12 月 1 日起施行。",
+       "en": "Now two of the newest. The textbook cites the 2015 recall rules; SAMR has issued new Measures for Food Recall, effective December 1, 2026."
+      },
+      {
+       "zh": "新办法把召回分为三级，一级召回要在发现风险后 24 小时内启动，二级 36 小时，三级 48 小时。",
+       "en": "The new measures keep three recall levels: level-one recalls must start within 24 hours of finding the risk, level two within 36, level three within 48."
+      },
+      {
+       "zh": "完成时限也有规定：一级、二级、三级召回，分别要在报送召回计划后 10 日、20 日、30 日内完成。",
+       "en": "Completion deadlines are set too: 10, 20 and 30 days after the recall plan is submitted, for levels one, two and three."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "食品标识规章已公布",
+      "old": "《食品标识管理规定》（2009）",
+      "now": "《食品标识监督管理办法》市场监管总局令第 100 号",
+      "date": "2025-03-14 公布，2027-03-16 起施行",
+      "stamp": "新发布",
+      "note": "施行前仍适用原规定；施行之日原规定废止"
+     },
+     "say": [
+      {
+       "zh": "另一条是食品标识。2025 年 3 月，市场监管总局公布了《食品标识监督管理办法》，要到 2027 年 3 月 16 日才施行，到时原规定同时废止。",
+       "en": "The other concerns food labelling. In March 2025 SAMR published the Measures for Supervision of Food Labelling; they take effect on March 16, 2027, when the old rules will be repealed."
+      },
+      {
+       "zh": "这提醒我们：一部规章公布了，不等于已经生效。查法规，一定要同时看公布日期和施行日期。",
+       "en": "This is a reminder that publication is not the same as entry into force. When checking a rule, always look at both the publication date and the effective date."
+      },
+      {
+       "zh": "进出口方面，海关总署第 249 号令《进出口食品安全管理办法》自 2022 年起施行，原来的出口食品生产企业备案规定随之废止。",
+       "en": "For imports and exports, GACC Order No. 249, the Measures on Import and Export Food Safety, has applied since 2022, and the old export food producer filing rules were repealed."
+      },
+      {
+       "zh": "第 248 号令则已被海关总署第 280 号令替代，新的进口食品境外生产企业注册管理规定自 2026 年 6 月 1 日起施行。",
+       "en": "Order No. 248 has been replaced by GACC Order No. 280; the new rules on registering overseas producers of imported food took effect on June 1, 2026."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RecallCase",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "练习情景：一次三级召回",
+      "steps": [
+       {
+        "label": "发现问题",
+        "text": "标签生产日期印错"
+       },
+       {
+        "label": "定级",
+        "text": "不符合标准，三级召回"
+       },
+       {
+        "label": "启动",
+        "text": "48 小时内完成启动"
+       },
+       {
+        "label": "处理",
+        "text": "补救后可继续销售"
+       }
+      ],
+      "foot": "依据：市场监管总局令第122号"
+     },
+     "say": [
+      {
+       "zh": "我们用一个练习情景，把新的召回办法串一遍。某饮料企业自查发现，一批产品标签上的生产日期印错了。",
+       "en": "Let's walk through the new recall measures with a practice scenario. A beverage firm finds in a self-check that one batch has the wrong production date printed on its label."
+      },
+      {
+       "zh": "你是企业的质量负责人，这属于几级召回？要在多长时间内启动？",
+       "en": "You are the quality manager. Which recall level is this, and how soon must it start?",
+       "ask": true
+      },
+      {
+       "zh": "产品本身不会造成健康损害，但标签不符合食品安全标准，属于其他不符合标准的情形，应启动三级召回，在 48 小时内完成启动。",
+       "en": "The product itself causes no harm, but the label breaches the food safety standard, which counts as other non-compliance: a level-three recall, started within 48 hours."
+      },
+      {
+       "zh": "企业要制定召回计划、发出召回通知，并向市场监督管理部门报告；三级召回要在报送计划后 30 日内完成。",
+       "en": "The firm must draw up a recall plan, send recall notices and report to the market regulator; a level-three recall must finish within 30 days of submitting the plan."
+      },
+      {
+       "zh": "新办法还规定，因标签问题被召回的食品，采取补救措施、能保证食品安全的，可以继续销售，但要向消费者明示补救措施。",
+       "en": "The new measures also allow food recalled for labelling problems to be sold again after remediation if safety is assured, provided the remedy is disclosed to consumers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TechSupport",
+   "beats": [
+    {
+     "slide": {
+      "type": "flow",
+      "title": "从监测到标准",
+      "steps": [
+       {
+        "label": "风险监测",
+        "text": "发现污染物和致病因素"
+       },
+       {
+        "label": "风险评估",
+        "text": "弄清风险大小"
+       },
+       {
+        "label": "制定标准",
+        "text": "以评估结果为依据"
+       },
+       {
+        "label": "跟踪评价",
+        "text": "执行中发现问题再修订"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "第二项保障措施，是技术支撑体系，包括检验检测机构能力建设、风险监测和风险评估。",
+       "en": "The second safeguard is technical support: building testing capacity, risk monitoring and risk assessment."
+      },
+      {
+       "zh": "我国很早就开始做危险性评估。上世纪 70 年代起，就组织评估食品中污染物和部分塑料包装材料的浸出物。",
+       "en": "China began hazard assessment early: from the 1970s it assessed contaminants in food and migrants from some plastic packaging."
+      },
+      {
+       "zh": "加入世贸组织以后，又专门开展了微生物、化学污染物、食品添加剂、营养强化剂等评估，还成立了国家农产品质量安全风险评估专家委员会。",
+       "en": "After joining the WTO, it assessed microbes, chemical contaminants, additives and nutritional fortifiers, and set up a national expert committee on farm produce risk assessment."
+      },
+      {
+       "zh": "按照《食品安全法》，食品安全标准要以风险评估结果为依据。监测发现问题，评估弄清风险，再制定或修订标准，这是一条完整的链条。",
+       "en": "Under the Food Safety Law, standards must be based on risk assessment. Monitoring finds problems, assessment sizes the risk, and standards are then set or revised: a complete chain."
+      },
+      {
+       "zh": "标准工作本身也在完善。2019 年 7 月，第二届食品安全国家标准审评委员会成立，进一步优化了标准审查程序。",
+       "en": "Standard-setting itself keeps improving. In July 2019 the second National Food Safety Standards Review Committee was set up, refining the review process."
+      },
+      {
+       "zh": "标准发布以后还要做跟踪评价，看执行中有什么问题，再反馈到下一轮修订。",
+       "en": "After a standard is issued it is tracked and evaluated, and problems found in use feed into the next revision."
+      },
+      {
+       "zh": "技术支撑做得越扎实，标准就越有科学依据，执法时也越有说服力。",
+       "en": "The sounder the technical support, the stronger the scientific basis of standards and the more convincing enforcement becomes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monitoring",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "谁在做监测和预警",
+      "cards": [
+       {
+        "head": "国家卫健委",
+        "text": "食品污染物和食源性疾病监测，风险评估"
+       },
+       {
+        "head": "农业农村部",
+        "text": "农产品质量安全例行监测，定期发布结果"
+       },
+       {
+        "head": "市场监管总局",
+        "text": "生产经营环节风险监测与抽检，快速预警"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "第三项是监测和预警。国家卫生健康委参照全球环境监测规划下的食品污染监测计划，开展食品污染物和食源性疾病监测。",
+       "en": "The third safeguard is monitoring and early warning. The National Health Commission, following the GEMS/Food programme, monitors food contaminants and foodborne disease."
+      },
+      {
+       "zh": "农业农村部建立了农产品质量安全例行监测制度，对蔬菜、畜产品、水产品，从生产基地到市场定期检测，并发布结果。",
+       "en": "The Ministry of Agriculture and Rural Affairs runs routine monitoring of vegetables, livestock and aquatic products from farm to market, and publishes the results."
+      },
+      {
+       "zh": "国家市场监督管理总局负责生产经营环节的风险监测和抽样检验，目标是早发现、早预警、早控制、早处理。",
+       "en": "SAMR handles risk monitoring and sampling in production and trade, aiming to detect, warn, control and respond early."
+      },
+      {
+       "zh": "监测发现的问题，还会转化为消费提示。教材提到，卫生部门曾就蓖麻籽、霉变甘蔗、河豚鱼、毒蘑菇等发布过预警信息。",
+       "en": "Findings also become consumer alerts. The textbook notes that health authorities have issued warnings on castor beans, mouldy sugarcane, pufferfish and poisonous mushrooms."
+      },
+      {
+       "zh": "膳食和营养监测也是监测体系的重要组成部分。我国开展过多次全国性膳食与营养调查和总膳食研究，掌握居民膳食结构的变化。",
+       "en": "Diet and nutrition monitoring is also key. China has run several national diet and nutrition surveys and total diet studies to track changes in what people eat."
+      },
+      {
+       "zh": "总膳食研究测的是“吃进嘴里”的污染物水平，是评估膳食暴露的重要数据来源。",
+       "en": "Total diet studies measure contaminants as actually eaten, a key data source for dietary exposure assessment."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "law",
+      "title": "机构名称已变更",
+      "old": "卫生部、农业部、国家质检总局、国家食药监总局",
+      "now": "国家卫生健康委员会、农业农村部、国家市场监督管理总局、海关总署",
+      "date": "2018 年国务院机构改革",
+      "stamp": "已更名",
+      "note": "出入境检验检疫职责划入海关总署"
+     },
+     "say": [
+      {
+       "zh": "这里说明一下机构名称。2018 年国务院机构改革后，卫生部的职责由国家卫生健康委员会承担，农业部改为农业农村部。",
+       "en": "A note on agency names. After the 2018 State Council restructuring, the former Ministry of Health's duties went to the National Health Commission, and the Ministry of Agriculture became the Ministry of Agriculture and Rural Affairs."
+      },
+      {
+       "zh": "原国家质检总局和国家食品药品监督管理总局的相关职责并入国家市场监督管理总局，出入境检验检疫职责划入海关总署。",
+       "en": "The relevant duties of the former AQSIQ and CFDA were merged into SAMR, and entry-exit inspection and quarantine moved to the General Administration of Customs."
+      },
+      {
+       "zh": "另外，国家药品监督管理局由国家市场监督管理总局管理，负责药品、医疗器械和化妆品的监管。",
+       "en": "In addition, the National Medical Products Administration is managed by SAMR and regulates drugs and medical devices."
+      },
+      {
+       "zh": "所以这门课里，我们一律使用现行的机构名称。",
+       "en": "So throughout this course we use the current agency names."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Coordination",
+   "beats": [
+    {
+     "slide": {
+      "type": "point",
+      "title": "统筹协调与规划",
+      "num": "04",
+      "head": "国务院食品安全委员会",
+      "lines": [
+       "具体工作由市场监管总局承担",
+       "地方政府对本地食品安全负责",
+       "2019 年中央出台深化改革意见"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第四项，是综合协调机制和统筹规划。教材写的是原国家食品药品监督管理总局牵头协调，这一安排已经调整。",
+       "en": "The fourth safeguard is coordination and planning. The textbook says the former CFDA led coordination; that arrangement has changed."
+      },
+      {
+       "zh": "现在，国务院食品安全委员会负责统筹协调，它的具体工作由国家市场监督管理总局承担。",
+       "en": "Today the State Council Food Safety Commission coordinates, and its day-to-day work is carried out by SAMR."
+      },
+      {
+       "zh": "地方各级人民政府对本行政区域的食品安全监督管理工作负责，食品安全工作已纳入地方政府考核。",
+       "en": "Local governments at every level are responsible for food safety in their areas, and food safety is part of their performance assessment."
+      },
+      {
+       "zh": "规划层面，教材提到的十一五规划早已完成。2017 年国务院印发了十三五国家食品安全规划。",
+       "en": "On planning, the 11th Five-Year plan the textbook cites is long finished. In 2017 the State Council issued the 13th Five-Year national food safety plan."
+      },
+      {
+       "zh": "2019 年，中共中央、国务院印发《关于深化改革加强食品安全工作的意见》，提出了到 2035 年的目标。",
+       "en": "In 2019 the CPC Central Committee and State Council issued Opinions on Deepening Reform and Strengthening Food Safety, setting goals to 2035."
+      },
+      {
+       "zh": "教材还提到推动食品安全信用体系建设。今天，市场监管部门会把违法和召回信息记入企业信用档案并向社会公示。",
+       "en": "The textbook also mentions building a food safety credit system. Today regulators record violations and recalls in company credit files and publish them."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "ask",
+      "title": "想一想",
+      "q": "四项保障措施里，哪一项最离不开标准？"
+     },
+     "say": [
+      {
+       "zh": "法律法规、技术支撑、监测预警、协调机制，这四项保障措施里，你觉得哪一项最离不开标准？",
+       "en": "Laws, technical support, monitoring and coordination: which of these four safeguards depends most on standards?",
+       "ask": true
+      },
+      {
+       "zh": "其实每一项都离不开：法律靠标准落地，监测靠标准判定，协调也要以统一的标准为尺度。",
+       "en": "In fact all of them do: laws are put into practice through standards, monitoring is judged against standards, and coordination needs a common yardstick."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LawVsStandard",
+   "beats": [
+    {
+     "slide": {
+      "type": "list",
+      "title": "法律法规与标准的相同之处",
+      "items": [
+       "一般性：对任何人都适用",
+       "公开性：制定实施公开透明",
+       "明确性和严肃性：法定职权和程序",
+       "权威性：广泛认同、普遍遵守",
+       "约束性和强制性：作为行为准则",
+       "稳定性：不允许擅自改变"
+      ]
+     },
+     "say": [
+      {
+       "zh": "第三节，食品法律、法规和标准与市场经济的关系。先说法律法规和标准的关系。",
+       "en": "Section 3: food laws, regulations, standards and the market economy. First, how laws and standards relate."
+      },
+      {
+       "zh": "法律、法规是社会规范，调整人与人之间的关系；标准是技术规范，规定人和客观事物打交道时要遵循的规则。",
+       "en": "Laws and regulations are social norms governing relations between people; standards are technical norms governing how people deal with the material world."
+      },
+      {
+       "zh": "现代立法越来越多地把遵守技术规范规定为法律义务，两种规范因此紧密结合在一起。",
+       "en": "Modern legislation increasingly makes compliance with technical norms a legal duty, so the two kinds of norms are closely linked."
+      },
+      {
+       "zh": "它们有六个相同之处：一般性、公开性、明确性和严肃性、权威性、约束性和强制性，以及稳定性。",
+       "en": "They share six features: generality, openness, clarity and seriousness, authority, binding force, and stability."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "table",
+      "title": "法律法规与标准的不同",
+      "head": [
+       "方面",
+       "法律法规",
+       "标准"
+      ],
+      "rows": [
+       [
+        "地位",
+        "基础性、本源性",
+        "须有法律依据"
+       ],
+       [
+        "范围",
+        "社会生活方方面面",
+        "主要是技术层面"
+       ],
+       [
+        "内容",
+        "宏观、原则",
+        "微观、具体"
+       ],
+       [
+        "修改",
+        "较为稳定",
+        "随技术进步常修订"
+       ],
+       [
+        "制定",
+        "立法程序",
+        "多方参与、协商一致"
+       ],
+       [
+        "形式",
+        "文字",
+        "文字或实物"
+       ]
+      ]
+     },
+     "say": [
+      {
+       "zh": "不同之处主要有七点。法律法规具有基础性和本源性，标准必须有法律依据，内容不能和法律法规相抵触。",
+       "en": "They differ in seven main ways. Laws are foundational and original; standards must have a legal basis and may not conflict with laws."
+      },
+      {
+       "zh": "法律法规调整政治、经济、民事、刑事等各种关系，标准主要涉及技术层面；法律法规偏宏观原则，标准更微观具体。",
+       "en": "Laws govern political, economic, civil and criminal relations, while standards are mainly technical; laws are broad and principled, standards detailed and specific."
+      },
+      {
+       "zh": "法律法规较为稳定，标准则随着科技和生产力发展经常修订，制定时更强调多方参与、协商一致。",
+       "en": "Laws are relatively stable, while standards are revised often as technology advances, and they stress stakeholder participation and consensus."
+      },
+      {
+       "zh": "标准的强制力来自法律法规的赋予，推荐性标准企业可以选择执行。另外，标准既有文字的，也有实物的。",
+       "en": "A standard's binding force is conferred by law, and companies may choose whether to apply recommended standards. Standards can also be physical objects as well as texts."
+      },
+      {
+       "zh": "举个例子：《食品安全法》禁止超范围、超限量使用食品添加剂，而具体哪种食品能用什么、用多少，由 GB 2760 规定。",
+       "en": "An example: the Food Safety Law bans using additives beyond permitted scope or levels, while GB 2760 specifies which additives each food may contain and how much."
+      },
+      {
+       "zh": "法律给出义务和责任，标准给出技术尺度，两者配合，才能真正落到执法和生产上。",
+       "en": "The law sets duties and liability, the standard sets the technical yardstick; only together do they work in enforcement and production."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MarketLaw",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "市场经济的法律秩序",
+      "cards": [
+       {
+        "head": "统一性",
+        "text": "打破地方保护，全国遵循统一的法律"
+       },
+       {
+        "head": "自由性",
+        "text": "政企分开，减少不必要的行政束缚"
+       },
+       {
+        "head": "公正性",
+        "text": "法律统一、机会均等、税负公平"
+       },
+       {
+        "head": "竞争性",
+        "text": "反不正当竞争、反垄断，保护公平竞争"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "再看食品法律法规和市场经济。市场经济本质上要求用法律规范调整经济关系，没有法制的市场经济是不可想象的。",
+       "en": "Next, food law and the market economy. A market economy essentially requires legal rules to govern economic relations; a market without rule of law is unthinkable."
+      },
+      {
+       "zh": "我国是世贸组织成员，要为国内外企业营造统一、稳定、透明、可预见的法律环境。",
+       "en": "As a WTO member, China must offer domestic and foreign companies a uniform, stable, transparent and predictable legal environment."
+      },
+      {
+       "zh": "这种法律秩序有四个特点：维护市场的统一性，打破地方保护；维护自由性，减少不必要的行政束缚。",
+       "en": "This legal order has four features: unity, breaking down local protectionism; and freedom, reducing unnecessary administrative constraints."
+      },
+      {
+       "zh": "还要维护公正性，让各类市场主体机会均等；维护竞争性，用反不正当竞争、反垄断等法律保护公平竞争。",
+       "en": "It also upholds fairness, giving all market players equal opportunity, and competition, protected by unfair-competition and anti-monopoly laws."
+      },
+      {
+       "zh": "对食品行业来说，统一的法律环境意味着同一种产品，在哪个省生产、卖到哪个省，都按同一套规则管理。",
+       "en": "For the food industry, a unified legal environment means the same product is governed by the same rules whichever province makes it or sells it."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "point",
+      "title": "为什么要专门立法",
+      "head": "从卫生法到安全法",
+      "lines": [
+       "整合执法资源",
+       "立法由权利定位转向责任定位",
+       "避免各部门趋利执法"
+      ]
+     },
+     "say": [
+      {
+       "zh": "回到开头的奶粉事件。教材认为，当年食品法律在生产和流通领域存在监管盲区，部分法律的约束力不强。",
+       "en": "Back to the milk powder incidents. The textbook argues that food law then had blind spots in production and distribution, and some laws lacked teeth."
+      },
+      {
+       "zh": "解决办法是加强食品安全立法、整合执法资源，让立法从权利定位转向责任定位，避免各部门趋利执法。",
+       "en": "The remedy was stronger food safety legislation and pooled enforcement, shifting law from granting powers to assigning responsibilities, so agencies would not enforce only where it paid."
+      },
+      {
+       "zh": "《食品安全法》就是在这样的背景下出台的，此后多次修订修正，2019 年还修订了实施条例。",
+       "en": "The Food Safety Law was born in that context, has since been revised and amended several times, and its implementing regulations were revised in 2019."
+      },
+      {
+       "zh": "这个过程说明，我国食品法律法规在适应市场经济要求的过程中，逐步走向成熟和完善。",
+       "en": "This shows China's food laws maturing step by step as they adapt to the needs of a market economy."
+      },
+      {
+       "zh": "制度设计上，《食品安全法》明确食品生产经营者对其生产经营食品的安全负责，这就是责任定位的体现。",
+       "en": "By design, the Food Safety Law makes food producers and traders responsible for the safety of what they make and sell; that is the shift to responsibility."
+      },
+      {
+       "zh": "同时，它对违法行为规定了比过去严厉得多的处罚，让违法成本高于违法收益。",
+       "en": "It also sets far tougher penalties than before, so that breaking the law costs more than it earns."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StandardMarket",
+   "beats": [
+    {
+     "slide": {
+      "type": "grid",
+      "title": "标准的三大类",
+      "cards": [
+       {
+        "head": "技术标准",
+        "text": "基础、产品、工艺、检验方法、卫生标准等"
+       },
+       {
+        "head": "管理标准",
+        "text": "对管理事项作出统一规定"
+       },
+       {
+        "head": "工作标准",
+        "text": "对工作的职责、方法和要求作出规定"
+       }
+      ]
+     },
+     "say": [
+      {
+       "zh": "最后看标准和市场经济。按专业性质，标准分为技术标准、管理标准和工作标准三大类，后面讲标准化时还会展开。",
+       "en": "Finally, standards and the market. By subject, standards fall into technical, management and work standards; we will expand on this in the standardization chapters."
+      },
+      {
+       "zh": "技术标准是对标准化领域中需要统一的技术事项制定的标准，包括基础标准、产品标准、检验和试验方法标准、卫生标准等。",
+       "en": "Technical standards cover technical matters that need unifying: basic standards, product standards, test method standards, hygiene standards and more."
+      },
+      {
+       "zh": "在经济全球化中，技术标准的领先已成为新的竞争制高点。掌握了标准，就在竞争中掌握了主动权。",
+       "en": "In a global economy, leadership in technical standards is the new high ground. Whoever holds the standard holds the initiative."
+      },
+      {
+       "zh": "技术标准还是国际贸易的推动器，也是协调国内外经济争端的有效途径。",
+       "en": "Technical standards also drive international trade and offer an effective way to settle economic disputes at home and abroad."
+      }
+     ]
+    },
+    {
+     "slide": {
+      "type": "list",
+      "title": "技术标准与市场要素",
+      "items": [
+       "市场主体：企业规模经济、消费者效用、政府调控",
+       "市场客体：质量的表述、尺度和保证",
+       "交易规则：维持秩序、协调市场",
+       "交易制度：规范和引导交易行为",
+       "交易成本：从交易行为上降低成本"
+      ]
+     },
+     "say": [
+      {
+       "zh": "技术标准和市场经济的五个要素都有关系。对市场主体，它帮企业实现规模经济，帮消费者实现效用最大化，也让政府调控更深入。",
+       "en": "Technical standards touch all five elements of the market. For market players, they bring economies of scale for firms, maximum utility for consumers and deeper government steering."
+      },
+      {
+       "zh": "对市场客体，也就是产品和服务，标准是质量的文字表述、衡量质量的尺度，也是提高质量的保证。",
+       "en": "For the objects of trade, products and services, a standard describes quality in words, measures it, and guarantees its improvement."
+      },
+      {
+       "zh": "对交易规则和交易制度，标准起规范、协调和引导作用；对交易成本，标准能弱化影响成本的因素，从交易行为上降低成本。",
+       "en": "For trading rules and institutions, standards regulate, coordinate and guide; for transaction costs, they weaken cost drivers and lower costs in the act of trading."
+      },
+      {
+       "zh": "想一想：如果没有统一的标准，买卖一批奶粉时，买方和卖方要多花哪些功夫？",
+       "en": "Think about it: without a common standard, what extra effort would buyer and seller spend on a batch of milk powder?",
+       "ask": true
+      },
+      {
+       "zh": "教材的结论是：要选择以企业为主体的技术标准制度安排，同时发挥消费者、政府和行业协会的作用。",
+       "en": "The textbook concludes that technical standards should be built around enterprises, while drawing on consumers, government and industry associations."
+      },
+      {
+       "zh": "比如一家乳企要扩大规模，原料收购、加工工艺、出厂检验都按统一标准来做，成本才降得下来，质量也才稳得住。",
+       "en": "For instance, a dairy firm can scale up only if raw milk purchasing, processing and release testing follow common standards; that is how costs fall and quality stays steady."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Summary",
+   "beats": [
+    {
+     "slide": {
+      "type": "summary",
+      "title": "本课小结",
+      "items": [
+       "法律、行政法规、部门规章，层级决定效力",
+       "技术法规：强制性、范围广、形式多样",
+       "食品安全标准是唯一的食品强制性标准",
+       "四项保障：法规、技术、监测、协调",
+       "查法规要看公布日期，更要看施行日期"
+      ]
+     },
+     "say": [
+      {
+       "zh": "我们来小结。法律由全国人大及其常委会制定，行政法规由国务院制定，部门规章由国务院部门制定，层级决定效力。",
+       "en": "To sum up: laws are made by the NPC and its Standing Committee, administrative regulations by the State Council, departmental rules by ministries, and rank determines legal force."
+      },
+      {
+       "zh": "技术法规有强制性、约束范围广、表现形式多样三个特点；食品安全标准是唯一的食品强制性标准，强制力来自法律。",
+       "en": "Technical regulations are mandatory, broad and varied in form; food safety standards are the only mandatory food standards, and their force comes from law."
+      },
+      {
+       "zh": "食品安全的保障措施包括法律法规体系、技术支撑、监测预警和统筹协调，机构名称一律按 2018 年改革后的现行名称。",
+       "en": "Food safety is safeguarded by laws, technical support, monitoring and early warning, and coordination, and we use the agency names in force since the 2018 reform."
+      },
+      {
+       "zh": "技术标准则从市场主体、客体、交易规则、交易制度和交易成本五个方面，支撑市场经济运行。",
+       "en": "Technical standards support the market economy through its players, objects, rules, institutions and transaction costs."
+      },
+      {
+       "zh": "法规在不断更新：《食品安全法》2025 年再次修正，新的召回办法 2026 年 12 月施行，标识办法 2027 年 3 月施行。",
+       "en": "The rules keep changing: the Food Safety Law was amended again in 2025, the new recall measures apply from December 2026, and the labelling measures from March 2027."
+      },
+      {
+       "zh": "课后请完成四道思考题，并试着到国家法律法规数据库，查一查《食品安全法》现行文本的修正记录。",
+       "en": "After class, do the four review questions and try looking up the amendment history of the Food Safety Law in the National Database of Laws and Regulations."
+      },
+      {
+       "zh": "下一章，我们进入我国食品法律法规体系的具体内容。",
+       "en": "In the next chapter we turn to the specifics of China's food law system."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "第一节 食品法律、法规与标准的法律地位",
+   "scenes": [
+    "Hook",
+    "Title",
+    "LawLevel",
+    "Regulations",
+    "TechRegulation",
+    "StandardNature",
+    "LevelReview"
+   ],
+   "points": [
+    "**法律**由全国人大及其常委会制定；食品法律属于基本法律以外的法律",
+    "**行政法规**由国务院制定，**部门规章**由国务院组成部门和具有行政管理职能的直属机构制定；下位法不得与上位法相抵触",
+    "**技术法规**（WTO/TBT 定义）：规定强制执行的产品特性或相关工艺和生产方法的文件；特点是强制性、约束范围广、表现形式多样",
+    "标准是协商一致制定、供共同和重复使用的文件，本质是技术规范；现行定义见 **GB/T 20000.1—2014**",
+    "**食品安全标准是强制执行的标准**，除此之外不得制定其他食品强制性标准；由国家卫生健康委会同国家市场监督管理总局制定、公布",
+    "标准本身不规定权利义务和法律责任，强制性标准的强制力**来自法律授予**"
+   ],
+   "terms": [
+    {
+     "term": "法律",
+     "def": "全国人民代表大会及其常务委员会依照立法程序制定的、具有法律效力的规范性文件。"
+    },
+    {
+     "term": "行政法规",
+     "def": "国务院根据宪法和法律制定的具有法律效力的文件，如《食品安全法实施条例》。"
+    },
+    {
+     "term": "部门规章",
+     "def": "国务院组成部门和具有行政管理职能的直属机构，在本部门权限内制定的规范性文件。"
+    },
+    {
+     "term": "技术法规",
+     "def": "规定强制执行的产品特性或其相关工艺和生产方法、包括适用的管理规定在内的文件（WTO/TBT 协定）。"
+    },
+    {
+     "term": "标准",
+     "def": "通过标准化活动，按照规定的程序经协商一致制定，为各种活动或其结果提供规则、指南或特性，供共同使用和重复使用的文件（GB/T 20000.1—2014）。"
+    }
+   ],
+   "laws": [
+    {
+     "old": "教材：GB/T 2000.1—2002《标准化工作指南 第1部分：标准化和相关活动的通用词汇》（编号误印）",
+     "now": "GB/T 20000.1—2014《标准化工作指南 第1部分：标准化和相关活动的通用术语》",
+     "date": "2014 发布，2015-06-01 实施",
+     "status": "替代",
+     "note": "教材编号应为 GB/T 20000.1；2014 版对“标准”的定义改为“为各种活动或其结果提供规则、指南或特性”的文件。",
+     "src": "https://std.samr.gov.cn/",
+     "verified": true
+    },
+    {
+     "old": "教材：食品安全国家标准由“国务院卫生行政部门会同国务院食品药品监督管理部门”制定",
+     "now": "国家卫生健康委员会会同国家市场监督管理总局制定、公布；截至 2026 年 5 月累计发布 1750 项",
+     "date": "2026-05-25 国家卫生健康委发布会",
+     "status": "更名",
+     "note": "教材数字为截至 2022 年 8 月 1455 项；另有二手报道称 2026 年 10 月为 1775 项，未见官方原文，待核实。",
+     "src": "https://www.news.cn/politics/20260525/c1897a61fdc94944b49cf52f41a71ec3/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：引用《立法法》，未注版本",
+     "now": "《立法法》2023 年 3 月 13 日修正",
+     "date": "2023-03-15 起施行",
+     "status": "修订",
+     "note": "法律、行政法规、部门规章的定义未变；本课不涉及修正条款。日期据通行资料，待在国家法律法规数据库复核。",
+     "src": "https://flk.npc.gov.cn/",
+     "verified": false
+    }
+   ],
+   "demos": [
+    "sort-law-level"
+   ],
+   "check": {
+    "q": "下列哪一项属于行政法规？",
+    "options": [
+     "《食品安全法》",
+     "《食品安全法实施条例》",
+     "《食品召回管理办法》",
+     "GB 2760《食品添加剂使用标准》"
+    ],
+    "answer": 1,
+    "why": "行政法规由国务院制定，《食品安全法实施条例》是国务院令发布的行政法规；《食品安全法》是法律，《食品召回管理办法》是市场监管总局的部门规章，GB 2760 是食品安全国家标准。"
+   }
+  },
+  {
+   "title": "第二节 食品安全的保障措施",
+   "scenes": [
+    "LawSystem",
+    "Rules",
+    "RecallCase",
+    "TechSupport",
+    "Monitoring",
+    "Coordination"
+   ],
+   "points": [
+    "四项保障措施：**法律法规体系**、**技术支撑体系**、**监测和安全预警**、**综合协调与统筹规划**",
+    "《食品安全法》2009 年施行，2015 年修订，2018、2021 年修正，**2025 年 9 月 12 日再次修正、2025-12-01 施行**",
+    "近年变化较大的法律：《国境卫生检疫法》2024 修订、《渔业法》2025 修订、《农业法》2026 修订（2027-01-01 施行）",
+    "规章新版本：食品经营许可和备案（令第78号）、进口食品境外生产企业注册（海关总署令第280号）、**食品召回管理办法（令第122号，2026-12-01）**、**食品标识监督管理办法（令第100号，2027-03-16 施行）**",
+    "食品安全标准以**风险评估**为依据：监测—评估—制标—跟踪评价",
+    "2018 年机构改革后：国家卫生健康委、农业农村部、国家市场监督管理总局、海关总署；国务院食品安全委员会具体工作由市场监管总局承担"
+   ],
+   "timeline": [
+    {
+     "year": "1995",
+     "text": "《食品卫生法》施行"
+    },
+    {
+     "year": "2009",
+     "text": "《食品安全法》6 月 1 日施行，《食品卫生法》废止"
+    },
+    {
+     "year": "2015",
+     "text": "《食品安全法》全面修订，10 月 1 日施行"
+    },
+    {
+     "year": "2018",
+     "text": "修正；国务院机构改革"
+    },
+    {
+     "year": "2019",
+     "text": "《食品安全法实施条例》修订，12 月 1 日施行"
+    },
+    {
+     "year": "2021",
+     "text": "《食品安全法》修正"
+    },
+    {
+     "year": "2025",
+     "text": "《食品安全法》修正，12 月 1 日施行"
+    }
+   ],
+   "laws": [
+    {
+     "old": "教材：《食品安全法》（2015 年修订）",
+     "now": "《食品安全法》（2025 年 9 月 12 日第十四届全国人大常委会第十七次会议修正）",
+     "date": "2025-12-01 起施行",
+     "status": "修订",
+     "note": "新增重点液态食品道路散装运输许可（准运证）；第八十一、八十二、一百二十四条增加“婴幼儿配方液态乳”；第一百三十二条增加罚则。此前还有 2018、2021 年两次修正。",
+     "src": "https://www.news.cn/politics/20250913/86071bc4b643476f98fac74fb3705f08/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《国境卫生检疫法》（2007/2018）",
+     "now": "《国境卫生检疫法》2024 年 6 月 28 日修订（主席令第二十七号）",
+     "date": "2025-01-01 起施行",
+     "status": "修订",
+     "note": "全面修订；口岸卫生检疫由海关实施。",
+     "src": "http://paper.people.com.cn/rmrb/html/2024-07/24/nw.D110000renmrb_20240724_1-14.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：《渔业法》（2013 年修订）",
+     "now": "《渔业法》2025 年 12 月 27 日修订",
+     "date": "2026-05-01 起施行",
+     "status": "修订",
+     "note": "全面修订，新增监督管理章。",
+     "src": "https://www.news.cn/legal/20251227/796e5b1b61cd490fb951579cc1104ce0/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《农业法》（2012 年修订）",
+     "now": "《农业法》2026 年 8 月 28 日修订",
+     "date": "2027-01-01 起施行",
+     "status": "修订",
+     "note": "已公布未施行；增加国家粮食安全战略、大食物观等内容。",
+     "src": "https://www.news.cn/legal/20260829/c4073b0b399345c68b720c63d82d8f59/c.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品召回管理规定》（2015）",
+     "now": "《食品召回管理办法》（国家市场监督管理总局令第122号）",
+     "date": "2026-01-27 公布，2026-12-01 施行",
+     "status": "替代",
+     "note": "原食药监总局令第12号同时废止；一、二、三级召回分别在 24、36、48 小时内启动，10、20、30 日内完成。",
+     "src": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_d285e36b03ce4ce68832a098be50782f.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品标识管理规定》（2009）",
+     "now": "《食品标识监督管理办法》（国家市场监督管理总局令第100号）",
+     "date": "2025-03-14 公布，2027-03-16 施行",
+     "status": "新发布",
+     "note": "施行之日原质检总局《食品标识管理规定》和原卫生部《保健食品标识规定》同时废止；施行前仍适用原规定。",
+     "src": "https://amr.nanjing.gov.cn/gkml/202507/P020250731591682964134.pdf",
+     "verified": true
+    },
+    {
+     "old": "教材：《餐饮服务许可管理办法》《餐饮服务食品安全监督管理办法》（2010）",
+     "now": "《食品经营许可和备案管理办法》（国家市场监督管理总局令第78号）",
+     "date": "2023-06-15 公布，2023-12-01 施行",
+     "status": "替代",
+     "note": "餐饮服务纳入食品经营许可；两部 2010 年卫生部规章的具体废止文件待核实。",
+     "src": "https://www.gov.cn/gongbao/2023/issue_10606/202307/content_6894763.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《出口食品生产企业备案管理规定》（2011）、《进出口食品安全管理办法》（2011）",
+     "now": "《进出口食品安全管理办法》（海关总署令第249号）",
+     "date": "2022-01-01 起施行",
+     "status": "替代",
+     "note": "出口食品生产企业备案管理规定随之废止，出口备案纳入第249号令。",
+     "src": "https://www.gov.cn/zhengce/2021-03/12/content_5723373.htm",
+     "verified": true
+    },
+    {
+     "old": "教材未列；原《进口食品境外生产企业注册管理规定》（海关总署令第248号）",
+     "now": "《进口食品境外生产企业注册管理规定》（海关总署令第280号）",
+     "date": "2025-10-14 公布，2026-06-01 施行",
+     "status": "替代",
+     "note": "第248号令同时废止；注册有效期 5 年。",
+     "src": "https://www.gov.cn/gongbao/2025/issue_12426/202511/content_7049741.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《进出口商品检验法实施条例》（2022）",
+     "now": "2026-08-08 国务院令第843号修订",
+     "date": "2026-08-15 起施行",
+     "status": "修订",
+     "note": "本次只删除固体废物相关条款，与食品检验关系不大。",
+     "src": "https://www.gov.cn/zhengce/content/202608/content_7077980.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：《盐业管理条例》（1990）",
+     "now": "已废止；《食盐专营办法》2017 年修订（国务院令第696号）",
+     "date": "2017-12-26",
+     "status": "废止",
+     "note": "国务院决定废止《盐业管理条例》。",
+     "src": "https://www.gov.cn/zhengce/2018-01/04/content_5253234.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：《食物中毒事故处理办法》（卫生部令第8号）",
+     "now": "已废止",
+     "date": "2016-01-19（国家卫生计生委令第7号）",
+     "status": "废止",
+     "note": "食品安全事故处置现按《食品安全法》及应急预案执行。",
+     "src": "https://www.gov.cn/gongbao/content/2016/content_5070761.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品生产加工企业质量安全监督管理实施细则》（2005）",
+     "now": "已废止",
+     "date": "2020-07-13（市场监管总局令第29号）",
+     "status": "废止",
+     "note": "来源为维基文库转载的第29号令文本，建议以市场监管总局原文复核。",
+     "src": "https://zh.wikisource.org/",
+     "verified": false
+    },
+    {
+     "old": "教材：《食品生产加工企业落实质量安全主体责任监督检查规定》（2009）",
+     "now": "《食品生产经营企业落实食品安全主体责任监督管理规定》（市场监管总局令第60号，2025 年经令第97号修改并更名）",
+     "date": "令第60号 2022-11-01 施行；令第97号 2025-04-15 施行",
+     "status": "替代",
+     "note": "2009 年质检总局规定的废止文件未查到，功能上已被取代，待核实。",
+     "src": "https://www.gov.cn/gongbao/2025/issue_11986/202504/content_7019253.html",
+     "verified": true
+    },
+    {
+     "old": "教材：《食品安全抽样检验管理办法》（2019）",
+     "now": "市场监管总局令第15号，2022 年（令第61号）、2025 年（令第101号）两次修正",
+     "date": "2025 年修正 2025-05-01 施行",
+     "status": "修订",
+     "note": "2026 年 3 月另有全面修订征求意见稿，尚未公布。令第101号原文未直接核对，待核实。",
+     "src": "https://www.samr.gov.cn/",
+     "verified": false
+    },
+    {
+     "old": "教材：卫生部、农业部、国家质检总局、国家食品药品监督管理总局",
+     "now": "国家卫生健康委员会、农业农村部、国家市场监督管理总局、海关总署",
+     "date": "2018 年国务院机构改革",
+     "status": "更名",
+     "note": "出入境检验检疫划入海关总署；国务院食品安全委员会具体工作由市场监管总局承担。",
+     "src": "https://www.gov.cn/zhengce/2018-03/21/content_5276191.htm",
+     "verified": true
+    },
+    {
+     "old": "教材：《国家食品药品安全“十一五”规划》",
+     "now": "《“十三五”国家食品安全规划》（国发〔2017〕12号）；《中共中央 国务院关于深化改革加强食品安全工作的意见》（2019）",
+     "date": "2017-02-14；2019-05-09",
+     "status": "替代",
+     "note": "未查到国家层面的“十四五”食品安全专项规划，待核实。",
+     "src": "https://www.gov.cn/zhengce/2019-05/20/content_5393212.htm",
+     "verified": true
+    },
+    {
+     "old": "教材未列",
+     "now": "《消费者权益保护法实施条例》（国务院令第778号）",
+     "date": "2024-07-01 起施行",
+     "status": "新发布",
+     "note": "《消费者权益保护法》仍为 2013 年修正版。",
+     "src": "https://www.gov.cn/zhengce/zhengceku/202403/content_6940159.htm",
+     "verified": true
+    }
+   ],
+   "demos": [
+    "case-label-date"
+   ],
+   "check": {
+    "q": "2026 年 12 月，一家企业审核食品标签，应以哪部规章为准？",
+    "options": [
+     "《食品标识监督管理办法》，因为它已经公布",
+     "两部都不适用，等新办法施行",
+     "仍为《食品标识管理规定》，新办法 2027-03-16 才施行",
+     "由企业自行选择"
+    ],
+    "answer": 2,
+    "why": "《食品标识监督管理办法》2025 年公布、2027 年 3 月 16 日施行，施行之日原《食品标识管理规定》才废止。公布不等于施行。"
+   }
+  },
+  {
+   "title": "第三节 食品法律、法规和标准与市场经济的关系",
+   "scenes": [
+    "LawVsStandard",
+    "MarketLaw",
+    "StandardMarket",
+    "Summary"
+   ],
+   "points": [
+    "法律、法规是**社会规范**，标准是**技术规范**；现代立法常把遵守技术规范定为法律义务",
+    "相同之处：一般性、公开性、明确性和严肃性、权威性、约束性和强制性、稳定性",
+    "不同之处：地位与依据、调整范围、宏观与微观、稳定与常修、协商一致、强制力来源、文字与实物",
+    "市场经济法律秩序的四个特点：**统一性、自由性、公正性、竞争性**",
+    "技术标准与市场主体、市场客体、交易规则、交易制度、交易成本五个要素密切相关"
+   ],
+   "check": {
+    "q": "关于法律法规与标准的区别，下列说法错误的是：",
+    "options": [
+     "标准必须有法律依据",
+     "推荐性标准企业可以选择执行",
+     "标准比法律法规更稳定，很少修改",
+     "标准既有文字形式，也有实物形式"
+    ],
+    "answer": 2,
+    "why": "法律法规较为稳定，标准随着科学技术和生产力发展经常补充修改。"
+   }
+  }
+ ],
+ "demos": {
+  "sort-law-level": {
+   "type": "sort",
+   "title": "效力层级分拣台",
+   "hint": "把每项文件放进它所属的类别。",
+   "neutral": true,
+   "bins": [
+    "法律",
+    "行政法规",
+    "部门规章",
+    "食品安全国家标准"
+   ],
+   "items": [
+    {
+     "text": "《食品安全法》",
+     "bin": 0,
+     "why": "由全国人大常委会通过，属于法律。"
+    },
+    {
+     "text": "《农产品质量安全法》",
+     "bin": 0,
+     "why": "由全国人大常委会通过，2022 年修订。"
+    },
+    {
+     "text": "《食品安全法实施条例》",
+     "bin": 1,
+     "why": "国务院令发布，属于行政法规。"
+    },
+    {
+     "text": "《乳品质量安全监督管理条例》",
+     "bin": 1,
+     "why": "国务院 2008 年发布的行政法规。"
+    },
+    {
+     "text": "《食品召回管理办法》",
+     "bin": 2,
+     "why": "国家市场监督管理总局令第122号，属于部门规章。"
+    },
+    {
+     "text": "《进出口食品安全管理办法》",
+     "bin": 2,
+     "why": "海关总署令第249号，属于部门规章。"
+    },
+    {
+     "text": "GB 2760《食品添加剂使用标准》",
+     "bin": 3,
+     "why": "食品安全国家标准，强制执行。"
+    },
+    {
+     "text": "GB 2762《食品中污染物限量》",
+     "bin": 3,
+     "why": "食品安全国家标准中的通用标准。"
+    }
+   ]
+  },
+  "case-label-date": {
+   "type": "case",
+   "title": "你是企业的标签审核员",
+   "intro": "2026 年 12 月，公司准备印制一批新包装，主管请你确认标签该依据哪部规章审核。（练习情景作了简化）",
+   "nodes": {
+    "start": {
+     "text": "《食品标识监督管理办法》已在 2025 年 3 月公布。现在审核标签，你以哪部规章为准？",
+     "choices": [
+      {
+       "label": "新办法已经公布，直接按新办法审核",
+       "to": "a"
+      },
+      {
+       "label": "仍按原《食品标识管理规定》，同时研究新办法",
+       "to": "b"
+      }
+     ]
+    },
+    "a": {
+     "text": "公布不等于施行。新办法 2027 年 3 月 16 日起施行，在此之前原《食品标识管理规定》仍然有效，执法依据也是它。",
+     "end": "bad",
+     "retry": "start"
+    },
+    "b": {
+     "text": "判断正确。主管又说：这批包装预计要用到 2027 年下半年。你怎么处理？",
+     "choices": [
+      {
+       "label": "按旧规定印，印多少用多少，到时再说",
+       "to": "c"
+      },
+      {
+       "label": "对照新办法设计，同时查清施行日和过渡安排",
+       "to": "good"
+      }
+     ]
+    },
+    "c": {
+     "text": "2027 年 3 月 16 日以后原规定废止，包装会跨过施行日。应提前对照新办法，并查清是否有过渡安排，不能想当然。",
+     "end": "bad",
+     "retry": "b"
+    },
+    "good": {
+     "text": "很好。查法规要同时看公布日期、施行日期和过渡条款；包装会跨过施行日的，要提前按新规设计。",
+     "end": "good"
+    }
+   }
+  }
+ },
+ "quiz": [
+  {
+   "q": "按照《立法法》，全国人大及其常委会制定的具有法律效力的文件称为：",
+   "options": [
+    "行政法规",
+    "部门规章",
+    "法律",
+    "技术法规"
+   ],
+   "answer": 2,
+   "why": "全国人大及其常委会制定的是法律；国务院制定行政法规，国务院部门制定部门规章。"
+  },
+  {
+   "q": "食品法律属于：",
+   "options": [
+    "基本法律以外的法律",
+    "基本法律",
+    "行政法规",
+    "地方性法规"
+   ],
+   "answer": 0,
+   "why": "教材明确：食品法律是与食品相关的法律，属于基本法律以外的法律。"
+  },
+  {
+   "q": "下列不属于技术法规特点的是：",
+   "options": [
+    "强制性",
+    "约束范围广",
+    "表现形式多样",
+    "由各方协商一致、自愿采用"
+   ],
+   "answer": 3,
+   "why": "自愿采用是推荐性标准的特点；技术法规具有强制性、约束范围广、表现形式多样三个特点。"
+  },
+  {
+   "q": "除哪一类标准外，不得制定其他的食品强制性标准？",
+   "options": [
+    "食品质量标准",
+    "食品安全标准",
+    "企业标准",
+    "团体标准"
+   ],
+   "answer": 1,
+   "why": "《食品安全法》规定食品安全标准是强制执行的标准，除此之外不得制定其他食品强制性标准。"
+  },
+  {
+   "q": "强制性标准的强制力来源于：",
+   "options": [
+    "标准本身",
+    "标准起草单位",
+    "法律的授予",
+    "行业协会"
+   ],
+   "answer": 2,
+   "why": "标准不规定权利义务和法律责任，强制性标准的强制性质是法律授予的。"
+  },
+  {
+   "q": "《食品安全法》最近一次修正的施行日期是：",
+   "options": [
+    "2015-10-01",
+    "2021-04-29",
+    "2025-12-01",
+    "2027-01-01"
+   ],
+   "answer": 2,
+   "why": "2025 年 9 月 12 日全国人大常委会作出修改决定，自 2025 年 12 月 1 日起施行。"
+  },
+  {
+   "q": "2018 年机构改革后，出入境检验检疫职责划入：",
+   "options": [
+    "国家市场监督管理总局",
+    "海关总署",
+    "国家卫生健康委员会",
+    "农业农村部"
+   ],
+   "answer": 1,
+   "why": "原国家质检总局的出入境检验检疫管理职责和队伍划入海关总署。"
+  },
+  {
+   "q": "按 2026 年施行的《食品召回管理办法》，一级召回应在发现风险后多长时间内启动？",
+   "options": [
+    "24 小时",
+    "36 小时",
+    "48 小时",
+    "10 日"
+   ],
+   "answer": 0,
+   "why": "一级 24 小时、二级 36 小时、三级 48 小时内完成召回启动；10 日是一级召回的完成时限。"
+  },
+  {
+   "q": "食品安全国家标准制定的科学依据是：",
+   "options": [
+    "企业的生产习惯",
+    "风险评估结果",
+    "国外标准原文",
+    "消费者投票"
+   ],
+   "answer": 1,
+   "why": "《食品安全法》要求食品安全标准以食品安全风险评估结果为依据。"
+  },
+  {
+   "q": "下列关于标准与市场经济关系的说法，正确的是：",
+   "options": [
+    "标准只与生产企业有关",
+    "标准会增加交易成本",
+    "标准是衡量产品质量的尺度",
+    "市场经济不需要统一标准"
+   ],
+   "answer": 2,
+   "why": "技术标准是产品质量的文字表述、衡量质量的尺度和提高质量的保证，也能降低交易成本。"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "法律和法规有何区别?",
+   "kind": "简答",
+   "answer": [
+    "制定机关不同：法律由全国人民代表大会及其常务委员会制定；法规包括国务院制定的行政法规，以及国务院部门制定的部门规章等。",
+    "效力层级不同：法律效力高于行政法规，行政法规高于部门规章，下位法不得与上位法相抵触。",
+    "食品法律属于基本法律以外的法律，如《食品安全法》（2025 年修正）、《农产品质量安全法》（2022 年修订）；食品法规包括与食品相关的行政法规、技术法规和部门规章，如《食品安全法实施条例》（2019 年修订）、《食品召回管理办法》（市场监管总局令第122号）。"
+   ]
+  },
+  {
+   "q": "技术法规有何特点?",
+   "kind": "简答",
+   "answer": [
+    "强制性：由政府部门或其授权部门制定、强制执行，投放市场的产品必须遵守。",
+    "约束范围广：可规定产品的大小、形状、功效、性能，以及标签、标志、包装，还可约束生产工艺和方法。",
+    "表现形式多样：可以是国家法律、部门规章、政府法令或强制性标准。",
+    "我国的食品安全国家标准是强制执行的标准，属于技术法规范畴。"
+   ]
+  },
+  {
+   "q": "我国的食品安全的保障措施有哪些?",
+   "kind": "简答",
+   "answer": [
+    "法律法规体系：以《食品安全法》（2025 年修正）为核心，配合《农产品质量安全法》《食品安全法实施条例》及一系列部门规章。",
+    "技术支撑体系：检验检测能力建设、风险监测和风险评估，食品安全标准以风险评估结果为依据。",
+    "监测和安全预警：国家卫生健康委开展污染物和食源性疾病监测，农业农村部开展农产品例行监测，国家市场监督管理总局开展生产经营环节风险监测与抽检。",
+    "综合协调和统筹规划：国务院食品安全委员会统筹协调，具体工作由国家市场监督管理总局承担；地方政府对本地区食品安全负责；2019 年《关于深化改革加强食品安全工作的意见》提出中长期目标。"
+   ]
+  },
+  {
+   "q": "在市场经济条件下，制定技术标准的作用和意义是什么?",
+   "kind": "论述",
+   "answer": [
+    "技术标准是规范和协调市场经济运行秩序的技术依据，技术标准的领先已成为国际竞争的制高点。",
+    "对市场主体：帮助企业实现规模经济，消费者实现效用最大化，政府深化宏观调控。",
+    "对市场客体：是产品质量的文字表述、衡量尺度和提高质量的保证。",
+    "对交易规则和交易制度：起规范、协调、引导作用，推动博弈均衡、提高市场效率。",
+    "对交易成本：弱化影响成本的因素，从交易行为上降低成本。",
+    "应建立以企业为主体的技术标准制度，发挥消费者、政府和行业协会的作用。"
+   ]
+  }
+ ],
+ "authored": true
+}

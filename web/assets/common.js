@@ -26,7 +26,7 @@
     h('div', { class: 'arrow' }, '→'),
     h('div', { class: 'now' }, h('b', {}, l.now),
       l.status ? h('span', { class: 'chip st-' + (STATUS[l.status] || 'amend') }, l.status) : null, ' ',
-      h('span', { class: 'chip amber' }, l.date)),
+      h('div', { class: 'date' }, l.date)),
     h('div', { class: 'note' }, l.note || '', ' ',
       l.src ? h('a', { href: l.src, target: '_blank', rel: 'noopener' }, '来源') : null, ' ',
       l.verified === false ? h('span', { class: 'chip st-todo', title: '尚未找到可靠来源确认，使用前请核对' }, '待核实') : null));

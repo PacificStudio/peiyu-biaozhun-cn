@@ -78,17 +78,32 @@ def render_slides(L):
 
 
 # ---------------- 配音 ----------------
+import re
+DIG = dict(zip('0123456789', '零一二三四五六七八九'))
+STD = re.compile(r'\b(GB/T|GB/Z|GB|NY/T|NY|SN/T|SN|WS/T|WS|QB/T|LS/T|SB/T|RB/T|CXS|CXC|CXG)\s*([\d.]+)(?:\s*[—–-]\s*(\d{4}))?')
+
+
+def spoken(zh):
+    """只改朗读用的文本：标准号按位读（GB 2760—2024 → GB 二七六零，二零二四版），字幕保持原样。"""
+    def one(m):
+        code = m.group(1).replace('/', ' ')
+        num = ''.join(DIG.get(c, '点') for c in m.group(2))
+        year = f'，{"".join(DIG[c] for c in m.group(3))}版' if m.group(3) else ''
+        return f'{code} {num}{year}'
+    return STD.sub(one, zh)
+
 async def tts_all(sentences):
     import edge_tts
     sem = asyncio.Semaphore(6)
     async def one(x):
-        mp3 = CACHE / 'tts' / f'{h(VOICE, RATE, x["zh"])}.mp3'
+        text = spoken(x['zh'])
+        mp3 = CACHE / 'tts' / f'{h(VOICE, RATE, text)}.mp3'
         x['_mp3'] = mp3
         if mp3.exists() and mp3.stat().st_size > 0: return
         async with sem:
             for attempt in range(5):
                 try:
-                    await edge_tts.Communicate(x['zh'], VOICE, rate=RATE).save(str(mp3) + '.part')
+                    await edge_tts.Communicate(text, VOICE, rate=RATE).save(str(mp3) + '.part')
                     os.replace(str(mp3) + '.part', mp3); return
                 except Exception as e:
                     if attempt == 4: raise RuntimeError(f'TTS 失败：{x["zh"][:30]} {e}')

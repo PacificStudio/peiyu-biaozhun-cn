@@ -1,4 +1,4 @@
-/* 检疫现场互动：每种 type 一个工厂函数，课程数据（site-src/LNN.json 的 demos）只给参数。
+/* 互动练习：每种 type 一个工厂函数，课程数据（site-src/LNN.json 的 demos）只给参数。
    case    情景决策（关员视角，分支 + 回退）
    sort    分拣台（拖拽或点选，手机上点选）
    xray    X 光判图（canvas 随机生成行李，点色块判断类别）
