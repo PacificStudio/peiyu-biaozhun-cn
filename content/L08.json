@@ -896,8 +896,8 @@
        "en": "The New Food Additive Varieties Measures listed under the health ministry are actually Order No. 73, revised in 2017."
       },
       {
-       "zh": "1996 年原卫生部的《保健食品管理办法》，已经被食品安全法和注册与备案管理办法这套新制度取代，不再作为监管依据。",
-       "en": "The 1996 Health Food Administration Measures have been superseded by the Food Safety Law and the registration and filing system."
+       "zh": "1996 年原卫生部的《保健食品管理办法》已经废止，现在执行的是食品安全法和保健食品注册与备案管理办法。",
+       "en": "The former Ministry of Health's 1996 Measures for the Administration of Health Foods have been repealed; today the Food Safety Law and the Measures for Registration and Filing of Health Foods apply."
       },
       {
        "zh": "食品安全法第七十四条规定，国家对保健食品等特殊食品实行严格监督管理。现在，具体办法由谁来制定？",
@@ -1693,12 +1693,12 @@
     },
     {
      "old": "教材：《保健食品管理办法》（卫生部令第 46 号，1996）",
-     "now": "已被食品安全法及《保健食品注册与备案管理办法》等新制度取代",
+     "now": "已废止；现行为《保健食品注册与备案管理办法》（2020 修订）",
      "date": "—",
      "status": "废止",
-     "note": "待核实：缺正式废止文件。食品伙伴网法规库该办法“废止日期 暂无”；原国家卫生计生委令第 7 号（2016-01-19）废止的 25 件规章目录不含此办法。其审批制度已由 2005 年《保健食品注册管理办法（试行）》、2016 年《保健食品注册与备案管理办法》取代，不宜再作为现行依据。",
+     "note": "经人工在法规数据库核实（2026-12-13）：已废止。现行依据为《保健食品注册与备案管理办法》（2016 年原国家食品药品监管总局令第 22 号公布，2020 年市场监管总局令第 31 号修订）。",
      "src": "https://law.foodmate.net/show-1637.html",
-     "verified": false
+     "verified": true
     },
     {
      "old": "教材：《保健食品注册申请服务指南（2016年版）》《保健食品备案工作指南（试行）》",
