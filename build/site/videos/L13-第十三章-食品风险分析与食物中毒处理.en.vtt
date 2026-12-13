@@ -1,0 +1,457 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.530
+Let's begin with a practice scenario. One summer, a few hours after lunch at a workplace canteen, more than a dozen people develop stomach pain, diarrhoea and vomiting.
+
+00:00:09.880 --> 00:00:15.410
+On questioning, everyone who fell ill had eaten the same cold jellyfish salad, and those who didn't were fine.
+
+00:00:15.760 --> 00:00:23.770
+At this point, what should the canteen, the hospital, regulators and the disease control agency each do? Can the leftovers be thrown away?
+
+00:00:24.120 --> 00:00:32.140
+Go one step further: how big is the risk of Vibrio parahaemolyticus in seafood, and on what basis does the state set standards and controls?
+
+00:00:32.490 --> 00:00:40.520
+The first question is about handling food poisoning; the second is about risk analysis. This chapter covers both.
+
+00:00:41.870 --> 00:00:46.560
+This is Chapter 13: Food Risk Analysis and Handling of Food Poisoning.
+
+00:00:46.910 --> 00:00:59.780
+There are five sections: the basic framework of risk analysis, international rules and China's system, a worked quantitative risk assessment, the concept and features of food poisoning, and how food poisoning is handled.
+
+00:01:00.130 --> 00:01:12.840
+Many rules in this chapter have been updated recently, such as the rules on risk monitoring and risk assessment and the work norms for epidemiological investigation of food safety incidents; we'll use the current versions.
+
+00:01:14.190 --> 00:01:24.890
+First, two terms: hazard and risk. A hazard is a factor or condition that may harm health; hazards in food are called foodborne hazards.
+
+00:01:25.240 --> 00:01:32.950
+Risk combines the likelihood of a hazard occurring with its consequences. Hazard asks whether something is there; risk asks how big the danger is.
+
+00:01:33.300 --> 00:01:39.770
+The textbook uses aircraft as an example: a crash is severe, but its probability is tiny, so the risk is low.
+
+00:01:40.120 --> 00:01:55.410
+Foodborne hazards fall into three types. Biological hazards are pathogens, viruses and parasites; chemical hazards are substances causing acute poisoning or chronic harm; physical hazards are foreign bodies like glass and metal.
+
+00:01:55.760 --> 00:02:08.710
+Physical hazards can usually be controlled by good manufacturing practice. Methods for chemical hazards are fairly mature; biological hazards are harder because microbes grow and die, adding uncertainty.
+
+00:02:09.060 --> 00:02:21.550
+For example, tetrodotoxin is a hazard; if puffer fish is processed properly by a licensed firm, the chance of ingesting toxin is low and so is the risk. Same hazard, very different risk.
+
+00:02:22.300 --> 00:02:28.980
+Consumers naturally want zero risk, but as the textbook says plainly, zero risk in food is practically impossible.
+
+00:02:29.330 --> 00:02:39.760
+So the aim of risk analysis is to analyse foodborne hazards, set an appropriate level of protection, and take measures that keep risk at an acceptable level.
+
+00:02:40.110 --> 00:02:47.000
+The textbook writes food risk as a function of three factors: probability, impact and hazard.
+
+00:02:48.350 --> 00:02:54.180
+Risk analysis has three components: risk assessment, risk management and risk communication.
+
+00:02:54.530 --> 00:03:02.910
+Risk assessment asks how big the risk is, stresses scientifically sound data, models and assumptions, and is the core and foundation of the system.
+
+00:03:03.260 --> 00:03:11.160
+Risk management asks what to do and stresses practical decisions; risk communication stresses information exchange throughout the process.
+
+00:03:11.510 --> 00:03:22.790
+Remember one principle: assessment and management are functionally separate. Scientists measure risk and managers decide, so that assessment isn't swayed by interests.
+
+00:03:23.140 --> 00:03:30.590
+In practice, not every step must be done in every project, but omissions need sound reasons and the overall framework must stay complete.
+
+00:03:30.940 --> 00:03:42.290
+As an analogy, risk assessment is like a doctor's examination and diagnosis, risk management is choosing the treatment, and risk communication is the conversation with the patient and family.
+
+00:03:42.640 --> 00:03:49.780
+Without communication, however sound the assessment, the public may neither understand nor accept it, and measures will be hard to implement.
+
+00:03:51.130 --> 00:04:02.570
+Risk assessment has four steps. Step one, hazard identification: which biological, chemical or physical agents in a food may harm health, and what's the evidence.
+
+00:04:02.920 --> 00:04:13.790
+Step two, exposure assessment: how much do people take in through food. For microbes, it asks how likely people are to eat contaminated food and how many organisms it contains when eaten.
+
+00:04:14.140 --> 00:04:25.640
+Step three, hazard characterisation: what dose causes what effect. Its core tool is the dose-response model, which predicts the probability of illness at a given dose.
+
+00:04:25.990 --> 00:04:36.920
+Step four, risk characterisation: combine exposure and dose-response to estimate the likelihood and severity of adverse effects in a population, and state the uncertainty.
+
+00:04:37.270 --> 00:04:41.660
+Which of these four steps needs to know how much of the food people usually eat?
+
+00:04:42.010 --> 00:04:50.340
+Exposure assessment. That's why dietary consumption surveys and contaminant monitoring data are indispensable to risk assessment.
+
+00:04:51.690 --> 00:05:03.170
+Risk management selects and implements measures based on assessment, in four parts: risk evaluation, assessment of management options, implementation of decisions, and monitoring and review.
+
+00:05:03.520 --> 00:05:13.160
+Besides assessment results, managers consider other factors such as consumer protection and fair trade, choosing preventive and control measures where needed.
+
+00:05:13.510 --> 00:05:24.460
+Risk communication isn't just for the media. Participants include international bodies, governments, industry, consumers and their organisations, academia and the media.
+
+00:05:24.810 --> 00:05:32.060
+Good communication broadens the information behind decisions, improves everyone's understanding of the risk, and gives managers a wider view.
+
+00:05:32.410 --> 00:05:41.040
+Public consultation before a new limit is issued, and explanation after it is published, are examples of government risk communication.
+
+00:05:41.390 --> 00:05:49.540
+Risk communication should also be proactive. Explaining the science before a problem erupts works far better than debunking rumours afterwards.
+
+00:05:50.890 --> 00:06:01.060
+Section two: why risk analysis emerged. The textbook lists a long series of major food safety events since the 1950s; let's pick a few.
+
+00:06:01.410 --> 00:06:12.300
+Japan's rice bran oil incident involved PCB contamination; Shanghai suffered a hepatitis A epidemic from contaminated clams; and BSE in Britain devastated the entire beef chain.
+
+00:06:12.650 --> 00:06:23.370
+The textbook dates the Shanghai clam hepatitis A outbreak to 1987; epidemiological studies record it in January and February 1988, with about 290,000 cases.
+
+00:06:23.720 --> 00:06:36.960
+Belgium's dioxin crisis destroyed large amounts of animal products and brought down the government. China's 2008 Sanlu milk powder incident directly spurred the 2009 Food Safety Law.
+
+00:06:37.310 --> 00:06:45.710
+These events show that food safety problems cross borders, cause huge economic losses and can even erode public trust in government.
+
+00:06:46.060 --> 00:06:55.630
+Countries needed a more scientific and transparent way to decide what to regulate and how strictly; that's the background to risk analysis as a framework for food safety management.
+
+00:06:56.980 --> 00:07:07.660
+In international trade, the WTO Agreement on the Application of Sanitary and Phytosanitary Measures, the SPS Agreement, is the one most closely tied to food safety.
+
+00:07:08.010 --> 00:07:18.820
+It lets countries take sanitary measures to protect human, animal and plant life and health, but measures must rest on risk assessment and must not become disguised trade barriers.
+
+00:07:19.170 --> 00:07:27.930
+In emergencies with insufficient evidence, provisional measures are allowed, but more information must be gathered and the risk reassessed within a reasonable time.
+
+00:07:28.280 --> 00:07:39.260
+The SPS Agreement uses Codex standards as the international benchmark. A country adopting stricter standards must justify them with risk assessment.
+
+00:07:39.610 --> 00:07:46.100
+As a result, Codex standards, originally voluntary, carry near-mandatory weight in international trade.
+
+00:07:46.450 --> 00:07:57.910
+Before the SPS Agreement, such measures fell under the 1979 Agreement on Technical Barriers to Trade; the SPS Agreement was carved out during the Uruguay Round.
+
+00:07:58.660 --> 00:08:06.330
+Risk analysis first appeared in environmental science and entered food safety in the late 1980s.
+
+00:08:06.680 --> 00:08:21.670
+In 1991, an FAO and WHO conference in Rome recommended that Codex committees follow risk assessment principles; a 1995 expert consultation proposed the risk analysis framework.
+
+00:08:22.020 --> 00:08:31.160
+Since then, expert bodies such as JECFA for additives and JMPR for pesticide residues have adopted risk assessment as their working method.
+
+00:08:31.510 --> 00:08:42.560
+China joined the Codex Committee on Food Hygiene and microbiological risk assessment expert work in 1999 and 2000, beginning to adopt the method systematically.
+
+00:08:42.910 --> 00:08:53.080
+There are international debates too, such as whether other legitimate factors should count and whether the precautionary principle could become a trade barrier; the textbook covers these.
+
+00:08:54.430 --> 00:09:08.470
+China has written risk analysis into law. Article 14 of the Food Safety Law establishes a risk monitoring system covering foodborne disease, food contamination and harmful factors in food.
+
+00:09:08.820 --> 00:09:20.630
+Article 17 establishes risk assessment, with the State Council's health department organising an expert committee. Article 23 provides for risk communication.
+
+00:09:20.980 --> 00:09:30.640
+Assessment results are the scientific basis for setting and revising food safety standards and for supervision. That's why risk assessment underpins standards.
+
+00:09:30.990 --> 00:09:38.930
+Technical work is mainly carried out by the China National Center for Food Safety Risk Assessment, a technical body under the National Health Commission.
+
+00:09:39.280 --> 00:09:49.230
+The Ministry of Health in the textbook is now the National Health Commission, and the former food and drug administrations are now market regulation departments.
+
+00:09:49.580 --> 00:09:59.510
+For instance, if monitoring finds a rising detection rate of a contaminant in some food, a risk assessment may be launched, and its conclusions used to revise the limit.
+
+00:10:00.260 --> 00:10:13.110
+Below the law are two supporting documents. In November 2021, the National Health Commission issued revised rules on food safety risk monitoring and on risk assessment.
+
+00:10:13.460 --> 00:10:28.730
+The monitoring rules are implemented jointly with industry and IT, agriculture, commerce, customs, market regulation and grain reserve authorities, covering monitoring plans, implementation and reporting.
+
+00:10:29.080 --> 00:10:35.790
+The assessment rules specify when an assessment is needed, who conducts it and how results are published.
+
+00:10:36.140 --> 00:10:41.930
+These two rules translate the international framework in the textbook into China's concrete division of responsibilities.
+
+00:10:42.280 --> 00:10:51.140
+Monitoring, assessment, standards and supervision interlock to form China's risk-based food safety management chain.
+
+00:10:52.490 --> 00:10:57.150
+Section three: a worked quantitative risk assessment. First, the tools.
+
+00:10:57.500 --> 00:11:09.850
+Traditional methods use a single point value, such as the mean, for each parameter. But in reality contamination, storage temperature and intake all vary, so a single number badly distorts the picture.
+
+00:11:10.200 --> 00:11:23.240
+Monte Carlo simulation represents each parameter by a probability distribution; the computer draws a value from each, computes once, repeats thousands of times, and the result is itself a distribution.
+
+00:11:23.590 --> 00:11:34.590
+Latin hypercube sampling improves on this by splitting each distribution into equal-probability intervals and sampling each one, reproducing inputs well with fewer runs.
+
+00:11:34.940 --> 00:11:44.700
+The @RISK software in the textbook runs inside a spreadsheet, builds models with these methods and presents results as clear charts that help communication between agencies.
+
+00:11:45.050 --> 00:11:55.690
+Think of a point estimate as looking only at the class average, while Monte Carlo considers the whole score distribution and shows how many might fail.
+
+00:11:57.040 --> 00:12:09.250
+The example is a study by the China CDC's Institute of Nutrition and Food Safety: a quantitative risk assessment of Vibrio parahaemolyticus in raw oysters in Fujian, funded in part by FAO.
+
+00:12:09.600 --> 00:12:21.260
+Vibrio parahaemolyticus is common in coastal seawater and seafood. Data cited in the textbook show it ranks first among microbial food poisonings in some coastal provinces.
+
+00:12:21.610 --> 00:12:33.620
+Not all strains cause disease; only those producing thermostable direct haemolysin, or TDH, are virulent, so the study used PCR for the tdh gene to tell them apart.
+
+00:12:33.970 --> 00:12:42.330
+The study followed the four steps we just learned; hazard identification pinned down pathogenic Vibrio parahaemolyticus in raw oysters.
+
+00:12:42.680 --> 00:12:56.180
+Fujian was chosen because it is China's key oyster-farming region, vibrio poisoning is a major local public health problem, and the local CDC lab could do the testing.
+
+00:12:56.530 --> 00:13:07.420
+There is a trade angle too. The EU and US impose strict vibrio testing on imported seafood, and sound risk assessment helps China argue its case in trade talks.
+
+00:13:08.170 --> 00:13:15.190
+Exposure assessment has three modules. The harvest module uses water temperature to predict how likely oysters are to carry pathogenic strains.
+
+00:13:15.540 --> 00:13:27.880
+The post-harvest module covers time to refrigeration, cooling time and time from storage to eating, and can simulate interventions like rapid chilling, freezing and mild heat treatment.
+
+00:13:28.230 --> 00:13:34.330
+The consumption module estimates pathogens eaten per meal from the number and weight of oysters consumed.
+
+00:13:34.680 --> 00:13:44.800
+These three modules form a chain from sea to table, and the temperature and time at every link change the dose finally eaten.
+
+00:13:45.550 --> 00:13:52.460
+Hazard characterisation used a beta-Poisson dose-response model, with parameters from human feeding studies abroad.
+
+00:13:52.810 --> 00:14:01.790
+Plugging intake into the model gives a per-meal illness probability of about 6.67 in 100,000 in April and about 1 in 10,000 in May.
+
+00:14:02.140 --> 00:14:12.710
+Population surveillance in three towns of Fu'an over the same period found actual rates of 5 and 7 per 100,000 in April and May, fairly close to the model.
+
+00:14:13.060 --> 00:14:17.730
+The model predicts slightly higher rates than surveillance found. What might explain that?
+
+00:14:18.080 --> 00:14:29.180
+One key reason is under-reporting. The textbook says experts estimate reported food poisoning cases are under one tenth of the real number, and mild vibrio illness is even more under-reported.
+
+00:14:30.530 --> 00:14:40.890
+The study also frankly lists data gaps. Sea-area monitoring covered only April to June, while vibrio levels are strongly seasonal, so uncertainty grew.
+
+00:14:41.240 --> 00:14:50.330
+Retail-level counts had never been reported in China and were filled by a year of monitoring; the dose-response relationship relied mainly on foreign data.
+
+00:14:50.680 --> 00:14:59.480
+The lesson: risk assessment needs long-term, systematic monitoring data, inter-agency cooperation and a sound disease reporting system.
+
+00:14:59.830 --> 00:15:07.040
+That is one reason the risk monitoring system was written into the Food Safety Law and a foodborne disease surveillance network was built.
+
+00:15:08.390 --> 00:15:17.850
+The textbook also introduces New Zealand's pest risk analysis procedure, a method required under the SPS Agreement and widely used in plant and animal quarantine.
+
+00:15:18.200 --> 00:15:30.380
+Its framework is hazard identification, risk assessment, risk management, and communication and documentation. Assessment covers the likelihood of entry, exposure and establishment, and the consequences.
+
+00:15:30.730 --> 00:15:38.400
+Methods may be qualitative, quantitative or semi-quantitative, and in every case all information, data and assumptions must be recorded.
+
+00:15:38.750 --> 00:15:47.440
+Its transparency is most worth learning: draft reports go out for stakeholder comment, usually for six weeks, and are published after all comments are analysed.
+
+00:15:47.790 --> 00:15:58.040
+The textbook names New Zealand's Ministry of Agriculture and Forestry; in 2012 it became the Ministry for Primary Industries, which now handles this work.
+
+00:15:59.390 --> 00:16:14.410
+Section four: food poisoning. It is a non-infectious acute or subacute illness after eating food containing biological or chemical toxic substances, or eating toxic substances as if they were food.
+
+00:16:14.760 --> 00:16:27.040
+Several cases don't count: eating food in an inedible state, such as unripe fruit; overeating; exposure not by mouth; and individual allergies to fish, shrimp or milk.
+
+00:16:27.390 --> 00:16:41.650
+Food becomes toxic because microbes contaminate it and multiply or make toxins, because toxic chemicals get in, or because the food itself contains toxins, like tetrodotoxin, solanine in sprouted potatoes, or poisonous mushrooms.
+
+00:16:42.000 --> 00:16:50.810
+Current law and work norms more often use the terms foodborne disease and food safety incident, of which food poisoning is the most typical kind.
+
+00:16:51.160 --> 00:16:59.820
+Hold on to three key ideas in the definition: taken by mouth, in an edible state and normal amount, and non-infectious; that settles most cases.
+
+00:17:01.170 --> 00:17:11.580
+Food poisoning has four shared features. First, a short incubation and sudden onset, with many people falling ill together or in succession and quickly peaking.
+
+00:17:11.930 --> 00:17:18.990
+Second, patients ate the same food at around the same time, and illness is confined to those who ate it.
+
+00:17:19.340 --> 00:17:24.860
+Third, patients show similar symptoms, mostly acute gastroenteritis.
+
+00:17:25.210 --> 00:17:34.480
+Fourth, it doesn't spread directly from person to person; once the food is stopped, new cases stop, with none of the lingering waves of an infectious epidemic.
+
+00:17:34.830 --> 00:17:40.220
+Back to our opening scenario: which features help us judge it to be food poisoning?
+
+00:17:40.570 --> 00:17:49.540
+Cases clustered within hours, all the sick ate the jellyfish salad while others were fine, and symptoms were gastrointestinal; these all fit.
+
+00:17:49.890 --> 00:17:57.270
+Knowing these four features helps greatly in judging quickly on site whether it is food poisoning and in controlling suspect food in time.
+
+00:17:58.620 --> 00:18:13.850
+By cause, food poisoning is bacterial or non-bacterial. Common bacterial types are Salmonella, Proteus, Vibrio parahaemolyticus, pathogenic E. coli, staphylococcal enterotoxin and botulinum toxin.
+
+00:18:14.200 --> 00:18:26.310
+Non-bacterial types are fourfold. One is from toxic animals such as puffer fish and pig thyroid; another from toxic plants such as poisonous mushrooms, tung oil and sprouted potatoes.
+
+00:18:26.660 --> 00:18:33.580
+Then there are toxic chemicals such as nitrite and pesticides, and fungal causes such as scab-infected wheat.
+
+00:18:33.930 --> 00:18:46.480
+How to tell them apart? Look at the food, the season and the symptoms. Bacterial cases peak in summer and autumn, often involve diseased meat or leftovers, and are mainly gastrointestinal, often with fever.
+
+00:18:46.830 --> 00:18:55.070
+Non-bacterial cases have no clear season, shorter incubation, often more severe symptoms with more neurological signs, and usually no fever.
+
+00:18:55.420 --> 00:19:03.740
+Note that poisoning from bacterial toxins, such as staphylococcal enterotoxin, may have an incubation of only two or three hours or less.
+
+00:19:04.090 --> 00:19:14.140
+Bacterial poisoning is the most common; prevention hinges on avoiding contamination, controlling growth and cooking thoroughly, with raw and cooked kept apart and food refrigerated.
+
+00:19:15.490 --> 00:19:26.740
+Section five: handling food poisoning. The textbook summarises it as prompt reporting, protecting the scene and keeping samples, reporting facts truthfully, and dealing with the incident.
+
+00:19:27.090 --> 00:19:33.220
+The unit where poisoning occurs must organise treatment for patients while reporting, and protect the scene.
+
+00:19:33.570 --> 00:19:43.720
+Don't rush to discard suspect leftovers or wash utensils and containers; keep vomit and stool too, for sampling and testing.
+
+00:19:44.070 --> 00:19:56.780
+Managers, cooks, servers and patients must truthfully say what was eaten, how many ate together, what those who stayed well ate, and where the food came from and how it was stored, prepared and heated.
+
+00:19:57.130 --> 00:20:05.230
+In our opening scenario, what would happen if the canteen threw out the leftover jellyfish and scrubbed the boards to limit the damage?
+
+00:20:05.580 --> 00:20:15.330
+It would destroy key evidence for finding the cause. The Food Safety Law expressly forbids any unit or person from concealing, falsifying or destroying evidence.
+
+00:20:15.680 --> 00:20:23.570
+Handling has two goals: saving people and preventing spread, and finding the cause so it doesn't happen again.
+
+00:20:24.920 --> 00:20:32.830
+The legal basis is Chapter 7 of the Food Safety Law on food safety incidents. Article 103 sets out the duty to report.
+
+00:20:33.180 --> 00:20:43.450
+The unit concerned and the hospital treating patients must promptly report to the county-level food safety regulator and health department where the incident occurred.
+
+00:20:43.800 --> 00:20:53.170
+The county regulator then reports to its own government and higher authorities under the emergency plan. No unit or person may conceal, misreport or delay reporting.
+
+00:20:53.520 --> 00:21:03.310
+The textbook's quotation still uses the old terms food and drug administration and quality supervision; the current text uniformly says food safety regulatory department.
+
+00:21:03.660 --> 00:21:12.140
+Article 104 adds that medical institutions finding patients possibly linked to foodborne disease must report to the health department as required.
+
+00:21:12.890 --> 00:21:22.850
+Article 105 says that on receiving a report, the county-level or higher food safety regulator investigates together with health, agriculture and other departments.
+
+00:21:23.200 --> 00:21:39.640
+There are four measures: treat patients; seal suspect food and ingredients and test them at once, ordering recall or suspension if contaminated; seal contaminated food-related products and order cleaning and disinfection; and publish information lawfully.
+
+00:21:39.990 --> 00:21:53.990
+The same article requires county-level or higher disease control agencies to sanitise the scene, conduct an epidemiological investigation and submit the report to the regulator and health department.
+
+00:21:54.340 --> 00:22:00.590
+Where an emergency plan must be activated, the county-level or higher government must immediately set up an incident command.
+
+00:22:00.940 --> 00:22:10.740
+After the response, regulators must also determine responsibility, and officials or certification staff who failed in their duties are held accountable under law.
+
+00:22:12.090 --> 00:22:22.040
+Epidemiological investigation has its own work norms. The former Ministry of Health issued norms for investigating food safety incidents in 2011.
+
+00:22:22.390 --> 00:22:37.550
+In February 2026, the NHC General Office issued new norms, renamed to cover both epidemiological investigation and on-site sanitary disposal, effective on issue, with the 2011 version repealed.
+
+00:22:37.900 --> 00:22:52.190
+Drafted with SAMR and the National Disease Control Administration, it applies to county-level and higher CDCs. Key changes add on-site sanitary disposal and replace individual investigators with investigation teams.
+
+00:22:52.540 --> 00:23:00.850
+If an investigation involves an infectious disease outbreak or public health emergency, control and emergency response must proceed under the relevant rules as well.
+
+00:23:01.200 --> 00:23:11.610
+The task of the investigation is to use case distribution, food histories and lab results to identify the food, the causative agent and the point of contamination.
+
+00:23:12.360 --> 00:23:19.780
+The textbook also describes on-site measures. Until the cause is clear, suspect food must not be eaten.
+
+00:23:20.130 --> 00:23:28.210
+Confirmed toxic food is usually boiled for fifteen minutes then buried or burned; liquid food can be disinfected by mixing with bleaching powder.
+
+00:23:28.560 --> 00:23:38.330
+Food utensils and containers can be disinfected with 1 to 2 percent alkaline water or chlorine disinfectant, and patients' excreta with 20 percent lime milk.
+
+00:23:38.680 --> 00:23:48.080
+These are on-site sanitary measures, which under the new norms are guided and carried out by disease control agencies; follow the current norms and technical guidance for details.
+
+00:23:49.430 --> 00:24:03.960
+Diagnosis once followed national standard GB 14938-1994, the general principles for diagnosing and handling food poisoning. As the textbook notes, this mandatory standard has been abolished.
+
+00:24:04.310 --> 00:24:20.340
+One can now refer to a set of health sector standards issued in 1996, each covering diagnosis and handling for a cause, such as Salmonella, Vibrio parahaemolyticus, Staphylococcus, Clostridium botulinum, nitrite and organophosphate pesticides.
+
+00:24:20.690 --> 00:24:32.040
+These standards are dated; the NHC is drafting new ones, including general principles for diagnosing and handling foodborne disease, which should be followed once officially issued.
+
+00:24:32.390 --> 00:24:41.730
+When studying these diagnostic standards, focus on the approach: combine epidemiological data, clinical signs and lab results to reach a judgement.
+
+00:24:42.480 --> 00:24:55.630
+Food poisoning at border ports has its own entry-exit standard, SN/T 1835-2013 on emergency handling at ports, now carried out by customs.
+
+00:24:55.980 --> 00:25:06.780
+Nationally, the State Council's National Food Safety Incident Emergency Plan sets incident grading, reporting and response. The textbook cites the 2011 edition.
+
+00:25:07.130 --> 00:25:16.370
+Check the current versions of these plans and standards before use; unverified items are flagged in our update record.
+
+00:25:17.720 --> 00:25:28.150
+Let's sum up. Risk analysis consists of risk assessment, management and communication; assessment is the core, and assessment and management are functionally separate.
+
+00:25:28.500 --> 00:25:39.450
+Assessment has four steps: hazard identification, exposure assessment, hazard characterisation and risk characterisation; the Fujian raw oyster study is a complete quantitative example.
+
+00:25:39.800 --> 00:25:53.670
+The SPS Agreement requires measures based on risk assessment; China's Food Safety Law establishes risk monitoring, assessment and communication, with two management rules revised in 2021.
+
+00:25:54.020 --> 00:26:05.880
+Food poisoning has four features: short incubation, illness among those sharing a food, similar symptoms, and no direct transmission; handling means prompt reporting, treating patients, protecting the scene and truthful accounts.
+
+00:26:06.230 --> 00:26:13.580
+Epidemiological investigation follows the new 2026 norms. Please do the review questions; see you next lesson.
+
+00:26:13.930 --> 00:26:24.400
+Risk analysis shows how to manage scientifically beforehand, and food poisoning handling shows how to rescue and investigate lawfully afterwards; together they form a complete line of defence.
