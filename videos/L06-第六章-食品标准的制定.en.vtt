@@ -1,0 +1,475 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.170
+Imagine you are a technician at a food company launching an instant oat cup, and no product standard quite fits.
+
+00:00:09.520 --> 00:00:18.980
+Your boss says to write an enterprise standard. But what sections does a standard need? How are limits set? Does it need approval?
+
+00:00:19.330 --> 00:00:22.430
+If you had to start writing now, which part would you write first?
+
+00:00:22.780 --> 00:00:30.180
+This lesson covers how food standards are made: principles, procedures, structure, and how to write each element.
+
+00:00:31.530 --> 00:00:34.570
+This is Chapter 6: Drafting Food Standards.
+
+00:00:34.920 --> 00:00:46.670
+The textbook chapter follows GB/T 1.1-2009, which has been replaced by the 2020 edition, so we teach structure and elements by the current version.
+
+00:00:47.420 --> 00:00:56.020
+Five sections: principles, procedure, structure, writing the core technical elements, and writing the other elements.
+
+00:00:56.370 --> 00:01:05.570
+Afterwards you should be able to outline a food product standard under current rules and explain the steps from proposal to publication.
+
+00:01:06.920 --> 00:01:17.000
+There are many kinds of food standards; this chapter focuses on product standards, whose core is safety requirements and nutritional quality requirements.
+
+00:01:17.350 --> 00:01:25.230
+The core is not enough. Quality needs raw material requirements, and judging conformity needs test methods.
+
+00:01:25.580 --> 00:01:35.290
+Consumers cannot see hygiene or nutrition and rely on labels; to stay compliant until it reaches them, storage and transport conditions are needed.
+
+00:01:35.640 --> 00:01:43.120
+Finally, no standard stands alone; it cites others, so it needs normative references.
+
+00:01:44.470 --> 00:01:52.730
+Principle one: follow national policy, laws and regulations; nothing in a standard may contradict them.
+
+00:01:53.080 --> 00:02:04.170
+The laws most relevant to food standards are the Food Safety, Standardization, Product Quality, Agricultural Product Quality Safety, Metrology and Consumer Protection laws.
+
+00:02:04.520 --> 00:02:14.910
+Updates: the Food Safety Law was amended a third time in 2025, and the Agricultural Product Quality Safety Law was revised in 2022, effective 1 January 2023.
+
+00:02:15.660 --> 00:02:27.610
+Several hygiene measures in the textbook, on additives, novel food resources and GM food, have all been repealed.
+
+00:02:27.960 --> 00:02:38.010
+Their successors include the measures on new food additive varieties, on safety review of new food raw materials, and on registration and filing of health foods.
+
+00:02:38.360 --> 00:02:46.110
+The organic food certification measures became the organic product certification measures, now in the 2022 amended version.
+
+00:02:46.460 --> 00:02:55.480
+If a standard relies on an outdated regulation the whole document is questioned, so checking current validity is a basic skill.
+
+00:02:56.830 --> 00:03:02.260
+Principle two: adopt international standards actively and keep standards consistent.
+
+00:03:02.610 --> 00:03:14.650
+Adopting international standards is like importing technology and reduces trade barriers, but national conditions matter and justified differences are necessary.
+
+00:03:15.000 --> 00:03:24.990
+GB/T 20000.2-2009 cited in the textbook is repealed; the current drafting rule is GB/T 1.2-2020.
+
+00:03:25.340 --> 00:03:32.370
+SAMR also issued the Measures on Adopting International Standards in 2025, effective 1 June.
+
+00:03:32.720 --> 00:03:43.600
+The measures recognize two degrees: identical, IDT, and modified, MOD. Not equivalent, NEQ, does not count as adoption.
+
+00:03:44.350 --> 00:03:53.570
+Consistency concerns relations between standards: terms, units, symbols and methods must match basic standards and not conflict with existing ones.
+
+00:03:53.920 --> 00:04:02.280
+Uniformity concerns the inside of a standard: consistent structure, style and terms, using one word for one concept throughout.
+
+00:04:02.630 --> 00:04:11.410
+Balance use and production: safety first, then convenience, then flavour and nutrition, and make sure the process can achieve it.
+
+00:04:11.760 --> 00:04:20.870
+Technically advanced, economically reasonable, grounded in tests and experience: these reflect the scientific nature of standards from Chapter 4.
+
+00:04:21.220 --> 00:04:33.280
+Finally, timely review: the Standardization Law sets a cycle of generally no more than five years; the three-year rule for enterprise standards came from repealed measures.
+
+00:04:34.630 --> 00:04:46.120
+When must a company make its own standard? When its product has no national, sector or local standard, as a basis for production.
+
+00:04:46.470 --> 00:04:54.290
+Where such standards exist, companies are encouraged to set stricter ones to raise quality and drive innovation.
+
+00:04:54.640 --> 00:05:04.860
+Enterprise standards may cite or supplement national and sector standards, and cover technical, management and work standards.
+
+00:05:05.610 --> 00:05:17.690
+Drafting follows rules. The most basic is GB/T 1.1; the textbook uses 2009, and a new edition was published in March 2020, effective 1 October.
+
+00:05:18.040 --> 00:05:27.900
+The new title speaks of standardizing documents, and the text uses document instead of standard, so clauses read: this document specifies.
+
+00:05:28.250 --> 00:05:38.670
+The GB/T 20001 series gives drafting rules by type; newly revised parts are now titled standard drafting rules.
+
+00:05:39.020 --> 00:05:49.440
+For food product standards the most direct reference is GB/T 20001.10-2014 on product standards, which I confirmed is still current.
+
+00:05:49.790 --> 00:05:59.010
+Three more points: be complete within the scope as needed, use precise and logical wording, and make content easy to apply and cite.
+
+00:06:00.360 --> 00:06:09.790
+Section two: procedure. China set its national standard procedure with reference to the stages used by the WTO, ISO and IEC.
+
+00:06:10.140 --> 00:06:21.180
+The textbook lists seven stages: preparation, proposal, drafting, comment, review, approval and review again; other levels may follow a simplified version.
+
+00:06:21.530 --> 00:06:32.690
+The current Measures for National Standards list: proposal, approval of the project, drafting, comment, technical review, notification, numbering, and publication.
+
+00:06:33.040 --> 00:06:42.370
+These measures were issued by SAMR in 2022 and took effect on 1 March 2023, repealing the 1990 version.
+
+00:06:43.120 --> 00:06:49.740
+Preparation means proposing a project; departments, organizations and even individuals may propose.
+
+00:06:50.090 --> 00:06:57.930
+A proposal states the title and scope, rationale, related domestic and foreign standards, schedule and budget.
+
+00:06:58.280 --> 00:07:10.300
+Approval keeps standards coherent and avoids overlap; the current measures require public comment on proposed projects, generally at least thirty days.
+
+00:07:10.650 --> 00:07:20.560
+Deadlines follow: generally within 24 months from plan to submission for mandatory standards and 18 months for voluntary ones.
+
+00:07:21.910 --> 00:07:30.890
+Once the plan is issued, a drafting group is formed of people who know production, testing and safety and can write well.
+
+00:07:31.240 --> 00:07:39.370
+The heart of drafting is research: collecting domestic and foreign standards and laws, the latest science, and production data.
+
+00:07:39.720 --> 00:07:46.310
+Most crucial are test data; every limit in the standard must be verified by repeated testing.
+
+00:07:46.660 --> 00:07:56.720
+The group also writes an explanatory note covering the project source, drafting process, basis for key limits, and relation to international standards and law.
+
+00:07:57.470 --> 00:08:06.330
+Public comment is a key step. The textbook says generally no more than three months, the cap in the old measures.
+
+00:08:06.680 --> 00:08:19.060
+The current measures set a floor instead: the draft and note are published online for comment for generally at least sixty days.
+
+00:08:19.410 --> 00:08:27.670
+Mandatory national standards must also be notified to the WTO; local standards need at least thirty days of public comment.
+
+00:08:28.020 --> 00:08:35.280
+The group handles every comment, records it in a comment summary table, and revises the draft into a version for review.
+
+00:08:35.630 --> 00:08:42.130
+Why set a minimum instead of a maximum? What problem do you think the change addresses?
+
+00:08:43.480 --> 00:08:55.110
+Review checks two things: conflict with laws or mandatory standards, and whether the content is scientific, advanced, reasonable and meets market needs.
+
+00:08:55.460 --> 00:09:04.760
+The textbook allows meetings or written review; the current measures require technical committees to review national standards in meetings.
+
+00:09:05.110 --> 00:09:16.750
+Without a committee, a panel of at least fifteen experts reviews by consensus; any vote needs three quarters, and drafters may not review.
+
+00:09:17.100 --> 00:09:30.170
+Then comes the approval draft. National standards are approved by the national standardization authority, SAMR, known externally as the Standardization Administration.
+
+00:09:30.520 --> 00:09:42.030
+The textbook's State Bureau of Quality and Technical Supervision is a pre-1998 name. Mandatory national standards are approved by the State Council or under its authorization.
+
+00:09:43.380 --> 00:09:49.150
+National food safety standards follow special rules, and one textbook sentence needs correcting.
+
+00:09:49.500 --> 00:09:58.920
+The textbook says that after review by the evaluation committee, the standardization authority numbers, approves and publishes it.
+
+00:09:59.270 --> 00:10:10.190
+Under the Food Safety Law, the NHC and SAMR set and publish it; the standardization authority only assigns the number.
+
+00:10:10.540 --> 00:10:19.280
+Drafts must rest on risk assessment, be published for comment, and pass the national food safety standard evaluation committee.
+
+00:10:19.630 --> 00:10:30.890
+Details are in the NHC's 2023 Measures on Food Safety Standards, which replaced the former Ministry of Health's 2010 measures.
+
+00:10:31.640 --> 00:10:35.180
+This table shows publication and filing for the other levels.
+
+00:10:35.530 --> 00:10:46.350
+Sector standards are issued by ministries and local standards by provincial or approved city authorities; both are filed nationally within sixty days.
+
+00:10:46.700 --> 00:10:55.350
+Local food safety standards are issued by provincial health authorities, filed with the NHC, and only cover local specialty foods.
+
+00:10:55.700 --> 00:11:00.790
+Association standards and ordinary enterprise standards are self-declared rather than filed.
+
+00:11:01.140 --> 00:11:10.190
+Back to the oat cup: if its safety limits are stricter than the national standard, what else must the company do as a food safety enterprise standard?
+
+00:11:10.540 --> 00:11:20.670
+File it with the provincial health authority under Article 30 of the Food Safety Law; the textbook's approved and filed is more precisely just filed.
+
+00:11:22.020 --> 00:11:29.010
+After publication, standards are reviewed as science, production and consumer needs change.
+
+00:11:29.360 --> 00:11:40.220
+Review leads to one of three outcomes: confirm, revise or withdraw. National, sector and local standards are generally reviewed at least every five years.
+
+00:11:40.570 --> 00:11:53.250
+Confirmed standards keep their number and year; revisions enter the plan; withdrawals of national standards need at least sixty days of public comment first.
+
+00:11:53.600 --> 00:11:59.900
+For enterprise standards, the self-declaration must be updated whenever the applicable standard changes.
+
+00:12:01.250 --> 00:12:11.760
+Section three: structure. Textbook Figure 6.1 splits elements into informative and normative, each in two groups, four in all.
+
+00:12:12.110 --> 00:12:21.340
+Normative elements must be met to claim conformity; informative ones only identify, introduce or add information.
+
+00:12:21.690 --> 00:12:31.490
+This figure follows GB/T 1.1-2009. The 2020 edition changed the classification; let us see how.
+
+00:12:32.840 --> 00:12:40.300
+GB/T 1.1-2020 no longer uses names like general normative elements or technical normative elements.
+
+00:12:40.650 --> 00:12:51.250
+It classifies elements two ways: by function, normative or informative; by presence, required or optional.
+
+00:12:51.600 --> 00:12:59.740
+The main body of a product standard, such as requirements, test methods and inspection rules, is called the core technical element in the new edition.
+
+00:13:00.490 --> 00:13:09.230
+This table shows the main elements. Cover and foreword are required informative elements; contents and introduction are optional.
+
+00:13:09.580 --> 00:13:19.010
+Scope is a required normative element. The biggest difference from the textbook is that normative references and terms and definitions are now required chapters.
+
+00:13:19.360 --> 00:13:30.380
+With nothing to cite, keep the chapter and state that there are no normative references; likewise state that no terms need defining.
+
+00:13:30.730 --> 00:13:40.550
+The normative references element itself only lists documents and is informative; the binding force comes from normative mentions in the text.
+
+00:13:40.900 --> 00:13:46.390
+I suggest checking these details against the original text; I have flagged this in the update list.
+
+00:13:47.740 --> 00:13:53.690
+Now the layers: part, clause, subclause, paragraph, list and annex.
+
+00:13:54.040 --> 00:14:06.830
+Parts are documents issued separately under one number; in the food microbiology series, GB 4789.1 is the general principles and GB 4789.2 the aerobic plate count.
+
+00:14:07.180 --> 00:14:18.430
+An update: the years here show editing traces; current GB 4789.1 is the 2016 edition and 4789.2 the 2022 edition.
+
+00:14:18.780 --> 00:14:26.720
+GB 4789.3 on coliform counts has been updated to a 2025 edition, effective 16 September 2025.
+
+00:14:27.070 --> 00:14:35.800
+Clauses are the basic unit, the first always being scope; subclauses go up to five levels, numbered with Arabic numerals and dots.
+
+00:14:36.150 --> 00:14:43.990
+Paragraphs are unnumbered; avoid hanging paragraphs, text under a heading before the next subclause that cannot be cited.
+
+00:14:44.340 --> 00:14:55.460
+Annexes are lettered A, B in order of mention; the new edition marks each normative or informative, and normative annexes bind like the main text.
+
+00:14:56.810 --> 00:15:01.090
+Section four: writing the core technical elements, starting with terms and definitions.
+
+00:15:01.440 --> 00:15:10.740
+Define only terms that would otherwise be misunderstood; skip obvious ones, and never define trade names, colloquial names or brands.
+
+00:15:11.090 --> 00:15:19.410
+Check other standards first to avoid two definitions of one concept, and do not repeat the term in its definition.
+
+00:15:19.760 --> 00:15:29.600
+The lead-in now reads: for the purposes of this document, the following terms and definitions apply. Symbols and abbreviations are similar and may be merged if few.
+
+00:15:30.950 --> 00:15:36.510
+Requirements are the heart of the core technical elements, chosen by four principles.
+
+00:15:36.860 --> 00:15:42.480
+Purpose: a product has many traits; include only those relevant to the standard's aim.
+
+00:15:42.830 --> 00:15:53.320
+Performance: specify by performance in use where possible, and fall back on descriptive traits such as size, colour and shape.
+
+00:15:53.670 --> 00:15:59.780
+Verifiability: requirements that cannot be tested in reasonable time should not be included.
+
+00:16:00.130 --> 00:16:08.790
+Quantification: use numbers, maximum, minimum or nominal with tolerance, giving all significant digits.
+
+00:16:09.540 --> 00:16:17.060
+For food, requirements usually fall into four blocks: raw materials, sensory, physico-chemical and microbiological.
+
+00:16:17.410 --> 00:16:26.830
+Cite existing standards for raw materials; sensory requirements set appearance, colour, odour, taste and texture, expressing palatability.
+
+00:16:27.180 --> 00:16:36.060
+Physico-chemical requirements include quality indicators such as moisture, ash and protein, and safety ones such as additives, heavy metals and pesticide residues.
+
+00:16:36.410 --> 00:16:42.370
+Writing the oat cup's requirements, could the lead limit be looser than GB 2762?
+
+00:16:42.720 --> 00:16:55.740
+No. Safety limits may not be lower than the national food safety standards; the textbook says harmful microbes and toxic substances must be at least as strict as mandatory standards.
+
+00:16:56.090 --> 00:17:06.700
+Order the requirements to match the test methods and inspection items; if methods are simple, merge them into one chapter of requirements and test methods.
+
+00:17:08.050 --> 00:17:17.110
+Food samples are consumed in testing, so we sample and infer the batch from the sample, which makes the sampling chapter important.
+
+00:17:17.460 --> 00:17:27.210
+Sampling sets conditions, methods and quantities, and for perishables, containers and storage; it usually comes before test methods.
+
+00:17:27.560 --> 00:17:38.370
+Test methods state principle, reagents, apparatus, sample preparation, procedure, calculation and tolerances, with safety precautions for hazardous steps.
+
+00:17:38.720 --> 00:17:48.650
+Where national methods exist, local and enterprise standards should cite them, such as the GB 5009 and GB 4789 series.
+
+00:17:49.000 --> 00:17:58.540
+Specify instruments by name, accuracy and performance, not maker or brand; when one sample serves several tests, consider their order.
+
+00:17:59.890 --> 00:18:09.300
+Inspection rules define how a batch is judged, covering inspection types, items, batching, and judgement and retest rules.
+
+00:18:09.650 --> 00:18:21.590
+Release inspection is done on every batch before delivery, with items listed in the standard, commonly sensory, net content, moisture, aerobic count and coliforms.
+
+00:18:21.940 --> 00:18:34.270
+Type inspection tests every requirement, when a product is launched, materials or process change significantly, production resumes after a long stop, or regulators require it.
+
+00:18:34.620 --> 00:18:45.190
+For food, all items passing means the batch passes; failures may be retested on a doubled sample from the same batch, but microbiological items may not be retested.
+
+00:18:45.540 --> 00:18:48.930
+Why may microbiological results not be retested?
+
+00:18:49.280 --> 00:19:00.600
+Because microbes are unevenly distributed and grow or die over time, a retest does not reflect the original state and would give failing goods a second chance.
+
+00:19:01.950 --> 00:19:07.480
+Marking, labelling and packaging are optional elements, but almost every food product standard has them.
+
+00:19:07.830 --> 00:19:18.280
+Food labels usually cite mandatory standards. The textbook cites the 2011 editions of GB 7718 and GB 28050.
+
+00:19:18.630 --> 00:19:24.160
+Both have 2025 editions, effective 16 March 2027.
+
+00:19:24.510 --> 00:19:35.370
+GB 13432-2013 on special dietary food labels is still current; the word general in the textbook's title belongs to the 2004 edition.
+
+00:19:35.720 --> 00:19:46.350
+So in a new standard, write the label clause as an undated reference to GB 7718, so no change is needed when editions switch.
+
+00:19:47.100 --> 00:19:54.640
+For packaging, state the form, materials and contents requirements, citing national standards where they exist.
+
+00:19:54.990 --> 00:20:06.280
+Transport sets mode, conditions and handling, such as truck temperature for cold-chain goods; storage sets place, conditions, duration and incompatible goods.
+
+00:20:07.630 --> 00:20:18.150
+Finally figures and tables. Each is numbered, even a single one as Figure 1 or Table 1; in annexes add the letter, as in Table A.1.
+
+00:20:18.500 --> 00:20:24.220
+Figure numbers and titles go below the figure; table numbers and titles go above the table.
+
+00:20:24.570 --> 00:20:31.140
+Distinguish notes from footnotes: notes to figures and tables may not contain requirements, but footnotes may.
+
+00:20:31.490 --> 00:20:35.190
+No tables inside tables, and no diagonal lines to separate headings.
+
+00:20:36.540 --> 00:20:46.220
+Section five covers other elements, starting with the title, made of introductory, main and complementary elements in that order.
+
+00:20:46.570 --> 00:20:55.030
+The main element is required and names the subject; the introductory element gives the field, and the complementary element a specific aspect.
+
+00:20:55.380 --> 00:21:06.450
+For example, national food safety standard, food microbiology, aerobic plate count is a three-part title; parts of one standard differ only in the complementary element.
+
+00:21:07.200 --> 00:21:13.110
+Scope is required and always chapter 1, stating what the standard specifies and what it applies to.
+
+00:21:13.460 --> 00:21:23.570
+The current wording is: this document specifies, and this document applies to; the textbook's this standard becomes this document under the 2020 edition.
+
+00:21:23.920 --> 00:21:28.600
+Scope should work as a summary: complete, standard and concise.
+
+00:21:29.950 --> 00:21:41.770
+References are normative or informative. Normatively cited documents become indispensable parts of the standard, phrased as shall comply with, not see.
+
+00:21:42.120 --> 00:21:52.560
+Normative references are dated or undated. Dated ones apply only to that edition; undated ones apply to the latest edition with all amendments.
+
+00:21:52.910 --> 00:22:01.070
+That is why the label clause should use an undated reference: when GB 7718 changes, your standard follows automatically.
+
+00:22:01.420 --> 00:22:09.170
+The current lead-in says the content of the following documents constitutes indispensable provisions of this document through normative reference in the text.
+
+00:22:09.520 --> 00:22:17.080
+It then explains which edition applies for dated and undated references; the meaning matches the textbook, the wording differs.
+
+00:22:17.430 --> 00:22:28.810
+Standards should not cite laws, regulations or policy papers, nor replaced or repealed documents, and national and local standards may not cite enterprise standards.
+
+00:22:30.160 --> 00:22:43.590
+Informative preliminary elements include cover, contents, foreword and introduction. The cover is required and shows type, number, ICS code, title, dates and issuer.
+
+00:22:43.940 --> 00:22:57.280
+A standard number has a code, sequence number and year. The textbook names three types; there are now five, adding sector and association standards.
+
+00:22:57.630 --> 00:23:07.540
+The issuer on national standard covers is now SAMR and the Standardization Administration of China, no longer AQSIQ.
+
+00:23:07.890 --> 00:23:13.990
+For consistency with international standards, only IDT and MOD now count as adoption.
+
+00:23:14.740 --> 00:23:23.360
+The foreword is required: it states relations to other documents, what it replaces, and the main technical changes from the previous edition.
+
+00:23:23.710 --> 00:23:31.050
+It also names the proposer, the responsible committee, the drafting organizations and people, and the edition history.
+
+00:23:31.400 --> 00:23:38.520
+The foreword may not discuss significance, describe how the project began, contain requirements, or include figures and tables.
+
+00:23:38.870 --> 00:23:45.170
+The introduction is optional and explains why the standard was written and any special technical information.
+
+00:23:46.520 --> 00:23:56.140
+Last come supplementary items. Informative annexes give extra help, such as the basis for key provisions, reference material and examples.
+
+00:23:56.490 --> 00:24:04.430
+The bibliography lists informatively cited documents after the last annex; an index, if any, is the final element.
+
+00:24:04.780 --> 00:24:12.090
+Notes and examples in the text only aid understanding and may not contain requirements; requirements belong in the provisions themselves.
+
+00:24:13.440 --> 00:24:25.010
+To sum up: a food product standard centres on safety and nutritional quality, plus raw materials, methods, labelling, storage and references.
+
+00:24:25.360 --> 00:24:33.960
+Drafting follows the law, adopts international standards, stays consistent, rests on testing, and is reviewed in time.
+
+00:24:34.310 --> 00:24:48.380
+National standards go through approval, drafting, at least sixty days of comment, meeting review and publication; food safety ones are set by the NHC with SAMR.
+
+00:24:48.730 --> 00:25:00.330
+Structure follows GB/T 1.1-2020: elements are normative or informative, required or optional, with normative references and terms as required chapters.
+
+00:25:00.680 --> 00:25:11.660
+Back to the oat cup: scope, references, terms, requirements, test methods, inspection rules, marking, packaging and storage form the skeleton of the standard.
+
+00:25:12.010 --> 00:25:19.800
+After class, try outlining an enterprise standard for a food you know, marking the current national standards cited in each chapter.
