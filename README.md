@@ -20,6 +20,7 @@ content/LNN.json   每章的课程源文件（讲稿、幻灯片、讲义、练�
 content/LNN.updates.md  每章标准法规核对的工作记录
 pipeline/          生成工具：幻灯片渲染、配音、视频合成、网站与文档生成
 web/               网站前端（页面模板、脚本、样式）
+deploy/            国内站部署：镜像、nginx 配置、k8s 清单、一键发布脚本（见 deploy/README.md）
 ```
 
 ## 网站
@@ -42,6 +43,14 @@ node pipeline/serve.mjs build/site 3130   # 打开 http://127.0.0.1:3130/
 https://pacificstudio.github.io/peiyu-biaozhun-cn/
 
 Pages 从 `gh-pages` 分支发布，该分支只含 `build/site` 的内容。更新网站：在 main 上提交 `build/site` 的改动后运行 `pipeline/publish_pages.sh`。
+
+## 国内部署
+
+https://www.peiyuzhineng.com/biaozhun/
+
+火山引擎上海集群里的 nginx 静态容器，挂在培玉智能官网域名的子路径下，和 GitHub Pages 是同一份 `build/site`。
+在 main 上提交并推送 `build/site` 的改动后，在发布机上运行 `deploy/publish.sh`，约 1 分钟换到新版（不过冒烟会自动回退）。
+发布机准备、凭据环境变量、回退与下线见 [deploy/README.md](deploy/README.md)。
 
 ## 修改内容后重新生成
 

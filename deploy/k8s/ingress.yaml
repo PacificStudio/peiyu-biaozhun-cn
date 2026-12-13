@@ -1,0 +1,30 @@
+# 课程站挂在官网域名的子路径：https://www.peiyuzhineng.com/biaozhun/（用户 12-13 选定，不加 DNS、不签新证书）。
+# 这是单独的 Ingress，www 自己的 Ingress（path /，Argo 应用 oneai-staging 管）一个字都不改。ingress-nginx 把同一 host 的
+# 两个 Ingress 合进同一个 server，/biaozhun 前缀更长，所以只有 /biaozhun 与 /biaozhun/… 到这里，其余照旧到 www。
+# TLS 复用 www 的证书 Secret（cert-manager 续期，名字不变）；这里不写 server 级注解，www 的 from-to-www-redirect 等照旧生效。
+# /biaozhun（没斜杠）由容器里的 nginx 301 到 /biaozhun/。
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: biaozhun-site
+  namespace: oneai-staging
+  labels: { app.kubernetes.io/name: biaozhun-site, app.kubernetes.io/part-of: biaozhun, app.kubernetes.io/managed-by: biaozhun-publish }
+  annotations:
+    nginx.ingress.kubernetes.io/proxy-body-size: 1m
+    nginx.ingress.kubernetes.io/proxy-buffering: "off"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "300"
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts: [www.peiyuzhineng.com]
+      secretName: www-peiyuzhineng-com-tls
+  rules:
+    - host: www.peiyuzhineng.com
+      http:
+        paths:
+          - path: /biaozhun
+            pathType: Prefix
+            backend:
+              service:
+                name: biaozhun-site
+                port: { name: http }

@@ -1,0 +1,98 @@
+# 课程站 www.peiyuzhineng.com/biaozhun/（deploy/README.md）：Deployment、Service、NetworkPolicy。
+# 不归任何 Argo 应用管：由 publish.sh 渲染（__IMAGE__、__REVISION__）后 kubectl apply。和 jianyi、math 两个课程站一样放在
+# oneai-staging，是因为要复用同命名空间里 www 的证书 Secret 与 SWR 拉取凭据 swr-pull；不改 www 自己的任何对象。
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: biaozhun-site
+  namespace: oneai-staging
+  labels: { app.kubernetes.io/name: biaozhun-site, app.kubernetes.io/part-of: biaozhun, app.kubernetes.io/managed-by: biaozhun-publish }
+spec:
+  replicas: 1
+  revisionHistoryLimit: 5
+  selector:
+    matchLabels: { app.kubernetes.io/name: biaozhun-site }
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: { maxSurge: 1, maxUnavailable: 0 }
+  template:
+    metadata:
+      labels: { app.kubernetes.io/name: biaozhun-site, app.kubernetes.io/part-of: biaozhun }
+      annotations:
+        biaozhun.peiyuzhineng.com/site-revision: "__REVISION__"
+    spec:
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      imagePullSecrets: [{ name: swr-pull }]
+      # 镜像约 750 MB：优先放磁盘余量大的 04、03（12-13 各剩 85G、59G）；01 是控制面，02 盘较小，05 NotReady
+      affinity:
+        nodeAffinity:
+          preferredDuringSchedulingIgnoredDuringExecution:
+            - weight: 100
+              preference:
+                matchExpressions: [{ key: kubernetes.io/hostname, operator: In, values: [volcengine-shanghai-04, volcengine-shanghai-03] }]
+            - weight: 10
+              preference:
+                matchExpressions: [{ key: oneai.io/node-pool, operator: In, values: [compute] }]
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 101
+        runAsGroup: 101
+        seccompProfile: { type: RuntimeDefault }
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: nginx
+          image: __IMAGE__
+          imagePullPolicy: IfNotPresent
+          ports: [{ name: http, containerPort: 8080, protocol: TCP }]
+          readinessProbe:
+            httpGet: { path: /healthz, port: http }
+            periodSeconds: 5
+          livenessProbe:
+            httpGet: { path: /healthz, port: http }
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          lifecycle:
+            preStop: { exec: { command: [/bin/sleep, "5"] } }
+          resources:
+            requests: { cpu: 20m, memory: 32Mi }
+            limits: { cpu: 500m, memory: 128Mi }
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: { drop: [ALL] }
+          volumeMounts: [{ name: tmp, mountPath: /tmp }]
+      volumes:
+        - name: tmp
+          emptyDir: { sizeLimit: 16Mi }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: biaozhun-site
+  namespace: oneai-staging
+  labels: { app.kubernetes.io/name: biaozhun-site, app.kubernetes.io/part-of: biaozhun, app.kubernetes.io/managed-by: biaozhun-publish }
+spec:
+  type: ClusterIP
+  selector: { app.kubernetes.io/name: biaozhun-site }
+  ports: [{ name: http, port: 8080, targetPort: http, protocol: TCP }]
+---
+# oneai-staging 有 default-deny：只放 ingress-nginx 进 8080（同 www、jianyi、math）；X-Real-IP 因此只能由 ingress 写入
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: biaozhun-site-ingress
+  namespace: oneai-staging
+  labels: { app.kubernetes.io/name: biaozhun-site, app.kubernetes.io/part-of: biaozhun, app.kubernetes.io/managed-by: biaozhun-publish }
+spec:
+  podSelector:
+    matchLabels: { app.kubernetes.io/name: biaozhun-site }
+  policyTypes: [Ingress]
+  ingress:
+    - from:
+        - namespaceSelector:
+            matchLabels: { kubernetes.io/metadata.name: ingress-nginx }
+          podSelector:
+            matchLabels: { app.kubernetes.io/name: ingress-nginx }
+      ports:
+        - { protocol: TCP, port: 8080 }
