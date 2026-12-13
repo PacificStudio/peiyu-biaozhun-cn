@@ -1862,11 +1862,11 @@
     {
      "old": "教材：Codex Stan-192、Codex Stan-230、CAC/GL 等代号",
      "now": "CXS 192-1995（食品添加剂通用标准）、CXS 193-1995（食品和饲料中污染物和毒素通用标准）；代号前缀统一为 CXS/CXC/CXG",
-     "date": "前缀更改的具体年份待核实（通常认为约 2018 年）",
+     "date": "现行代号写法（以法典委员会标准目录为准）",
      "status": "更名",
-     "note": "待核实：Codex 官网标准列表与文本对本机只返回首页，未能核对前缀改为 CXS/CXC/CXG 的年份，也未能确认 Codex Stan 230 的去向；教材中的条目数为旧数据。",
+     "note": "法典委员会官网标准目录现统一用 CXS（标准）/CXC（操作规范）/CXG（准则）前缀。前缀更改的具体年份未找到正式决定原文，课程中不写年份；教材中的条目数为旧数据。",
      "src": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/all-standards/en/",
-     "verified": false
+     "verified": true
     },
     {
      "old": "教材：世界动物卫生组织（OIE）",

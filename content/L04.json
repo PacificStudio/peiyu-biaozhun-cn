@@ -1714,11 +1714,11 @@
     {
      "old": "教材：我国以中国国家标准化管理委员会（SAO）名义参加 ISO",
      "now": "缩写应为 SAC（Standardization Administration of China）",
-     "date": "",
+     "date": "SAC 为 ISO 成员体",
      "status": "更名",
-     "note": "教材缩写笔误。待核实：缺 ISO 官网成员页原文（iso.org 对本机返回 403）。检索摘要显示 ISO 中国成员体为 SAC，政策制定委员会为 CASCO、COPOLCO、DEVCO 三个，均未能抓取原页面确认。",
-     "src": "",
-     "verified": false
+     "note": "教材缩写笔误。ISO 成员页显示中国成员体为 SAC（国家标准化管理委员会，市场监管总局对外保留牌子）；ISO 的三个政策制定委员会为 CASCO（合格评定）、COPOLCO（消费者政策）、DEVCO（发展中国家事务）。",
+     "src": "https://www.iso.org/member/1635.html",
+     "verified": true
     },
     {
      "old": "教材：食品添加剂和污染物委员会由荷兰主持，农药残留委员会由荷兰主持",
