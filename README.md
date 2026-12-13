@@ -37,6 +37,12 @@ web/               网站前端（页面模板、脚本、样式）
 node pipeline/serve.mjs build/site 3130   # 打开 http://127.0.0.1:3130/
 ```
 
+## 在线预览（GitHub Pages）
+
+https://pacificstudio.github.io/peiyu-biaozhun-cn/
+
+Pages 从 `gh-pages` 分支发布，该分支只含 `build/site` 的内容。更新网站：在 main 上提交 `build/site` 的改动后运行 `pipeline/publish_pages.sh`。
+
 ## 修改内容后重新生成
 
 改 `content/LNN.json` 后：
